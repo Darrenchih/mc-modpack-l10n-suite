@@ -1,0 +1,13 @@
+{
+  "fastload.buildingTerrain.starting": "正在启动会话",
+  "fastload.button.instant_load": "瞬间加载",
+  "fastload.button.instant_load.tooltip": "你是个急性子吗？讨厌加载界面吗？只要开启它并加载世界，你就会后悔的。-_-",
+  "fastload.button.local_render_chunk_radius": "本地半径",
+  "fastload.button.local_render_chunk_radius.max": "什么鬼",
+  "fastload.button.local_render_chunk_radius.min": "已禁用",
+  "fastload.button.local_render_chunk_radius.tooltip": "在单人游戏下，Fastload 构建地形界面中以圆形范围渲染的区块半径。",
+  "fastload.button.server_render_chunk_radius": "服务器半径",
+  "fastload.button.server_render_chunk_radius.max": "什么鬼",
+  "fastload.button.server_render_chunk_radius.min": "已禁用",
+  "fastload.button.server_render_chunk_radius.tooltip": "在服务器下，Fastload 构建地形界面中以圆形范围渲染的区块半径。"
+}

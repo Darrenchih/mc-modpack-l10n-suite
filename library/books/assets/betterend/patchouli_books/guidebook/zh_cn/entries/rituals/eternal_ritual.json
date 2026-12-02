@@ -1,0 +1,44 @@
+{
+  "name": "永恒仪式",
+  "icon": "betterend:eternal_pedestal",
+  "read_by_default": true,
+  "category": "betterend:rituals",
+  "pages": [
+    {
+      "type": "text",
+      "text": "“一条返回主世界的曲折之路。”$(br2)在探索末地世界的过程中，你可能会偶遇古老的遗迹。"
+    },
+    {
+      "type": "image",
+      "text": "遗迹中有一座残破（或完整）的$(bold)符文黄岗岩$()框架，周围环绕着六个基座。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/portal_structure.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "这些是曾经连接末地与主世界的宏伟传送门遗骸。$(br2)若要激活传送门，你需要先修复传送门框架（如果已破损）。"
+    },
+    {
+      "type": "image",
+      "text": "并在基座上放置 6 颗$(bold)永恒水晶$()。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/portal_frame_full.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "放上最后一颗水晶后，传送门便会激活。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/ritual_finished.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "用于修复框架的$(bold)符文黄岗岩$()与$(bold)永恒水晶$()均可通过$(l:rituals/infusion_ritual)灌注仪式$(/l)获得。"
+    }
+  ]
+}

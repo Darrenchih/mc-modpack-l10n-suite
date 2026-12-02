@@ -1,0 +1,7 @@
+{
+  "iris.keybind.wireframe": "线框模式（仅限单人）",
+  "iris.load.failure.generic": "Oculus 在尝试加载光影时遇到问题；请向 Oculus 开发者反馈此问题。",
+  "iris.load.failure.shader": "光影包加载失败！请向光影开发者反馈此错误。",
+  "options.iris.colorSpace": "色彩空间",
+  "options.iris.colorSpace.sodium_tooltip": "将屏幕画面转换至的目标色彩空间。会在光影包之上生效。如果不确定，请选择 SRGB。"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "卫道士服饰",
+  "icon": "butchery:vindicatorarmor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:vindicatorarmor_chestplate",
+      "link_recipe": true,
+      "title": "卫道士服饰",
+      "text": "卫道士服饰可通过屠宰卫道士获得，仅作外观装饰之用。在工作台中将其与切肉刀或剥皮刀合成即可回收拆解。"
+    }
+  ]
+}

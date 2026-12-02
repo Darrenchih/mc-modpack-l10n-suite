@@ -1,0 +1,17 @@
+{
+  "config.craftingtweaks.client": "客户端",
+  "config.craftingtweaks.client.disabledAddons": "已禁用的附加模组",
+  "config.craftingtweaks.client.disabledAddons.tooltip": "在此添加你希望禁用合成微调支持的模组 ID。",
+  "config.craftingtweaks.client.hideVanillaCraftingGuide": "隐藏原版合成指南",
+  "config.craftingtweaks.client.hideVanillaCraftingGuide.tooltip": "我们都知道 JEI 好用得多。此选项会隐藏原版的配方书按钮，而不是将其移动。",
+  "config.craftingtweaks.client.mode": "模式",
+  "config.craftingtweaks.client.mode.tooltip": "设为 'DEFAULT' 可同时启用按钮和快捷键；设为 'BUTTONS' 仅启用按钮；设为 'HOTKEYS' 仅启用快捷键；设为 'DISABLED' 则完全禁用。",
+  "config.craftingtweaks.client.rightClickCraftsStack": "右键合成整组",
+  "config.craftingtweaks.client.rightClickCraftsStack.tooltip": "若设为 true，右键点击工作台中的结果槽位将合成一整组物品。",
+  "config.craftingtweaks.common": "通用",
+  "config.craftingtweaks.common.compressDenylist": "压缩黑名单",
+  "config.craftingtweaks.common.compressDenylist.tooltip": "不会被压缩键合成的 modid:name 条目列表。",
+  "config.craftingtweaks.common.compressRequiresCraftingGrid": "压缩需要合成网格",
+  "config.craftingtweaks.common.compressRequiresCraftingGrid.tooltip": "如果你想在合成界面之外使用压缩/解压功能，请将其设为 false（在玩家物品栏中使用仅当服务端也安装本模组时有效）",
+  "config.craftingtweaks.title": "合成微调"
+}

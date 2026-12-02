@@ -1,0 +1,16 @@
+{
+  "name": "掠夺者服饰",
+  "icon": "butchery:pillager_armor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pillager_armor_chestplate",
+      "link_recipe": true,
+      "title": "掠夺者服饰",
+      "text": "掠夺者服饰可通过屠宰掠夺者获得，仅作外观装饰之用。在工作台中将其与切肉刀或剥皮刀合成即可回收拆解。与其他服饰不同的是，掠夺者服饰具有特殊能力，能欺骗掠夺者，使其误以为你是同伴而不再攻击你。但此效果对卫道士和唤魔者无效。"
+    }
+  ]
+}

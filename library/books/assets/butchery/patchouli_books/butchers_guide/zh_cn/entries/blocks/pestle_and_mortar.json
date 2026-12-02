@@ -1,0 +1,20 @@
+{
+  "name": "研钵与研杵",
+  "icon": "butchery:pestle_and_mortar",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pestle_and_mortar",
+      "link_recipe": true,
+      "title": "研钵与研杵",
+      "text": "研钵与研杵的用途与绞肉机相似，可以将特定物品研磨粉碎。例如，叉骨可以磨成骨粉，蹄子可以磨成黏液球，屠宰模组新增的各类骨头也能磨成对应的骨粉。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:pestle_and_mortar_recipe"
+    }
+  ]
+}

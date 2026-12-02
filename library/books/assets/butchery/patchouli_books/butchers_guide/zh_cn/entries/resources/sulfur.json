@@ -1,0 +1,16 @@
+{
+  "name": "硫磺",
+  "icon": "butchery:sulfur",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:sulfur",
+      "link_recipe": true,
+      "title": "硫磺",
+      "text": "硫磺用于在酿造台中配合粗硫磺与水瓶酿造硫酸。将硫酸浇在尸体上，即可腐蚀溶解有机组织，只留下骨骼残骸。"
+    }
+  ]
+}

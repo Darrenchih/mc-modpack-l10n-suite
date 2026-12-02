@@ -1,0 +1,4 @@
+{
+  "options.fsb-interop.dump_data": "导出数据",
+  "options.fsb-interop.dump_data.tooltip": "将 FSB Interop 转换后的天空纹理导出至“.minecraft/fsb-interop-dump”并打开该目录。（注意：原有目录将被删除。）"
+}

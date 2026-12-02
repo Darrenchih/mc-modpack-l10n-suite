@@ -1,0 +1,20 @@
+{
+  "name": "蒸发盆",
+  "icon": "butchery:basin",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:basin",
+      "link_recipe": true,
+      "title": "蒸发盆",
+      "text": "蒸发盆可用于自动化收集$(l:butchery:resources/salt)盐$()。使用时需先向其中注水，经过半个《我的世界》游戏日后，水分会蒸发并留下盐，此时可右键取出或用漏斗吸出。蒸发盆必须放置在室外阳光直射处才能蒸发水分，在夜间或雨天不会工作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:basinrecipe"
+    }
+  ]
+}

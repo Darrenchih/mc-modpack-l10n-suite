@@ -1,0 +1,9 @@
+{
+  "item.soulsweapons.test_item": "测试物品",
+  "tooltip.soulsweapons.chungus_infused.8": "可穿墙并在 %s 刻后引爆",
+  "tooltip.soulsweapons.chungus_infused.9": "通过大只佬以物易物获得",
+  "tooltip.soulsweapons.detonate_spears_description_5": "同时也会受到§3虚弱§r效果的影响。",
+  "tooltip.soulsweapons.magic_damage_description_4": "当前命中后额外§9魔法伤害§r： ",
+  "tooltip.soulsweapons.transformation_description_6": "灵魂后，该物品将根据占主导地位的灵魂类型发生蜕变。",
+  "tooltip.soulsweapons.transformation_description_8": "当前已收集灵魂状态： "
+}

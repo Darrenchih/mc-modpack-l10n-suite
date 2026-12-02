@@ -1,0 +1,10 @@
+{
+  "gui.config.reset": "r",
+  "gui.day": "天",
+  "gui.hour": "时",
+  "gui.ingredient.latest": "近期原料：",
+  "gui.minute": "分",
+  "gui.second": "秒",
+  "minecraft.blocks": "方块",
+  "minecraft.blocks.counting": "%s 个方块"
+}

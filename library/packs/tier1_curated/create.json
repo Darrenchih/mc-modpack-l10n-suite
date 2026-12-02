@@ -1,0 +1,7 @@
+{
+  "create.display_source.computer_display_source": "来自电脑",
+  "create.track_signal.mode_controlled_by_computer": "信号模式由电脑控制",
+  "death.attack.create.cuckoo_clock_explosion": "%1$s 被动手脚的布谷鸟钟炸飞了",
+  "death.attack.create.cuckoo_clock_explosion.player": "%1$s 被动手脚的布谷鸟钟炸飞了",
+  "tag.item.create.casing": "机壳"
+}

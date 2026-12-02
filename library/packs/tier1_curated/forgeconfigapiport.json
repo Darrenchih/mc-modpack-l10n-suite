@@ -1,0 +1,4 @@
+{
+  "commands.config.getwithtype": "%s 的 %s 类型配置位于 %s",
+  "commands.config.noconfig": "未找到 %s 的 %s 类型配置"
+}

@@ -1,0 +1,20 @@
+{
+  "bclib.updates.download_link": "下载",
+  "bclib.updates.modrinth_link": "[Modrinth]",
+  "entity.bclib.chair": "座位",
+  "generator.bclib.amplified": "放大化与 BetterX",
+  "generator.bclib.large": "大型与 BetterX",
+  "title.config.bclib.client.infos.survives_on_hint": "在物品提示中显示“可存活于”提示",
+  "title.config.bclib.client.ui.preferModrinthForUpdates": "优先使用 Modrinth 检查更新",
+  "title.config.bclib.main.infos.verbose": "详细日志记录",
+  "title.screen.bclib.worldgen.custom_end_biome_source": "使用自定义末地生物群系源",
+  "title.screen.bclib.worldgen.custom_nether_biome_source": "使用自定义下界生物群系源",
+  "title.screen.bclib.worldgen.nether_amplified": "下界高度翻倍（放大化）",
+  "title.screen.bclib.worldgen.nether_biome_size": "生物群系大小",
+  "title.screen.bclib.worldgen.nether_vertical": "生成垂直生物群系",
+  "title.screen.bclib.worldgen.nether_vertical_biome_size": "生物群系高度",
+  "tooltip.bclib.place_underwater": "可在水下存活",
+  "tooltip.bclib.place_underwater_depth": "最小水深：%d",
+  "tooltip.bclib.place_underwater_on": "可在水下存活于：%s",
+  "tooltip.bclib.pottable_on": "可栽种于：%s"
+}

@@ -1,0 +1,8 @@
+{
+  "common": "普通",
+  "epic": "史诗",
+  "legendary": "传说",
+  "mythic": "神话",
+  "rare": "稀有",
+  "uncommon": "罕见"
+}

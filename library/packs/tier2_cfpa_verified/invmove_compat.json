@@ -1,0 +1,9 @@
+{
+  "config.invmove.jei.backgroundHide.recipe": "配方界面",
+  "config.invmove.jei.movement.recipe": "配方界面",
+  "config.invmove.roughlyenoughitems.backgroundHide.recipe": "配方界面",
+  "config.invmove.roughlyenoughitems.movement.recipe": "配方界面",
+  "key.invmove.module.cloth-config": "Cloth Config",
+  "key.invmove.module.jei": "JEI",
+  "key.invmove.module.roughlyenoughitems": "REI"
+}

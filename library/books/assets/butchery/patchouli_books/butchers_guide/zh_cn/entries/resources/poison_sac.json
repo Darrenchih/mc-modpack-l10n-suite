@@ -1,0 +1,16 @@
+{
+  "name": "毒囊",
+  "icon": "butchery:poison_sac",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:poison_sac",
+      "link_recipe": true,
+      "title": "毒囊",
+      "text": "毒囊通过屠宰蜜蜂获得。这些毒囊可与粗制的药水一同酿造，制成剧毒 II 药水。"
+    }
+  ]
+}

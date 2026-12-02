@@ -1,0 +1,2019 @@
+{
+  "meta": {
+    "name": "Minecraft 常用字词简体中文标准术语库",
+    "version": "1.0.0",
+    "target_locale": "zh_cn",
+    "baseline": "Minecraft 1.21.1 / Fabric + 原版 zh_cn + 中文 Minecraft Wiki + CFPA 词典",
+    "key_rule": "英文+类别 (en||category)",
+    "source_file": "minecraft-common-terms-table.md",
+    "rules": "翻译缺漏键时先查此表；一词多义必须按类别/语境分流，标“不可机翻直翻”绝不直翻；标“待确认”不编造译名。",
+    "total_entries": 194,
+    "disambiguation_groups": 13
+  },
+  "disambiguation_rules": [
+    {
+      "en": "smelting / smelt",
+      "context_mapping": "通用：烧炼；矿物：冶炼/熔炼；食物：烹饪/烧制"
+    },
+    {
+      "en": "enchantment",
+      "context_mapping": "Minecraft：附魔；D&D 学派：惑控学派"
+    },
+    {
+      "en": "light",
+      "context_mapping": "光照等级：光照；轻甲：轻型"
+    },
+    {
+      "en": "charge",
+      "context_mapping": "能量：充能；武器：装填"
+    },
+    {
+      "en": "cast",
+      "context_mapping": "法术：施法；金属：浇铸"
+    },
+    {
+      "en": "craft",
+      "context_mapping": "Minecraft 配方：合成；通用：制作"
+    },
+    {
+      "en": "power",
+      "context_mapping": "电能（FE/RF）：电力；机械动力（Create）：动力"
+    },
+    {
+      "en": "armor",
+      "context_mapping": "装备：盔甲；数值：护甲"
+    },
+    {
+      "en": "poison",
+      "context_mapping": "伤害类型：毒素；中毒效果：中毒"
+    },
+    {
+      "en": "dust",
+      "context_mapping": "材料：粉末；环境/粒子：灰尘"
+    },
+    {
+      "en": "press",
+      "context_mapping": "Create：压制机；Thermal：冲压机（待确认）"
+    },
+    {
+      "en": "tank",
+      "context_mapping": "流体：储罐；车辆：坦克（Minecraft 一般不用）"
+    },
+    {
+      "en": "cell / pattern / channel",
+      "context_mapping": "AE2 專用：储能元件 / 样板 / 频道，不要用通用译法“单元/图案/渠道”"
+    }
+  ],
+  "terms": [
+    {
+      "key": "ore||材料/方块",
+      "en": "ore",
+      "zh_cn": "矿石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "通用；如 iron ore 铁矿石"
+    },
+    {
+      "key": "raw ore||材料/方块",
+      "en": "raw ore",
+      "zh_cn": "粗矿",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 raw iron 粗铁、raw copper 粗铜"
+    },
+    {
+      "key": "ingot||材料/方块",
+      "en": "ingot",
+      "zh_cn": "锭",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 iron ingot 铁锭"
+    },
+    {
+      "key": "nugget||材料/方块",
+      "en": "nugget",
+      "zh_cn": "粒",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 iron nugget 铁粒"
+    },
+    {
+      "key": "gem||材料/方块",
+      "en": "gem",
+      "zh_cn": "宝石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 diamond 钻石、emerald 绿宝石"
+    },
+    {
+      "key": "crystal||材料/方块",
+      "en": "crystal",
+      "zh_cn": "水晶",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 quartz crystal 石英水晶"
+    },
+    {
+      "key": "shard||材料/方块",
+      "en": "shard",
+      "zh_cn": "碎片",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 netherite scrap 下界合金碎片（注意：scrap 也是碎片，按原词区分）"
+    },
+    {
+      "key": "dust||材料/方块",
+      "en": "dust",
+      "zh_cn": "粉末",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "材料语境；环境里的灰尘另见 dust（环境）行。不可机翻直翻。"
+    },
+    {
+      "key": "powder||材料/方块",
+      "en": "powder",
+      "zh_cn": "粉",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 redstone dust 红石粉、gunpowder 火药"
+    },
+    {
+      "key": "plate||材料/方块",
+      "en": "plate",
+      "zh_cn": "板",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "金属板，如 iron plate 铁板；餐盘语境不用此译。不可机翻直翻。"
+    },
+    {
+      "key": "sheet||材料/方块",
+      "en": "sheet",
+      "zh_cn": "薄板",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "比 plate 更薄"
+    },
+    {
+      "key": "gear||材料/方块",
+      "en": "gear",
+      "zh_cn": "齿轮",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "机械零件"
+    },
+    {
+      "key": "rod||材料/方块",
+      "en": "rod",
+      "zh_cn": "棒",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 blaze rod 烈焰棒、fishing rod 钓竿（见工具行）"
+    },
+    {
+      "key": "wire||材料/方块",
+      "en": "wire",
+      "zh_cn": "线",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "电线、导线"
+    },
+    {
+      "key": "cable||材料/方块",
+      "en": "cable",
+      "zh_cn": "线缆",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "比 wire 更粗的线缆"
+    },
+    {
+      "key": "pipe||材料/方块",
+      "en": "pipe",
+      "zh_cn": "管道",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "流体/物品管道"
+    },
+    {
+      "key": "block||材料/方块",
+      "en": "block",
+      "zh_cn": "块",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "方块，如 iron block 铁块"
+    },
+    {
+      "key": "plank||材料/方块",
+      "en": "plank",
+      "zh_cn": "木板",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 oak planks 橡木木板"
+    },
+    {
+      "key": "log||材料/方块",
+      "en": "log",
+      "zh_cn": "原木",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "未加工的木头"
+    },
+    {
+      "key": "wood||材料/方块",
+      "en": "wood",
+      "zh_cn": "木头",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "已加工木材；与 log 区分"
+    },
+    {
+      "key": "leaves||材料/方块",
+      "en": "leaves",
+      "zh_cn": "树叶",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "brick||材料/方块",
+      "en": "brick",
+      "zh_cn": "砖",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 stone bricks 石砖"
+    },
+    {
+      "key": "stone||材料/方块",
+      "en": "stone",
+      "zh_cn": "石头",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "cobblestone||材料/方块",
+      "en": "cobblestone",
+      "zh_cn": "圆石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "sand||材料/方块",
+      "en": "sand",
+      "zh_cn": "沙子",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "glass||材料/方块",
+      "en": "glass",
+      "zh_cn": "玻璃",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "clay||材料/方块",
+      "en": "clay",
+      "zh_cn": "黏土",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "coal||材料/方块",
+      "en": "coal",
+      "zh_cn": "煤炭",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "燃料；charcoal 木炭另见下行"
+    },
+    {
+      "key": "charcoal||材料/方块",
+      "en": "charcoal",
+      "zh_cn": "木炭",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "与 coal 区分"
+    },
+    {
+      "key": "diamond||材料/方块",
+      "en": "diamond",
+      "zh_cn": "钻石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "emerald||材料/方块",
+      "en": "emerald",
+      "zh_cn": "绿宝石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "gold||材料/方块",
+      "en": "gold",
+      "zh_cn": "金",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 gold ingot 金锭"
+    },
+    {
+      "key": "iron||材料/方块",
+      "en": "iron",
+      "zh_cn": "铁",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "copper||材料/方块",
+      "en": "copper",
+      "zh_cn": "铜",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "tin||材料/方块",
+      "en": "tin",
+      "zh_cn": "锡",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "lead||材料/方块",
+      "en": "lead",
+      "zh_cn": "铅",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "silver||材料/方块",
+      "en": "silver",
+      "zh_cn": "银",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "nickel||材料/方块",
+      "en": "nickel",
+      "zh_cn": "镍",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "zinc||材料/方块",
+      "en": "zinc",
+      "zh_cn": "锌",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "aluminum||材料/方块",
+      "en": "aluminum",
+      "zh_cn": "铝",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "美式拼写；英式 aluminium 同译"
+    },
+    {
+      "key": "steel||材料/方块",
+      "en": "steel",
+      "zh_cn": "钢",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "bronze||材料/方块",
+      "en": "bronze",
+      "zh_cn": "青铜",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "brass||材料/方块",
+      "en": "brass",
+      "zh_cn": "黄铜",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "obsidian||材料/方块",
+      "en": "obsidian",
+      "zh_cn": "黑曜石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "quartz||材料/方块",
+      "en": "quartz",
+      "zh_cn": "石英",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "redstone||材料/方块",
+      "en": "redstone",
+      "zh_cn": "红石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "glowstone||材料/方块",
+      "en": "glowstone",
+      "zh_cn": "萤石",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "netherite||材料/方块",
+      "en": "netherite",
+      "zh_cn": "下界合金",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "alloy||材料/方块",
+      "en": "alloy",
+      "zh_cn": "合金",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 alloying 合金化（见机器行）"
+    },
+    {
+      "key": "essence||材料/方块",
+      "en": "essence",
+      "zh_cn": "精华",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Mystical Agriculture 的 essence 精华"
+    },
+    {
+      "key": "seed||材料/方块",
+      "en": "seed",
+      "zh_cn": "种子",
+      "category": "材料/方块",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "农作物种子"
+    },
+    {
+      "key": "dust||环境/粒子",
+      "en": "dust",
+      "zh_cn": "灰尘",
+      "category": "环境/粒子",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "仅指环境、粒子效果里的 dust；材料粉末用上一行。不可机翻直翻。"
+    },
+    {
+      "key": "sword||工具/装备",
+      "en": "sword",
+      "zh_cn": "剑",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "pickaxe||工具/装备",
+      "en": "pickaxe",
+      "zh_cn": "镐",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "axe||工具/装备",
+      "en": "axe",
+      "zh_cn": "斧",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "shovel||工具/装备",
+      "en": "shovel",
+      "zh_cn": "铲",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "hoe||工具/装备",
+      "en": "hoe",
+      "zh_cn": "锄",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "bow||工具/装备",
+      "en": "bow",
+      "zh_cn": "弓",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "arrow||工具/装备",
+      "en": "arrow",
+      "zh_cn": "箭",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "shield||工具/装备",
+      "en": "shield",
+      "zh_cn": "盾牌",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "helmet||工具/装备",
+      "en": "helmet",
+      "zh_cn": "头盔",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "chestplate||工具/装备",
+      "en": "chestplate",
+      "zh_cn": "胸甲",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "leggings||工具/装备",
+      "en": "leggings",
+      "zh_cn": "护腿",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "boots||工具/装备",
+      "en": "boots",
+      "zh_cn": "靴子",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "armor||工具/装备",
+      "en": "armor",
+      "zh_cn": "盔甲",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "指装备物品；数值/属性语境的 armor 见下行。不可机翻直翻。"
+    },
+    {
+      "key": "tool||工具/装备",
+      "en": "tool",
+      "zh_cn": "工具",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "weapon||工具/装备",
+      "en": "weapon",
+      "zh_cn": "武器",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "hammer||工具/装备",
+      "en": "hammer",
+      "zh_cn": "锤",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 hammer 锤（匠魂等）；war hammer 战锤"
+    },
+    {
+      "key": "wrench||工具/装备",
+      "en": "wrench",
+      "zh_cn": "扳手",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "saw||工具/装备",
+      "en": "saw",
+      "zh_cn": "锯",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "chisel||工具/装备",
+      "en": "chisel",
+      "zh_cn": "凿子",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Rechiseled 的 chisel 凿子"
+    },
+    {
+      "key": "shears||工具/装备",
+      "en": "shears",
+      "zh_cn": "剪刀",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "fishing rod||工具/装备",
+      "en": "fishing rod",
+      "zh_cn": "钓竿",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "rod 单独作材料时译“棒”，见材料行。不可机翻直翻。"
+    },
+    {
+      "key": "bucket||工具/装备",
+      "en": "bucket",
+      "zh_cn": "桶",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 water bucket 水桶、lava bucket 熔岩桶"
+    },
+    {
+      "key": "charge||工具/装备",
+      "en": "charge",
+      "zh_cn": "装填",
+      "category": "工具/装备",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "武器/弹药装填；能量充能见上行。不可机翻直翻。"
+    },
+    {
+      "key": "armor||数值/属性",
+      "en": "armor",
+      "zh_cn": "护甲",
+      "category": "数值/属性",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "指 Armor Class 护甲等级、护甲值等数值；装备物品用上一行。不可机翻直翻。"
+    },
+    {
+      "key": "furnace||机器/加工",
+      "en": "furnace",
+      "zh_cn": "熔炉",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "通用熔炉"
+    },
+    {
+      "key": "blast furnace||机器/加工",
+      "en": "blast furnace",
+      "zh_cn": "高炉",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "只冶炼矿物/金属"
+    },
+    {
+      "key": "smoker||机器/加工",
+      "en": "smoker",
+      "zh_cn": "烟熏炉",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "只烹饪食物"
+    },
+    {
+      "key": "crushing||机器/加工",
+      "en": "crushing",
+      "zh_cn": "粉碎",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Mekanism Crusher 粉碎机"
+    },
+    {
+      "key": "grinding||机器/加工",
+      "en": "grinding",
+      "zh_cn": "研磨",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "与 crushing 区分：grinding 更细"
+    },
+    {
+      "key": "alloying||机器/加工",
+      "en": "alloying",
+      "zh_cn": "合金化",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Smeltery 合金化"
+    },
+    {
+      "key": "casting||机器/加工",
+      "en": "casting",
+      "zh_cn": "浇铸",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "匠魂等液态金属浇铸；法术施法不用此译。不可机翻直翻。"
+    },
+    {
+      "key": "generator||机器/加工",
+      "en": "generator",
+      "zh_cn": "发电机",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "engine||机器/加工",
+      "en": "engine",
+      "zh_cn": "引擎",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "与 generator 区分：engine 偏动力机械"
+    },
+    {
+      "key": "machine||机器/加工",
+      "en": "machine",
+      "zh_cn": "机器",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "factory||机器/加工",
+      "en": "factory",
+      "zh_cn": "工厂",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "press||机器/加工",
+      "en": "press",
+      "zh_cn": "压制机",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "如 Create Mechanical Press 机械压制机；Thermal 的 Multiservo Press 另见下行。不可机翻直翻。"
+    },
+    {
+      "key": "press||机器/加工",
+      "en": "press",
+      "zh_cn": "冲压机",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "pending_confirmation",
+      "note": "如 Thermal Multiservo Press 多功能冲压机；与上行按模组区分，待确认。不可机翻直翻。"
+    },
+    {
+      "key": "mixer||机器/加工",
+      "en": "mixer",
+      "zh_cn": "搅拌机/混合机",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Create Mechanical Mixer 机械搅拌机"
+    },
+    {
+      "key": "mill||机器/加工",
+      "en": "mill",
+      "zh_cn": "磨粉机",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Millstone 磨石、Sawmill 锯木机按原词"
+    },
+    {
+      "key": "pump||机器/加工",
+      "en": "pump",
+      "zh_cn": "泵",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "抽水/抽流体"
+    },
+    {
+      "key": "conveyor||机器/加工",
+      "en": "conveyor",
+      "zh_cn": "传送带",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 conveyor belt 传送带"
+    },
+    {
+      "key": "hopper||机器/加工",
+      "en": "hopper",
+      "zh_cn": "漏斗",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "fuel||机器/加工",
+      "en": "fuel",
+      "zh_cn": "燃料",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "speed||机器/加工",
+      "en": "speed",
+      "zh_cn": "速度",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "机器速度；效果“迅捷”另见状态行"
+    },
+    {
+      "key": "efficiency||机器/加工",
+      "en": "efficiency",
+      "zh_cn": "效率",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "tier||机器/加工",
+      "en": "tier",
+      "zh_cn": "层级",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "pending_confirmation",
+      "note": "机器层级，如 Tier 1 一级；品阶语境待确认"
+    },
+    {
+      "key": "upgrade||机器/加工",
+      "en": "upgrade",
+      "zh_cn": "升级",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "名词/动词同译；如 upgrade 升级件"
+    },
+    {
+      "key": "augment||机器/加工",
+      "en": "augment",
+      "zh_cn": "强化",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "pending_confirmation",
+      "note": "如 Iron Furnaces 的 Augment 强化；待确认：另有译名“增幅器”，按模组定案"
+    },
+    {
+      "key": "throughput||机器/加工",
+      "en": "throughput",
+      "zh_cn": "吞吐量",
+      "category": "机器/加工",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "pending_confirmation",
+      "note": "待确认：暂译“吞吐量”，汉化前需核对模组原文语境"
+    },
+    {
+      "key": "smelting||机器/加工（通用）",
+      "en": "smelting",
+      "zh_cn": "烧炼",
+      "category": "机器/加工（通用）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "通用说法；矿物语境用“冶炼/熔炼”，食物语境用“烹饪/烧制”。中文 Minecraft Wiki：Smelting 依语境又称烧制、熔炼、冶炼或烹饪。不可机翻直翻。"
+    },
+    {
+      "key": "smelting||机器/加工（矿物）",
+      "en": "smelting",
+      "zh_cn": "冶炼/熔炼",
+      "category": "机器/加工（矿物）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "矿物、金属工具/盔甲的 smelting。不可机翻直翻。"
+    },
+    {
+      "key": "smelting||机器/加工（食物）",
+      "en": "smelting",
+      "zh_cn": "烹饪/烧制",
+      "category": "机器/加工（食物）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "食物的 smelting。不可机翻直翻。"
+    },
+    {
+      "key": "smelt||动词/操作",
+      "en": "smelt",
+      "zh_cn": "烧炼",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "动词，同 smelting 分流"
+    },
+    {
+      "key": "cook||动词/操作",
+      "en": "cook",
+      "zh_cn": "烹饪",
+      "category": "动词/操作",
+      "avoid": [
+        "烧炼"
+      ],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "食物专用；不要译成“烧炼”"
+    },
+    {
+      "key": "brew||动词/操作",
+      "en": "brew",
+      "zh_cn": "酿造",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "药水酿造"
+    },
+    {
+      "key": "repair||动词/操作",
+      "en": "repair",
+      "zh_cn": "修复",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "insert||动词/操作",
+      "en": "insert",
+      "zh_cn": "放入",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "放入物品；对应 extract 取出"
+    },
+    {
+      "key": "extract||动词/操作",
+      "en": "extract",
+      "zh_cn": "取出",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "transfer||动词/操作",
+      "en": "transfer",
+      "zh_cn": "传输",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "物品/流体/能量传输"
+    },
+    {
+      "key": "export||动词/操作",
+      "en": "export",
+      "zh_cn": "输出",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "AE2 等输出；名词 output 输出同译"
+    },
+    {
+      "key": "import||动词/操作",
+      "en": "import",
+      "zh_cn": "输入",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "AE2 等输入；名词 input 输入同译"
+    },
+    {
+      "key": "enchant||动词/操作",
+      "en": "enchant",
+      "zh_cn": "附魔",
+      "category": "动词/操作",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "动词 enchant 附魔"
+    },
+    {
+      "key": "cast||动词/操作（法术）",
+      "en": "cast",
+      "zh_cn": "施法",
+      "category": "动词/操作（法术）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "法术 cast；金属浇铸用上一行。不可机翻直翻。"
+    },
+    {
+      "key": "chest||机器/储存",
+      "en": "chest",
+      "zh_cn": "箱子",
+      "category": "机器/储存",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "tank||机器/储存",
+      "en": "tank",
+      "zh_cn": "储罐",
+      "category": "机器/储存",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "流体储罐；坦克（车辆）语境不用此译。不可机翻直翻。"
+    },
+    {
+      "key": "storage||机器/储存",
+      "en": "storage",
+      "zh_cn": "储存",
+      "category": "机器/储存",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "名词；动词 store 存放"
+    },
+    {
+      "key": "input||机器/储存",
+      "en": "input",
+      "zh_cn": "输入",
+      "category": "机器/储存",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "输入槽/输入口"
+    },
+    {
+      "key": "output||机器/储存",
+      "en": "output",
+      "zh_cn": "输出",
+      "category": "机器/储存",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "输出槽/输出口"
+    },
+    {
+      "key": "energy||能量/流体",
+      "en": "energy",
+      "zh_cn": "能量",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "通用；FE/RF 数值语境见 power 行"
+    },
+    {
+      "key": "power||能量/流体",
+      "en": "power",
+      "zh_cn": "电力",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "FE/RF 等电能数值；Create 机械动力用下行。不可机翻直翻。"
+    },
+    {
+      "key": "power||能量/流体",
+      "en": "power",
+      "zh_cn": "动力",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "Create 等机械动力；电能用上一行。不可机翻直翻。"
+    },
+    {
+      "key": "fluid||能量/流体",
+      "en": "fluid",
+      "zh_cn": "流体",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "gas||能量/流体",
+      "en": "gas",
+      "zh_cn": "气体",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Mekanism 气体"
+    },
+    {
+      "key": "liquid||能量/流体",
+      "en": "liquid",
+      "zh_cn": "液体",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "temperature||能量/流体",
+      "en": "temperature",
+      "zh_cn": "温度",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "pressure||能量/流体",
+      "en": "pressure",
+      "zh_cn": "压力",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 PneumaticCraft 气压"
+    },
+    {
+      "key": "charge||能量/流体",
+      "en": "charge",
+      "zh_cn": "充能",
+      "category": "能量/流体",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "能量充能；武器装填见下行。不可机翻直翻。"
+    },
+    {
+      "key": "cell||储存/AE2",
+      "en": "cell",
+      "zh_cn": "储能元件",
+      "category": "储存/AE2",
+      "avoid": [
+        "单元"
+      ],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "AE2 的 Cell（如 Storage Cell 存储元件）；通用“单元”不用。不可机翻直翻。"
+    },
+    {
+      "key": "pattern||储存/AE2",
+      "en": "pattern",
+      "zh_cn": "样板",
+      "category": "储存/AE2",
+      "avoid": [
+        "图案"
+      ],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "AE2 的 Pattern 样板；通用“图案”不用。不可机翻直翻。"
+    },
+    {
+      "key": "terminal||储存/AE2",
+      "en": "terminal",
+      "zh_cn": "终端",
+      "category": "储存/AE2",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "AE2 的 Terminal，如 Crafting Terminal 合成终端"
+    },
+    {
+      "key": "drive||储存/AE2",
+      "en": "drive",
+      "zh_cn": "驱动器",
+      "category": "储存/AE2",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "AE2 的 Drive 驱动器"
+    },
+    {
+      "key": "channel||储存/AE2",
+      "en": "channel",
+      "zh_cn": "频道",
+      "category": "储存/AE2",
+      "avoid": [
+        "渠道"
+      ],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "AE2 的 Channel 频道；通用“渠道”不用。不可机翻直翻。"
+    },
+    {
+      "key": "config||介面/设定",
+      "en": "config",
+      "zh_cn": "配置",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "名词；动词 configure 配置"
+    },
+    {
+      "key": "settings||介面/设定",
+      "en": "settings",
+      "zh_cn": "设置",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "设置界面"
+    },
+    {
+      "key": "options||介面/设定",
+      "en": "options",
+      "zh_cn": "选项",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "gui||介面/设定",
+      "en": "gui",
+      "zh_cn": "界面",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "图形界面"
+    },
+    {
+      "key": "screen||介面/设定",
+      "en": "screen",
+      "zh_cn": "界面/屏幕",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "界面 screen；屏幕指显示器时用“屏幕”。不可机翻直翻。"
+    },
+    {
+      "key": "menu||介面/设定",
+      "en": "menu",
+      "zh_cn": "菜单",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "button||介面/设定",
+      "en": "button",
+      "zh_cn": "按钮",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "keybind||介面/设定",
+      "en": "keybind",
+      "zh_cn": "按键绑定",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 keybind 按键绑定；key 按键"
+    },
+    {
+      "key": "tooltip||介面/设定",
+      "en": "tooltip",
+      "zh_cn": "提示",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "悬浮提示；Minecraft zh_cn 作“提示”"
+    },
+    {
+      "key": "durability||介面/设定",
+      "en": "durability",
+      "zh_cn": "耐久",
+      "category": "介面/设定",
+      "avoid": [
+        "耐久度"
+      ],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "官方译“耐久”，不是“耐久度”"
+    },
+    {
+      "key": "capacity||介面/设定",
+      "en": "capacity",
+      "zh_cn": "容量",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 max capacity 最大容量"
+    },
+    {
+      "key": "current||介面/设定",
+      "en": "current",
+      "zh_cn": "当前",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 current 当前值"
+    },
+    {
+      "key": "enable||介面/设定",
+      "en": "enable",
+      "zh_cn": "启用",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "动词；对应 disable 禁用"
+    },
+    {
+      "key": "disable||介面/设定",
+      "en": "disable",
+      "zh_cn": "禁用",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "toggle||介面/设定",
+      "en": "toggle",
+      "zh_cn": "切换",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "开关切换"
+    },
+    {
+      "key": "slider||介面/设定",
+      "en": "slider",
+      "zh_cn": "滑块",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "search||介面/设定",
+      "en": "search",
+      "zh_cn": "搜索",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "filter||介面/设定",
+      "en": "filter",
+      "zh_cn": "过滤",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "动词/名词同译"
+    },
+    {
+      "key": "sort||介面/设定",
+      "en": "sort",
+      "zh_cn": "排序",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "category||介面/设定",
+      "en": "category",
+      "zh_cn": "分类",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "tab||介面/设定",
+      "en": "tab",
+      "zh_cn": "标签页",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "page||介面/设定",
+      "en": "page",
+      "zh_cn": "页",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 page 1 第 1 页"
+    },
+    {
+      "key": "next||介面/设定",
+      "en": "next",
+      "zh_cn": "下一页",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "按语境：next 下一个/下一页"
+    },
+    {
+      "key": "previous||介面/设定",
+      "en": "previous",
+      "zh_cn": "上一页",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "按语境：previous 上一个/上一页"
+    },
+    {
+      "key": "close||介面/设定",
+      "en": "close",
+      "zh_cn": "关闭",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "save||介面/设定",
+      "en": "save",
+      "zh_cn": "保存",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "load||介面/设定",
+      "en": "load",
+      "zh_cn": "加载",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "reset||介面/设定",
+      "en": "reset",
+      "zh_cn": "重置",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "default||介面/设定",
+      "en": "default",
+      "zh_cn": "默认",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "custom||介面/设定",
+      "en": "custom",
+      "zh_cn": "自定义",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "advanced||介面/设定",
+      "en": "advanced",
+      "zh_cn": "高级",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "basic||介面/设定",
+      "en": "basic",
+      "zh_cn": "基础",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "show||介面/设定",
+      "en": "show",
+      "zh_cn": "显示",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "对应 hide 隐藏"
+    },
+    {
+      "key": "hide||介面/设定",
+      "en": "hide",
+      "zh_cn": "隐藏",
+      "category": "介面/设定",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "mob||生物/掉落",
+      "en": "mob",
+      "zh_cn": "生物",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "通用生物"
+    },
+    {
+      "key": "monster||生物/掉落",
+      "en": "monster",
+      "zh_cn": "怪物",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "敌对生物"
+    },
+    {
+      "key": "animal||生物/掉落",
+      "en": "animal",
+      "zh_cn": "动物",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "友好/中立动物"
+    },
+    {
+      "key": "boss||生物/掉落",
+      "en": "boss",
+      "zh_cn": "首领",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Boss 首领；保留 Boss 亦可，统一用“首领”"
+    },
+    {
+      "key": "drop||生物/掉落",
+      "en": "drop",
+      "zh_cn": "掉落",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "名词/动词同译"
+    },
+    {
+      "key": "loot||生物/掉落",
+      "en": "loot",
+      "zh_cn": "战利品",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "spawn||生物/掉落",
+      "en": "spawn",
+      "zh_cn": "生成",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "动词；名词 spawn point 生成点"
+    },
+    {
+      "key": "health||生物/掉落",
+      "en": "health",
+      "zh_cn": "生命值",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 Hit Points 生命值"
+    },
+    {
+      "key": "damage||生物/掉落",
+      "en": "damage",
+      "zh_cn": "伤害",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "attack||生物/掉落",
+      "en": "attack",
+      "zh_cn": "攻击",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "defense||生物/掉落",
+      "en": "defense",
+      "zh_cn": "防御",
+      "category": "生物/掉落",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "fire||状态/效果",
+      "en": "fire",
+      "zh_cn": "火焰",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "伤害类型 Fire 火焰；状态 burning 燃烧另见下行"
+    },
+    {
+      "key": "burning||状态/效果",
+      "en": "burning",
+      "zh_cn": "燃烧",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "着火状态"
+    },
+    {
+      "key": "frozen||状态/效果",
+      "en": "frozen",
+      "zh_cn": "冻结",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "slowness||状态/效果",
+      "en": "slowness",
+      "zh_cn": "缓慢",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "效果名；slow 慢（形容词）另译"
+    },
+    {
+      "key": "regeneration||状态/效果",
+      "en": "regeneration",
+      "zh_cn": "生命恢复",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "效果名"
+    },
+    {
+      "key": "resistance||状态/效果",
+      "en": "resistance",
+      "zh_cn": "抗性",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "如 fire resistance 火焰抗性"
+    },
+    {
+      "key": "weakness||状态/效果",
+      "en": "weakness",
+      "zh_cn": "虚弱",
+      "category": "状态/效果",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "key": "poison||状态/效果（伤害类型）",
+      "en": "poison",
+      "zh_cn": "毒素",
+      "category": "状态/效果（伤害类型）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "伤害类型 Poison 毒素；中毒效果用下行。不可机翻直翻。"
+    },
+    {
+      "key": "poison||状态/效果（效果）",
+      "en": "poison",
+      "zh_cn": "中毒",
+      "category": "状态/效果（效果）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "中毒效果；伤害类型用上一行。不可机翻直翻。"
+    },
+    {
+      "key": "strength||状态/效果（效果）",
+      "en": "strength",
+      "zh_cn": "力量",
+      "category": "状态/效果（效果）",
+      "avoid": [],
+      "no_literal_mtl": false,
+      "status": "confirmed",
+      "note": "效果名 Strength 力量；属性 Strength 力量同译，见 D&D 表"
+    },
+    {
+      "key": "light||数值/环境",
+      "en": "light",
+      "zh_cn": "光照",
+      "category": "数值/环境",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "light level 光照等级；“轻”语境见下行。不可机翻直翻。"
+    },
+    {
+      "key": "light||装备/属性",
+      "en": "light",
+      "zh_cn": "轻型",
+      "category": "装备/属性",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "light armor 轻甲；“光”语境见上行。不可机翻直翻。"
+    },
+    {
+      "key": "craft||动词/操作（Minecraft）",
+      "en": "craft",
+      "zh_cn": "合成",
+      "category": "动词/操作（Minecraft）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "Minecraft 配方合成；通用制作见下行。不可机翻直翻。"
+    },
+    {
+      "key": "craft||动词/操作（通用）",
+      "en": "craft",
+      "zh_cn": "制作",
+      "category": "动词/操作（通用）",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "通用制作；Minecraft 合成见上行。不可机翻直翻。"
+    },
+    {
+      "key": "enchantment||介面/Minecraft",
+      "en": "enchantment",
+      "zh_cn": "附魔",
+      "category": "介面/Minecraft",
+      "avoid": [],
+      "no_literal_mtl": true,
+      "status": "confirmed",
+      "note": "Minecraft 语境；D&D 学派语境=惑控学派，见 D&D 精校表。不可机翻直翻。"
+    }
+  ]
+}

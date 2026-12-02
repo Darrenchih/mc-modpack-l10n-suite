@@ -1,0 +1,23 @@
+{
+  "particle_core.particle_core_config": "粒子核心",
+  "particle_core.particle_core_config.AGGRESSIVE": "激进",
+  "particle_core.particle_core_config.AGGRESSIVE.desc": "根据粒子的中心点进行剔除。性能最佳，但理论上会剔除刚好处于画面边缘（露出一半以下）的粒子。这种情况通常很难察觉，如果你对此介意，请改用“碰撞箱”模式",
+  "particle_core.particle_core_config.BOUNDING_BOX": "碰撞箱",
+  "particle_core.particle_core_config.BOUNDING_BOX.desc": "根据粒子碰撞箱的边缘进行剔除。既能带来良好的性能提升，又能减少粒子在屏幕边缘被突然裁切的现象。",
+  "particle_core.particle_core_config.MOBS": "生物粒子",
+  "particle_core.particle_core_config.MOBS.desc": "禁用非玩家生物发出的药水粒子效果",
+  "particle_core.particle_core_config.NO_CULLING": "不剔除",
+  "particle_core.particle_core_config.NO_CULLING.desc": "完全禁用粒子剔除。除非确实需要，否则不建议启用。",
+  "particle_core.particle_core_config.OTHER_PLAYER": "其他玩家粒子",
+  "particle_core.particle_core_config.OTHER_PLAYER.desc": "禁用其他玩家（不包括你）发出的药水粒子效果",
+  "particle_core.particle_core_config.asynchronousTicking": "异步粒子运算",
+  "particle_core.particle_core_config.asynchronousTicking.desc": "§6性能影响：中§r\n\n[true 或 false] 设为 true（默认）时，粒子将进行异步运算（不在客户端主循环中执行），这可能会导致不稳定。\n\n若发生不稳定情况，粒子核心会尝试自动禁用此项；如果未能自动关闭，请手动将其禁用。\n\n当粒子数量较少时，无论此项如何设置，粒子核心都会采用同步运算，以避免浪费额外的异步开销。",
+  "particle_core.particle_core_config.cullingBehavior": "剔除模式",
+  "particle_core.particle_core_config.cullingBehavior.desc": "§c性能影响：高§r\n\n粒子核心剔除粒子的方式。禁用剔除将对性能产生较大影响。",
+  "particle_core.particle_core_config.cullingBlacklist": "粒子剔除黑名单",
+  "particle_core.particle_core_config.cullingBlacklist.desc": "§3性能影响：无§r\n\n剔除时应忽略的粒子列表。这可以防止某些粒子在开启剔除（尤其是激进剔除）时出现异常表现。\n\n特别是当使用激进剔除时，将体积较大的粒子加入黑名单会很有帮助。",
+  "particle_core.particle_core_config.maxParticlesPerSheet": "最大粒子数量",
+  "particle_core.particle_core_config.maxParticlesPerSheet.desc": "§6性能影响：中§r\n\n[范围：0 至约 20 亿] 设置同一时间可生成的粒子数量上限。默认值为 16,384。",
+  "particle_core.particle_core_config.particleRenderDistanceMultiplier": "粒子渲染距离",
+  "particle_core.particle_core_config.particleRenderDistanceMultiplier.desc": "§6性能影响：中§r\n\n[范围：0.1 至 1.0] 基于方块渲染距离计算粒子最远渲染距离的倍率。默认值为 1（完整渲染距离）。\n\n示例：当渲染距离为 12 个区块、倍率为 0.5 时，粒子仅会在 6 个区块内渲染。"
+}

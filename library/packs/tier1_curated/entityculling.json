@@ -1,0 +1,4 @@
+{
+  "text.entityculling.solidLeaves": "实心树叶",
+  "text.entityculling.solidLeaves.tooltip": "开启后，树叶在进行遮挡剔除计算时将被视为实心方块。这可提升森林中的性能，但也可能引发视觉显示问题。当关闭“透视树叶（See-Through Leaves）”或使用蓬松树叶资源包时非常实用。"
+}

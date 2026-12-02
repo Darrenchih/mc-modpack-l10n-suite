@@ -1,0 +1,4 @@
+{
+  "config.loot_journal.option.mergeMode": "合并模式",
+  "config.loot_journal.option.mergeMode.desc": "决定拾取记录条目的合并方式。\n\n§fTYPE_NAMED§7 – 按物品类型合并，但带有自定义名称的物品绝不会合并。\n\n§fTYPE§7 – 按物品类型合并，忽略 NBT 与自定义名称。\n\n§fSTRICT§7 – 仅合并完全相同的物品（包括 NBT）。\n\n§fNONE§7 – 禁用合并，每次拾取都会单独显示。"
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cache/
+workspace/
+*.jar
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "attribute.name.generic.arcane_damage": "奥术伤害",
+  "attribute.name.generic.blood_damage": "鲜血伤害",
+  "attribute.name.generic.dark_damage": "暗影伤害",
+  "attribute.name.generic.lightning_damage": "闪电伤害",
+  "effect.catalytic_library.crippling_dread": "致残恐惧",
+  "effect.catalytic_library.crippling_dread.description": "攻击伤害降低。",
+  "effect.catalytic_library.plasma_burn": "等离子灼伤",
+  "effect.catalytic_library.plasma_burn.description": "盔甲韧性降低。",
+  "effect.catalytic_library.thunders_wrath": "雷鸣之怒",
+  "effect.catalytic_library.voids_wrath": "虚空之怒",
+  "enchantment.catalytic_library.composite_plating": "复合镀层",
+  "enchantment.catalytic_library.composite_plating.desc": "提高物品提供的护甲值",
+  "enchantment.catalytic_library.crystal_edge": "水晶锋刃",
+  "enchantment.catalytic_library.crystal_edge.desc": "提高攻击伤害",
+  "enchantment.catalytic_library.fortified": "固若金汤",
+  "enchantment.catalytic_library.fortified.desc": "降低受到的暴击伤害",
+  "enchantment.catalytic_library.phalanx": "方阵",
+  "enchantment.catalytic_library.phalanx.desc": "受到攻击时，对攻击者造成相当于穿戴者护甲值一定百分比的伤害"
+}

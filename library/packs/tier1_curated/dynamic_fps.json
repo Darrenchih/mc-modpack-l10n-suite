@@ -1,0 +1,16 @@
+{
+  "config.dynamic_fps.battery_critical_level": "低电量临界阈值",
+  "config.dynamic_fps.battery_critical_level_tooltip": "设置触发低电量警告的电量百分比阈值。",
+  "config.dynamic_fps.battery_indicator_debug": "在调试屏幕 (F3) 中显示",
+  "config.dynamic_fps.battery_indicator_debug_tooltip": "是否在打开调试屏幕时显示电量指示器。",
+  "config.dynamic_fps.feature.battery": "电池集成",
+  "config.dynamic_fps.feature.idle": "空闲状态",
+  "config.dynamic_fps.feature.misc": "杂项",
+  "config.dynamic_fps.feature.volume_transition": "音量平滑过渡",
+  "config.dynamic_fps.ignore_initial_click": "忽略首次点击",
+  "config.dynamic_fps.ignore_initial_click_constant": "始终",
+  "config.dynamic_fps.ignore_initial_click_disabled": "禁用",
+  "config.dynamic_fps.ignore_initial_click_in_world": "仅在世界中",
+  "config.dynamic_fps.ignore_initial_click_tooltip": "点击未聚焦的游戏窗口时，忽略此次误触输入。",
+  "toast.dynamic_fps.http_error": "依赖库下载失败"
+}

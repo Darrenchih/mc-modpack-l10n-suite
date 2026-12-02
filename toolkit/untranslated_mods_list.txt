@@ -1,0 +1,334 @@
+========================================================================
+Minecraft 热门与常见辅助模组 - 经源档核验尚未完全简中化清单（共 78 个）
+========================================================================
+数据来源：Modrinth 下载榜前 542 个热门 / 实用(utility) / 优化(optimization) / 管理(management) 模组
+核验方式：下载官方 .jar 实测（376 个），排除 119 个无语言文件的纯前置库，
+          并已自动剔除 177 个自带/仓库已 100% 完整汉化的模组。
+总计待补缺漏：78 个模组，共 6,322 条缺失词条（其中 1,580 条为设定/配置/UI项）。
+
+------------------------------------------------------------------------
+【A 组】完全未汉化模组（0% 内置简中，0% 白名单收录）（共 26 个模组，合计缺漏 755 条）
+说明：优先推荐汉化：全部为完全无简体中文的模组，且绝大多数为高频辅助与设定界面。
+------------------------------------------------------------------------
+ 1. do_a_barrel_roll  [Modrinth: do-a-barrel-roll]
+    - 缺漏情况：缺 147 / 共 147 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 136 条
+    - 模组说明：鞘翅飞行物理增强（滚转、俯仰操控与大量客户端设定）
+ 2. spartanshields  [Modrinth: spartan-shields]
+    - 缺漏情况：缺 143 / 共 143 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 34 条
+    - 模组说明：斯巴达盾牌（多种材质与功能盾牌装备及配置项）
+ 3. clienttweaks  [Modrinth: client-tweaks]
+    - 缺漏情况：缺 107 / 共 107 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 99 条
+    - 模组说明：客户端体验微调（火把自动切换、梯子攀爬、物品栏辅助等大量开关设定）
+ 4. cobblenav  [Modrinth: cobblemon-pokenav]
+    - 缺漏情况：缺 70 / 共 70 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 39 条
+    - 模组说明：Cobblemon 宝可梦雷达/导航仪（刷新查询与界面设定）
+ 5. invmove  [Modrinth: invmove]
+    - 缺漏情况：缺 44 / 共 44 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 44 条
+    - 模组说明：打开背包/容器界面时允许角色移动（全设定选项）
+ 6. zume  [Modrinth: zume]
+    - 缺漏情况：缺 42 / 共 42 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 30 条
+    - 模组说明：高度可定制的视角缩放辅助模组（快捷键与平滑缩放设定）
+ 7. ukus-armor-hud  [Modrinth: ukus-armor-hud]
+    - 缺漏情况：缺 30 / 共 30 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 30 条
+    - 模组说明：护甲耐久与防护值 HUD 抬头显示（全界面设定）
+ 8. make_bubbles_pop  [Modrinth: make_bubbles_pop]
+    - 缺漏情况：缺 25 / 共 25 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 25 条
+    - 模组说明：水下气泡粒子破裂物理效果（全粒子与音效设定）
+ 9. structory_towers  [Modrinth: structory-towers]
+    - 缺漏情况：缺 21 / 共 21 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Structory 塔楼结构扩展（野外遗迹塔楼与进度/标题）
+10. jamlib  [Modrinth: jamlib]
+    - 缺漏情况：缺 18 / 共 18 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 8 条
+    - 模组说明：JamLib 前置库（含配置菜单与客户端通用设定）
+11. respackopts  [Modrinth: respackopts]
+    - 缺漏情况：缺 18 / 共 18 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 7 条
+    - 模组说明：资源包自定义选项菜单框架（允许资源包提供配置按钮）
+12. structory  [Modrinth: structory]
+    - 缺漏情况：缺 15 / 共 15 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Structory 自然结构扩展（遗迹、废墟、小屋等结构文本）
+13. paginatedadvancements  [Modrinth: paginatedadvancements]
+    - 缺漏情况：缺 14 / 共 14 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 9 条
+    - 模组说明：进度界面分页优化与搜索增强（界面与设定项）
+14. smoothboot  [Modrinth: threadtweak]
+    - 缺漏情况：缺 14 / 共 14 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 14 条
+    - 模组说明：ThreadTweak / Smooth Boot 线程调度与启动优化（全线程设定项）
+15. bwncr  [Modrinth: bad-wither-no-cookie]
+    - 缺漏情况：缺 11 / 共 11 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 11 条
+    - 模组说明：Bad Wither No Cookie 屏蔽全服凋灵/末影龙全局音效（全设定项）
+16. fusion  [Modrinth: fusion-connected-textures]
+    - 缺漏情况：缺 8 / 共 8 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 7 条
+    - 模组说明：Fusion 连接纹理资源包支持库（客户端渲染设定）
+17. defaultoptions  [Modrinth: default-options]
+    - 缺漏情况：缺 7 / 共 7 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 7 条
+    - 模组说明：整合包默认按键与选项分发工具（全设定项）
+18. fabricskyboxes  [Modrinth: nuit]
+    - 缺漏情况：缺 6 / 共 6 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 4 条
+    - 模组说明：Nuit / FabricSkyboxes 自定义天空盒渲染器（渲染设定）
+19. betterwitchhuts  [Modrinth: yungs-better-witch-huts]
+    - 缺漏情况：缺 4 / 共 4 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 3 条
+    - 模组说明：YUNG 的更好女巫小屋（结构与配置说明）
+20. polytone  [Modrinth: polytone]
+    - 缺漏情况：缺 3 / 共 3 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Polytone 自定义生物群系色彩/声音/粒子资源包引擎
+21. cristellib  [Modrinth: cristel-lib]
+    - 缺漏情况：缺 2 / 共 2 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Cristel Lib 结构生成配置前置库
+22. rctmod  [Modrinth: rctmod]
+    - 缺漏情况：缺 2 / 共 2 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Radical Cobblemon Trainers 宝可梦训练师对战扩展
+23. hugestructureblocks  [Modrinth: huge-structure-blocks]
+    - 缺漏情况：缺 1 / 共 1 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：突破原版结构方块尺寸限制辅助模组
+24. lostcities  [Modrinth: the-lost-cities]
+    - 缺漏情况：缺 1 / 共 1 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：失落的城市（废墟都市世界生成类型）
+25. smwyg  [Modrinth: show-me-what-you-got]
+    - 缺漏情况：缺 1 / 共 1 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Show Me What You Got 聊天栏展示手中物品
+26. supermartijn642corelib  [Modrinth: supermartijn642s-core-lib]
+    - 缺漏情况：缺 1 / 共 1 条（模组自带简中 0 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：SuperMartijn642 核心前置库
+
+------------------------------------------------------------------------
+【B 组】已有部分汉化，但缺失设定界面 / 新版本词条的模组（共 48 个模组，合计缺漏 1190 条）
+说明：只补充缺失词条，绝不覆盖模组自带原有译文（重点补齐英文设定界面）。
+------------------------------------------------------------------------
+ 1. vinery  [Modrinth: lets-do-vinery]
+    - 缺漏情况：缺 187 / 共 351 条（模组自带简中 267 条，当前白名单库 0 条）
+    - 设定/UI项：约 120 条
+    - 模组说明：Let's Do: Vinery 酿酒与葡萄园（缺失新版设定与部分物品/描述）
+ 2. farmersdelight  [Modrinth: farmers-delight-refabricated]
+    - 缺漏情况：缺 138 / 共 572 条（模组自带简中 479 条，当前白名单库 84 条）
+    - 设定/UI项：约 64 条
+    - 模组说明：农夫乐事 Refabricated（1.21.1 新版缺漏设定与部分词条）
+ 3. subtle_effects  [Modrinth: subtle-effects]
+    - 缺漏情况：缺 108 / 共 747 条（模组自带简中 537 条，当前白名单库 145 条）
+    - 设定/UI项：约 94 条
+    - 模组说明：Subtle Effects 细腻环境特效（新版新增大量特效开关设定）
+ 4. repurposed_structures  [Modrinth: repurposed-structures-fabric]
+    - 缺漏情况：缺 102 / 共 162 条（模组自带简中 60 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：重制结构（各生物群系变体地牢/村庄/神殿文本）
+ 5. tectonic  [Modrinth: tectonic]
+    - 缺漏情况：缺 96 / 共 96 条（模组自带简中 0 条，当前白名单库 5 条）
+    - 设定/UI项：约 88 条
+    - 模组说明：Tectonic 板块地形大修（几乎全部世界生成设定界面未汉化）
+ 6. friendsandfoes  [Modrinth: friends-and-foes]
+    - 缺漏情况：缺 74 / 共 347 条（模组自带简中 277 条，当前白名单库 0 条）
+    - 设定/UI项：约 35 条
+    - 模组说明：Friend & Foes 落选投票生物补完（部分设定与新生物词条）
+ 7. veinmining  [Modrinth: vein-mining]
+    - 缺漏情况：缺 71 / 共 75 条（模组自带简中 4 条，当前白名单库 0 条）
+    - 设定/UI项：约 67 条
+    - 模组说明：连锁挖矿（几乎全部配置界面、黑名单与附魔设定未汉化）
+ 8. fallingtree  [Modrinth: fallingtree]
+    - 缺漏情况：缺 47 / 共 108 条（模组自带简中 0 条，当前白名单库 215 条）
+    - 设定/UI项：约 44 条
+    - 模组说明：砍树辅助模组（44 条配置设定界面未汉化）
+ 9. aquamirae  [Modrinth: aquamirae]
+    - 缺漏情况：缺 32 / 共 255 条（模组自带简中 220 条，当前白名单库 4 条）
+    - 设定/UI项：约 2 条
+    - 模组说明：深海魔影 Aquamirae（部分装备/Boss 词条缺失）
+10. railways  [Modrinth: create-steam-n-rails]
+    - 缺漏情况：缺 30 / 共 2571 条（模组自带简中 2541 条，当前白名单库 680 条）
+    - 设定/UI项：约 10 条
+    - 模组说明：机械动力：蒸汽与铁轨（仅缺 30 条新版列车/轨道词条）
+11. sodiumextras  [Modrinth: sodium-extras]
+    - 缺漏情况：缺 27 / 共 129 条（模组自带简中 103 条，当前白名单库 0 条）
+    - 设定/UI项：约 27 条
+    - 模组说明：钠扩展选项 Sodium Extras（全 27 条新增画面/FPS 设定未汉化）
+12. pingwheel  [Modrinth: ping-wheel]
+    - 缺漏情况：缺 25 / 共 61 条（模组自带简中 36 条，当前白名单库 0 条）
+    - 设定/UI项：约 10 条
+    - 模组说明：Ping Wheel 联机快捷标点轮盘（缺失部分设定与提示）
+13. travelersbackpack  [Modrinth: travelersbackpack]
+    - 缺漏情况：缺 23 / 共 396 条（模组自带简中 375 条，当前白名单库 0 条）
+    - 设定/UI项：约 17 条
+    - 模组说明：旅行者背包（缺失 23 条新版设定与能力描述）
+14. chefsdelight  [Modrinth: chefs-delight]
+    - 缺漏情况：缺 21 / 共 25 条（模组自带简中 0 条，当前白名单库 4 条）
+    - 设定/UI项：约 21 条
+    - 模组说明：厨师乐事（全 21 条配置设定项缺失）
+15. notenoughcrashes  [Modrinth: notenoughcrashes]
+    - 缺漏情况：缺 18 / 共 41 条（模组自带简中 23 条，当前白名单库 0 条）
+    - 设定/UI项：约 18 条
+    - 模组说明：防崩端/崩溃报告查看器（全 18 条崩溃界面的按钮与设定缺失）
+16. emi_loot  [Modrinth: emi-loot]
+    - 缺漏情况：缺 17 / 共 430 条（模组自带简中 413 条，当前白名单库 0 条）
+    - 设定/UI项：约 13 条
+    - 模组说明：EMI 战利品表查看插件（缺失 17 条设定与标签）
+17. incendium  [Modrinth: incendium]
+    - 缺漏情况：缺 17 / 共 344 条（模组自带简中 351 条，当前白名单库 0 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：下界大修 Incendium（缺失 17 条进度/生物群系/物品词条）
+18. sounds  [Modrinth: sound]
+    - 缺漏情况：缺 17 / 共 122 条（模组自带简中 117 条，当前白名单库 0 条）
+    - 设定/UI项：约 17 条
+    - 模组说明：Sounds 沉浸式界面与动作音效（全 17 条音效设定缺失）
+19. craftingtweaks  [Modrinth: crafting-tweaks]
+    - 缺漏情况：缺 15 / 共 37 条（模组自带简中 22 条，当前白名单库 23 条）
+    - 设定/UI项：约 15 条
+    - 模组说明：合成辅助微调（全 15 条工作台快捷键与配置项缺失）
+20. spartanweaponry  [Modrinth: spartan-weaponry]
+    - 缺漏情况：缺 15 / 共 1072 条（模组自带简中 1105 条，当前白名单库 0 条）
+    - 设定/UI项：约 7 条
+    - 模组说明：斯巴达武器（仅缺 15 条新版词条/设定）
+21. natures_spirit  [Modrinth: natures-spirit]
+    - 缺漏情况：缺 12 / 共 897 条（模组自带简中 906 条，当前白名单库 918 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：自然之灵生物群系（仅缺 12 条新方块/植物词条）
+22. fastload  [Modrinth: fastload]
+    - 缺漏情况：缺 11 / 共 21 条（模组自带简中 10 条，当前白名单库 0 条）
+    - 设定/UI项：约 10 条
+    - 模组说明：Fastload 快速加载世界优化（缺失 11 条加载设定项）
+23. hardcorerevival  [Modrinth: hardcore-revival]
+    - 缺漏情况：缺 11 / 共 66 条（模组自带简中 24 条，当前白名单库 39 条）
+    - 设定/UI项：约 9 条
+    - 模组说明：极限/联机倒地救援（缺失 11 条倒地救援设定项）
+24. chloride  [Modrinth: chloride]
+    - 缺漏情况：缺 8 / 共 174 条（模组自带简中 165 条，当前白名单库 154 条）
+    - 设定/UI项：约 3 条
+    - 模组说明：Chloride 钠扩展画面设置（缺 8 条设定项）
+25. firstperson  [Modrinth: first-person-model]
+    - 缺漏情况：缺 7 / 共 33 条（模组自带简中 26 条，当前白名单库 0 条）
+    - 设定/UI项：约 4 条
+    - 模组说明：真实第一人称模型（缺 7 条视角设定）
+26. mcwbridges  [Modrinth: macaws-bridges]
+    - 缺漏情况：缺 7 / 共 156 条（模组自带简中 150 条，当前白名单库 161 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Macaw 的桥梁（仅缺 7 条新方块）
+27. betterdeserttemples  [Modrinth: yungs-better-desert-temples]
+    - 缺漏情况：缺 6 / 共 7 条（模组自带简中 0 条，当前白名单库 13 条）
+    - 设定/UI项：约 6 条
+    - 模组说明：YUNG 的更好沙漠神殿（缺 6 条设定项）
+28. dynamictrees  [Modrinth: dynamictrees]
+    - 缺漏情况：缺 6 / 共 123 条（模组自带简中 22 条，当前白名单库 117 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：动态树木（仅缺 6 条词条）
+29. craftpresence  [Modrinth: craftpresence]
+    - 缺漏情况：缺 5 / 共 553 条（模组自带简中 548 条，当前白名单库 0 条）
+    - 设定/UI项：约 5 条
+    - 模组说明：Discord 游戏状态展示（缺 5 条设定项）
+30. guardvillagers  [Modrinth: guard-villagers]
+    - 缺漏情况：缺 5 / 共 15 条（模组自带简中 10 条，当前白名单库 0 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：守卫村民（缺 5 条词条）
+31. createaddition  [Modrinth: createaddition]
+    - 缺漏情况：缺 4 / 共 255 条（模组自带简中 255 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：机械动力：工艺与附加（缺 4 条词条）
+32. another_furniture  [Modrinth: another-furniture]
+    - 缺漏情况：缺 3 / 共 168 条（模组自带简中 199 条，当前白名单库 187 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：更多家具 Another Furniture（缺 3 条词条）
+33. seasons  [Modrinth: fabric-seasons]
+    - 缺漏情况：缺 3 / 共 20 条（模组自带简中 17 条，当前白名单库 17 条）
+    - 设定/UI项：约 3 条
+    - 模组说明：Fabric Seasons 四季系统（缺 3 条设定项）
+34. sophisticatedcore  [Modrinth: sophisticated-core-unofficial-fabric-port]
+    - 缺漏情况：缺 3 / 共 249 条（模组自带简中 247 条，当前白名单库 4 条）
+    - 设定/UI项：约 5 条
+    - 模组说明：精致存储核心（缺 3 条配置项）
+35. stendhal  [Modrinth: stendhal]
+    - 缺漏情况：缺 3 / 共 49 条（模组自带简中 46 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Stendhal 书籍/告示牌文本编辑增强（缺 3 条）
+36. betterstats  [Modrinth: better-stats]
+    - 缺漏情况：缺 2 / 共 117 条（模组自带简中 115 条，当前白名单库 0 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：更好统计信息界面（缺 2 条）
+37. fsb-interop  [Modrinth: nuit-interop]
+    - 缺漏情况：缺 2 / 共 13 条（模组自带简中 11 条，当前白名单库 0 条）
+    - 设定/UI项：约 2 条
+    - 模组说明：Nuit / 天空盒兼容层（缺 2 条设定项）
+38. waveycapes  [Modrinth: wavey-capes]
+    - 缺漏情况：缺 2 / 共 21 条（模组自带简中 23 条，当前白名单库 0 条）
+    - 设定/UI项：约 2 条
+    - 模组说明：飘动披风物理效果（缺 2 条设定项）
+39. bclib  [Modrinth: bclib]
+    - 缺漏情况：缺 1 / 共 115 条（模组自带简中 98 条，当前白名单库 17 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：BCLib 前置库（缺 1 条）
+40. bobby  [Modrinth: bobby]
+    - 缺漏情况：缺 1 / 共 20 条（模组自带简中 19 条，当前白名单库 0 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Bobby 远程区块缓存视距扩展（缺 1 条）
+41. durabilitytooltip  [Modrinth: durability-tooltip]
+    - 缺漏情况：缺 1 / 共 13 条（模组自带简中 12 条，当前白名单库 0 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：装备耐久提示（缺 1 条设定项）
+42. exposure  [Modrinth: exposure]
+    - 缺漏情况：缺 1 / 共 389 条（模组自带简中 389 条，当前白名单库 0 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：Exposure 摄影与相机（缺 1 条）
+43. gravestone  [Modrinth: gravestone-mod]
+    - 缺漏情况：缺 1 / 共 33 条（模组自带简中 32 条，当前白名单库 0 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：墓碑模组（缺 1 条设定项）
+44. immersive_aircraft  [Modrinth: immersive-aircraft]
+    - 缺漏情况：缺 1 / 共 128 条（模组自带简中 127 条，当前白名单库 120 条）
+    - 设定/UI项：约 1 条
+    - 模组说明：沉浸式飞机（缺 1 条）
+45. mcwwindows  [Modrinth: macaws-windows]
+    - 缺漏情况：缺 1 / 共 326 条（模组自带简中 0 条，当前白名单库 342 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Macaw 的窗户（缺 1 条）
+46. philipsruins  [Modrinth: philips-ruins]
+    - 缺漏情况：缺 1 / 共 35 条（模组自带简中 0 条，当前白名单库 36 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：Philip 遗迹（缺 1 条）
+47. tipsmod  [Modrinth: tips]
+    - 缺漏情况：缺 1 / 共 93 条（模组自带简中 99 条，当前白名单库 92 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：加载界面小贴士 Tips（缺 1 条）
+48. travelerstitles  [Modrinth: travelers-titles]
+    - 缺漏情况：缺 1 / 共 257 条（模组自带简中 235 条，当前白名单库 21 条）
+    - 设定/UI项：约 0 条
+    - 模组说明：旅行者标题（缺 1 条）
+
+------------------------------------------------------------------------
+【C 组】大型内容扩展模组（以海量物品/方块为主，含部分设定）（共 4 个模组，合计缺漏 4373 条）
+说明：词条体量较大，可按需选择是否一并精校。
+------------------------------------------------------------------------
+ 1. rechiseled  [Modrinth: rechiseled]
+    - 缺漏情况：缺 2435 / 共 3656 条（模组自带简中 1150 条，当前白名单库 1069 条）
+    - 设定/UI项：约 2 条
+    - 模组说明：Rechiseled 凿子装饰方块（海量装饰方块变体，缺 2435 条）
+ 2. simplyswords  [Modrinth: simply-swords]
+    - 缺漏情况：缺 1274 / 共 2266 条（模组自带简中 1414 条，当前白名单库 0 条）
+    - 设定/UI项：约 189 条
+    - 模组说明：简单武器 Simply Swords（大量独特武器技能描述与 189 条设定）
+ 3. naturalist  [Modrinth: naturalist]
+    - 缺漏情况：缺 353 / 共 542 条（模组自带简中 133 条，当前白名单库 287 条）
+    - 设定/UI项：约 91 条
+    - 模组说明：博物学家 Naturalist（野生动物、物品与 91 条设定）
+ 4. deeperdarker  [Modrinth: deeperdarker]
+    - 缺漏情况：缺 311 / 共 611 条（模组自带简中 300 条，当前白名单库 0 条）
+    - 设定/UI项：约 66 条
+    - 模组说明：更深更暗 Deeper and Darker（幽匿维度、生物、装备与 66 条设定）

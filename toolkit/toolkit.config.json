@@ -1,0 +1,6 @@
+{
+  "library_path": "..\\library",
+  "default_mode": "tier1_only",
+  "override_builtin_default": false,
+  "notes": "翻译工具与独立翻译库分离配置：默认挂载同级 ../library，可随时修改为任意外部翻译库路径。"
+}

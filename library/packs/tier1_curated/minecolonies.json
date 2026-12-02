@@ -1,0 +1,8 @@
+{
+  "com.minecolonies.command.raidtonight": "所有殖民地即将遭受袭击，请做好准备！",
+  "com.minecolonies.coremod.jei.cookassistant": "达到 3 级时，餐厅可雇佣帮厨来制作额外的食物配方。",
+  "com.minecolonies.coremod.research.requirement.building.mandatory.level": "需要任意一座%s至少达到 %d 级！",
+  "com.minecolonies.job.cookassistant": "帮厨",
+  "minecolonies.config.showdyetooltips": "为皮革物品显示染料颜色提示",
+  "minecolonies:cookassistant.job.desc": "负责制作主厨无法处理的食物类配方。"
+}

@@ -1,0 +1,21 @@
+{
+  "hud.bettercombat.mine_with_weapons_off": "使用武器挖掘：关",
+  "hud.bettercombat.mine_with_weapons_on": "使用武器挖掘：开",
+  "text.autoconfig.bettercombat.option.client.firstPersonAnimations": "第一人称玩家动画",
+  "text.autoconfig.bettercombat.option.client.firstPersonAnimations.@Tooltip": "是否显示攻击时的玩家动画。仅在使用自定义视角模组时建议修改。",
+  "text.autoconfig.bettercombat.option.client.isAttackInsteadOfMineWhenEnemiesCloseEnabled": "近敌时攻击优先于挖掘",
+  "text.autoconfig.bettercombat.option.client.isAttackInsteadOfMineWhenEnemiesCloseEnabled.@Tooltip": "当敌人距离足够近可以攻击时，左键点击将直接攻击而非挖掘方块",
+  "text.autoconfig.bettercombat.option.client.isDebugOBBEnabled": "调试碰撞箱",
+  "text.autoconfig.bettercombat.option.client.isDebugOBBEnabled.@Tooltip": "在显示实体碰撞箱时同时显示武器判定框",
+  "text.autoconfig.bettercombat.option.client.isShowingOtherHandFirstPerson": "第一人称显示非主攻手",
+  "text.autoconfig.bettercombat.option.client.isShowingOtherHandFirstPerson.@Tooltip": "在第一人称视角中渲染当前未用于攻击的另一只手",
+  "text.autoconfig.bettercombat.option.client.isSweepingParticleEnabled": "显示横扫粒子",
+  "text.autoconfig.bettercombat.option.client.isSweepingParticleEnabled.@Tooltip": "启用显示剑类武器的横扫粒子效果",
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist": "武器挖掘黑名单",
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist.@Tooltip": "ID 匹配此正则表达式的武器将永远无法用于采集方块",
+  "text.autoconfig.bettercombat.option.client.swingThruGrassBlacklist": "隔草挥砍黑名单",
+  "text.autoconfig.bettercombat.option.client.swingThruGrassBlacklist.@Tooltip": "ID 匹配此正则表达式的武器将永远不会穿透草丛挥砍",
+  "text.autoconfig.bettercombat.option.client.weaponSwingSoundVolume": "武器挥砍音效音量 %",
+  "text.autoconfig.bettercombat.option.client.weaponSwingSoundVolume.@Tooltip": "调整武器挥砍音效的音量",
+  "text.autoconfig.bettercombat.title": "更好的战斗（Better Combat）"
+}

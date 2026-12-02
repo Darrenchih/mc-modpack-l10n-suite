@@ -1,0 +1,10 @@
+{
+  "lambdynlights.key.toggle_fps_dynamic_lighting": "切换第一人称动态光照",
+  "lambdynlights.key.toggle_fps_dynamic_lighting.info": "第一人称动态光照：%s",
+  "lambdynlights.option.light_sources.firefly": "萤火虫",
+  "lambdynlights.option.light_sources.firefly.tooltip": "启用萤火虫灌木散发的萤火虫粒子的动态光照。",
+  "lambdynlights.option.light_sources.glowing_effect": "发光效果",
+  "lambdynlights.option.light_sources.glowing_effect.tooltip": "启用带有发光效果的实体的动态光照。",
+  "lambdynlights.option.light_sources.sonic_boom": "监守者音波尖啸",
+  "lambdynlights.option.light_sources.sonic_boom.tooltip": "启用监守者音波尖啸攻击粒子的动态光照。"
+}

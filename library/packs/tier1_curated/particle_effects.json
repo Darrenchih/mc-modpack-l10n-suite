@@ -1,0 +1,4 @@
+{
+  "particle_effects.modmenu.option.debug_log_enabled.description": "启用后，将在控制台输出额外的调试日志信息；禁用则不输出。",
+  "particle_effects.modmenu.option.debug_log_enabled.name": "§6启用调试日志"
+}

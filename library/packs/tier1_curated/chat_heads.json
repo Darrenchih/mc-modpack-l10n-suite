@@ -1,0 +1,5 @@
+{
+  "text.autoconfig.chat_heads.option.drawShadow": "渲染阴影",
+  "text.autoconfig.chat_heads.option.threeDeeNess": "3D 立体度",
+  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "将帽子图层渲染得稍大一些，\n使聊天头像看起来不那么扁平。\n这可能会引发一些渲染问题。\n进入世界即可查看预览！"
+}

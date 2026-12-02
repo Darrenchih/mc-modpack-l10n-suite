@@ -1,0 +1,16 @@
+{
+  "filled_map.ancient_city": "远古城市探险家地图",
+  "text.autoconfig.morevillagers.option.houses": "小屋生成设置",
+  "text.autoconfig.morevillagers.option.houses.generateDesertHouses": "生成沙漠小屋",
+  "text.autoconfig.morevillagers.option.houses.generatePlainsHouses": "生成平原小屋",
+  "text.autoconfig.morevillagers.option.houses.generateSavannaHouses": "生成热带草原小屋",
+  "text.autoconfig.morevillagers.option.houses.generateSnowyHouses": "生成雪地小屋",
+  "text.autoconfig.morevillagers.option.houses.generateTaigaHouses": "生成针叶林小屋",
+  "text.autoconfig.morevillagers.option.weights": "小屋权重（生成频率）",
+  "text.autoconfig.morevillagers.option.weights.engineerHouseWeight": "工程师小屋权重",
+  "text.autoconfig.morevillagers.option.weights.floristHouseWeight": "花艺师小屋权重",
+  "text.autoconfig.morevillagers.option.weights.hunterHouseWeight": "猎人小屋权重",
+  "text.autoconfig.morevillagers.option.weights.oceanographerHouseWeight": "海洋学家小屋权重",
+  "text.autoconfig.morevillagers.option.weights.woodworkerHouseWeight": "木匠小屋权重",
+  "text.autoconfig.morevillagers.title": "更多村民（More Villagers）配置"
+}

@@ -1,0 +1,5 @@
+{
+  "config.fallingleaves.spawn_breaking_leaves": "此方块被击打或枯萎时是否掉落树叶？",
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate": "樱花花瓣生成倍率",
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "以 10% 为倍增单位调整原版樱花花瓣的生成率，例如：\n5 = 50%（一半倍率）\n10 = 100%（原始倍率）\n20 = 200%（双倍倍率）"
+}

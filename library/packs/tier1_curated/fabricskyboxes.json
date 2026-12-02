@@ -1,0 +1,8 @@
+{
+  "category.fabricskyboxes": "FabricSkyBoxes",
+  "fabricskyboxes.message.disabled": "已禁用 FabricSkyBoxes！",
+  "fabricskyboxes.message.enabled": "已启用 FabricSkyBoxes！",
+  "key.fabricskyboxes.toggle": "切换 FabricSkyBoxes",
+  "key.fabricskyboxes.toggle.debug_hud": "切换调试 HUD",
+  "key.fabricskyboxes.toggle.debug_screen": "切换调试屏幕"
+}

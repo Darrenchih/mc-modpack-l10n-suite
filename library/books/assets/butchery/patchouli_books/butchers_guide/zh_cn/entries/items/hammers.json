@@ -1,0 +1,30 @@
+{
+  "name": "锤子",
+  "icon": "butchery:iron_hammer",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_hammer",
+      "link_recipe": true,
+      "title": "锤子",
+      "text": "有些尸体表面覆盖着坚硬的外壳或类似甲壳的结构，可惜屠刀无法劈开。这正是锤子大显身手的时候——以足够的力量使用它就能敲碎外壳。对于海龟和潜影贝这类生物，手持锤子右击即可取下外壳。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonehammerrecipe",
+      "recipe2": "butchery:ironhammerrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldhammerrecipe",
+      "recipe2": "butchery:diamondhammerrecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheritehammerrecipe"
+    }
+  ]
+}

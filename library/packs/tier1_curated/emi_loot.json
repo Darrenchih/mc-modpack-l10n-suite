@@ -1,0 +1,19 @@
+{
+  "emi.category.emi_loot.trial_chamber": "试炼密室战利品",
+  "emi_loot.condition.raining_false": "未下雨时掉落",
+  "emi_loot.condition.raining_true": "下雨时掉落",
+  "emi_loot.emi_loot_config.directDrops.archaeologyLoot": "包含考古直接掉落物",
+  "emi_loot.emi_loot_config.directDrops.archaeologyLoot.desc": "考古战利品表是否包含手动添加的“直接掉落物”",
+  "emi_loot.emi_loot_config.directDrops.blockLoot": "包含方块直接掉落物",
+  "emi_loot.emi_loot_config.directDrops.blockLoot.desc": "方块战利品表是否包含手动添加的“直接掉落物”",
+  "emi_loot.emi_loot_config.directDrops.chestLoot": "包含箱子直接掉落物",
+  "emi_loot.emi_loot_config.directDrops.chestLoot.desc": "箱子战利品表是否包含手动添加的“直接掉落物”",
+  "emi_loot.emi_loot_config.directDrops.gameplayLoot": "包含游戏玩法直接掉落物",
+  "emi_loot.emi_loot_config.directDrops.gameplayLoot.desc": "游戏玩法战利品表是否包含手动添加的“直接掉落物”",
+  "emi_loot.emi_loot_config.linkFormatting": "链接格式",
+  "emi_loot.emi_loot_config.linkFormatting.desc": "用于显示“链接”标题的战利品表的格式",
+  "emi_loot.emi_loot_config.splitChestLootByTrial": "拆分试炼战利品",
+  "emi_loot.emi_loot_config.splitChestLootByTrial.desc": "设为 true 时，ID 中包含“trial_chamber”的箱子战利品表将被拆分到单独的试炼密室分类中",
+  "emi_loot.location_predicate.biome": "位于 %s 生物群系中",
+  "emi_loot.location_predicate.structure": "位于 %s 结构内"
+}

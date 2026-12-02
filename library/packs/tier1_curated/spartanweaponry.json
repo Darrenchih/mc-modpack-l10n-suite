@@ -1,0 +1,17 @@
+{
+  "gearType.silentgear.parrying_dagger": "招架匕首",
+  "item.spartanweaponry.blueprint.parrying_dagger.desc": "复古防御",
+  "item.spartanweaponry.huge_arrow_quiver": "巨型箭袋",
+  "item.spartanweaponry.parrying_dagger": "招架匕首",
+  "item.spartanweaponry.parrying_dagger_blade": "复合招架匕首刃",
+  "item.spartanweaponry.parrying_dagger_blade.nameProper": "%s招架匕首刃",
+  "item.spartanweaponry.silent_gear_parrying_dagger": "招架匕首",
+  "item.spartanweaponry.silent_gear_parrying_dagger.nameProper": "%s招架匕首",
+  "part.spartanweaponry.parrying_dagger_blade": "招架匕首刃",
+  "tooltip.spartanweaponry.quiver_compartment.additonal_slot_description": "箭袋支架槽",
+  "tooltip.spartanweaponry.quiver_compartment.applies_to": "箭袋与弩箭袋",
+  "tooltip.spartanweaponry.quiver_compartment.base_slot_description": "箭袋槽",
+  "tooltip.spartanweaponry.quiver_compartment.ingredients": "下一层级的箭袋支架",
+  "tooltip.spartanweaponry.trait.lightweight": "轻量化 %s",
+  "tooltip.spartanweaponry.trait.lightweight.desc": "加快攻击速度、远程拉弓速度，缩短装填时间与投掷蓄力时间"
+}

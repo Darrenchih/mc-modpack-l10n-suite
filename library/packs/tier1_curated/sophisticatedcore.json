@@ -1,0 +1,13 @@
+{
+  "compat.litematica.gui.label.task.remaining_contents": "已接收储存内容：%s/%s",
+  "fluid.sophisticatedcore.xp_still": "经验值",
+  "gui.sophisticatedcore.buttons.browse_results": "打开带搜索功能的扩展输出列表",
+  "gui.sophisticatedcore.upgrades.buttons.xp_pump_keep": "保持玩家等级",
+  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s 级经验 %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s 级经验 %s",
+  "item.sophisticatedcore.xp_bucket": "经验桶",
+  "itemGroup.sophisticatedcore": "精妙核心",
+  "key.sophisticatedcore.transfer_to_inventory": "转移至物品栏",
+  "key.sophisticatedcore.transfer_to_storage": "转移至存储"
+}

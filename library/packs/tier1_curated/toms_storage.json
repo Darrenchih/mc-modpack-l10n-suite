@@ -1,0 +1,6 @@
+{
+  "text.autoconfig.toms_storage.option.blockedBlocks": "被物品栏连接器忽略的方块 ID 列表",
+  "text.autoconfig.toms_storage.option.blockedMods": "方块会被物品栏连接器忽略的模组 ID 列表",
+  "tomsstorage.config.inv_blocked_blocks": "被物品栏连接器忽略的方块 ID 列表",
+  "tomsstorage.config.inv_blocked_mods": "方块会被物品栏连接器忽略的模组 ID 列表"
+}

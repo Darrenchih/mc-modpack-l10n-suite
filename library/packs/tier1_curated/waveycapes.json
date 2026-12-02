@@ -1,0 +1,4 @@
+{
+  "text.wc.setting.computeGravityVector": "计算重力向量",
+  "text.wc.setting.computeGravityVector.tooltip": "尝试为披风物理模拟计算正确的重力方向。与 Iris 光影或纸娃娃（PaperDoll）等模组同时使用时可能会出现问题。"
+}

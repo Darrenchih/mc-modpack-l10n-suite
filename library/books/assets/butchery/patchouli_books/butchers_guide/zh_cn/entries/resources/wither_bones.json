@@ -1,0 +1,16 @@
+{
+  "name": "凋灵骨头",
+  "icon": "butchery:wither_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:wither_bone",
+      "link_recipe": true,
+      "title": "凋灵骨头",
+      "text": "屠宰凋灵骷髅的尸体可获得凋灵骨头。使用$(l:butchery:blocks/pestle_and_mortar)研钵和研杵$()可将骨头研磨成凋灵骨粉。随后可用该骨粉将普通玫瑰转化为凋灵玫瑰——此转化基于概率触发，并非每次都会成功。"
+    }
+  ]
+}

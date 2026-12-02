@@ -1,0 +1,22 @@
+{
+  "item.dreadsteel.dreadsteel_boots": "悚怖钢靴子",
+  "item.dreadsteel.dreadsteel_chestplate": "悚怖钢胸甲",
+  "item.dreadsteel.dreadsteel_helmet": "悚怖钢头盔",
+  "item.dreadsteel.dreadsteel_ingot": "悚怖钢锭",
+  "item.dreadsteel.dreadsteel_leggings": "悚怖钢护腿",
+  "item.dreadsteel.dreadsteel_scythe": "悚怖钢镰刀",
+  "item.dreadsteel.dreadsteel_shield": "悚怖钢盾牌",
+  "item.dreadsteel.kit_black": "黑色涂装",
+  "item.dreadsteel.kit_bronze": "青铜涂装",
+  "item.dreadsteel.kit_default": "默认涂装",
+  "item.dreadsteel.kit_white": "白色涂装",
+  "tooltip.dreadsteel.cosmetic_kit": "§7消耗后为所有已装备及已手持的惊惧钢装备染色§r",
+  "tooltip.dreadsteel.dreadsteel_color_black": "§7颜色：§8黑色§r",
+  "tooltip.dreadsteel.dreadsteel_color_bronze": "§7颜色：§6青铜§r",
+  "tooltip.dreadsteel.dreadsteel_color_default": "§7颜色：§7默认§r",
+  "tooltip.dreadsteel.dreadsteel_color_white": "§7颜色：§f白色§r",
+  "tooltip.dreadsteel.dreadsteel_ingot": "§7火焰中回荡着阵阵低语§r",
+  "tooltip.dreadsteel.dreadsteel_scythe": "§7攻击时：召唤旋转魔刃，击中时穿透所有敌方单位及盔甲§r",
+  "tooltip.dreadsteel.dreadsteel_setbonus": "§7套装效果：免疫火焰、尖刺及雷电伤害§r",
+  "tooltip.dreadsteel.dreadsteel_shield": "§7格挡时：焚毁所有弹射物，并灼烧近战攻击者§r"
+}

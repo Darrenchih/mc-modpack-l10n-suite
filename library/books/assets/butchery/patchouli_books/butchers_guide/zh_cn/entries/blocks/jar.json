@@ -1,0 +1,20 @@
+{
+  "name": "罐子",
+  "icon": "butchery:jar",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:jar",
+      "link_recipe": true,
+      "title": "罐子",
+      "text": "罐子可用于展示各种器官。只需手持器官右键点击罐子即可将其放入展示，放入时会消耗该器官，若想取回只需破坏罐子即可。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:jarrecipe"
+    }
+  ]
+}

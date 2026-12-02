@@ -1,0 +1,30 @@
+{
+  "name": "剥皮刀",
+  "icon": "butchery:iron_skinning_knife",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_skinning_knife",
+      "link_recipe": true,
+      "title": "剥皮刀",
+      "text": "剥皮刀用于剥取生物的毛皮或外皮。剥皮前必须先将尸体完全放血，然后手持剥皮刀右击尸体即可。与屠刀一样，剥皮刀也有 5 种材质，功能大致相同，唯独下界合金剥皮刀足够锋利，能够剥取 Boss 尸体的外皮。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:boneskinningkniferecipe",
+      "recipe2": "butchery:ironskinningkniferecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldskinningkniferecipe",
+      "recipe2": "butchery:diamondskinningkniferecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheriteskinningkniferecipe"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "text.autoconfig.vintage_animations.category.animations": "动画",
+  "text.autoconfig.vintage_animations.category.miscellaneous": "杂项",
+  "text.autoconfig.vintage_animations.option.chopAnimation": "砍伐动画",
+  "text.autoconfig.vintage_animations.option.chopAnimation.@Tooltip": "使用斧砍伐时播放砍伐动画",
+  "text.autoconfig.vintage_animations.option.digAnimation": "挖掘动画",
+  "text.autoconfig.vintage_animations.option.digAnimation.@Tooltip": "使用锹挖掘时播放挖掘动画",
+  "text.autoconfig.vintage_animations.option.pickAnimation": "采掘动画",
+  "text.autoconfig.vintage_animations.option.pickAnimation.@Tooltip": "使用镐采掘时播放采掘动画",
+  "text.autoconfig.vintage_animations.option.showArmsInFirstPerson": "在第一人称下显示手臂",
+  "text.autoconfig.vintage_animations.option.showArmsInFirstPerson.@Tooltip": "在第一人称视角下播放动画时渲染玩家的手臂",
+  "text.autoconfig.vintage_animations.option.showOffHandInFirstPerson": "在第一人称下显示副手",
+  "text.autoconfig.vintage_animations.option.showOffHandInFirstPerson.@Tooltip": "在第一人称视角下播放动画时渲染玩家的副手",
+  "text.autoconfig.vintage_animations.option.tillAnimation": "耕地动画",
+  "text.autoconfig.vintage_animations.option.tillAnimation.@Tooltip": "使用锄耕地时播放耕地动画",
+  "text.autoconfig.vintage_animations.title": "复古动画"
+}

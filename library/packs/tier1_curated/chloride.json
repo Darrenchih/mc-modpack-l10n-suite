@@ -1,0 +1,10 @@
+{
+  "chloride.particles.list": "粒子列表",
+  "chloride.particles.list.desc": "打开逐项粒子切换列表。可在此禁用单个粒子类型。",
+  "chloride.particles.list.search": "搜索粒子……",
+  "chloride.world.far_skybox.desc": "在使用极低渲染距离时防止天空盒被裁剪。\n强制启用原版在 32 区块下的天空远平面",
+  "chloride.world.far_skybox.title": "远距天空盒",
+  "chloride.world.void_horizon.desc": "开始渲染深色虚空平面的 Y 轴高度。\n设为 63 可保持原版行为；设为 -64 可消除海平面以下（如超平坦世界）时的半暗天空",
+  "chloride.world.void_horizon.title": "虚空地平线高度",
+  "chloride.world.void_horizon.vanilla": "原版"
+}

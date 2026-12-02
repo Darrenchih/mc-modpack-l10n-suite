@@ -1,0 +1,6 @@
+{
+  "name": "方块",
+  "description": "了解屠宰（Butchery）模组中所有方块的用法。",
+  "icon": "butchery:oak_butchers_table",
+  "sortnum": 2
+}

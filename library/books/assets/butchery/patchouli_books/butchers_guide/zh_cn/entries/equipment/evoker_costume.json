@@ -1,0 +1,16 @@
+{
+  "name": "唤魔者服饰",
+  "icon": "butchery:evoker_robes_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:evoker_robes_chestplate",
+      "link_recipe": true,
+      "title": "唤魔者服饰",
+      "text": "唤魔者服饰可通过屠宰唤魔者获得，仅作外观装饰之用。在工作台中将其与切肉刀或剥皮刀合成即可回收拆解。"
+    }
+  ]
+}

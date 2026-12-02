@@ -1,0 +1,16 @@
+{
+  "name": "获取尸体",
+  "icon": "butchery:pig_carcass",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pig_carcass",
+      "link_recipe": true,
+      "title": "获取尸体",
+      "text": "获取生物尸体的方法非常简单。你只需要一把屠刀（除非在配置中启用了任意武器或工具都能掉落尸体）。只需用屠刀击杀目标生物，其尸体就会掉落，随后拾取即可！你可能会注意到自己走起路来有些迟缓，为什么呢？尸体可不轻啊……当物品栏中携带尸体时，你会获得缓慢效果。（可在配置文件中关闭）"
+    }
+  ]
+}

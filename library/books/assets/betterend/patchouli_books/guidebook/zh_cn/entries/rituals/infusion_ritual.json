@@ -1,0 +1,64 @@
+{
+  "name": "灌注仪式",
+  "icon": "betterend:infusion_pedestal",
+  "read_by_default": true,
+  "category": "betterend:rituals",
+  "pages": [
+    {
+      "type": "text",
+      "text": "将元素之力灌注到物品之中。"
+    },
+    {
+      "type": "crafting",
+      "title": "准备仪式结构",
+      "text": "首先，你需要合成一个$(bold)灌注基座$()以及 8 个$(bold)任意$()其他类型的基座。",
+      "recipe": "betterend:infusion_pedestal"
+    },
+    {
+      "type": "image",
+      "text": "接着将灌注基座放置在中心位置，并将其他基座环绕摆放于四周。",
+      "border": true,
+      "images": [
+        "betterend:textures/images/infusion_ritual/infusion_ritual_start.png",
+        "betterend:textures/images/infusion_ritual/infusion_ritual_full.png"
+      ]
+    },
+    {
+      "type": "image",
+      "title": "灌注",
+      "text": "仪式结构搭建完成后，即可开始灌注。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_structure.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "将主材料放入$(bold)灌注基座$()，将其余催化剂放入周围的基座中。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_ready.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "你可以在 $(l:https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)REI$(/l) 中查看配方。$(br2)只需最后放入主材料，或右键点击$(bold)灌注基座$()，即可启动灌注。"
+    },
+    {
+      "type": "image",
+      "text": "随后等待仪式完成即可。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_started.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "最后取出成品。",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_finished.png"
+      ]
+    }
+  ]
+}

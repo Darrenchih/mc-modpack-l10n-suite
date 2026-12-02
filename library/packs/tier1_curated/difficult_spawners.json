@@ -1,0 +1,6 @@
+{
+  "config.difficult_spawners.effects": "困难刷怪笼",
+  "config.difficult_spawners.spawner_effects": "困难刷怪笼",
+  "entity.difficult_spawners.evil_spirit": "恶灵",
+  "item.difficult_spawners.evil_spirit_spawn_egg": "恶灵刷怪蛋"
+}

@@ -1,0 +1,5 @@
+{
+  "key.apotheosis.world_tiers_arent_real": "世界层级错误提示",
+  "message.apotheosis.world_tiers_arent_real": "世界层级仅在 Minecraft 1.21.1+ 中可用。当前版本的神化（Apotheosis）采用的是基于维度的进度系统。",
+  "text.apotheosis.gems_returned": "合成时返还宝石"
+}

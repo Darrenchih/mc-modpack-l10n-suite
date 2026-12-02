@@ -1,0 +1,246 @@
+# D&D 术语表（精校版）
+# 来源：dnd-terminology-glossary.tsv（233 条）精校；语言：简体中文（与原表一致，未转繁体）。
+# 精校变更清单（共 27 条有备注，其中修正 5 条、注记/分流 10 条、待确认 6 条、核实无误 6 条）：
+#  修正1 Stout Halfling：强心半身人→敦实半身人（原译是 Strongheart 的译名；2024 XPHB 繁中术语表：Stout=敦實，Strongheart=強心）。
+#  修正2 Alchemist：炼金术师→炼金师（TCoE 子职业名）。
+#  修正3 Battle Smith：战铁匠→战地匠师（TCoE 子职业名）。
+#  修正4 Rock Gnome：岩侏儒→岩石侏儒（2024 XPHB 繁中术语表）。
+#  修正5 Gnome：删除备用译法“地精”，标禁用（与 Goblin 主译撞名）。
+#  注记：Enchantment 分流为两行（学派=惑控学派 / Minecraft=附魔），必须用“英文+类别”作 key；Faerun/Faerûn、Oath Breaker/Oathbreaker、Firebolt/Fire Bolt 为同一词的不同拼写，译文相同，查表时合并；Mind Flayer/Illithid 同译有意为之（俗称/学名）。
+#  待确认：Gloom Stalker（BG3 作幽域追猎者）、Warlock（2024 改称魔契师）、Deep Gnome、Aasimar、The Archfey、Acid Orb——见各行备注，汉化前需定案。
+# 使用规则：以“英文+类别”作 key；一词多义必须分流，不可机翻直翻；备用译法仅作参考，不得擅自替换主译法。
+# 欄位：英文	中文（精校後）	類別	備用譯法	備註
+英文	中文	类别	备用译法	备注
+Dungeons & Dragons	龙与地下城	专名		
+Forgotten Realms	被遗忘的国度	专名		
+Faerun	费伦	专名		注记：与 Faerûn 为同一词的不同拼写（带重音变体），译文相同，查表时合并。
+Faerûn	费伦	专名		注记：与 Faerun 为同一词的不同拼写（带重音变体），译文相同，查表时合并。
+Underdark	幽暗地域	专名		
+Sword Coast	剑湾	专名		
+Shadowfell	堕影冥界	专名		
+Feywild	妖精荒野	专名		
+Astral Plane	星界位面	专名		
+Nine Hells	九层地狱	专名		
+Human	人类	种族		
+Dwarf	矮人	种族		
+Hill Dwarf	丘陵矮人	亚种		
+Mountain Dwarf	山地矮人	亚种		
+Duergar	灰矮人	亚种		
+Elf	精灵	种族		
+High Elf	高等精灵	亚种		
+Wood Elf	木精灵	亚种		
+Drow	卓尔	亚种		
+Half-Elf	半精灵	种族		
+High Half-Elf	高等半精灵	亚种		
+Wood Half-Elf	木半精灵	亚种		
+Drow Half-Elf	卓尔半精灵	亚种		
+Halfling	半身人	种族	哈比人 / 小矮人	
+Lightfoot Halfling	轻足半身人	亚种		
+Stout Halfling	敦实半身人	亚种		修正：原译“强心半身人”是 Strongheart Halfling 的译名；2024 XPHB 繁中术语表：Stout=敦實半身人，Strongheart=強心半身人。
+Gnome	侏儒	种族		修正：删除备用译法“地精”——与 Goblin 主译“地精”撞名，且地精一系已有 Hobgoblin 大地精、Bugbear 熊地精。禁用：地精。
+Forest Gnome	森林侏儒	亚种		
+Rock Gnome	岩石侏儒	亚种		修正：2024 XPHB 繁中术语表作“岩石侏儒”；原“岩侏儒”为缩写。
+Deep Gnome	地底侏儒	亚种		待确认：另有译名“深地侏儒 / 斯涅布力（Svirfneblin）”，本表暂沿用原译。
+Dragonborn	龙裔	种族	龙生 / 龙之子	
+Black Dragonborn	黑龙裔	亚种		
+Blue Dragonborn	蓝龙裔	亚种		
+Brass Dragonborn	黄铜龙裔	亚种		
+Bronze Dragonborn	青铜龙裔	亚种		
+Copper Dragonborn	赤铜龙裔	亚种		
+Gold Dragonborn	金龙裔	亚种		
+Red Dragonborn	红龙裔	亚种		
+Silver Dragonborn	银龙裔	亚种		
+White Dragonborn	白龙裔	亚种		
+Half-Orc	半兽人	种族		
+Orc	兽人	种族		
+Tiefling	提夫林	种族		核实无误。备用译法“蒂夫林 / 魔人”仅作参考，不得擅自替换。
+Githyanki	吉斯洋基人	种族		
+Goliath	歌利亚	种族		
+Aasimar	阿斯莫	种族		待确认：另有译名“天裔”，本表暂沿用原译。
+Goblin	地精	种族		
+Hobgoblin	大地精	种族		
+Bugbear	熊地精	生物		
+Kobold	狗头人	生物		
+Gnoll	豺狼人	生物		
+Mind Flayer	夺心魔	生物		注记：与 Illithid 同译有意为之——Mind Flayer 为俗称，Illithid 为学名。
+Illithid	夺心魔	生物		注记：与 Mind Flayer 同译有意为之——Illithid 为学名，Mind Flayer 为俗称。
+Beholder	眼魔	生物		
+Owlbear	枭熊	生物		
+Lich	巫妖	生物		
+Mimic	宝箱怪	生物		
+Artificer	奇械师	职业		核实无误：TCoE / 灰机 Wiki 作“奇械师”。
+Alchemist	炼金师	子职业		修正：TCoE 子职业名是 Alchemist=炼金师，不是“炼金术师”。来源：灰机 D&D Wiki 奇械师子职业列表。
+Armorer	装甲师	子职业		
+Artillerist	魔炮师	子职业		
+Battle Smith	战地匠师	子职业		修正：TCoE 子职业名是 Battle Smith=战地匠师，不是“战铁匠”。来源：灰机 D&D Wiki / TCoE 中文化。
+Barbarian	野蛮人	职业	蛮族	
+Path of the Berserker	狂战士道途	子职业		
+Path of the Totem Warrior	图腾勇士道途	子职业		
+Bard	吟游诗人	职业		
+College of Lore	逸闻学院	子职业		核实无误。
+College of Valor	勇气学院	子职业		
+College of Swords	剑舞学院	子职业		核实无误：2024 职业列表作“剑舞学院”。
+Cleric	牧师	职业		
+Life Domain	生命领域	子职业		
+Light Domain	光明领域	子职业		
+Tempest Domain	风暴领域	子职业		
+Trickery Domain	诡术领域	子职业		
+War Domain	战争领域	子职业		
+Nature Domain	自然领域	子职业		
+Knowledge Domain	知识领域	子职业		
+Druid	德鲁伊	职业		
+Circle of the Land	土地结社	子职业		
+Circle of the Moon	月亮结社	子职业		
+Circle of Spores	孢子结社	子职业		
+Wild Shape	荒野形态	机制		
+Fighter	战士	职业		
+Battle Master	战斗大师	子职业		
+Champion	勇士	子职业		
+Eldritch Knight	奥法骑士	子职业		
+Monk	武僧	职业	僧侣 / 和尚	
+Way of the Open Hand	散打宗	子职业		
+Way of the Shadow	暗影宗	子职业		
+Way of the Four Elements	四象宗	子职业		
+Paladin	圣武士	职业	帕拉丁	
+Oath of Devotion	奉献之誓	子职业		
+Oath of the Ancients	古贤之誓	子职业		核实无误：BG3 官方繁中作“古贤之誓”。
+Oath of Vengeance	复仇之誓	子职业		
+Oath Breaker	破誓者	子职业		注记：与 Oathbreaker 为同一词的不同拼写（空格变体），译文相同，查表时合并。
+Oathbreaker	破誓者	子职业		注记：与 Oath Breaker 为同一词的不同拼写（空格变体），译文相同，查表时合并。
+Ranger	游侠	职业		
+Hunter	猎人	子职业		
+Beast Master	驯兽师	子职业		
+Gloom Stalker	幽域追踪者	子职业		待确认：BG3 官方繁中译作“幽域追猎者”，两种译法并存；本表暂沿用原译，汉化前需定案。
+Rogue	游荡者	职业	流氓 / 潜行者	
+Arcane Trickster	诡术师	子职业		
+Assassin	刺客	子职业		
+Thief	盗贼	子职业		
+Sorcerer	术士	职业		
+Draconic Bloodline	龙族血脉	子职业		
+Wild Magic	狂野魔法	子职业		
+Warlock	邪术师	职业		待确认：2014 译名“邪术师”；2024 XPHB 改称“魔契师”。本表用 2014 译名，2024 版需另行定案。
+The Fiend	邪魔	子职业		
+The Great Old One	旧日支配者	子职业		
+The Archfey	至高妖精	子职业		待确认：BG3 译作“高妖精”，两种译法并存；本表暂沿用原译。
+Wizard	法师	职业	巫师	
+Abjuration	防护学派	学派		
+Conjuration	咒法学派	学派		
+Divination	预言学派	学派		
+Enchantment	惑控学派	学派		分流：一词多义，必须按“英文+类别”作 key。学派语境=惑控学派；Minecraft 语境=附魔。不可机翻直翻。
+Evocation	塑能学派	学派		
+Illusion	幻术学派	学派		
+Necromancy	死灵学派	学派		
+Transmutation	变化学派	学派		
+Strength	力量	属性		
+Dexterity	敏捷	属性		
+Constitution	体质	属性		
+Intelligence	智力	属性		
+Wisdom	感知	属性		
+Charisma	魅力	属性		
+Bludgeoning	钝击	伤害类型		
+Piercing	穿刺	伤害类型		
+Slashing	挥砍	伤害类型		
+Acid	强酸	伤害类型		
+Cold	冷冻	伤害类型		
+Fire	火焰	伤害类型		
+Force	力场	伤害类型		
+Lightning	闪电	伤害类型		
+Necrotic	黯蚀	伤害类型		
+Poison	毒素	伤害类型		
+Psychic	心灵	伤害类型		
+Radiant	光耀	伤害类型		
+Thunder	雷鸣	伤害类型		
+Cantrip	戏法	机制	小法术	
+Spell Slot	法术位	机制		
+Saving Throw	豁免检定	机制	拯救投掷	
+Ability Check	属性检定	机制		
+Attack Roll	攻击检定	机制		
+Armor Class	护甲等级	机制		
+Hit Points	生命值	机制		
+Initiative	先攻	机制		
+Proficiency	熟练	机制		
+Proficiency Bonus	熟练加值	机制		
+Attunement	同调	机制		
+Attuned	已同调	机制		
+Darkvision	黑暗视觉	机制		
+Short Rest	短休	机制		
+Long Rest	长休	机制		
+Feat	专长	机制		
+Background	背景	机制		
+Sneak Attack	偷袭	机制		
+Divine Smite	至圣斩	机制		核实无误：BG3 译作“至圣斩”；另有译名“神圣打击”，本表用前者。
+Lay on Hands	圣疗	机制		
+Action Surge	动作如潮	机制		
+Second Wind	回气	机制		
+Bardic Inspiration	诗人激励	机制		
+Channel Divinity	引导神力	机制		
+Divine Intervention	神圣干预	机制		
+Magical Secrets	魔法奥秘	机制		
+Overchannel	过载施法	机制		
+Unarmored Defense	无甲防御	机制		
+Fighting Style	战斗风格	机制		
+Turn Undead	驱散不死生物	机制		
+Favored Enemy	宿敌	机制		
+Soul of Artifice	奇械之魂	机制		
+Magic Missile	魔法飞弹	法术		
+Fireball	火球术	法术		
+Firebolt	火焰箭	法术		注记：与 Fire Bolt 为同一法术的不同拼写（空格变体），译文相同，查表时合并。
+Fire Bolt	火焰箭	法术		注记：与 Firebolt 为同一法术的不同拼写（空格变体），译文相同，查表时合并。
+Cone of Cold	寒冰锥	法术		
+Chain Lightning	连锁闪电	法术		
+Eldritch Blast	魔能爆	法术		
+Counterspell	法术反制	法术		
+Misty Step	迷踪步	法术		
+Cure Wounds	疗伤术	法术		
+Healing Word	治愈真言	法术		
+Guiding Bolt	曳光弹	法术		
+Sacred Flame	圣火术	法术		
+Burning Hands	燃烧之手	法术		
+Thunderwave	雷鸣波	法术		
+Lightning Bolt	闪电束	法术		
+Mage Armor	法师护甲	法术		
+Mage Hand	法师之手	法术		
+Prestidigitation	魔法伎俩	法术		
+Vicious Mockery	恶言相加	法术		
+Revivify	回生术	法术		
+Invisibility	隐形术	法术		
+Feather Fall	羽落术	法术		
+Mirror Image	镜影术	法术		
+Hunter's Mark	猎人印记	法术		
+Scorching Ray	灼热射线	法术		
+Spirit Guardians	灵体卫士	法术		
+Wall of Fire	火墙术	法术		
+Ice Storm	冰风暴	法术		
+Disintegrate	解离术	法术		
+Meteor Swarm	流星爆	法术		
+Dragon Breath	龙息术	法术		
+Acid Orb	强酸法球	法术		待确认：非 PHB 标准法术名，疑为模组/自订法术；译名暂沿用，汉化前需核对原文来源。
+Ball Lightning	球状闪电	法术		
+Gust	造风术	法术		
+Blinded	目盲	状态		
+Charmed	魅惑	状态		
+Deafened	耳聋	状态		
+Exhaustion	力竭	状态		
+Frightened	恐慌	状态		
+Grappled	被擒抱	状态		
+Incapacitated	失能	状态		
+Paralyzed	麻痹	状态		
+Petrified	石化	状态		
+Prone	倒地	状态		
+Restrained	束缚	状态		
+Stunned	震慑	状态		
+Unconscious	昏迷	状态		
+Overworld	主世界	Minecraft		
+Nether	下界	Minecraft	地狱	
+The End	末地	Minecraft		
+Redstone	红石	Minecraft		
+Biome	生物群系	Minecraft		
+Enchantment	附魔	Minecraft		分流：一词多义，必须按“英文+类别”作 key。Minecraft 语境=附魔；D&D 学派语境=惑控学派。不可机翻直翻。
+Villager	村民	Minecraft		
+Pillager	掠夺者	Minecraft		
+Illager	灾厄村民	Minecraft		
+Wither	凋灵	Minecraft	凋零	
+Ender Dragon	末影龙	Minecraft		
+Enderman	末影人	Minecraft		
+Creeper	苦力怕	Minecraft		
+Aether	天境	Minecraft		

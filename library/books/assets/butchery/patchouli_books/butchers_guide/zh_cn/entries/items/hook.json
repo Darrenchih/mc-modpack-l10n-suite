@@ -1,0 +1,20 @@
+{
+  "name": "挂钩",
+  "icon": "butchery:hook",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:hook",
+      "link_recipe": true,
+      "title": "挂钩",
+      "text": "挂钩是屠宰尸体不可或缺的工具。想要悬挂尸体进行放血并开启屠宰流程，就必须使用它。挂钩可以安装在方块的侧面或底面，也可以挂在水平放置的锁链上。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:hookrecipe"
+    }
+  ]
+}

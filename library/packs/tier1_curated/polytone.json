@@ -1,0 +1,5 @@
+{
+  "toast.polytone.early_load_fail": "Polytone 早期资源重载失败",
+  "toast.polytone.lazy_load_fail": "Polytone 延迟资源重载失败",
+  "toast.polytone.load_fail": "资源包存在错误。请检查 logs/polytone.log"
+}

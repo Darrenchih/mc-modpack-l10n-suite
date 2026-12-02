@@ -1,0 +1,12 @@
+{
+  "commands.origin.layer_not_found": "未知的起源层级：%s",
+  "commands.origin.random.all": "已为 %1$s 个目标在 %2$s 个层级中随机分配起源",
+  "commands.origin.random.not_allowed": "层级 %1$s 不允许随机分配起源！",
+  "commands.origin.random.success.multiple": "已在层级 %2$s 中为 %1$s 个目标随机分配起源",
+  "commands.origin.random.success.single": "已在层级 %3$s 中为 %1$s 随机分配起源 %2$s",
+  "commands.origin.unregistered_in_layer": "起源 %1$s 未在层级 %2$s 中注册！",
+  "config.origins.disabled": "已禁用的起源",
+  "origin.origins.empty.description": "你还没有选择起源。",
+  "origin.origins.empty.name": "缺失",
+  "origins.gui.waiting_for_powers": "正在等待能力解析"
+}

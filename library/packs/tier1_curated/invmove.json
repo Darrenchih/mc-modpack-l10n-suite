@@ -1,0 +1,11 @@
+{
+  "config.invmove.movement.sneak_disallowed": "禁止移动时的潜行模式",
+  "config.invmove.movement.sneak_flying": "创造飞行时的潜行模式",
+  "key.category.invmove.main": "InvMove",
+  "key.invmove.category.movement.keys": "允许的按键",
+  "key.invmove.category.movement.keys.desc": "仅标为“允许”的按键会由本模组处理。",
+  "key.invmove.modules": "模块",
+  "key.invmove.unrecognized.nomod": "未知",
+  "tooltip.config.invmove.movement.sneak_disallowed": "决定在禁用移动的物品栏界面中的潜行行为。\n关闭 = 自动取消潜行（原版行为）\n保持 = 如果打开物品栏时处于潜行状态则保持潜行\n按住 = 仅在按住潜行键时潜行\n按住期间保持 = 保持潜行直到松开潜行键\n（按住模式在 Shift 点击时可能会造成干扰）\n（如果使用切换潜行，按住模式允许切换，而另外两种模式都会保持潜行）",
+  "tooltip.config.invmove.movement.sneak_flying": "决定创造飞行时在允许移动的物品栏界面中的潜行行为。\n关闭 = 自动取消潜行（原版行为）\n保持 = 如果打开物品栏时处于潜行状态则保持潜行\n按住 = 仅在按住潜行键时潜行\n按住期间保持 = 保持潜行直到松开潜行键\n（按住模式在 Shift 点击时可能会造成干扰）\n（如果使用切换潜行，按住模式允许切换，而另外两种模式都会保持潜行）"
+}

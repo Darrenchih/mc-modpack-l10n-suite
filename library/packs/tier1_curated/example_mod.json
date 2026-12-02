@@ -1,0 +1,18 @@
+{
+  "bossultimatum.configuration.client": "客户端",
+  "bossultimatum.configuration.example": "示例",
+  "cerulean.configuration.client": "客户端",
+  "cerulean.configuration.example": "示例",
+  "example_mod.configuration.client": "客户端",
+  "example_mod.configuration.example": "示例",
+  "immersivearmorhud.configuration.client": "客户端",
+  "immersivearmorhud.configuration.example": "示例",
+  "immersivedamageindicators.configuration.client": "客户端",
+  "immersivedamageindicators.configuration.example": "示例",
+  "miningspeedtooltips.configuration.client": "客户端",
+  "miningspeedtooltips.configuration.example": "示例",
+  "packanalytics.configuration.client": "客户端",
+  "packanalytics.configuration.example": "示例",
+  "sodiumoptionsmodcompat.configuration.client": "客户端",
+  "sodiumoptionsmodcompat.configuration.example": "示例"
+}

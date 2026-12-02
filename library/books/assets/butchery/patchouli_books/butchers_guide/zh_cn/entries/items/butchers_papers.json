@@ -1,0 +1,20 @@
+{
+  "name": "屠夫用纸",
+  "icon": "butchery:butchers_papers",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:butchers_papers",
+      "link_recipe": true,
+      "title": "屠夫用纸",
+      "text": "屠夫用纸是一种用于切换$(l:butchery:blocks/blood_grate)血液格栅$()类型的工具。手持屠夫用纸右击格栅，即可在不同类型之间循环切换。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    }
+  ]
+}

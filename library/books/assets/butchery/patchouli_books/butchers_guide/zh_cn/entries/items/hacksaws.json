@@ -1,0 +1,30 @@
+{
+  "name": "钢锯",
+  "icon": "butchery:iron_hacksaw",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_hacksaw",
+      "link_recipe": true,
+      "title": "钢锯",
+      "text": "部分生物（例如铁傀儡）过于坚硬，普通屠刀根本无从下手，这时就必须使用钢锯来进行屠宰。钢锯对这类生物的用法与屠刀对普通生物相同：手持钢锯右击尸体即可。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonehacksawrecipe",
+      "recipe2": "butchery:ironhacksawrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldhacksawrecipe",
+      "recipe2": "butchery:diamondhacksawrecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheritehacksawrecipe"
+    }
+  ]
+}

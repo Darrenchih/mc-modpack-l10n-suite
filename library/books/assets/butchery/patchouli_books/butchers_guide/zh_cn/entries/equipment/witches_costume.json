@@ -1,0 +1,16 @@
+{
+  "name": "女巫服饰",
+  "icon": "butchery:witches_clothes_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:witches_clothes_chestplate",
+      "link_recipe": true,
+      "title": "女巫服饰",
+      "text": "女巫服饰可通过屠宰女巫获得，仅作外观装饰之用。在工作台中将其与切肉刀或剥皮刀合成即可回收拆解。"
+    }
+  ]
+}

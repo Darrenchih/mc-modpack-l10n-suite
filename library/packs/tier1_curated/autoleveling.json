@@ -1,0 +1,14 @@
+{
+  "autoleveling.level": "Lv.%s",
+  "config.jade.plugin_autoleveling.level": "等级",
+  "item.autoleveling.blacklist_tool": "黑名单工具",
+  "item.autoleveling.blacklist_tool.added": "已将 %s 添加至黑名单",
+  "item.autoleveling.blacklist_tool.removed": "已将 %s 从黑名单移除",
+  "item.autoleveling.blacklist_tool.tooltip": "§e将实体添加至黑名单或从中移除",
+  "item.autoleveling.whitelist_tool": "白名单工具",
+  "item.autoleveling.whitelist_tool.added": "已将 %s 添加至白名单",
+  "item.autoleveling.whitelist_tool.removed": "已将 %s 从白名单移除",
+  "item.autoleveling.whitelist_tool.tooltip": "§e将实体添加至白名单或从中移除",
+  "itemGroup.autoleveling": "自动等级工具",
+  "jade.autoleveling.tooltip": "等级：%d"
+}

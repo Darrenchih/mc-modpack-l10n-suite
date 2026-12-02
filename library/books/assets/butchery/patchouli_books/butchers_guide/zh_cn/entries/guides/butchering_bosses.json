@@ -1,0 +1,20 @@
+{
+  "name": "屠宰 Boss",
+  "icon": "butchery:ender_dragon_carcass",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:ender_dragon_carcass",
+      "link_recipe": true,
+      "title": "屠宰 Boss",
+      "text": "屠宰 Boss 与普通生物有些许不同，但整体流程大致相同。由于这些大家伙体积庞大且极其沉重，你无法将它们拾起——信我，我试过了。总之，使用屠刀（若在配置文件中启用，则任意工具均可）给予最后一击后，Boss 的尸体便会倒在地上；如果是远古守卫者，则会漂浮起来。接下来很简单，拿起你的屠刀开始屠宰吧！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不过，想要获取并屠宰 Boss 尸体还有一个前提条件：你必须使用下界合金屠刀。"
+    }
+  ]
+}

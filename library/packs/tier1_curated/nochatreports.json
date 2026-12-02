@@ -1,0 +1,11 @@
+{
+  "configuration.NoChatReports.category.common": "通用",
+  "gui.nochatreports.ncr_toggle": "禁用聊天举报",
+  "gui.nochatreports.ncr_toggle_restart_pending": "§6等待重启：请重启游戏以应用此更改。§r",
+  "gui.nochatreports.ncr_toggle_tooltip": "§l禁用聊天举报：§r%1$s\n完全启用或禁用本模组。仅在重启游戏后生效。",
+  "gui.nochatreports.safety_status_button": "服务器安全状态",
+  "key.nochatreports.cmd": "Cmd",
+  "key.nochatreports.ctrl": "Ctrl",
+  "option.NoChatReports.enableMod.tooltip": "完全启用或禁用本模组。仅在重启游戏后生效。",
+  "option.NoChatReports.showNCRButton.tooltip": "在多人游戏菜单中添加一个用于完全启用或禁用本模组的按钮。当本模组被禁用时，该按钮将始终显示。"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "抹布",
+  "icon": "butchery:rag",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:rag",
+      "link_recipe": true,
+      "title": "抹布",
+      "text": "由于海绵往往较难获取，因此这里提供了一种更廉价的替代品，那就是抹布。它的用途与海绵完全相同，只是耐久度低得多。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:ragrecipe",
+      "text": "要打湿抹布，你需要手持它右击水源方块或装满水的炼药锅。"
+    }
+  ]
+}

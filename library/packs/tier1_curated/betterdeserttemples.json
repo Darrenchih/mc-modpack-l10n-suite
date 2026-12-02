@@ -1,0 +1,20 @@
+{
+  "betterdeserttemples.advancements.root.description": "沙漠深处的某地……",
+  "betterdeserttemples.advancements.root.title": "YUNG 的更好沙漠神殿",
+  "betterdeserttemples.advancements.temple_clear.description": "击败法老，解除神殿的诅咒",
+  "betterdeserttemples.advancements.temple_clear.title": "永恒沉眠",
+  "betterdeserttemples.advancements.temple_entry.description": "发现一座更好的沙漠神殿",
+  "betterdeserttemples.advancements.temple_entry.title": "远古陵墓",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue": "施加挖掘疲劳",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[0]": "是否对处于神殿中的玩家施加挖掘疲劳",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[1]": "（若该神殿尚未被清理）。",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids": "禁用原版沙漠神殿",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids.@Tooltip": "是否应禁用原版沙漠神殿。",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.title": "YUNG 的更好沙漠神殿",
+  "text.autoconfig.betterdeserttemples-fabric-1_21.option.general.applyMiningFatigue": "施加挖掘疲劳",
+  "text.autoconfig.betterdeserttemples-fabric-1_21.option.general.applyMiningFatigue.@Tooltip[0]": "是否对处于神殿中的玩家施加挖掘疲劳",
+  "text.autoconfig.betterdeserttemples-fabric-1_21.option.general.applyMiningFatigue.@Tooltip[1]": "（若该神殿尚未被清理）。",
+  "text.autoconfig.betterdeserttemples-fabric-1_21.option.general.disableVanillaPyramids": "禁用原版沙漠神殿",
+  "text.autoconfig.betterdeserttemples-fabric-1_21.option.general.disableVanillaPyramids.@Tooltip": "是否应禁用原版沙漠神殿。",
+  "text.autoconfig.betterdeserttemples-fabric-1_21.title": "YUNG 的更好沙漠神殿"
+}

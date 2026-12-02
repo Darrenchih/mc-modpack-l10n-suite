@@ -1,0 +1,21 @@
+{
+  "name": "远古守卫者之眼",
+  "icon": "butchery:elder_guardian_eye",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:elder_guardian_eye",
+      "link_recipe": true,
+      "title": "远古守卫者之眼",
+      "text": "屠宰远古守卫者获得的远古守卫者之眼，可用于制作可穿戴的远古守卫者之眼，佩戴后在水中即可获得夜视效果。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:saltblockrecipe",
+      "text": "其他模组中使用 forge:salt 或 c:salt 标签的盐，同样可以用于本模组的配方。"
+    }
+  ]
+}

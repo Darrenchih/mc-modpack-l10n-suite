@@ -1,0 +1,5 @@
+{
+  "shulkerboxtooltip.hint.lock": "锁定提示框",
+  "text.autoconfig.shulkerboxtooltip.option.controls.lockTooltipKey": "锁定提示框",
+  "text.autoconfig.shulkerboxtooltip.option.controls.lockTooltipKey.tooltip": "在预览物品堆叠时按住此按键以锁定提示框。"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "龙骨",
+  "icon": "butchery:dragon_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:dragon_bone",
+      "link_recipe": true,
+      "title": "龙骨",
+      "text": "龙骨通过屠宰末影龙获得，是制作$(l:butchery:equipment/dragon_scale_armor)龙鳞盔甲$()的重要材料。必须先在切石机中打磨，才能得到尖刺龙骨。"
+    }
+  ]
+}

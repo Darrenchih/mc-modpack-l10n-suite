@@ -1,0 +1,19 @@
+{
+  "sounds.config.option.chatSoundCooldown": "冷却时间",
+  "sounds.config.option.description.chatSoundCooldown": "聊天音效的冷却时间（单位：秒）。此设置不适用于打字音效。",
+  "sounds.config.option.description.enableChatSoundCooldown": "是否应对聊天音效应用冷却时间？如果启用，在每个冷却周期内该音效仅会播放一次。此设置不适用于打字音效。",
+  "sounds.config.option.description.enableItemSoundCooldown": "是否应对物品音效应用冷却时间？如果启用，在每个冷却周期内该音效仅会播放一次。",
+  "sounds.config.option.description.ignoreEmptyHotbarSlots": "播放音效时是否忽略空快捷栏槽位？\n\n注意：由于 Mojank 对物品丢弃机制的奇特实现，这不包括快捷栏丢弃音效。如需忽略该音效，你应切换“忽略空物品栏槽位”选项。",
+  "sounds.config.option.description.ignoreEmptyInventorySlots": "播放音效时是否忽略空物品栏槽位？\n\n注意：由于 Mojank 对物品丢弃机制的奇特实现，这包括快捷栏丢弃音效。",
+  "sounds.config.option.description.ignoreSilencedStatusEffects": "播放音效时是否忽略已静音（无 HUD 图标）的状态效果？",
+  "sounds.config.option.description.ignoreSystemChats": "播放音效时是否忽略聊天中的系统消息？",
+  "sounds.config.option.description.itemSoundCooldown": "物品音效的冷却时间（单位：秒）。",
+  "sounds.config.option.enableChatSoundCooldown": "启用冷却",
+  "sounds.config.option.enableItemSoundCooldown": "启用物品音效冷却",
+  "sounds.config.option.ignoreEmptyHotbarSlots": "忽略空快捷栏槽位",
+  "sounds.config.option.ignoreEmptyInventorySlots": "忽略空物品栏槽位",
+  "sounds.config.option.ignoreSilencedStatusEffects": "忽略静音状态效果",
+  "sounds.config.option.ignoreSystemChats": "忽略系统消息",
+  "sounds.config.option.itemSoundCooldown": "物品音效冷却",
+  "sounds.config.world.blocks.description": "方块音效现已通过资源包进行管理。\n\n如需了解更多信息，请点击下方链接查看 Sounds 维基。"
+}

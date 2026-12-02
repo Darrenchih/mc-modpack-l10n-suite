@@ -1,0 +1,20 @@
+{
+  "notenoughcrashes.crashscreen.paragraph3.line4": "即使崩溃也继续游玩。",
+  "notenoughcrashes.gui.disabledByConfig": "已被配置禁用",
+  "notenoughcrashes.initerrorscreen.paragraph3.line4": "因该错误加载 Minecraft。",
+  "notenoughcrashes.midnightconfig.catchGameloop": "捕获游戏内崩溃",
+  "notenoughcrashes.midnightconfig.catchGameloopComment1": "若为 false，NEC 将不会在游戏崩溃时尝试阻止游戏关闭。",
+  "notenoughcrashes.midnightconfig.catchGameloopComment2": "若已安装 Iris，此选项将始终处于禁用状态（即使配置设为 true）。",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashes": "捕获初始化崩溃",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashesComment1": "（仅限 Fabric）若为 false，游戏在初始化失败时将正常关闭，",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashesComment2": "且不会显示专用崩溃界面。",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashesComment3": "若已安装特定模组，此选项将始终处于禁用状态（即使设为 true）。",
+  "notenoughcrashes.midnightconfig.crashLimit": "崩溃次数上限",
+  "notenoughcrashes.midnightconfig.crashLimitComment": "NEC 在单次游戏会话中尝试阻止游戏关闭的最大次数。",
+  "notenoughcrashes.midnightconfig.debugModIdentification": "调试模组识别",
+  "notenoughcrashes.midnightconfig.debugModIdentificationComment": "若为 true，将为模组开发者记录额外调试信息到日志中。",
+  "notenoughcrashes.midnightconfig.disableReturnToMainMenu": "禁用返回主菜单",
+  "notenoughcrashes.midnightconfig.disableReturnToMainMenuComment1": "若为 true，崩溃时将禁用“返回主菜单”按钮，",
+  "notenoughcrashes.midnightconfig.disableReturnToMainMenuComment2": "这意味着你将无法从崩溃中恢复。",
+  "notenoughcrashes.midnightconfig.title": "Not Enough Crashes 配置"
+}

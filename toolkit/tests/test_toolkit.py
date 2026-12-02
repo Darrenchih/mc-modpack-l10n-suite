@@ -1,0 +1,179 @@
+"""Unit tests for mc-modpack-l10n-toolkit v3.0 (Decoupled External Library + AI Extension + Composite Glossary)."""
+
+import json
+import os
+import sys
+import tempfile
+import unittest
+import zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIB_ROOT = os.path.abspath(os.path.join(ROOT, "..", "library")) if os.path.isdir(os.path.abspath(os.path.join(ROOT, "..", "library"))) else os.path.abspath(os.path.join(ROOT, "..", "mc-l10n-library"))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+from mcl10n.glossary import Glossary
+from mcl10n.packager import build_resource_pack
+from mcl10n.registry import VerifiedModRegistry, has_traditional_chinese
+from mcl10n.scanner import ModpackScanResult, scan_target_folder
+from mcl10n.snbt import apply_snbt_translations, extract_snbt_spans, validate_snbt_syntax
+from mcl10n.validator import validate_translation_pair
+
+
+class TestToolkitV3(unittest.TestCase):
+    def test_placeholder_validation(self):
+        ok = validate_translation_pair("k", "Deals %1$s damage to %2$s (50% speed)", "对 %2$s 造成 %1$s 点伤害（50% 速度）")
+        self.assertEqual([i for i in ok if i["severity"] == "error"], [])
+
+        bad = validate_translation_pair("k", "Deals %s damage", "造成伤害")
+        self.assertTrue(any(i["code"] == "PLACEHOLDER_MISMATCH" for i in bad))
+
+    def test_patchouli_validation(self):
+        src = "Read $(l:basics/intro)the intro$() and craft $(item)Sword$()."
+        dst_ok = "阅读$(l:basics/intro)入门章节$()并合成$(item)剑$()。"
+        self.assertEqual([i for i in validate_translation_pair("p", src, dst_ok, is_patchouli=True) if i["severity"] == "error"], [])
+
+        dst_bad = "阅读$(l:wrong/link)入门章节$()。"
+        self.assertTrue(any(i["code"] == "PATCHOULI_LINK_MISMATCH" for i in validate_translation_pair("p", src, dst_bad, is_patchouli=True)))
+
+    def test_composite_key_polysemous_glossary(self):
+        """Merged D&D + MC glossaries must preserve BOTH categories for polysemous words like Enchantment & armor."""
+        g = Glossary.from_files([
+            os.path.join(LIB_ROOT, "glossaries", "dnd5e_zh_cn_official.json"),
+            os.path.join(LIB_ROOT, "glossaries", "minecraft_common_terms_zh_cn.json"),
+        ])
+        ench_hits = g.lookup("Enchantment")
+        zh_set = {e["zh_cn"] for e in ench_hits}
+        self.assertIn("惑控学派", zh_set)
+        self.assertIn("附魔", zh_set)
+
+        armor_hits = g.lookup("armor")
+        self.assertEqual({e["zh_cn"] for e in armor_hits}, {"盔甲", "护甲"})
+
+        # Verify polished D&D fixes are present
+        self.assertEqual(g.lookup("Stout Halfling")[0]["zh_cn"], "敦实半身人")
+        self.assertEqual(g.lookup("Battle Smith")[0]["zh_cn"], "战地匠师")
+        self.assertEqual(g.lookup("Rock Gnome")[0]["zh_cn"], "岩石侏儒")
+        self.assertEqual(g.lookup("Alchemist")[0]["zh_cn"], "炼金师")
+
+        block = g.format_prompt_block(["This enchantment increases armor durability while smelting ore."])
+        self.assertIn("一词多义严格分流规则", block)
+        self.assertIn("惑控学派", block)
+        self.assertIn("附魔", block)
+
+    def test_snbt_roundtrip(self):
+        sample = '''{
+  id: "1234ABCD"
+  title: "&6Chapter 1: Forgotten Realms"
+  description: [
+    "Welcome to &aFaerûn&r, adventurer!"
+    "{image:otherworld:textures/banner.png width:100 height:50}"
+    "Roll a \\"d20\\" for initiative."
+  ]
+}'''
+        spans = extract_snbt_spans(sample, "test.snbt")
+        self.assertEqual(len(spans), 3)
+        tr = {
+            spans[0].span_id: "&6第一章：被遗忘的国度",
+            spans[1].span_id: "欢迎来到&a费伦&r，冒险者！",
+            spans[2].span_id: '投掷一枚"d20 骰"决定先攻。',
+        }
+        patched = apply_snbt_translations(sample, spans, tr)
+        self.assertEqual(validate_snbt_syntax(patched), [])
+        self.assertIn("第一章：被遗忘的国度", patched)
+        self.assertIn("{image:otherworld:textures/banner.png width:100 height:50}", patched)
+
+    def test_build_resource_pack(self):
+        with tempfile.TemporaryDirectory() as td:
+            zp = os.path.join(td, "test_pack.zip")
+            info = build_resource_pack(
+                zp,
+                lang_files={"otherworld": {"item.otherworld.dice": "二十面骰"}},
+                mc_version="1.20.1",
+            )
+            self.assertEqual(info["namespaces"], 1)
+            with zipfile.ZipFile(zp) as z:
+                self.assertIn("pack.mcmeta", z.namelist())
+                self.assertIn("assets/otherworld/lang/zh_cn.json", z.namelist())
+
+    def test_decoupled_library_user_ai_priority_and_validation(self):
+        """User/AI additions in external `packs/user_custom/` must override tier1 and reject Traditional Chinese."""
+        with tempfile.TemporaryDirectory() as td:
+            ext_lib = os.path.join(td, "my-external-lib")
+            reg = VerifiedModRegistry(ext_lib)
+
+            # Ingest Tier 1 base translation
+            t1_src = os.path.join(td, "t1_src")
+            os.makedirs(t1_src)
+            with open(os.path.join(t1_src, "demo_mod.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.demo_mod.blade": "基础之刃", "item.demo_mod.ring": "基础之戒"}, f, ensure_ascii=False)
+            reg.ingest_curated_dir(t1_src, target_tier="tier1_curated")
+
+            # User's AI adds a custom override + a new mod + a bad Traditional file
+            os.makedirs(reg.user_dir, exist_ok=True)
+            with open(os.path.join(reg.user_dir, "demo_mod.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.demo_mod.blade": "用户AI自定义圣刃"}, f, ensure_ascii=False)
+            with open(os.path.join(reg.user_dir, "ai_brand_new.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.ai_brand_new.orb": "个人AI法球"}, f, ensure_ascii=False)
+            with open(os.path.join(reg.user_dir, "bad_trad.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.bad_trad.sword": "聖劍"}, f, ensure_ascii=False)
+
+            ref = reg.refresh_user_custom()
+            self.assertEqual(ref["accepted_namespaces"], 2)
+            self.assertEqual(len(ref["rejected"]), 1)
+            self.assertEqual(ref["rejected"][0]["file"], "bad_trad.json")
+
+            fake_scan = ModpackScanResult(
+                instance_dir=td,
+                mod_en={
+                    "demo_mod": {"item.demo_mod.blade": "Blade", "item.demo_mod.ring": "Ring"},
+                    "ai_brand_new": {"item.ai_brand_new.orb": "Orb"},
+                    "unlisted_mod": {"item.unlisted.x": "X"},
+                },
+                mod_zh={},
+            )
+            res = reg.match_instance_strict(fake_scan, mode="tier1_only")
+            # User custom overrides blade while preserving Tier 1 ring!
+            self.assertEqual(res["matched_lang"]["demo_mod"]["item.demo_mod.blade"], "用户AI自定义圣刃")
+            self.assertEqual(res["matched_lang"]["demo_mod"]["item.demo_mod.ring"], "基础之戒")
+            self.assertEqual(res["matched_lang"]["ai_brand_new"]["item.ai_brand_new.orb"], "个人AI法球")
+            self.assertNotIn("unlisted_mod", res["matched_lang"])
+
+            # Verify AI task export picks up ONLY unlisted_mod
+            ai_task_dir = os.path.join(td, "ai_task_out")
+            exp = reg.export_ai_task_bundle(fake_scan, ai_task_dir, mode="tier1_only")
+            self.assertEqual(exp["mods_exported"], 1)
+            self.assertTrue(os.path.isfile(exp["prompt_file"]))
+
+    def test_targeted_folder_and_skip_already_localized(self):
+        with tempfile.TemporaryDirectory() as td:
+            folder = os.path.join(td, "selected_mods")
+            os.makedirs(folder)
+            with zipfile.ZipFile(os.path.join(folder, "alpha.jar"), "w") as z:
+                z.writestr("assets/alpha/lang/en_us.json", json.dumps({"item.alpha.gem": "Alpha Gem"}))
+            with zipfile.ZipFile(os.path.join(folder, "already_zh.jar"), "w") as z:
+                z.writestr("assets/already_zh/lang/en_us.json", json.dumps({"item.already_zh.x": "X"}))
+                z.writestr("assets/already_zh/lang/zh_cn.json", json.dumps({"item.already_zh.x": "模组自带原译"}))
+
+            reg = VerifiedModRegistry(os.path.join(td, "ext_lib"))
+            tr_dir = os.path.join(td, "curated")
+            os.makedirs(tr_dir)
+            with open(os.path.join(tr_dir, "alpha.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.alpha.gem": "阿尔法宝石"}, f, ensure_ascii=False)
+            with open(os.path.join(tr_dir, "already_zh.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.already_zh.x": "外部覆盖"}, f, ensure_ascii=False)
+            reg.ingest_curated_dir(tr_dir)
+
+            scan = scan_target_folder(folder, recursive=False)
+            res = reg.match_instance_strict(scan, mode="tier1_only")
+            self.assertEqual(res["already_localized_mods_count"], 1)
+            self.assertEqual(res["supported_mods_count"], 1)
+            self.assertEqual(res["matched_lang"], {"alpha": {"item.alpha.gem": "阿尔法宝石"}})
+
+    def test_traditional_chinese_detector(self):
+        self.assertFalse(has_traditional_chinese("圣武士施放了火球术与魔能爆"))
+        self.assertTrue(has_traditional_chinese("聖武士施放了火球術"))
+
+
+if __name__ == "__main__":
+    unittest.main()

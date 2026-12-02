@@ -1,0 +1,7 @@
+{
+  "guardvillagers.advancements.adventure.recruit_guard.description": "将一把剑交给无业村民，帮助保卫村庄",
+  "guardvillagers.advancements.adventure.recruit_guard.title": "我们需要你，新兵！",
+  "stat.guardvillagers.guards_made": "招募的卫兵数",
+  "subtitles.entity.guard.no": "卫兵：拒绝",
+  "subtitles.entity.guard.yes": "卫兵：同意"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "施法法器",
+  "icon": "irons_spellbooks:graybeard_staff",
+  "category": "irons_spellbooks:root",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "施法法器",
+      "text": "施法法器是可通过右键点击（使用）来施放当前激活法术的物品。它们通常还会提供被动增益，让你能够专精于纯法师流派玩法。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:graybeard_staff",
+      "text": "仅凭一根简单的木棍，便足以迈出施法之旅的第一步。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:artificer_cane",
+      "text": "有时，只需增添几分格调，就能让你的施法水准更上一层楼。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:ice_staff",
+      "text": "传闻主世界各处散落着神秘寒霜法杖的部件。冰霜法师的高塔中或许藏有相关的研究记录，能揭示更多线索。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_staff",
+      "text": "一根拥有无与伦比召唤之力的远古权杖，唯有从它那位亡灵主人手中夺取方能获得。"
+    }
+  ]
+}

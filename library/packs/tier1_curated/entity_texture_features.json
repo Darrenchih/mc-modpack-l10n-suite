@@ -1,0 +1,15 @@
+{
+  "config.entity_texture_features.optifine.prevent_base.title": "阻止覆盖基础纹理",
+  "config.entity_texture_features.optifine.prevent_base.tooltip": "若 optifine/etf 目录中存在“基础（base）”纹理的覆盖文件，此设置将阻止 ETF 加载它们。\n例如，optifine/random/entity/chicken.png 将不会作为原版纹理的覆盖替换生效。\n开启为 OptiFine 的默认行为。",
+  "config.entity_texture_features.property_explanation.biome_tag": "生物群系标签 \n选择实体生成所在生物群系必须拥有的生物群系标签\n示例：biomeTag.1=is_river magic_mod:magical_biomes\n§abiomeTag.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_above": "上方方块 \n根据实体上方首个非空气方块（无论距离远近）进行变化\n示例：blockAbove.1=oak_leaves\n§ablockAbove.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_above_solid": "上方固体方块 \n根据实体上方首个非空气固体方块（无论距离远近）进行变化，仅对找到的第一个固体方块触发。\n示例：blockAboveSolid.1=stone\n§ablockAboveSolid.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_below": "下方方块 \n根据实体下方首个非空气方块（无论距离远近）进行变化\n示例：blockBelow.1=oak_leaves\n§ablockBelow.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_below_solid": "下方固体方块 \n根据实体下方首个非空气固体方块（无论距离远近）进行变化，仅对找到的第一个固体方块触发。\n示例：blockBelowSolid.1=oak_leaves\n§ablockBelowSolid.<n>=<list>",
+  "config.entity_texture_features.property_explanation.mc_version": "Minecraft 版本 \n选择必须匹配的 Minecraft 版本\n示例：minecraftVersion.1=1.18.2 1.17 1.20-1.99\n§aminecraftVersion.<n>=<list>",
+  "config.entity_texture_features.property_explanation.nbt_client": "客户端 NBT \n选择客户端玩家是否必须拥有匹配的 NBT 数据值\n用法与 NBT 属性完全相同，但针对客户端玩家的 NBT\n§anbtClient.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+  "config.entity_texture_features.property_explanation.nbt_vehicle": "骑乘载具 NBT \n选择生物所骑乘的实体是否必须拥有匹配的 NBT 数据值\n用法与 NBT 属性完全相同，但针对被骑乘的实体；若不存在则为 false\n§anbtVehicle.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+  "config.entity_texture_features.property_explanation.temperature": "温度 \n选择实体生成位置必须满足的温度；该温度由生物群系设置与世界高度共同决定，例如若生物群系存在降水且该位置温度低于 0.15，则会降雪\n示例：temperature.1=0.2-0.15\n§atemperature.<n>=<list>",
+  "config.entity_texture_features.settings_button_loc.title": "设置按钮位置",
+  "config.entity_texture_features.settings_button_loc.tooltip": "设置 ETF 设置按钮在资源包菜单中的显示位置，\n或彻底禁用该按钮。"
+}

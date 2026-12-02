@@ -1,0 +1,11 @@
+{
+  "packAction.copyId.description": "按住 %s 以复制",
+  "packAction.copyId.success": "已复制！",
+  "packAction.copyId.title": "复制资源包 ID",
+  "packAction.reloadSettings.description": "按住 %s 以重载",
+  "packAction.reloadSettings.success": "已重载！",
+  "packAction.reloadSettings.title": "重载设置",
+  "packAction.toggleDebug.description": "按住 %s 以切换",
+  "packAction.toggleDebug.success": "已切换！",
+  "packAction.toggleDebug.title": "切换资源包 ID 显示"
+}

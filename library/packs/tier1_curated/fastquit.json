@@ -1,0 +1,15 @@
+{
+  "text.autoconfig.fastquit.category.compat": "模组兼容性",
+  "text.autoconfig.fastquit.category.default": "常规",
+  "text.autoconfig.fastquit.category.performance": "性能",
+  "text.autoconfig.fastquit.option.allowMultipleServers": "允许同时运行多个世界",
+  "text.autoconfig.fastquit.option.allowMultipleServers.@Tooltip": "启用此选项后，你可以在旧世界仍在保存时加入新世界。\n这在原版 Minecraft 中是安全的，但部分模组在同时运行两个服务端时可能会出现问题。",
+  "text.autoconfig.fastquit.option.backgroundPriority": "后台线程优先级",
+  "text.autoconfig.fastquit.option.backgroundPriority.@Tooltip": "设置后台保存世界时服务端线程的优先级。\n降低优先级可提升保存期间的客户端性能，但总体保存时间会变长。",
+  "text.autoconfig.fastquit.option.renderSavingScreen": "渲染“正在保存世界”界面",
+  "text.autoconfig.fastquit.option.renderSavingScreen.@Tooltip": "在高渲染距离下游玩时，退出世界仍需一定时间，因为必须清理客户端的区块存储。\n启用此设置将会渲染“正在保存世界”界面。",
+  "text.autoconfig.fastquit.option.showSavingTime": "显示保存耗时",
+  "text.autoconfig.fastquit.option.showSavingTime.@Tooltip": "决定是否在提示弹窗和世界列表中显示保存世界所花费的时间。",
+  "text.autoconfig.fastquit.option.showToasts": "显示提示弹窗",
+  "text.autoconfig.fastquit.option.showToasts.@Tooltip": "决定世界保存完成时是否显示提示弹窗。"
+}

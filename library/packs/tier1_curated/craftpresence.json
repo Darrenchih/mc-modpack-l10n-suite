@@ -1,0 +1,7 @@
+{
+  "gui.config.message.editor.presence.application_name": "应用名称：",
+  "gui.config.message.editor.presence.details": "§l详细信息",
+  "gui.config.message.editor.presence.game_state": "§l游戏状态",
+  "gui.config.message.editor.presence.status_display_type": "状态类型",
+  "gui.config.message.hover.presence.status_display_type": "状态类型\\n（更改短活动文本在 RPC 中的显示方式）"
+}

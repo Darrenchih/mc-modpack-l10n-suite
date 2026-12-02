@@ -1,0 +1,18 @@
+{
+  "text.owo.config.button.done": "完成",
+  "text.owo.config.button.exit_minecraft": "退出 Minecraft",
+  "text.owo.config.button.ignore_restart": "稍后重启",
+  "text.owo.config.button.range.edit_as_text": "以文本编辑",
+  "text.owo.config.button.range.edit_with_slider": "以滑块编辑",
+  "text.owo.config.button.reload": "重新加载",
+  "text.owo.config.list.add_entry": "添加条目",
+  "text.owo.config.must_restart": "你所做的部分更改需要重启游戏才能生效",
+  "text.owo.config.search": "搜索...",
+  "text.owo.config.search.matches": "%d / %d",
+  "text.owo.config.search.no_matches": "无匹配项",
+  "text.owo.configure_hot_reload.choose_file": "选择文件",
+  "text.owo.configure_hot_reload.choose_ui_model_source": "选择 UI 模型来源",
+  "text.owo.configure_hot_reload.reload_from.unset": "未设置",
+  "text.owo.configure_hot_reload.save": "保存",
+  "text.owo.configure_hot_reload.title": "配置热重载"
+}

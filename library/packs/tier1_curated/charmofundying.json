@@ -1,0 +1,9 @@
+{
+  "gui.charmofundying.config.renderTotem.description": "启用后，将在玩家身上渲染已装备的图腾。",
+  "gui.charmofundying.config.renderTotem.name": "渲染已装备的图腾",
+  "gui.charmofundying.config.xOffset.description": "图腾在玩家身上渲染的水平偏移量。",
+  "gui.charmofundying.config.xOffset.name": "水平渲染偏移量",
+  "gui.charmofundying.config.yOffset.description": "图腾在玩家身上渲染的垂直偏移量。",
+  "gui.charmofundying.config.yOffset.name": "垂直渲染偏移量",
+  "trinkets.slot.charm.charm": "护符"
+}

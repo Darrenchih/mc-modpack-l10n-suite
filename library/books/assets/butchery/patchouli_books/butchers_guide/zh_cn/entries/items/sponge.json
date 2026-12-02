@@ -1,0 +1,21 @@
+{
+  "name": "海绵",
+  "icon": "butchery:sponge",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:sponge",
+      "link_recipe": true,
+      "title": "海绵",
+      "text": "海绵有多种用途。其一是用来清理沾满血迹的屠宰台；如果在下方没有血液格栅的情况下给尸体放血，它也可以用来擦拭地板上的血迹；此外，海绵还可在腌制前用来打湿兽皮。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:spongerecipe",
+      "text": "上述配方可以逆向合成。要打湿海绵，你需要手持它右击水源方块或装满水的炼药锅。"
+    }
+  ]
+}

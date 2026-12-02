@@ -1,0 +1,6 @@
+{
+  "config.waterdripsound.enable": "启用",
+  "config.waterdripsound.general": "滴水声配置",
+  "config.waterdripsound.volume": "音量",
+  "key.waterdripsound.category": "通用"
+}

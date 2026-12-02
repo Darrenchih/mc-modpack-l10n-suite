@@ -1,0 +1,6 @@
+{
+  "text.skinlayers.applySodiumWorkaround.enable": "Sodium 兼容方案",
+  "text.skinlayers.applySodiumWorkaround.enable.tooltip": "用于修复部分版本的 Sodium 导致方块（Cube）侧面翻转的临时兼容方案。仅在你使用 Sodium 且发现皮肤立体层侧面缺失等视觉异常时开启。",
+  "text.skinlayers.irisCompatibilityMode.enable": "Iris 兼容模式",
+  "text.skinlayers.irisCompatibilityMode.enable.tooltip": "使用替代方式渲染皮肤层，可修复使用 Iris 光影时出现的异常阴影或色彩问题。仅在需要时开启，启用后将破坏边角连接效果。"
+}

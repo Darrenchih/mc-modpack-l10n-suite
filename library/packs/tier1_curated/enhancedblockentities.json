@@ -1,0 +1,10 @@
+{
+  "option.ebe.decorated_pot_ao": "饰纹陶罐平滑光照",
+  "option.ebe.decorated_pot_ao.comment": "允许饰纹陶罐使用平滑光照和环境光遮蔽。需要启用“增强饰纹陶罐”。",
+  "option.ebe.force_resource_pack_compat": "强制资源包兼容",
+  "option.ebe.force_resource_pack_compat.comment": "如果在使用资源包时方块变为隐形，请启用此选项。请勿与专门针对本模组设计的资源包同时使用。如果问题仍然存在，请提交反馈。",
+  "option.ebe.render_enhanced_decorated_pots": "增强饰纹陶罐",
+  "option.ebe.render_enhanced_decorated_pots.comment": "启用烘焙的饰纹陶罐模型，大幅提升存在大量饰纹陶罐区域的性能，并支持从更远的距离看到饰纹陶罐。如果饰纹陶罐显示隐形或模组陶片纹样无法正常显示，请禁用此选项。",
+  "text.ebe.advanced": "高级",
+  "text.ebe.decorated_pot_options": "饰纹陶罐选项"
+}

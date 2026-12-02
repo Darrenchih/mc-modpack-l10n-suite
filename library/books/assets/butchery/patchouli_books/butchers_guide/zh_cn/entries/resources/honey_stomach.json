@@ -1,0 +1,20 @@
+{
+  "name": "蜜胃",
+  "icon": "butchery:honey_stomach",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:honey_stomach",
+      "link_recipe": true,
+      "title": "蜜胃",
+      "text": "蜜胃通过屠宰蜜蜂获得。将其与玻璃瓶合成即可得到蜂蜜瓶。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bottledhoneyrecipe"
+    }
+  ]
+}

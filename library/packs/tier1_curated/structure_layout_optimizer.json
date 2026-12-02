@@ -1,0 +1,4 @@
+{
+  "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list": "对打乱后的模板池元素列表去重",
+  "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list.desc": "是否采用替代策略，使结构布局生成比本模组针对模板池权重的默认优化再略快一些。该替代策略会修改结构从模板池收集的结构片段列表，使其不再包含重复条目。\n这不会破坏结构生成，但会导致生成的结构布局与关闭此配置时不同（破坏与原版种子的布局一致性）。在包含大量结构模组且模板池权重值极高的大型整合包中，这种以一致性换取速度的代价可能是值得的。\n\n优点：从高权重的模板池结构中获得略高的性能提升。\n缺点：失去与原版种子在结构布局上的一致性。（结构布局不会损坏，只是会有所不同）"
+}

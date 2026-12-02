@@ -1,0 +1,20 @@
+{
+  "name": "晾皮架",
+  "icon": "butchery:skin_rack",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:skin_rack",
+      "link_recipe": true,
+      "title": "晾皮架",
+      "text": "晾皮架可将动物毛皮加工成皮革。使用时，先手持生物毛皮右键点击晾皮架将其挂上；接着用湿海绵、湿抹布或水瓶润湿毛皮；最后手持盐右键点击润湿后的毛皮。完成以上步骤后，只需等待毛皮风干鞣制并转化为皮革即可。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:skinrackrecipe"
+    }
+  ]
+}

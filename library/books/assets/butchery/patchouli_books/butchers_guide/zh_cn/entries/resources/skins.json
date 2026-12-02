@@ -1,0 +1,20 @@
+{
+  "name": "兽皮",
+  "icon": "butchery:cow_skin",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:cow_skin",
+      "link_recipe": true,
+      "title": "兽皮",
+      "text": "屠宰动物尸体时可获得兽皮。将其放置在$(l:butchery:blocks/skin_rack)晾皮架$()上处理，即可转化为皮革。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    }
+  ]
+}

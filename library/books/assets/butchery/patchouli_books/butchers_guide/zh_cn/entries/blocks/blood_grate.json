@@ -1,0 +1,21 @@
+{
+  "name": "集血格栅",
+  "icon": "butchery:blood_grate",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:blood_grate",
+      "link_recipe": true,
+      "title": "集血格栅",
+      "text": "集血格栅是一种用于收集放血胴体滴落血液的方块，必须放置在悬挂胴体的正下方。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bloodgraterecipe",
+      "text": "集血格栅可以切换以兼容其他模组的血液。为此你需要先合成$(l:butchery:items/butchers_papers)屠夫纸$()，合成后只需用它右键点击集血格栅，即可循环切换所支持的模组血液类型。"
+    }
+  ]
+}

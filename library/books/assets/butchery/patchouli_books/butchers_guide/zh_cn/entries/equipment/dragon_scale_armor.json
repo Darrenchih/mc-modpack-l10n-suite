@@ -1,0 +1,26 @@
+{
+  "name": "龙鳞盔甲",
+  "icon": "butchery:dragon_scale_armor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:dragon_scale_armor_chestplate",
+      "link_recipe": true,
+      "title": "龙鳞盔甲",
+      "text": "龙鳞盔甲是一套通过屠宰末影龙获得的新盔甲。这套装备来之不易，凑齐整套可能需要屠宰多条末影龙。制作时，你必须在锻造台中使用$(l:butchery:items/dragon_smithing_template)龙鳞锻造模板$()和$(l:butchery:resources/dragon_scale)龙鳞锭$()来升级下界合金盔甲。"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:dragonhelmetrecipe",
+      "recipe2": "butchery:dragonchestplaterecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:dragonleggingsrecipe",
+      "recipe2": "butchery:dragon_boots_recipe"
+    }
+  ]
+}
