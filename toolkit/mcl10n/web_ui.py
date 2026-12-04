@@ -100,8 +100,9 @@ HTML_PAGE = """<!DOCTYPE html>
   <div class="tabs">
     <button class="tab active" onclick="showTab('apply')">1. 定向资料夹汉化 + AI 任务导出</button>
     <button class="tab" onclick="showTab('ftb')">2. 通用 FTB 任务书汉化 (1.16–1.21+)</button>
-    <button class="tab" onclick="showTab('upgrade')">3. 翻译库检索与升级 (Upgrade)</button>
-    <button class="tab" onclick="showTab('glossary')">4. 双精校术语库与 13 组分流规则</button>
+    <button class="tab" onclick="showTab('editor')">3. ✏️ 可视化词条编辑器</button>
+    <button class="tab" onclick="showTab('upgrade')">4. 翻译库检索与升级 (Upgrade)</button>
+    <button class="tab" onclick="showTab('glossary')">5. 双精校术语库与 13 组分流规则</button>
   </div>
 
   <section id="tab-apply" class="card">
@@ -163,6 +164,43 @@ HTML_PAGE = """<!DOCTYPE html>
     <div style="margin-top:12px" id="ftbLog" class="log">特性：1.21+ 直接无损写入 lang/zh_cn/（不改原任务逻辑，可随时切换语言）；导出给 AI 时自动读取该整合包全部 Mod 译名，保证任务书里的物品名与游戏内 JEI 一字不差！</div>
   </section>
 
+  <section id="tab-editor" class="card hidden">
+    <h2>✏️ 可视化词条编辑器（零 AI 精细校对 · 仅写入 packs/user_custom/ 绝不污染底库）</h2>
+    <div class="row">
+      <input id="edNs" list="edNsList" type="text" placeholder="选择或输入模组命名空间（如 otherworldorigins / distanthorizons / mekanism）" style="min-width:240px;flex:1" />
+      <datalist id="edNsList"></datalist>
+      <input id="edSearch" type="search" placeholder="筛选键名 / 英文 / 中文..." style="min-width:190px;flex:0.8" onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
+      <label style="font-size:12px;color:var(--muted)"><input id="edOnlyCustom" type="checkbox" onchange="loadEditorPage(0)" /> 仅看已自定义覆写</label>
+      <button onclick="loadEditorPage(0)">加载词条</button>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <input id="edRefDir" type="text" placeholder="可选：关联整合包或 mods 资料夹以并排显示英文原词 en_us（留空则直接编辑翻译库）" />
+      <button class="sec" onclick="pickEdRefDir()">📁 关联英文源目录</button>
+    </div>
+    <div class="row" style="margin-top:10px;padding:10px 12px;background:#101622;border:1px solid var(--border);border-radius:8px">
+      <span style="font-size:12px;color:var(--warn);font-weight:600">🔁 批量替换（IP/动漫专名一键统一）：</span>
+      <input id="edFind" type="text" placeholder="查找中文原词（如 魔力）" style="min-width:140px;flex:0.5" />
+      <input id="edRepl" type="text" placeholder="替换为（如 魔素）" style="min-width:140px;flex:0.5" />
+      <button class="sec" onclick="runBatchReplace(true)">预览命中</button>
+      <button class="aibtn" onclick="runBatchReplace(false)">确认批量替换并保存</button>
+    </div>
+    <div class="row" style="margin-top:12px;justify-content:space-between">
+      <div id="edMeta" style="font-size:13px;color:var(--muted)">请先选择或输入一个模组命名空间并点击「加载词条」。</div>
+      <div class="row">
+        <button class="sec" onclick="edPrevPage()">◀ 上一页</button>
+        <button class="sec" onclick="edNextPage()">下一页 ▶</button>
+        <button class="okbtn" id="btnEdSave" onclick="saveEditorDirty()">💾 保存本页修改至 user_custom (0)</button>
+      </div>
+    </div>
+    <div class="scroll" style="max-height:400px;margin-top:10px">
+      <table>
+        <thead><tr><th style="width:24%">键名 (Key)</th><th style="width:22%">英文参考 (en_us)</th><th style="width:38%">简体中文译文（可直接修改）</th><th style="width:16%">来源 / 操作</th></tr></thead>
+        <tbody id="edBody"><tr><td colspan="4" style="color:var(--muted)">尚未加载词条。</td></tr></tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px" id="edLog" class="log">提示：所有修改只增量保存在独立翻译库的 packs/user_custom/&lt;namespace&gt;.json（最高优先级），自动校验纯简体中文与占位符，随时可对单条点击「恢复默认」。</div>
+  </section>
+
   <section id="tab-upgrade" class="card hidden">
     <h2>独立翻译库检索与升级</h2>
     <div id="regStats" class="stats" style="margin-bottom:14px"></div>
@@ -217,10 +255,93 @@ async function api(path, body){
   return data;
 }
 function showTab(name){
-  ['apply','ftb','upgrade','glossary'].forEach(t => document.getElementById('tab-'+t).classList.toggle('hidden', t!==name));
-  document.querySelectorAll('.tab').forEach((b,i) => b.classList.toggle('active', ['apply','ftb','upgrade','glossary'][i]===name));
-  if(name==='upgrade') loadRegistry();
+  ['apply','ftb','editor','upgrade','glossary'].forEach(t => document.getElementById('tab-'+t).classList.toggle('hidden', t!==name));
+  document.querySelectorAll('.tab').forEach((b,i) => b.classList.toggle('active', ['apply','ftb','editor','upgrade','glossary'][i]===name));
+  if(name==='upgrade' || name==='editor') loadRegistry();
   if(name==='glossary') loadGlossary();
+}
+let edState = {ns: '', offset: 0, limit: 80, totalFiltered: 0, dirty: {}, rows: []};
+function edLog(msg){ const el=document.getElementById('edLog'); el.textContent = `[${new Date().toLocaleTimeString()}] ${msg}\\n` + el.textContent; }
+function updateSaveBtn(){
+  const n = Object.keys(edState.dirty).length;
+  document.getElementById('btnEdSave').textContent = `💾 保存本页修改至 user_custom (${n})`;
+}
+async function pickEdRefDir(){
+  const d = await api('/api/pick-folder', {title: '选择整合包或 mods 资料夹以读取英文原词'});
+  if(d.path){ document.getElementById('edRefDir').value = d.path; edLog('已关联英文源目录: ' + d.path); if(edState.ns) loadEditorPage(0); }
+}
+async function loadEditorPage(offset){
+  const ns = document.getElementById('edNs').value.trim();
+  if(!ns) return alert('请先输入或选择一个模组命名空间');
+  const query = document.getElementById('edSearch').value.trim();
+  const only_custom = document.getElementById('edOnlyCustom').checked;
+  const source_folder = document.getElementById('edRefDir').value.trim();
+  try {
+    const d = await api('/api/editor/load', {namespace: ns, query, only_custom, source_folder, offset, limit: edState.limit});
+    edState = {ns, offset: d.offset, limit: d.limit, totalFiltered: d.filtered_count, dirty: {}, rows: d.rows};
+    updateSaveBtn();
+    const endIdx = Math.min(d.offset + d.rows.length, d.filtered_count);
+    document.getElementById('edMeta').textContent = `模组: ${ns} | 总词条 ${d.total_all_keys} | 已自定义覆写 ${d.custom_keys_count} | 当前筛选 ${d.filtered_count}（显示 ${d.filtered_count?d.offset+1:0}–${endIdx}）`;
+    const esc = s => String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+    document.getElementById('edBody').innerHTML = d.rows.map((r, i) => `
+      <tr id="ed-row-${i}">
+        <td style="word-break:break-all;font-family:Consolas,monospace;font-size:12px">${esc(r.key)}</td>
+        <td style="color:var(--muted);font-size:12px;word-break:break-word">${esc(r.en || '—')}</td>
+        <td><input type="text" value="${esc(r.effective_zh)}" style="width:100%;min-width:180px" data-key="${esc(r.key)}" oninput="onEdInput(this)" /></td>
+        <td>
+          <span class="pill ${r.source_tier==='user_custom'?'pill-ai':'pill-ok'}">${r.source_tier==='user_custom'?'自定义':(r.source_tier==='tier1_curated'?'Tier 1':(r.source_tier==='tier2_cfpa_verified'?'Tier 2':'仅英文'))}</span>
+          ${r.has_custom ? `<button class="sec" style="padding:3px 7px;font-size:11px;margin-left:4px" onclick="resetSingleKey('${esc(r.key)}')">↩️恢复</button>` : ''}
+        </td>
+      </tr>
+    `).join('') || '<tr><td colspan="4" style="color:var(--muted)">没有匹配到词条。</td></tr>';
+    edLog(`已加载 ${ns}（共 ${d.filtered_count} 条匹配，本页 ${d.rows.length} 条）。`);
+  } catch(e){ edLog('加载失败: ' + e.message); alert(e.message); }
+}
+function onEdInput(el){
+  const k = el.getAttribute('data-key');
+  edState.dirty[k] = el.value;
+  el.style.borderColor = 'var(--purple)';
+  updateSaveBtn();
+}
+function edPrevPage(){ if(edState.offset > 0) loadEditorPage(Math.max(0, edState.offset - edState.limit)); }
+function edNextPage(){ if(edState.offset + edState.limit < edState.totalFiltered) loadEditorPage(edState.offset + edState.limit); }
+async function saveEditorDirty(){
+  const keys = Object.keys(edState.dirty);
+  if(!keys.length) return alert('当前页没有尚未保存的修改');
+  const source_folder = document.getElementById('edRefDir').value.trim();
+  try {
+    const d = await api('/api/editor/save', {namespace: edState.ns, updates: edState.dirty, resets: [], source_folder});
+    edLog(`💾 保存完成：成功写入 ${d.saved_count} 条至 packs/user_custom/${edState.ns}.json；拦截异常 ${d.rejected.length} 条。` + (d.rejected.length ? ' 明细: ' + JSON.stringify(d.rejected) : ''));
+    if(d.rejected.length) alert('部分词条未通过繁简/占位符校验，详见下方日志。');
+    await loadEditorPage(edState.offset);
+    await loadRegistry();
+  } catch(e){ edLog('保存失败: ' + e.message); alert(e.message); }
+}
+async function resetSingleKey(key){
+  try {
+    const d = await api('/api/editor/save', {namespace: edState.ns, updates: {}, resets: [key]});
+    edLog(`↩️ 已将 ${key} 恢复为底库默认译文。`);
+    await loadEditorPage(edState.offset);
+    await loadRegistry();
+  } catch(e){ edLog('恢复失败: ' + e.message); alert(e.message); }
+}
+async function runBatchReplace(previewOnly){
+  const ns = document.getElementById('edNs').value.trim();
+  const find_text = document.getElementById('edFind').value;
+  const replace_text = document.getElementById('edRepl').value;
+  const source_folder = document.getElementById('edRefDir').value.trim();
+  if(!ns || !find_text) return alert('请先指定模组命名空间与查找文本');
+  try {
+    const d = await api('/api/editor/batch-replace', {namespace: ns, find_text, replace_text, preview_only: previewOnly, source_folder});
+    if(previewOnly){
+      const sampleText = (d.samples||[]).slice(0,8).map(s => `  ${s.key}: "${s.before}" => "${s.after}"`).join('\\n');
+      edLog(`🔍 预览结果：在 ${ns} 中共命中 ${d.matched_count} 条包含「${find_text}」的词条：\\n${sampleText || '（无命中）'}`);
+    } else {
+      edLog(`✅ 批量替换完成：共命中 ${d.matched_count} 条，成功保存 ${d.saved_count} 条至 packs/user_custom/${ns}.json（拦截 ${(d.rejected||[]).length} 条）。`);
+      await loadEditorPage(0);
+      await loadRegistry();
+    }
+  } catch(e){ edLog('批量替换失败: ' + e.message); alert(e.message); }
 }
 function ftbLog(msg){ const el=document.getElementById('ftbLog'); el.textContent = `[${new Date().toLocaleTimeString()}] ${msg}\\n` + el.textContent; }
 async function pickFtbFolder(){
@@ -279,6 +400,8 @@ async function loadRegistry(){
       <div class="stat"><div class="label">去重总支持 / 手册</div><div class="val ok">${s.total_unique_namespaces} / ${s.verified_books}</div></div>
     `;
     catalogList = d.catalog || [];
+    const dl = document.getElementById('edNsList');
+    if(dl) dl.innerHTML = catalogList.map(x => `<option value="${x.namespace}"></option>`).join('');
     renderSupportedCatalog();
   } catch(e){ log('读取外部翻译库失败: ' + e.message); }
 }
@@ -506,6 +629,65 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                 safe_name = (scan.modpack_name or os.path.basename(inst) or "SelectedFolder").replace(" ", "_")
                 out_dir = os.path.join(ROOT_DIR, "workspace", "ai_tasks", safe_name)
                 return self._send_json(reg.export_ai_task_bundle(scan, out_dir, mode=mode))
+
+            if parsed.path == "/api/editor/load":
+                ns = payload.get("namespace", "").strip()
+                if not ns:
+                    return self._send_json({"error": "请指定模组命名空间"}, 400)
+                reg = VerifiedModRegistry()
+                en_ref: dict[str, str] = {}
+                src_dir = payload.get("source_folder", "").strip()
+                if src_dir and os.path.isdir(src_dir):
+                    sc = scan_target_folder(src_dir, recursive=True)
+                    en_ref = dict(sc.mod_en.get(ns, {}))
+                    if ns in sc.rp_en:
+                        en_ref.update(sc.rp_en[ns])
+                return self._send_json(reg.load_namespace_for_editor(
+                    ns,
+                    en_reference=en_ref,
+                    query=payload.get("query", ""),
+                    only_custom=bool(payload.get("only_custom", False)),
+                    offset=int(payload.get("offset", 0)),
+                    limit=int(payload.get("limit", 80)),
+                ))
+
+            if parsed.path == "/api/editor/save":
+                ns = payload.get("namespace", "").strip()
+                if not ns:
+                    return self._send_json({"error": "请指定模组命名空间"}, 400)
+                reg = VerifiedModRegistry()
+                en_ref = {}
+                src_dir = payload.get("source_folder", "").strip()
+                if src_dir and os.path.isdir(src_dir):
+                    sc = scan_target_folder(src_dir, recursive=True)
+                    en_ref = dict(sc.mod_en.get(ns, {}))
+                return self._send_json(reg.save_user_custom_edits(
+                    ns,
+                    updates=payload.get("updates", {}),
+                    resets=payload.get("resets", []),
+                    en_reference=en_ref,
+                ))
+
+            if parsed.path == "/api/editor/batch-replace":
+                ns = payload.get("namespace", "").strip()
+                find_text = payload.get("find_text", "")
+                replace_text = payload.get("replace_text", "")
+                preview_only = bool(payload.get("preview_only", True))
+                if not ns or not find_text:
+                    return self._send_json({"error": "请指定命名空间与查找文本"}, 400)
+                reg = VerifiedModRegistry()
+                en_ref = {}
+                src_dir = payload.get("source_folder", "").strip()
+                if src_dir and os.path.isdir(src_dir):
+                    sc = scan_target_folder(src_dir, recursive=True)
+                    en_ref = dict(sc.mod_en.get(ns, {}))
+                return self._send_json(reg.batch_replace_namespace(
+                    ns,
+                    find_text,
+                    replace_text,
+                    preview_only=preview_only,
+                    en_reference=en_ref,
+                ))
 
             if parsed.path == "/api/ftb-scan":
                 inst = payload.get("instance", "").strip()

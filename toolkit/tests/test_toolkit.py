@@ -250,6 +250,62 @@ class TestToolkitV3(unittest.TestCase):
             self.assertEqual(sc2["missing_entries"], 0)
             self.assertEqual(sc2["coverage_pct"], 100.0)
 
+    def test_visual_editor_save_reset_and_batch_replace(self):
+        """Visual editor must write ONLY to user_custom, reject Traditional/broken placeholders, support batch replace & reset."""
+        with tempfile.TemporaryDirectory() as td:
+            reg = VerifiedModRegistry(os.path.join(td, "ext_lib"))
+            t1_src = os.path.join(td, "t1")
+            os.makedirs(t1_src)
+            with open(os.path.join(t1_src, "tensura_demo.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "item.tensura_demo.crystal": "魔力结晶",
+                    "tooltip.tensura_demo.cost": "消耗 %s 点魔力",
+                    "item.tensura_demo.slime": "史莱姆核心",
+                }, f, ensure_ascii=False)
+            reg.ingest_curated_dir(t1_src, target_tier="tier1_curated")
+            en_ref = {
+                "item.tensura_demo.crystal": "Magicule Crystal",
+                "tooltip.tensura_demo.cost": "Costs %s Magicules",
+                "item.tensura_demo.slime": "Slime Core",
+            }
+
+            # 1. Preview batch replace "魔力" -> "魔素"
+            prev = reg.batch_replace_namespace("tensura_demo", "魔力", "魔素", preview_only=True, en_reference=en_ref)
+            self.assertEqual(prev["matched_count"], 2)
+
+            # 2. Apply batch replace -> writes ONLY to user_custom
+            app = reg.batch_replace_namespace("tensura_demo", "魔力", "魔素", preview_only=False, en_reference=en_ref)
+            self.assertEqual(app["saved_count"], 2)
+            self.assertEqual(app["rejected"], [])
+
+            # Confirm Tier 1 untouched while effective_zh uses user_custom "魔素"!
+            loaded = reg.load_namespace_for_editor("tensura_demo", en_reference=en_ref)
+            by_k = {r["key"]: r for r in loaded["rows"]}
+            self.assertEqual(by_k["item.tensura_demo.crystal"]["base_zh"], "魔力结晶")
+            self.assertEqual(by_k["item.tensura_demo.crystal"]["effective_zh"], "魔素结晶")
+            self.assertEqual(by_k["tooltip.tensura_demo.cost"]["effective_zh"], "消耗 %s 点魔素")
+            self.assertEqual(by_k["item.tensura_demo.slime"]["source_tier"], "tier1_curated")
+
+            # 3. Reject Traditional Chinese & broken placeholder on manual save
+            bad = reg.save_user_custom_edits(
+                "tensura_demo",
+                updates={
+                    "item.tensura_demo.slime": "史萊姆核心",
+                    "tooltip.tensura_demo.cost": "消耗魔素",
+                },
+                en_reference=en_ref,
+            )
+            self.assertEqual(bad["saved_count"], 0)
+            self.assertEqual(len(bad["rejected"]), 2)
+
+            # 4. Reset single key back to Tier 1 default
+            rst = reg.save_user_custom_edits("tensura_demo", resets=["item.tensura_demo.crystal"])
+            self.assertEqual(rst["reset_count"], 1)
+            loaded2 = reg.load_namespace_for_editor("tensura_demo", en_reference=en_ref)
+            by_k2 = {r["key"]: r for r in loaded2["rows"]}
+            self.assertEqual(by_k2["item.tensura_demo.crystal"]["effective_zh"], "魔力结晶")
+            self.assertEqual(by_k2["item.tensura_demo.crystal"]["source_tier"], "tier1_curated")
+
 
 if __name__ == "__main__":
     unittest.main()

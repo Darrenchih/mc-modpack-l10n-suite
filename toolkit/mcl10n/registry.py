@@ -581,3 +581,182 @@ class VerifiedModRegistry:
             "total_unique_namespaces": len(union),
             "verified_books": self.index.get("books_count", 0),
         }
+
+    # --- Visual Entry Editor API (v3.3.0) ---
+
+    def load_namespace_for_editor(
+        self,
+        ns: str,
+        *,
+        en_reference: dict[str, str] | None = None,
+        query: str = "",
+        only_custom: bool = False,
+        offset: int = 0,
+        limit: int = 120,
+    ) -> dict[str, Any]:
+        """Load a namespace's entries across all tiers for the visual editor.
+
+        Returns exact provenance (`user_custom` / `tier1_curated` / `tier2_cfpa_verified` / `en_only`)
+        so edits only write deltas to `packs/user_custom/` and can be reset per key anytime.
+        """
+        en_reference = en_reference or {}
+        t2: dict[str, str] = {}
+        t1: dict[str, str] = {}
+        uc: dict[str, str] = {}
+
+        p2 = os.path.join(self.tier2_dir, f"{ns}.json")
+        if os.path.isfile(p2):
+            with open(p2, "r", encoding="utf-8") as f:
+                t2 = json.load(f)
+        p1 = os.path.join(self.tier1_dir, f"{ns}.json")
+        if os.path.isfile(p1):
+            with open(p1, "r", encoding="utf-8") as f:
+                t1 = json.load(f)
+        pu = os.path.join(self.user_dir, f"{ns}.json")
+        if os.path.isfile(pu):
+            with open(pu, "r", encoding="utf-8") as f:
+                uc = json.load(f)
+
+        all_keys = sorted(set(en_reference.keys()) | set(t2.keys()) | set(t1.keys()) | set(uc.keys()))
+        q = query.strip().lower()
+        rows: list[dict[str, Any]] = []
+
+        for k in all_keys:
+            base_zh = t1.get(k, t2.get(k, ""))
+            base_tier = "tier1_curated" if k in t1 else ("tier2_cfpa_verified" if k in t2 else "")
+            user_zh = uc.get(k, "")
+            has_custom = k in uc
+            effective_zh = user_zh if has_custom else base_zh
+            source_tier = "user_custom" if has_custom else (base_tier or "en_only")
+            en_val = en_reference.get(k, "")
+
+            if only_custom and not has_custom:
+                continue
+            if q:
+                if q not in k.lower() and q not in en_val.lower() and q not in effective_zh.lower():
+                    continue
+            rows.append({
+                "key": k,
+                "en": en_val,
+                "base_zh": base_zh,
+                "user_zh": user_zh,
+                "effective_zh": effective_zh,
+                "source_tier": source_tier,
+                "has_custom": has_custom,
+            })
+
+        total_filtered = len(rows)
+        page = rows[offset : offset + limit]
+        return {
+            "namespace": ns,
+            "total_all_keys": len(all_keys),
+            "custom_keys_count": len(uc),
+            "filtered_count": total_filtered,
+            "offset": offset,
+            "limit": limit,
+            "rows": page,
+        }
+
+    def save_user_custom_edits(
+        self,
+        ns: str,
+        *,
+        updates: dict[str, str] | None = None,
+        resets: list[str] | None = None,
+        en_reference: dict[str, str] | None = None,
+    ) -> dict[str, Any]:
+        """Validate and save user edits strictly into `packs/user_custom/<ns>.json` without mutating Tier 1/2."""
+        updates = updates or {}
+        resets = resets or []
+        en_reference = en_reference or {}
+
+        os.makedirs(self.user_dir, exist_ok=True)
+        pu = os.path.join(self.user_dir, f"{ns}.json")
+        uc: dict[str, str] = {}
+        if os.path.isfile(pu):
+            with open(pu, "r", encoding="utf-8") as f:
+                uc = json.load(f)
+
+        rejected: list[dict[str, str]] = []
+        saved_count = 0
+        reset_count = 0
+
+        for k in resets:
+            if k in uc:
+                del uc[k]
+                reset_count += 1
+
+        for k, val in updates.items():
+            if not isinstance(val, str) or not val.strip():
+                rejected.append({"key": k, "error": "译文不能为空"})
+                continue
+            if has_traditional_chinese(val):
+                rejected.append({"key": k, "error": "包含繁体中文字符，请改为简体中文"})
+                continue
+            if k in en_reference:
+                hard = [i for i in validate_translation_pair(k, en_reference[k], val) if i["severity"] == "error"]
+                if hard:
+                    rejected.append({"key": k, "error": f"{hard[0]['code']}: {hard[0]['detail']}"})
+                    continue
+            uc[k] = val
+            saved_count += 1
+
+        if uc:
+            with open(pu, "w", encoding="utf-8") as f:
+                json.dump(uc, f, ensure_ascii=False, indent=2, sort_keys=True)
+        elif os.path.isfile(pu):
+            os.remove(pu)
+
+        self.refresh_user_custom()
+        return {
+            "namespace": ns,
+            "saved_count": saved_count,
+            "reset_count": reset_count,
+            "rejected": rejected,
+            "custom_total": len(uc),
+        }
+
+    def batch_replace_namespace(
+        self,
+        ns: str,
+        find_text: str,
+        replace_text: str,
+        *,
+        preview_only: bool = True,
+        en_reference: dict[str, str] | None = None,
+    ) -> dict[str, Any]:
+        """Batch find-and-replace across a namespace (for IP/anime term customization) with preview & validation."""
+        if not find_text:
+            raise ValueError("查找文本不能为空")
+        if has_traditional_chinese(replace_text):
+            raise ValueError("替换文本包含繁体中文字符，请使用简体中文")
+
+        loaded = self.load_namespace_for_editor(ns, en_reference=en_reference, offset=0, limit=100000)
+        matches: list[dict[str, str]] = []
+        updates: dict[str, str] = {}
+
+        for row in loaded["rows"]:
+            cur = row["effective_zh"]
+            if cur and find_text in cur:
+                nxt = cur.replace(find_text, replace_text)
+                if nxt != cur:
+                    matches.append({"key": row["key"], "before": cur, "after": nxt})
+                    updates[row["key"]] = nxt
+
+        if preview_only or not updates:
+            return {
+                "namespace": ns,
+                "preview_only": True,
+                "matched_count": len(matches),
+                "samples": matches[:30],
+            }
+
+        res = self.save_user_custom_edits(ns, updates=updates, en_reference=en_reference)
+        return {
+            "namespace": ns,
+            "preview_only": False,
+            "matched_count": len(matches),
+            "saved_count": res["saved_count"],
+            "rejected": res["rejected"],
+            "samples": matches[:20],
+        }
