@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MCL10N Workbench</title>
+<style>
+  :root, [data-theme="dark"] {
+    --canvas: #0d0e11;
+    --surface-1: #14161a;
+    --surface-2: #1c1f25;
+    --surface-3: #252932;
+    --border: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.16);
+    --text: #ededef;
+    --text-secondary: #a1a7b3;
+    --text-muted: #6e7582;
+    --accent: #1bd96a;
+    --accent-hover: #17c45f;
+    --accent-fg: #04170c;
+    --accent-tint: rgba(27, 217, 106, 0.12);
+    --accent-border: rgba(27, 217, 106, 0.32);
+    --warn: #e5a93c;
+    --warn-tint: rgba(229, 169, 60, 0.13);
+    --danger: #e55353;
+    --danger-tint: rgba(229, 83, 83, 0.14);
+    --info: #6ea8fe;
+    --info-tint: rgba(110, 168, 254, 0.13);
+    --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.45);
+    --font-sans: "Segoe UI Variable", "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Microsoft YaHei", system-ui, sans-serif;
+    --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, ui-monospace, monospace;
+    --r-sm: 4px;
+    --r-md: 6px;
+    --r-lg: 8px;
+  }
+
+  [data-theme="light"] {
+    --canvas: #f5f4f0;
+    --surface-1: #ffffff;
+    --surface-2: #efede7;
+    --surface-3: #e4e1d9;
+    --border: rgba(17, 24, 39, 0.09);
+    --border-strong: rgba(17, 24, 39, 0.18);
+    --text: #16181d;
+    --text-secondary: #4c525f;
+    --text-muted: #767d8b;
+    --accent: #15803d;
+    --accent-hover: #166534;
+    --accent-fg: #ffffff;
+    --accent-tint: rgba(21, 128, 61, 0.10);
+    --accent-border: rgba(21, 128, 61, 0.30);
+    --warn: #b45309;
+    --warn-tint: rgba(180, 83, 9, 0.11);
+    --danger: #b91c1c;
+    --danger-tint: rgba(185, 28, 28, 0.11);
+    --info: #1d4ed8;
+    --info-tint: rgba(29, 78, 216, 0.10);
+    --shadow-pop: 0 8px 24px rgba(15, 23, 42, 0.12);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.5;
+    background: var(--canvas);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  .num { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); }
+  .hidden { display: none !important; }
+  svg.ic { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+  svg.ic-sm { width: 13px; height: 13px; }
+  svg.ic-lg { width: 18px; height: 18px; }
+
+  /* Application Shell */
+  .app-shell {
+    display: grid;
+    grid-template-columns: 244px 1fr;
+    height: 100vh;
+    width: 100vw;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    background: var(--surface-1);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    user-select: none;
+  }
+  .brand {
+    height: 52px;
+    padding: 0 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand-left { display: flex; align-items: center; gap: 9px; min-width: 0; }
+  .brand-mark {
+    width: 24px; height: 24px; border-radius: 5px;
+    background: var(--accent-tint); border: 1px solid var(--accent-border);
+    color: var(--accent); display: grid; place-items: center; flex-shrink: 0;
+  }
+  .brand-name { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
+  .ver-tag {
+    font-family: var(--font-mono); font-size: 11px; color: var(--text-muted);
+    background: var(--surface-2); border: 1px solid var(--border);
+    padding: 1px 6px; border-radius: var(--r-sm);
+  }
+
+  .nav-scroll { flex: 1; overflow-y: auto; padding: 12px 10px; }
+  .nav-group-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--text-muted); padding: 10px 10px 6px;
+  }
+  .nav-item {
+    width: 100%; display: flex; align-items: center; gap: 9px;
+    padding: 7px 10px; margin-bottom: 2px; border-radius: var(--r-md);
+    border: 1px solid transparent; background: transparent; color: var(--text-secondary);
+    font: inherit; font-size: 13px; font-weight: 500; text-align: left; cursor: pointer;
+    position: relative; transition: background 0.12s ease, color 0.12s ease;
+  }
+  .nav-item:hover { background: var(--surface-2); color: var(--text); }
+  .nav-item.active {
+    background: var(--surface-2); color: var(--text); font-weight: 600;
+    border-color: var(--border);
+  }
+  .nav-item.active::before {
+    content: ""; position: absolute; left: -1px; top: 6px; bottom: 6px; width: 2.5px;
+    background: var(--accent); border-radius: 2px;
+  }
+  .nav-item.active svg.ic { color: var(--accent); }
+
+  /* Sidebar Library Dock */
+  .lib-dock {
+    border-top: 1px solid var(--border);
+    padding: 12px;
+    background: var(--surface-1);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .lib-dock-head { display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: var(--text-muted); font-weight: 600; }
+  .lib-dock-count { font-family: var(--font-mono); font-size: 11px; color: var(--accent); font-weight: 600; }
+  .lib-dock-path {
+    font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary);
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--r-sm); padding: 5px 7px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .lib-dock-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+  /* Main Workspace Column */
+  .main-col {
+    display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--canvas);
+  }
+
+  /* Slim Top Command Bar */
+  .topbar {
+    height: 52px; padding: 0 20px; background: var(--surface-1);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    flex-shrink: 0;
+  }
+  .topbar-left { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+  .topbar-title { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }
+  .topbar-sub { font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+  .seg-wrap { display: flex; align-items: center; gap: 6px; }
+  .seg-label { font-size: 11px; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
+  .seg {
+    display: inline-flex; background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--r-md); padding: 2px; gap: 2px;
+  }
+  .seg button {
+    border: none; background: transparent; color: var(--text-secondary);
+    font: inherit; font-size: 11.5px; font-weight: 500; padding: 3px 9px;
+    border-radius: var(--r-sm); cursor: pointer; transition: all 0.12s ease;
+    white-space: nowrap;
+  }
+  .seg button:hover { color: var(--text); }
+  .seg button.active { background: var(--surface-3); color: var(--text); font-weight: 600; box-shadow: inset 0 0 0 1px var(--border-strong); }
+  .seg.seg-accent button.active { background: var(--accent-tint); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent-border); }
+
+  /* Buttons & Inputs */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    height: 32px; padding: 0 12px; border-radius: var(--r-md);
+    border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text);
+    font: inherit; font-size: 12.5px; font-weight: 500; cursor: pointer;
+    transition: background 0.12s ease, border-color 0.12s ease, opacity 0.12s ease;
+    white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) { background: var(--surface-3); border-color: var(--border-strong); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary {
+    background: var(--accent); color: var(--accent-fg); border-color: transparent; font-weight: 600;
+  }
+  .btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
+  .btn-ghost { background: transparent; border-color: transparent; color: var(--text-secondary); }
+  .btn-ghost:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+  .btn-sm { height: 27px; padding: 0 9px; font-size: 12px; }
+  .btn-icon { width: 30px; height: 30px; padding: 0; }
+
+  .input, .select {
+    height: 32px; padding: 0 10px; border-radius: var(--r-md);
+    border: 1px solid var(--border-strong); background: var(--surface-1); color: var(--text);
+    font: inherit; font-size: 12.5px; outline: none; transition: border-color 0.12s ease;
+  }
+  .input:focus, .select:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-tint); }
+  .input::placeholder { color: var(--text-muted); }
+  .select option { background: var(--surface-1); color: var(--text); }
+
+  /* Viewport Content Area */
+  .viewport {
+    flex: 1; min-height: 0; overflow-y: auto; padding: 18px 22px 24px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .viewport.no-pad { padding: 0; overflow: hidden; }
+
+  /* Panels & Bars */
+  .panel {
+    background: var(--surface-1); border: 1px solid var(--border);
+    border-radius: var(--r-lg); padding: 14px 16px;
+  }
+  .cmd-bar {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .cmd-bar .grow { flex: 1; min-width: 240px; }
+  .chk-label { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-secondary); cursor: pointer; user-select: none; }
+  .chk-label input { accent-color: var(--accent); margin: 0; }
+
+  /* Coverage Summary Strip (Non-AI Asymmetric Hierarchy) */
+  .summary-strip {
+    display: grid; grid-template-columns: 1.5fr 1fr; gap: 14px; align-items: center;
+  }
+  .progress-track {
+    height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden;
+    display: flex; margin: 10px 0 8px; border: 1px solid var(--border);
+  }
+  .prog-seg-builtin { background: var(--info); height: 100%; transition: width 0.3s ease; }
+  .prog-seg-matched { background: var(--accent); height: 100%; transition: width 0.3s ease; }
+  .prog-seg-missing { background: var(--warn); height: 100%; transition: width 0.3s ease; }
+  .metric-row { display: flex; flex-wrap: wrap; gap: 18px; align-items: baseline; }
+  .metric-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-secondary); }
+  .metric-item strong { color: var(--text); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+  .dot-builtin { background: var(--info); }
+  .dot-matched { background: var(--accent); }
+  .dot-missing { background: var(--warn); }
+  .action-cluster { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+  /* Sub-tabs inside panels */
+  .subtabs {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    border-bottom: 1px solid var(--border); padding: 0 16px; background: var(--surface-1);
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+  }
+  .subtab-list { display: flex; gap: 4px; }
+  .subtab {
+    background: transparent; border: none; border-bottom: 2px solid transparent;
+    padding: 10px 12px; color: var(--text-secondary); font: inherit; font-size: 12.5px;
+    font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .subtab:hover { color: var(--text); }
+  .subtab.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+  .count-chip {
+    font-family: var(--font-mono); font-size: 11px; padding: 1px 6px; border-radius: 99px;
+    background: var(--surface-2); color: var(--text-secondary);
+  }
+  .subtab.active .count-chip { background: var(--accent-tint); color: var(--accent); }
+
+  /* Tables */
+  .table-panel {
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: var(--r-lg);
+    display: flex; flex-direction: column; flex: 1; min-height: 260px; overflow: hidden;
+  }
+  .table-scroll { flex: 1; overflow: auto; min-height: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th, td { padding: 8px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+  th {
+    position: sticky; top: 0; z-index: 2; background: var(--surface-2);
+    color: var(--text-muted); font-size: 11px; font-weight: 600; letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  tbody tr:hover { background: rgba(255, 255, 255, 0.025); }
+  [data-theme="light"] tbody tr:hover { background: rgba(17, 24, 39, 0.025); }
+  .empty-state { padding: 36px 20px; text-align: center; color: var(--text-muted); font-size: 12.5px; }
+
+  /* Tags / Badges */
+  .tag {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 2px 7px; border-radius: var(--r-sm); font-size: 11px; font-weight: 500;
+    border: 1px solid var(--border); background: var(--surface-2); color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  .tag-ok { background: var(--accent-tint); border-color: var(--accent-border); color: var(--accent); }
+  .tag-warn { background: var(--warn-tint); border-color: transparent; color: var(--warn); }
+  .tag-info { background: var(--info-tint); border-color: transparent; color: var(--info); }
+
+  /* CAT Split-Pane Visual Editor (Crowdin / Weblate Inspired) */
+  .cat-shell {
+    display: grid; grid-template-columns: 248px 1fr; height: 100%; min-height: 0;
+  }
+  .cat-mods {
+    border-right: 1px solid var(--border); background: var(--surface-1);
+    display: flex; flex-direction: column; min-height: 0;
+  }
+  .cat-mods-head {
+    padding: 10px; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 6px;
+  }
+  .cat-mods-list { flex: 1; overflow-y: auto; padding: 6px; }
+  .cat-mod-btn {
+    width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 6px 8px; margin-bottom: 2px; border-radius: var(--r-sm);
+    border: 1px solid transparent; background: transparent; color: var(--text-secondary);
+    font: inherit; font-size: 12px; text-align: left; cursor: pointer;
+  }
+  .cat-mod-btn:hover { background: var(--surface-2); color: var(--text); }
+  .cat-mod-btn.active { background: var(--accent-tint); border-color: var(--accent-border); color: var(--text); font-weight: 600; }
+  .cat-mod-name { font-family: var(--font-mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cat-mod-meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); flex-shrink: 0; }
+
+  .cat-work { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--canvas); }
+  .cat-toolbar {
+    padding: 10px 16px; background: var(--surface-1); border-bottom: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 8px; flex-shrink: 0;
+  }
+  .cat-batch-drawer {
+    padding: 8px 10px; background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--r-md); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .cat-grid { flex: 1; overflow-y: auto; min-height: 0; }
+  .cat-row {
+    display: grid; grid-template-columns: minmax(180px, 0.9fr) minmax(180px, 0.9fr) minmax(260px, 1.5fr) 118px;
+    gap: 12px; align-items: center; padding: 9px 16px;
+    border-bottom: 1px solid var(--border); background: var(--surface-1);
+  }
+  .cat-row:nth-child(even) { background: var(--canvas); }
+  .cat-row.dirty { box-shadow: inset 3px 0 0 var(--accent); }
+  .cat-head {
+    position: sticky; top: 0; z-index: 3; background: var(--surface-2) !important;
+    font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase;
+    letter-spacing: 0.03em; padding: 7px 16px; border-bottom: 1px solid var(--border-strong);
+  }
+  .cat-key { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-secondary); word-break: break-all; }
+  .cat-en { font-size: 12px; color: var(--text-muted); word-break: break-word; }
+  .cat-input {
+    width: 100%; min-height: 30px; padding: 5px 9px; border-radius: var(--r-sm);
+    border: 1px solid var(--border-strong); background: var(--surface-1); color: var(--text);
+    font: inherit; font-size: 12.5px; outline: none;
+  }
+  .cat-input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-tint); }
+  .cat-footer {
+    height: 46px; padding: 0 16px; background: var(--surface-1); border-top: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-shrink: 0;
+  }
+
+  /* Bottom Collapsible Console Drawer */
+  .console-bar {
+    background: var(--surface-1); border-top: 1px solid var(--border); flex-shrink: 0;
+  }
+  .console-head {
+    height: 30px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between;
+    font-size: 11.5px; color: var(--text-muted); cursor: pointer; user-select: none;
+  }
+  .console-head:hover { color: var(--text-secondary); background: var(--surface-2); }
+  .console-body {
+    height: 150px; overflow-y: auto; padding: 8px 16px; background: var(--canvas);
+    border-top: 1px solid var(--border); font-family: var(--font-mono); font-size: 11.5px;
+    color: var(--text-secondary); white-space: pre-wrap; line-height: 1.55;
+  }
+
+  /* Toast Notification Stack */
+  .toast-stack {
+    position: fixed; right: 18px; bottom: 42px; z-index: 999;
+    display: flex; flex-direction: column; gap: 8px; max-width: 420px; pointer-events: none;
+  }
+  .toast {
+    pointer-events: auto; background: var(--surface-1); color: var(--text);
+    border: 1px solid var(--border-strong); border-left: 3px solid var(--accent);
+    border-radius: var(--r-md); padding: 10px 14px; font-size: 12.5px;
+    box-shadow: var(--shadow-pop); animation: toastIn 0.16s ease-out;
+  }
+  .toast.err { border-left-color: var(--danger); }
+  .toast.warn { border-left-color: var(--warn); }
+  @keyframes toastIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Modal Dialog for Switching Library */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55); z-index: 1000;
+    display: grid; place-items: center;
+  }
+  .modal {
+    width: min(520px, 92vw); background: var(--surface-1); border: 1px solid var(--border-strong);
+    border-radius: var(--r-lg); padding: 18px 20px; box-shadow: var(--shadow-pop);
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .modal h3 { margin: 0; font-size: 15px; }
+
+  @media (max-width: 960px) {
+    .app-shell { grid-template-columns: 56px 1fr; }
+    .brand { justify-content: center; padding: 0; }
+    .brand-name, .ver-tag, .nav-group-label, .nav-item span, .lib-dock-head, .lib-dock-path, .lib-dock-actions span { display: none; }
+    .nav-scroll { padding: 10px 6px; }
+    .nav-item { justify-content: center; padding: 9px 0; }
+    .lib-dock { padding: 8px 6px; }
+    .lib-dock-actions { grid-template-columns: 1fr; }
+    .lib-dock-actions .btn { padding: 0; }
+    .topbar-sub { display: none; }
+    .summary-strip { grid-template-columns: 1fr; }
+    .cat-shell { grid-template-columns: 1fr; }
+    .cat-mods { max-height: 165px; border-right: none; border-bottom: 1px solid var(--border); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Inline SVG Icon Sprite (Uniform 1.65px stroke, zero emojis) -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="ic-cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></symbol>
+  <symbol id="ic-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="ic-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+  <symbol id="ic-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+  <symbol id="ic-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+  <symbol id="ic-list" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></symbol>
+  <symbol id="ic-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+  <symbol id="ic-package" viewBox="0 0 24 24"><path d="M16.5 9.4 7.5 4.2"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+  <symbol id="ic-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+  <symbol id="ic-spark" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="m5 8 14 8"/><path d="m19 8-14 8"/></symbol>
+  <symbol id="ic-swap" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="ic-undo" viewBox="0 0 24 24"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></symbol>
+  <symbol id="ic-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="ic-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></symbol>
+  <symbol id="ic-chevron-l" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+  <symbol id="ic-chevron-r" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+</svg>
+
+<div class="app-shell">
+  <!-- Fixed Left Navigation Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-left">
+        <div class="brand-mark"><svg class="ic"><use href="#ic-cube"/></svg></div>
+        <span class="brand-name">MCL10N</span>
+      </div>
+      <span class="ver-tag" id="verTag">v__APP_VERSION__</span>
+    </div>
+
+    <nav class="nav-scroll">
+      <div class="nav-group-label" data-i18n="navGroupWork">工作台</div>
+      <button class="nav-item active" data-tab="apply" data-i18n-title="navApply" title="定向资料夹汉化" onclick="showTab('apply')">
+        <svg class="ic"><use href="#ic-folder"/></svg>
+        <span data-i18n="navApply">定向资料夹汉化</span>
+      </button>
+      <button class="nav-item" data-tab="ftb" data-i18n-title="navFtb" title="通用 FTB 任务书" onclick="showTab('ftb')">
+        <svg class="ic"><use href="#ic-book"/></svg>
+        <span data-i18n="navFtb">通用 FTB 任务书</span>
+      </button>
+      <button class="nav-item" data-tab="editor" data-i18n-title="navEditor" title="可视化词条编辑器" onclick="showTab('editor')">
+        <svg class="ic"><use href="#ic-edit"/></svg>
+        <span data-i18n="navEditor">可视化词条编辑器</span>
+      </button>
+
+      <div class="nav-group-label" data-i18n="navGroupLib">翻译库与规范</div>
+      <button class="nav-item" data-tab="upgrade" data-i18n-title="navUpgrade" title="独立翻译库检索" onclick="showTab('upgrade')">
+        <svg class="ic"><use href="#ic-layers"/></svg>
+        <span data-i18n="navUpgrade">独立翻译库检索</span>
+      </button>
+      <button class="nav-item" data-tab="glossary" data-i18n-title="navGlossary" title="精校术语与分流规则" onclick="showTab('glossary')">
+        <svg class="ic"><use href="#ic-list"/></svg>
+        <span data-i18n="navGlossary">精校术语与分流规则</span>
+      </button>
+    </nav>
+
+    <div class="lib-dock">
+      <div class="lib-dock-head">
+        <span data-i18n="dockLibTitle">已挂载独立翻译库</span>
+        <span class="lib-dock-count num" id="dockModCount">...</span>
+      </div>
+      <div class="lib-dock-path" id="dockLibPath" title="">—</div>
+      <div class="lib-dock-actions">
+        <button class="btn btn-sm" onclick="openLibModal()">
+          <svg class="ic ic-sm"><use href="#ic-folder"/></svg>
+          <span data-i18n="btnSwitchLib">切换库</span>
+        </button>
+        <button class="btn btn-sm" onclick="refreshCustom()">
+          <svg class="ic ic-sm"><use href="#ic-refresh"/></svg>
+          <span data-i18n="btnRefreshShort">刷新 AI 库</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Workspace Column -->
+  <div class="main-col">
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 class="topbar-title" id="topTitle" data-i18n="navApply">定向资料夹汉化</h1>
+        <span class="topbar-sub" id="topSub" data-i18n="subApply">严格白名单校验 · 自动跳过自带完整目标语言模组</span>
+      </div>
+      <div class="topbar-right">
+        <div class="seg-wrap">
+          <span class="seg-label" data-i18n="uiLangShort">界面</span>
+          <div class="seg" role="group">
+            <button id="uiBtnCn" class="active" onclick="setUiLang('zh_cn')">简体</button>
+            <button id="uiBtnTw" onclick="setUiLang('zh_tw')">繁體</button>
+          </div>
+        </div>
+        <div class="seg-wrap">
+          <span class="seg-label" data-i18n="targetShort">输出</span>
+          <div class="seg seg-accent" role="group">
+            <button id="locBtnCn" class="active" onclick="setTargetLocale('zh_cn')">zh_cn</button>
+            <button id="locBtnTw" onclick="setTargetLocale('zh_tw')">zh_tw</button>
+          </div>
+        </div>
+        <button class="btn btn-icon btn-ghost" id="btnTheme" onclick="toggleTheme()" title="Toggle Theme">
+          <svg class="ic" id="icTheme"><use href="#ic-sun"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- VIEW 1: Modpack Localizer -->
+    <section id="tab-apply" class="viewport">
+      <div class="panel">
+        <div class="cmd-bar">
+          <input id="instPath" class="input grow mono" type="text" data-i18n-ph="instPh" placeholder="粘贴或浏览整合包根目录 / 独立 mods 资料夹" />
+          <button class="btn" onclick="pickFolder()">
+            <svg class="ic"><use href="#ic-folder"/></svg>
+            <span data-i18n="btnBrowse">浏览</span>
+          </button>
+          <select id="modeSel" class="select">
+            <option value="all_verified" data-i18n="modeAll">全部已验证库 (Tier 1 + Tier 2 + AI)</option>
+            <option value="tier1_only" data-i18n="modeT1">严格白名单 (Tier 1 + AI 自定义)</option>
+            <option value="user_only" data-i18n="modeUser">仅我的 AI 自定义库</option>
+          </select>
+          <label class="chk-label"><input id="recChk" type="checkbox" checked /><span data-i18n="lblRec">含子目录</span></label>
+          <button id="btnMatch" class="btn btn-primary" onclick="runStrictScan()">
+            <svg class="ic"><use href="#ic-search"/></svg>
+            <span data-i18n="btnScan">扫描分析</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel summary-strip" id="applySummary">
+        <div>
+          <div class="metric-row" id="applyMetrics">
+            <span class="metric-item"><span class="dot dot-builtin"></span><span data-i18n="mBuiltin">自带完整</span> <strong class="num" id="mBuiltinVal">—</strong></span>
+            <span class="metric-item"><span class="dot dot-matched"></span><span data-i18n="mMatched">可补充</span> <strong class="num" id="mMatchedVal">—</strong></span>
+            <span class="metric-item"><span class="dot dot-missing"></span><span data-i18n="mUnsup">未收录</span> <strong class="num" id="mUnsupVal">—</strong></span>
+            <span class="metric-item" style="color:var(--text-muted)"><span data-i18n="mKeysBooks">补充词条 / 手册</span> <strong class="num" id="mKeysVal">—</strong></span>
+          </div>
+          <div class="progress-track">
+            <div class="prog-seg-builtin" id="pbBuiltin" style="width:0%"></div>
+            <div class="prog-seg-matched" id="pbMatched" style="width:0%"></div>
+            <div class="prog-seg-missing" id="pbMissing" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="action-cluster">
+          <button class="btn" onclick="runStrictPackage(false, true)">
+            <svg class="ic"><use href="#ic-package"/></svg>
+            <span data-i18n="btnPkgLocal">生成资源包 (.zip)</span>
+          </button>
+          <button class="btn btn-primary" onclick="runStrictPackage(true, false)">
+            <svg class="ic"><use href="#ic-download"/></svg>
+            <span data-i18n="btnPkgInstall">打包并安装启用</span>
+          </button>
+          <button class="btn" onclick="exportAiTask()">
+            <svg class="ic"><use href="#ic-spark"/></svg>
+            <span data-i18n="btnExportAi">导出 AI 任务包</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="table-panel">
+        <div class="subtabs">
+          <div class="subtab-list">
+            <button class="subtab active" id="stSup" onclick="switchApplySubtab('sup')">
+              <span data-i18n="stMatched">已验证可补充</span>
+              <span class="count-chip num" id="cntSup">0</span>
+            </button>
+            <button class="subtab" id="stUnsup" onclick="switchApplySubtab('unsup')">
+              <span data-i18n="stUnsup">未收录模组（待 AI 扩展）</span>
+              <span class="count-chip num" id="cntUnsup">0</span>
+            </button>
+          </div>
+          <span style="font-size:11.5px;color:var(--text-muted)" id="applyEngineNote"></span>
+        </div>
+        <div class="table-scroll" id="panelSup">
+          <table>
+            <thead><tr><th data-i18n="thNs">命名空间</th><th data-i18n="thTier">来源层</th><th data-i18n="thMod">所属 Mod</th><th data-i18n="thTot" style="width:90px">总词条</th><th data-i18n="thApplied" style="width:110px">补充词条</th></tr></thead>
+            <tbody id="supBody"><tr><td colspan="5" class="empty-state" data-i18n="emptyScan">选择目标资料夹并点击「扫描分析」开始检测。</td></tr></tbody>
+          </table>
+        </div>
+        <div class="table-scroll hidden" id="panelUnsup">
+          <table>
+            <thead><tr><th data-i18n="thNs">命名空间</th><th data-i18n="thMod">所属 Mod</th><th data-i18n="thTot" style="width:90px">总词条</th><th data-i18n="thMiss" style="width:100px">缺失词条</th><th data-i18n="thStatus" style="width:90px">状态</th></tr></thead>
+            <tbody id="unsupBody"><tr><td colspan="5" class="empty-state" data-i18n="emptyData">暂无数据。</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: Universal FTB Quests -->
+    <section id="tab-ftb" class="viewport hidden">
+      <div class="panel">
+        <div class="cmd-bar">
+          <input id="ftbInst" class="input grow mono" type="text" data-i18n-ph="ftbInstPh" placeholder="选择含 FTB Quests 的整合包根目录（如 ATM10）" />
+          <button class="btn" onclick="pickFtbFolder()">
+            <svg class="ic"><use href="#ic-folder"/></svg>
+            <span data-i18n="btnBrowse">浏览</span>
+          </button>
+          <input id="ftbChapterFilter" class="input" type="text" style="width:170px" data-i18n-ph="ftbChPh" placeholder="按章节名过滤..." />
+          <button class="btn btn-primary" onclick="runFtbScan()">
+            <svg class="ic"><use href="#ic-search"/></svg>
+            <span data-i18n="btnFtbScan">扫描任务书</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel summary-strip">
+        <div>
+          <div class="metric-row">
+            <span class="metric-item"><span data-i18n="mFtbLayout">架构</span> <strong class="mono" style="font-size:12.5px" id="ftbLayoutVal">—</strong></span>
+            <span class="metric-item"><span class="dot dot-builtin"></span><span data-i18n="thFtbHas">已有译文</span> <strong class="num" id="ftbHasVal">—</strong></span>
+            <span class="metric-item"><span class="dot dot-matched"></span><span data-i18n="thFtbTm">句库复用</span> <strong class="num" id="ftbTmVal">—</strong></span>
+            <span class="metric-item"><span class="dot dot-missing"></span><span data-i18n="thFtbMiss">实缺待译</span> <strong class="num" id="ftbMissVal">—</strong></span>
+          </div>
+          <div class="progress-track">
+            <div class="prog-seg-builtin" id="ftbPbHas" style="width:0%"></div>
+            <div class="prog-seg-matched" id="ftbPbTm" style="width:0%"></div>
+            <div class="prog-seg-missing" id="ftbPbMiss" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="action-cluster">
+          <button class="btn" onclick="runFtbCn2Tw()">
+            <svg class="ic"><use href="#ic-swap"/></svg>
+            <span data-i18n="btnFtbCn2Tw">现有简中转台湾正体</span>
+          </button>
+          <button class="btn" onclick="runFtbExportAi()">
+            <svg class="ic"><use href="#ic-spark"/></svg>
+            <span data-i18n="btnFtbExport">导出 FTB AI 任务包</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="cmd-bar">
+          <input id="ftbTrDir" class="input grow mono" type="text" data-i18n-ph="ftbTrPh" placeholder="AI 译完的 translated_ftb 目录（留空则仅应用跨包句库记忆）" />
+          <button class="btn btn-primary" onclick="runFtbApply()">
+            <svg class="ic"><use href="#ic-save"/></svg>
+            <span data-i18n="btnFtbApply">校验并安全写入任务书</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="table-panel">
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th data-i18n="thFtbFile">任务章节 / 文件</th><th data-i18n="thTot" style="width:90px">总词条</th><th data-i18n="thFtbHas" style="width:95px">已有译文</th><th data-i18n="thFtbTm" style="width:105px">句库复用</th><th data-i18n="thFtbMiss" style="width:95px">仍缺待译</th></tr></thead>
+            <tbody id="ftbBody"><tr><td colspan="5" class="empty-state" data-i18n="emptyFtb">选择整合包并点击「扫描任务书」查看各章节详情。</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: CAT Visual Entry Editor (Split-Pane) -->
+    <section id="tab-editor" class="viewport no-pad hidden">
+      <div class="cat-shell">
+        <aside class="cat-mods">
+          <div class="cat-mods-head">
+            <input id="edModFilter" class="input" type="search" data-i18n-ph="edModFilterPh" placeholder="筛选模组命名空间..." oninput="renderEditorModList()" />
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted)">
+              <span data-i18n="edModListTitle">库中已支持模组</span>
+              <span class="num" id="edModCount">0</span>
+            </div>
+          </div>
+          <div class="cat-mods-list" id="edModList"></div>
+        </aside>
+
+        <div class="cat-work">
+          <div class="cat-toolbar">
+            <div class="cmd-bar">
+              <input id="edNs" class="input mono" style="width:200px" type="text" data-i18n-ph="edNsPh" placeholder="命名空间..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
+              <input id="edSearch" class="input grow" type="search" data-i18n-ph="edSearchPh" placeholder="搜索键名、英文原词或中文译文..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
+              <label class="chk-label"><input id="edOnlyCustom" type="checkbox" onchange="loadEditorPage(0)" /><span data-i18n="lblOnlyCustom">仅看自定义</span></label>
+              <button class="btn" onclick="toggleBatchDrawer()">
+                <svg class="ic"><use href="#ic-swap"/></svg>
+                <span data-i18n="btnBatchToggle">批量替换</span>
+              </button>
+              <button class="btn" onclick="pickEdRefDir()">
+                <svg class="ic"><use href="#ic-folder"/></svg>
+                <span data-i18n="btnLinkEn">关联 en_us</span>
+              </button>
+              <button class="btn btn-primary" onclick="loadEditorPage(0)" data-i18n="btnLoadEd">加载</button>
+            </div>
+
+            <div class="cat-batch-drawer hidden" id="batchDrawer">
+              <span style="font-size:12px;font-weight:600;color:var(--text-secondary)" data-i18n="lblBatch">批量替换</span>
+              <input id="edFind" class="input" style="width:160px" type="text" data-i18n-ph="edFindPh" placeholder="查找文本（如 魔力）" />
+              <input id="edRepl" class="input" style="width:160px" type="text" data-i18n-ph="edReplPh" placeholder="替换为（如 魔素）" />
+              <button class="btn btn-sm" onclick="runBatchReplace(true)" data-i18n="btnPreviewRepl">预览命中</button>
+              <button class="btn btn-sm btn-primary" onclick="runBatchReplace(false)" data-i18n="btnApplyRepl">确认替换并保存</button>
+              <span style="font-size:11.5px;color:var(--text-muted);margin-left:auto" id="edRefBadge"></span>
+            </div>
+          </div>
+
+          <div class="cat-grid" id="edGrid">
+            <div class="cat-row cat-head">
+              <div data-i18n="thKey">键名 (Key)</div>
+              <div data-i18n="thEn">英文参考 (en_us)</div>
+              <div data-i18n="thEdVal">目标译文（Ctrl+S 快捷保存）</div>
+              <div data-i18n="thAct">来源 / 操作</div>
+            </div>
+            <div id="edBody"><div class="empty-state" data-i18n="emptyEd">从左侧列表点击任意模组，或输入命名空间开始精校。</div></div>
+          </div>
+
+          <div class="cat-footer">
+            <div style="font-size:12px;color:var(--text-muted)" class="num" id="edMeta" data-i18n="edMetaInit">未加载模组</div>
+            <div style="display:flex;align-items:center;gap:8px">
+              <button class="btn btn-sm" onclick="edPrevPage()"><svg class="ic ic-sm"><use href="#ic-chevron-l"/></svg><span data-i18n="btnPrev">上一页</span></button>
+              <button class="btn btn-sm" onclick="edNextPage()"><span data-i18n="btnNext">下一页</span><svg class="ic ic-sm"><use href="#ic-chevron-r"/></svg></button>
+              <button class="btn btn-primary" id="btnEdSave" onclick="saveEditorDirty()">
+                <svg class="ic"><use href="#ic-save"/></svg>
+                <span id="btnEdSaveTxt">保存修改 (0)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: Library Catalog & Upgrade -->
+    <section id="tab-upgrade" class="viewport hidden">
+      <div class="panel">
+        <div class="metric-row" id="regMetrics" style="margin-bottom:12px"></div>
+        <div class="cmd-bar">
+          <input id="ingestDir" class="input grow mono" type="text" data-i18n-ph="ingestPh" placeholder="本地已翻译好的 <namespace>.json 目录路径" />
+          <select id="ingestTier" class="select">
+            <option value="user_custom" data-i18n="optIngestUser">导入至用户/AI自定义库</option>
+            <option value="tier1_curated" data-i18n="optIngestT1">导入至 Tier 1 精校库</option>
+          </select>
+          <button class="btn" onclick="ingestCurated()" data-i18n="btnIngest">校验并导入</button>
+          <button class="btn btn-primary" onclick="upgradeCfpa()">
+            <svg class="ic"><use href="#ic-refresh"/></svg>
+            <span data-i18n="btnSyncCfpa">同步 CFPA 社区库</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="table-panel">
+        <div class="subtabs" style="padding:10px 14px">
+          <input id="modSearch" class="input" style="width:340px;max-width:100%" type="search" data-i18n-ph="modSearchPh" placeholder="检索外部翻译库已支持的模组命名空间..." oninput="renderSupportedCatalog()" />
+          <span style="font-size:12px;color:var(--text-muted)" class="num" id="catCountNote"></span>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th data-i18n="thCatNs">模组命名空间</th><th data-i18n="thTier" style="width:160px">层级</th><th data-i18n="thCnt" style="width:100px">词条数</th><th data-i18n="thSrc">来源</th></tr></thead>
+            <tbody id="catBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: Glossaries & Disambiguation Rules -->
+    <section id="tab-glossary" class="viewport hidden">
+      <div class="table-panel" style="flex:0 0 auto;min-height:170px;max-height:220px">
+        <div class="subtabs" style="padding:8px 14px">
+          <span style="font-size:12.5px;font-weight:600" data-i18n="hDisambig">一词多义分流规则（严禁机翻直翻）</span>
+          <span class="count-chip num" id="cntDisambig">0</span>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th style="width:200px" data-i18n="thPolyEn">英文多义词</th><th data-i18n="thPolyMap">按语境分流译法</th></tr></thead>
+            <tbody id="disambigBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="table-panel">
+        <div class="subtabs" style="padding:10px 14px">
+          <input id="termSearch" class="input" style="width:360px;max-width:100%" type="search" data-i18n-ph="termSearchPh" placeholder="搜索 D&D 5E / Minecraft 术语..." oninput="renderGlossary()" />
+          <span class="count-chip num" id="cntTerms">0</span>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th data-i18n="thTermEn" style="width:22%">英文原词</th><th data-i18n="thTermZh" style="width:22%">标准中文译名</th><th data-i18n="thTermCat" style="width:22%">类别</th><th data-i18n="thTermNote">备注</th></tr></thead>
+            <tbody id="gBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collapsible Bottom Console Drawer -->
+    <div class="console-bar">
+      <div class="console-head" onclick="toggleConsole()">
+        <span style="display:inline-flex;align-items:center;gap:6px">
+          <svg class="ic ic-sm"><use href="#ic-terminal"/></svg>
+          <span data-i18n="consoleTitle">活动日志</span>
+          <span class="count-chip num" id="logCount">0</span>
+          <span id="logLatest" style="margin-left:8px;color:var(--text-secondary);max-width:65vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span>
+        </span>
+        <span id="consoleToggleTxt" data-i18n="consoleExpand">展开</span>
+      </div>
+      <div class="console-body hidden" id="consoleBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Switch Library Modal -->
+<div class="modal-backdrop hidden" id="libModal" onclick="if(event.target===this)closeLibModal()">
+  <div class="modal">
+    <h3 data-i18n="modalLibTitle">挂载独立翻译库目录</h3>
+    <div style="font-size:12px;color:var(--text-secondary)" data-i18n="modalLibDesc">翻译引擎与翻译库完全解耦，可随时切换指向任意 mc-l10n-library 目录。</div>
+    <div class="cmd-bar">
+      <input id="libPath" class="input grow mono" type="text" data-i18n-ph="libPh" placeholder="..\mc-l10n-library" />
+      <button class="btn" onclick="pickLibrary()" data-i18n="btnBrowse">浏览</button>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:4px">
+      <button class="btn" onclick="closeLibModal()" data-i18n="btnCancel">取消</button>
+      <button class="btn btn-primary" onclick="mountLibrary()" data-i18n="btnMountLib">确认挂载</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hidden input to persist editor en_us ref dir -->
+<input id="edRefDir" type="hidden" value="" />
+<div class="toast-stack" id="toastStack"></div>
+
+<script>
+const APP_VER = '__APP_VERSION__';
+const I18N = {
+  zh_cn: {
+    pageTitle: `MCL10N 汉化工作台 v${APP_VER}`,
+    navGroupWork: '工作台', navGroupLib: '翻译库与规范',
+    navApply: '定向资料夹汉化', navFtb: '通用 FTB 任务书', navEditor: '可视化词条编辑器',
+    navUpgrade: '独立翻译库检索', navGlossary: '精校术语与分流规则',
+    subApply: '严格白名单校验 · 自动跳过自带完整目标语言模组',
+    subFtb: '兼容 1.16–1.20 内联 SNBT 与 1.21+ 原生多语言 lang/ · 对齐 JEI 真实译名',
+    subEditor: '零 AI 实时精校 · 仅增量写入 user_custom / user_custom_zh_tw',
+    subUpgrade: '查看已收录模组、导入本地译文或同步 CFPA 社区库',
+    subGlossary: 'D&D 5E 与 Minecraft 官方术语及 13 组多义词分流规则',
+    dockLibTitle: '已挂载独立翻译库', btnSwitchLib: '切换库', btnRefreshShort: '刷新 AI 库',
+    uiLangShort: '界面', targetShort: '输出',
+    instPh: '粘贴或浏览整合包根目录 / 独立 mods 资料夹',
+    btnBrowse: '浏览', btnScan: '扫描分析',
+    modeAll: '全部已验证库 (Tier 1 + Tier 2 + AI)',
+    modeT1: '严格白名单 (Tier 1 + AI 自定义)',
+    modeUser: '仅我的 AI 自定义库',
+    lblRec: '含子目录',
+    mBuiltin: '自带完整', mMatched: '可补充', mUnsup: '未收录', mKeysBooks: '补充词条 / 手册',
+    btnPkgLocal: '生成资源包 (.zip)', btnPkgInstall: '打包并安装启用', btnExportAi: '导出 AI 任务包',
+    stMatched: '已验证可补充', stUnsup: '未收录模组（待 AI 扩展）',
+    thNs: '命名空间', thTier: '来源层', thMod: '所属 Mod', thTot: '总词条', thApplied: '补充词条', thMiss: '缺失词条', thStatus: '状态',
+    emptyScan: '选择目标资料夹并点击「扫描分析」开始检测。', emptyData: '暂无数据。',
+    ftbInstPh: '选择含 FTB Quests 的整合包根目录（如 ATM10）', ftbChPh: '按章节名过滤...',
+    btnFtbScan: '扫描任务书', mFtbLayout: '架构', thFtbHas: '已有译文', thFtbTm: '句库复用', thFtbMiss: '实缺待译',
+    btnFtbCn2Tw: '现有简中转台湾正体', btnFtbExport: '导出 FTB AI 任务包',
+    ftbTrPh: 'AI 译完的 translated_ftb 目录（留空则仅应用跨包句库记忆）',
+    btnFtbApply: '校验并安全写入任务书', thFtbFile: '任务章节 / 文件',
+    emptyFtb: '选择整合包并点击「扫描任务书」查看各章节详情。',
+    edModFilterPh: '筛选模组命名空间...', edModListTitle: '库中已支持模组',
+    edNsPh: '命名空间...', edSearchPh: '搜索键名、英文原词或中文译文...',
+    lblOnlyCustom: '仅看自定义', btnBatchToggle: '批量替换', btnLinkEn: '关联 en_us', btnLoadEd: '加载',
+    lblBatch: '批量替换', edFindPh: '查找文本（如 魔力）', edReplPh: '替换为（如 魔素）',
+    btnPreviewRepl: '预览命中', btnApplyRepl: '确认替换并保存',
+    thKey: '键名 (Key)', thEn: '英文参考 (en_us)', thEdVal: '目标译文（Ctrl+S 快捷保存）', thAct: '来源 / 操作',
+    emptyEd: '从左侧列表点击任意模组，或输入命名空间开始精校。', edMetaInit: '未加载模组',
+    btnPrev: '上一页', btnNext: '下一页',
+    ingestPh: '本地已翻译好的 <namespace>.json 目录路径',
+    optIngestUser: '导入至用户/AI自定义库', optIngestT1: '导入至 Tier 1 精校库',
+    btnIngest: '校验并导入', btnSyncCfpa: '同步 CFPA 社区库',
+    modSearchPh: '检索外部翻译库已支持的模组命名空间...',
+    thCatNs: '模组命名空间', thCnt: '词条数', thSrc: '来源',
+    hDisambig: '一词多义分流规则（严禁机翻直翻）', thPolyEn: '英文多义词', thPolyMap: '按语境分流译法',
+    termSearchPh: '搜索 D&D 5E / Minecraft 术语...', thTermEn: '英文原词', thTermZh: '标准中文译名', thTermCat: '类别', thTermNote: '备注',
+    consoleTitle: '活动日志', consoleExpand: '展开', consoleCollapse: '收起',
+    modalLibTitle: '挂载独立翻译库目录', modalLibDesc: '翻译引擎与翻译库完全解耦，可随时切换指向任意 mc-l10n-library 目录。',
+    libPh: '..\\mc-l10n-library', btnCancel: '取消', btnMountLib: '确认挂载',
+    unitMods: '模组', skipped: '已跳过', resetBtn: '恢复',
+    saveBtn: (dst, n) => `保存至 ${dst} (${n})`,
+    tierUserTw: '自定义繁中', tierUser: '自定义', tierT1: 'Tier 1', tierT2: 'Tier 2', tierEn: '仅英文',
+    toastLocale: (loc) => `已切换汉化输出目标为 ${loc === 'zh_tw' ? '繁體中文・台灣正體 (zh_tw)' : '简体中文 (zh_cn)'}`,
+    toastLibMounted: (p) => `已挂载独立翻译库：${p}`,
+    toastRefreshed: (cn, tw, rej) => `刷新完成：简中自定义 ${cn} 模组 · 繁中自訂 ${tw} 模组（拦截 ${rej}）`,
+    toastScanDone: (loc, sup, keys, skip, unsup) => `扫描完成 [${loc}]：可补充 ${sup} 模组（${keys} 词条），跳过已完整 ${skip}，未收录 ${unsup}`,
+    toastPkgDone: (loc, zp, ns, keys) => `已生成资源包 [${loc}]：${ns} 模组 / ${keys} 词条 → ${zp}`,
+    toastExportAi: (loc, mods, keys, dir) => `已导出 AI 任务包 [${loc}]：${mods} 模组 / ${keys} 词条 → ${dir}`,
+    toastEdLoaded: (ns, loc, n) => `已加载 ${ns} [${loc}]，共 ${n} 条匹配词条`,
+    toastEdSaved: (ns, loc, ok, rej) => `保存完成 [${ns} / ${loc}]：写入 ${ok} 条，拦截 ${rej} 条`,
+    toastEdReset: (k) => `已将 ${k} 恢复为底库默认译文`,
+    toastBatchPrev: (ns, n) => `预览命中：${ns} 共 ${n} 条可替换（详见活动日志）`,
+    toastBatchOk: (ns, n) => `批量替换完成：${ns} 已保存 ${n} 条自定义译文`,
+    toastFtbScan: (lay, loc, tot, has, miss) => `FTB 扫描完成 (${lay} / ${loc})：总计 ${tot}，已有 ${has}，实缺 ${miss}`,
+    toastFtbCn2Tw: (files, cnt) => `一键转换完成：已生成 ${files} 个台湾正体章节文件（${cnt} 词条）`,
+    toastFtbExport: (loc, files, keys, g) => `已导出 FTB AI 任务包 [${loc}]：${files} 章节 / ${keys} 词条（对齐 ${g} 条游戏内物品名）`,
+    toastFtbApply: (loc, files, cnt) => `FTB 写入完成 [${loc}]：更新 ${files} 文件 / ${cnt} 词条`,
+    errNeedFolder: '请先选择或填写目标资料夹路径',
+    errNeedNs: '请先选择或输入一个模组命名空间',
+    errNoDirty: '当前页没有尚未保存的修改',
+    errNeedFind: '请先输入要查找的文本',
+    regMetricHtml: (s) => `
+      <span class="metric-item"><span>简中自定义</span> <strong class="num">${s.user_custom_namespaces}</strong></span>
+      <span class="metric-item"><span>繁中自定义</span> <strong class="num">${s.user_custom_tw_namespaces||0}</strong></span>
+      <span class="metric-item"><span>Tier 1 精校</span> <strong class="num">${s.tier1_namespaces} (${s.tier1_keys})</strong></span>
+      <span class="metric-item"><span>Tier 2 社区</span> <strong class="num">${s.tier2_namespaces}</strong></span>
+      <span class="metric-item"><span>去重总支持 / 手册</span> <strong class="num" style="color:var(--accent)">${s.total_unique_namespaces} / ${s.verified_books}</strong></span>
+    `
+  },
+  zh_tw: {
+    pageTitle: `MCL10N 漢化工作台 v${APP_VER}`,
+    navGroupWork: '工作台', navGroupLib: '翻譯庫與規範',
+    navApply: '定向資料夾漢化', navFtb: '通用 FTB 任務書', navEditor: '視覺化詞條編輯器',
+    navUpgrade: '獨立翻譯庫檢索', navGlossary: '精校術語與分流規則',
+    subApply: '嚴格白名單校驗 · 自動跳過已內建完整目標語言模組',
+    subFtb: '相容 1.16–1.20 內聯 SNBT 與 1.21+ 原生多語言 lang/ · 對齊 JEI 真實譯名',
+    subEditor: '零 AI 即時精校 · 僅增量寫入 user_custom / user_custom_zh_tw',
+    subUpgrade: '檢視已收錄模組、匯入本機譯文或同步 CFPA 社群庫',
+    subGlossary: 'D&D 5E 與 Minecraft 官方術語及 13 組多義詞分流規則',
+    dockLibTitle: '已掛載獨立翻譯庫', btnSwitchLib: '切換庫', btnRefreshShort: '重整 AI 庫',
+    uiLangShort: '介面', targetShort: '輸出',
+    instPh: '貼上或瀏覽整合包根目錄 / 獨立 mods 資料夾',
+    btnBrowse: '瀏覽', btnScan: '掃描分析',
+    modeAll: '全部已驗證庫 (Tier 1 + Tier 2 + AI)',
+    modeT1: '嚴格白名單 (Tier 1 + AI 自訂)',
+    modeUser: '僅我的 AI 自訂庫',
+    lblRec: '含子目錄',
+    mBuiltin: '內建完整', mMatched: '可補全', mUnsup: '未收錄', mKeysBooks: '補充詞條 / 手冊',
+    btnPkgLocal: '產生資源包 (.zip)', btnPkgInstall: '打包並安裝啟用', btnExportAi: '匯出 AI 任務包',
+    stMatched: '已驗證可補全', stUnsup: '未收錄模組（待 AI 擴充）',
+    thNs: '命名空間', thTier: '來源層', thMod: '所屬 Mod', thTot: '總詞條', thApplied: '補充詞條', thMiss: '缺失詞條', thStatus: '狀態',
+    emptyScan: '選擇目標資料夾並點擊「掃描分析」開始偵測。', emptyData: '暫無資料。',
+    ftbInstPh: '選擇含 FTB Quests 的整合包根目錄（如 ATM10）', ftbChPh: '依章節名篩選...',
+    btnFtbScan: '掃描任務書', mFtbLayout: '架構', thFtbHas: '已有譯文', thFtbTm: '句庫復用', thFtbMiss: '實缺待譯',
+    btnFtbCn2Tw: '現有簡中轉台灣正體', btnFtbExport: '匯出 FTB AI 任務包',
+    ftbTrPh: 'AI 譯完的 translated_ftb 目錄（留空則僅套用跨包句庫記憶）',
+    btnFtbApply: '校驗並安全寫入任務書', thFtbFile: '任務章節 / 檔案',
+    emptyFtb: '選擇整合包並點擊「掃描任務書」檢視各章節詳情。',
+    edModFilterPh: '篩選模組命名空間...', edModListTitle: '庫中已支援模組',
+    edNsPh: '命名空間...', edSearchPh: '搜尋鍵名、英文原詞或中文譯文...',
+    lblOnlyCustom: '僅看自訂', btnBatchToggle: '批次取代', btnLinkEn: '關聯 en_us', btnLoadEd: '載入',
+    lblBatch: '批次取代', edFindPh: '尋找文字（如 魔力）', edReplPh: '取代為（如 魔素）',
+    btnPreviewRepl: '預覽命中', btnApplyRepl: '確認取代並儲存',
+    thKey: '鍵名 (Key)', thEn: '英文參考 (en_us)', thEdVal: '目標譯文（Ctrl+S 快速儲存）', thAct: '來源 / 操作',
+    emptyEd: '從左側清單點擊任意模組，或輸入命名空間開始精校。', edMetaInit: '未載入模組',
+    btnPrev: '上一頁', btnNext: '下一頁',
+    ingestPh: '本機已翻譯好的 <namespace>.json 目錄路徑',
+    optIngestUser: '匯入至使用者/AI自訂庫', optIngestT1: '匯入至 Tier 1 精校庫',
+    btnIngest: '校驗並匯入', btnSyncCfpa: '同步 CFPA 社群庫',
+    modSearchPh: '檢索外部翻譯庫已支援的模組命名空間...',
+    thCatNs: '模組命名空間', thCnt: '詞條數', thSrc: '來源',
+    hDisambig: '一詞多義分流規則（嚴禁機翻直翻）', thPolyEn: '英文多義詞', thPolyMap: '依語境分流譯法',
+    termSearchPh: '搜尋 D&D 5E / Minecraft 術語...', thTermEn: '英文原詞', thTermZh: '標準中文譯名', thTermCat: '類別', thTermNote: '備註',
+    consoleTitle: '活動日誌', consoleExpand: '展開', consoleCollapse: '收合',
+    modalLibTitle: '掛載獨立翻譯庫目錄', modalLibDesc: '翻譯引擎與翻譯庫完全解耦，可隨時切換指向任意 mc-l10n-library 目錄。',
+    libPh: '..\\mc-l10n-library', btnCancel: '取消', btnMountLib: '確認掛載',
+    unitMods: '模組', skipped: '已跳過', resetBtn: '還原',
+    saveBtn: (dst, n) => `儲存至 ${dst} (${n})`,
+    tierUserTw: '自訂繁中', tierUser: '自訂', tierT1: 'Tier 1', tierT2: 'Tier 2', tierEn: '僅英文',
+    toastLocale: (loc) => `已切換漢化輸出目標為 ${loc === 'zh_tw' ? '繁體中文・台灣正體 (zh_tw)' : '簡體中文 (zh_cn)'}`,
+    toastLibMounted: (p) => `已掛載獨立翻譯庫：${p}`,
+    toastRefreshed: (cn, tw, rej) => `重新整理完成：簡中自訂 ${cn} 模組 · 繁中自訂 ${tw} 模組（攔截 ${rej}）`,
+    toastScanDone: (loc, sup, keys, skip, unsup) => `掃描完成 [${loc}]：可補全 ${sup} 模組（${keys} 詞條），跳過已完整 ${skip}，未收錄 ${unsup}`,
+    toastPkgDone: (loc, zp, ns, keys) => `已產生資源包 [${loc}]：${ns} 模組 / ${keys} 詞條 → ${zp}`,
+    toastExportAi: (loc, mods, keys, dir) => `已匯出 AI 任務包 [${loc}]：${mods} 模組 / ${keys} 詞條 → ${dir}`,
+    toastEdLoaded: (ns, loc, n) => `已載入 ${ns} [${loc}]，共 ${n} 條符合詞條`,
+    toastEdSaved: (ns, loc, ok, rej) => `儲存完成 [${ns} / ${loc}]：寫入 ${ok} 條，攔截 ${rej} 條`,
+    toastEdReset: (k) => `已將 ${k} 還原為底庫預設譯文`,
+    toastBatchPrev: (ns, n) => `預覽命中：${ns} 共 ${n} 條可取代（詳見活動日誌）`,
+    toastBatchOk: (ns, n) => `批次取代完成：${ns} 已儲存 ${n} 條自訂譯文`,
+    toastFtbScan: (lay, loc, tot, has, miss) => `FTB 掃描完成 (${lay} / ${loc})：總計 ${tot}，已有 ${has}，實缺 ${miss}`,
+    toastFtbCn2Tw: (files, cnt) => `一鍵轉換完成：已產生 ${files} 個台灣正體章節檔案（${cnt} 詞條）`,
+    toastFtbExport: (loc, files, keys, g) => `已匯出 FTB AI 任務包 [${loc}]：${files} 章節 / ${keys} 詞條（對齊 ${g} 條遊戲內物品名）`,
+    toastFtbApply: (loc, files, cnt) => `FTB 寫入完成 [${loc}]：更新 ${files} 檔案 / ${cnt} 詞條`,
+    errNeedFolder: '請先選擇或填寫目標資料夾路徑',
+    errNeedNs: '請先選擇或輸入一個模組命名空間',
+    errNoDirty: '目前頁面沒有尚未儲存的修改',
+    errNeedFind: '請先輸入要尋找的文字',
+    regMetricHtml: (s) => `
+      <span class="metric-item"><span>簡中自訂</span> <strong class="num">${s.user_custom_namespaces}</strong></span>
+      <span class="metric-item"><span>繁中自訂</span> <strong class="num">${s.user_custom_tw_namespaces||0}</strong></span>
+      <span class="metric-item"><span>Tier 1 精校</span> <strong class="num">${s.tier1_namespaces} (${s.tier1_keys})</strong></span>
+      <span class="metric-item"><span>Tier 2 社群</span> <strong class="num">${s.tier2_namespaces}</strong></span>
+      <span class="metric-item"><span>去重總支援 / 手冊</span> <strong class="num" style="color:var(--accent)">${s.total_unique_namespaces} / ${s.verified_books}</strong></span>
+    `
+  }
+};
+
+const TAB_META = {
+  apply: ['navApply', 'subApply'],
+  ftb: ['navFtb', 'subFtb'],
+  editor: ['navEditor', 'subEditor'],
+  upgrade: ['navUpgrade', 'subUpgrade'],
+  glossary: ['navGlossary', 'subGlossary']
+};
+
+let uiLang = localStorage.getItem('mcl10n_ui_lang') || 'zh_cn';
+let targetLocale = localStorage.getItem('mcl10n_target_locale') || 'zh_cn';
+let theme = localStorage.getItem('mcl10n_theme') || 'dark';
+let activeTab = 'apply';
+let consoleOpen = false;
+let logs = [];
+let catalogList = [];
+let lastRegistrySummary = null;
+let glossaryData = {terms: [], disambiguation_rules: []};
+let edState = {ns: '', offset: 0, limit: 80, totalFiltered: 0, dirty: {}, rows: []};
+
+function t(k, ...args) {
+  const v = (I18N[uiLang] || I18N.zh_cn)[k];
+  return typeof v === 'function' ? v(...args) : (v ?? k);
+}
+function esc(s) {
+  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function addLog(msg, kind = 'ok', showToast = true) {
+  const ts = new Date().toLocaleTimeString();
+  logs.unshift(`[${ts}] ${msg}`);
+  if (logs.length > 200) logs.pop();
+  document.getElementById('logCount').textContent = logs.length;
+  document.getElementById('logLatest').textContent = msg;
+  document.getElementById('consoleBody').textContent = logs.join('\n');
+  if (showToast) {
+    const stack = document.getElementById('toastStack');
+    const div = document.createElement('div');
+    div.className = 'toast' + (kind === 'err' ? ' err' : (kind === 'warn' ? ' warn' : ''));
+    div.textContent = msg;
+    stack.appendChild(div);
+    setTimeout(() => { div.style.opacity = '0'; div.style.transition = 'opacity .2s'; setTimeout(() => div.remove(), 220); }, 3600);
+  }
+}
+
+function toggleConsole() {
+  consoleOpen = !consoleOpen;
+  document.getElementById('consoleBody').classList.toggle('hidden', !consoleOpen);
+  document.getElementById('consoleToggleTxt').textContent = consoleOpen ? t('consoleCollapse') : t('consoleExpand');
+}
+
+function applyTheme() {
+  document.documentElement.setAttribute('data-theme', theme);
+  document.getElementById('icTheme').innerHTML = theme === 'dark' ? '<use href="#ic-sun"/>' : '<use href="#ic-moon"/>';
+}
+function toggleTheme() {
+  theme = theme === 'dark' ? 'light' : 'dark';
+  localStorage.setItem('mcl10n_theme', theme);
+  applyTheme();
+}
+
+function applyUiLang() {
+  document.documentElement.lang = uiLang === 'zh_tw' ? 'zh-TW' : 'zh-CN';
+  document.title = t('pageTitle');
+  document.getElementById('uiBtnCn').classList.toggle('active', uiLang === 'zh_cn');
+  document.getElementById('uiBtnTw').classList.toggle('active', uiLang === 'zh_tw');
+  document.getElementById('locBtnCn').classList.toggle('active', targetLocale === 'zh_cn');
+  document.getElementById('locBtnTw').classList.toggle('active', targetLocale === 'zh_tw');
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.getAttribute('data-i18n');
+    const v = I18N[uiLang][k];
+    if (typeof v === 'string') el.textContent = v;
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+    const k = el.getAttribute('data-i18n-ph');
+    const v = I18N[uiLang][k];
+    if (typeof v === 'string') el.placeholder = v;
+  });
+  document.querySelectorAll('[data-i18n-title]').forEach(el => {
+    const k = el.getAttribute('data-i18n-title');
+    const v = I18N[uiLang][k];
+    if (typeof v === 'string') el.title = v;
+  });
+  const [tk, sk] = TAB_META[activeTab];
+  document.getElementById('topTitle').textContent = t(tk);
+  document.getElementById('topSub').textContent = t(sk);
+  document.getElementById('consoleToggleTxt').textContent = consoleOpen ? t('consoleCollapse') : t('consoleExpand');
+  updateSaveBtn();
+  if (lastRegistrySummary) renderRegistrySummary(lastRegistrySummary);
+}
+
+function setUiLang(lang) {
+  uiLang = lang === 'zh_tw' ? 'zh_tw' : 'zh_cn';
+  localStorage.setItem('mcl10n_ui_lang', uiLang);
+  applyUiLang();
+}
+
+function setTargetLocale(loc) {
+  targetLocale = loc === 'zh_tw' ? 'zh_tw' : 'zh_cn';
+  localStorage.setItem('mcl10n_target_locale', targetLocale);
+  applyUiLang();
+  addLog(t('toastLocale', targetLocale));
+  if (edState.ns) loadEditorPage(0);
+  if (activeTab === 'glossary') loadGlossary();
+}
+
+async function api(path, body) {
+  const res = await fetch(path, body ? {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)} : {});
+  const data = await res.json();
+  if (!res.ok || data.error) throw new Error(data.error || res.statusText);
+  return data;
+}
+
+function showTab(name) {
+  activeTab = name;
+  ['apply', 'ftb', 'editor', 'upgrade', 'glossary'].forEach(id => {
+    document.getElementById('tab-' + id).classList.toggle('hidden', id !== name);
+  });
+  document.querySelectorAll('.nav-item').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-tab') === name);
+  });
+  const [tk, sk] = TAB_META[name];
+  document.getElementById('topTitle').textContent = t(tk);
+  document.getElementById('topSub').textContent = t(sk);
+  if (name === 'upgrade' || name === 'editor') loadRegistry();
+  if (name === 'glossary') loadGlossary();
+}
+
+function switchApplySubtab(which) {
+  document.getElementById('stSup').classList.toggle('active', which === 'sup');
+  document.getElementById('stUnsup').classList.toggle('active', which === 'unsup');
+  document.getElementById('panelSup').classList.toggle('hidden', which !== 'sup');
+  document.getElementById('panelUnsup').classList.toggle('hidden', which !== 'unsup');
+}
+
+/* Library Management */
+function renderRegistrySummary(s) {
+  lastRegistrySummary = s;
+  document.getElementById('dockModCount').textContent = `${s.total_unique_namespaces} ${t('unitMods')}`;
+  const pathEl = document.getElementById('dockLibPath');
+  pathEl.textContent = s.library_dir || '—';
+  pathEl.title = s.library_dir || '';
+  document.getElementById('libPath').value = s.library_dir || '';
+  document.getElementById('regMetrics').innerHTML = t('regMetricHtml', s);
+}
+
+async function loadRegistry() {
+  try {
+    const d = await api('/api/registry');
+    renderRegistrySummary(d.summary);
+    catalogList = d.catalog || [];
+    renderSupportedCatalog();
+    renderEditorModList();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+function openLibModal() { document.getElementById('libModal').classList.remove('hidden'); }
+function closeLibModal() { document.getElementById('libModal').classList.add('hidden'); }
+async function pickLibrary() {
+  const d = await api('/api/pick-folder', {title: 'mc-l10n-library'});
+  if (d.path) document.getElementById('libPath').value = d.path;
+}
+async function mountLibrary() {
+  const p = document.getElementById('libPath').value.trim();
+  if (!p) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/use-library', {library_dir: p});
+    closeLibModal();
+    addLog(t('toastLibMounted', d.library_dir));
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function refreshCustom() {
+  try {
+    const d = await api('/api/refresh-library', {});
+    const rej = (d.rejected || []).length + (d.rejected_tw || []).length;
+    addLog(t('toastRefreshed', d.accepted_namespaces, d.accepted_tw_namespaces || 0, rej), rej ? 'warn' : 'ok');
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+/* View 1: Modpack Scanner & Packager */
+async function pickFolder() {
+  const d = await api('/api/pick-folder', {title: 'Target Folder'});
+  if (d.path) document.getElementById('instPath').value = d.path;
+}
+async function runStrictScan() {
+  const inst = document.getElementById('instPath').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const mode = document.getElementById('modeSel').value;
+  const recursive = document.getElementById('recChk').checked;
+  document.getElementById('btnMatch').disabled = true;
+  try {
+    const d = await api('/api/strict-scan', {instance: inst, mode, recursive, target_locale: targetLocale});
+    const b = d.already_localized_mods_count || 0;
+    const m = d.supported_mods_count || 0;
+    const u = d.unsupported_mods_count || 0;
+    const tot = Math.max(1, b + m + u);
+    document.getElementById('mBuiltinVal').textContent = b;
+    document.getElementById('mMatchedVal').textContent = m;
+    document.getElementById('mUnsupVal').textContent = u;
+    document.getElementById('mKeysVal').textContent = `${d.total_applied_keys} / ${d.total_applied_books}`;
+    document.getElementById('pbBuiltin').style.width = (b / tot * 100) + '%';
+    document.getElementById('pbMatched').style.width = (m / tot * 100) + '%';
+    document.getElementById('pbMissing').style.width = (u / tot * 100) + '%';
+    document.getElementById('cntSup').textContent = m;
+    document.getElementById('cntUnsup').textContent = u;
+    document.getElementById('applyEngineNote').textContent = d.tw_engine ? `${d.target_locale} · ${d.tw_engine}` : d.target_locale;
+
+    document.getElementById('supBody').innerHTML = (d.supported_rows || []).map(r => `
+      <tr>
+        <td class="mono">${esc(r.namespace)}</td>
+        <td><span class="tag tag-ok">${esc(r.tier)}</span></td>
+        <td style="color:var(--text-muted)">${esc((r.jars || []).join(', '))}</td>
+        <td class="num">${r.total_en}</td>
+        <td class="num" style="color:var(--accent);font-weight:600">${r.registry_applied}</td>
+      </tr>
+    `).join('') || `<tr><td colspan="5" class="empty-state">${t('emptyData')}</td></tr>`;
+
+    document.getElementById('unsupBody').innerHTML = (d.unsupported_rows || []).map(r => `
+      <tr>
+        <td class="mono">${esc(r.namespace)}</td>
+        <td style="color:var(--text-muted)">${esc((r.jars || []).join(', '))}</td>
+        <td class="num">${r.total_en}</td>
+        <td class="num" style="color:var(--warn)">${r.missing}</td>
+        <td><span class="tag tag-warn">${t('skipped')}</span></td>
+      </tr>
+    `).join('') || `<tr><td colspan="5" class="empty-state" style="color:var(--accent)">100% Covered</td></tr>`;
+
+    addLog(t('toastScanDone', d.target_locale, m, d.total_applied_keys, b, u));
+  } catch (e) { addLog(e.message, 'err'); }
+  finally { document.getElementById('btnMatch').disabled = false; }
+}
+
+async function runStrictPackage(install, outputInTarget) {
+  const inst = document.getElementById('instPath').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const mode = document.getElementById('modeSel').value;
+  const recursive = document.getElementById('recChk').checked;
+  try {
+    const d = await api('/api/strict-package', {instance: inst, mode, recursive, install, output_in_target: !!outputInTarget, target_locale: targetLocale});
+    addLog(t('toastPkgDone', d.target_locale, d.output_zip, d.namespaces, d.lang_keys));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+async function exportAiTask() {
+  const inst = document.getElementById('instPath').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const mode = document.getElementById('modeSel').value;
+  const recursive = document.getElementById('recChk').checked;
+  try {
+    const d = await api('/api/export-ai-task', {instance: inst, mode, recursive, target_locale: targetLocale});
+    addLog(t('toastExportAi', d.target_locale, d.mods_exported, d.total_missing_keys, d.out_dir));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+/* View 2: FTB Quests */
+async function pickFtbFolder() {
+  const d = await api('/api/pick-folder', {title: 'FTB Quests Instance'});
+  if (d.path) document.getElementById('ftbInst').value = d.path;
+}
+async function runFtbScan() {
+  const inst = document.getElementById('ftbInst').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/ftb-scan', {instance: inst, target_locale: targetLocale});
+    const tot = Math.max(1, d.entries_total || 0);
+    document.getElementById('ftbLayoutVal').textContent = d.layout;
+    document.getElementById('ftbHasVal').textContent = d.already_zh;
+    document.getElementById('ftbTmVal').textContent = d.tm_reusable;
+    document.getElementById('ftbMissVal').textContent = d.missing_entries;
+    document.getElementById('ftbPbHas').style.width = (d.already_zh / tot * 100) + '%';
+    document.getElementById('ftbPbTm').style.width = (d.tm_reusable / tot * 100) + '%';
+    document.getElementById('ftbPbMiss').style.width = (d.missing_entries / tot * 100) + '%';
+    document.getElementById('ftbBody').innerHTML = (d.chapters || []).map(c => `
+      <tr>
+        <td class="mono">${esc(c.file)}</td>
+        <td class="num">${c.total}</td>
+        <td class="num" style="color:var(--info)">${c.already_zh}</td>
+        <td class="num" style="color:var(--accent)">${c.tm_reusable}</td>
+        <td class="num" style="color:${c.missing > 0 ? 'var(--warn)' : 'var(--accent)'}">${c.missing}</td>
+      </tr>
+    `).join('') || `<tr><td colspan="5" class="empty-state">${t('emptyData')}</td></tr>`;
+    addLog(t('toastFtbScan', d.layout, d.target_locale, d.entries_total, d.already_zh, d.missing_entries));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function runFtbCn2Tw() {
+  const inst = document.getElementById('ftbInst').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/ftb-cn2tw', {instance: inst, overwrite: false});
+    addLog(t('toastFtbCn2Tw', d.converted_files, d.converted_entries));
+    setTargetLocale('zh_tw');
+    await runFtbScan();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function runFtbExportAi() {
+  const inst = document.getElementById('ftbInst').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const chapter = document.getElementById('ftbChapterFilter').value.trim();
+  try {
+    const d = await api('/api/ftb-export-ai', {instance: inst, chapter, target_locale: targetLocale});
+    document.getElementById('ftbTrDir').value = d.out_dir + '\\translated_ftb';
+    addLog(t('toastFtbExport', d.target_locale, d.files_exported, d.keys_exported, d.grounding_items_matched));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function runFtbApply() {
+  const inst = document.getElementById('ftbInst').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const trDir = document.getElementById('ftbTrDir').value.trim();
+  try {
+    const d = await api('/api/ftb-apply', {instance: inst, translated_dir: trDir, target_locale: targetLocale});
+    addLog(t('toastFtbApply', d.target_locale, d.patched_files, d.applied_entries));
+    await runFtbScan();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+/* View 3: CAT Split-Pane Visual Entry Editor */
+function renderEditorModList() {
+  const q = (document.getElementById('edModFilter').value || '').toLowerCase();
+  const filtered = catalogList.filter(x => !q || x.namespace.toLowerCase().includes(q));
+  document.getElementById('edModCount').textContent = filtered.length;
+  document.getElementById('edModList').innerHTML = filtered.slice(0, 180).map(m => `
+    <button class="cat-mod-btn ${m.namespace === edState.ns ? 'active' : ''}" onclick="selectEditorMod('${esc(m.namespace)}')">
+      <span class="cat-mod-name">${esc(m.namespace)}</span>
+      <span class="cat-mod-meta num">${m.keys}</span>
+    </button>
+  `).join('');
+}
+function selectEditorMod(ns) {
+  document.getElementById('edNs').value = ns;
+  loadEditorPage(0);
+}
+function toggleBatchDrawer() {
+  document.getElementById('batchDrawer').classList.toggle('hidden');
+}
+async function pickEdRefDir() {
+  const d = await api('/api/pick-folder', {title: 'en_us Source Folder'});
+  if (d.path) {
+    document.getElementById('edRefDir').value = d.path;
+    document.getElementById('edRefBadge').textContent = 'en_us: ' + d.path;
+    if (edState.ns) loadEditorPage(0);
+  }
+}
+function updateSaveBtn() {
+  const n = Object.keys(edState.dirty).length;
+  const dst = targetLocale === 'zh_tw' ? 'user_custom_zh_tw' : 'user_custom';
+  const el = document.getElementById('btnEdSaveTxt');
+  if (el) el.textContent = t('saveBtn', dst, n);
+}
+async function loadEditorPage(offset) {
+  const ns = document.getElementById('edNs').value.trim();
+  if (!ns) return addLog(t('errNeedNs'), 'warn');
+  const query = document.getElementById('edSearch').value.trim();
+  const only_custom = document.getElementById('edOnlyCustom').checked;
+  const source_folder = document.getElementById('edRefDir').value.trim();
+  try {
+    const d = await api('/api/editor/load', {namespace: ns, query, only_custom, source_folder, offset, limit: edState.limit, target_locale: targetLocale});
+    edState = {ns, offset: d.offset, limit: d.limit, totalFiltered: d.filtered_count, dirty: {}, rows: d.rows};
+    updateSaveBtn();
+    renderEditorModList();
+    const endIdx = Math.min(d.offset + d.rows.length, d.filtered_count);
+    document.getElementById('edMeta').textContent = `${ns} [${d.target_locale}] · ${d.filtered_count ? d.offset + 1 : 0}–${endIdx} / ${d.filtered_count} (total ${d.total_all_keys}, custom ${d.custom_keys_count})`;
+    const tierTag = (st) => {
+      if (st === 'user_custom_zh_tw') return `<span class="tag tag-warn">${t('tierUserTw')}</span>`;
+      if (st === 'user_custom') return `<span class="tag tag-info">${t('tierUser')}</span>`;
+      if (st === 'tier1_curated') return `<span class="tag tag-ok">${t('tierT1')}</span>`;
+      if (st === 'tier2_cfpa_verified') return `<span class="tag">${t('tierT2')}</span>`;
+      return `<span class="tag">${t('tierEn')}</span>`;
+    };
+    document.getElementById('edBody').innerHTML = d.rows.map((r, i) => `
+      <div class="cat-row" id="cat-row-${i}">
+        <div class="cat-key">${esc(r.key)}</div>
+        <div class="cat-en">${esc(r.en || '—')}</div>
+        <div><input class="cat-input" type="text" value="${esc(r.effective_zh)}" data-row="${i}" data-key="${esc(r.key)}" oninput="onEdInput(this)" /></div>
+        <div style="display:flex;align-items:center;gap:6px;justify-content:flex-end">
+          ${tierTag(r.source_tier)}
+          ${r.has_custom ? `<button class="btn btn-sm btn-ghost" title="${t('resetBtn')}" onclick="resetSingleKey('${esc(r.key)}')"><svg class="ic ic-sm"><use href="#ic-undo"/></svg></button>` : ''}
+        </div>
+      </div>
+    `).join('') || `<div class="empty-state">${t('emptyData')}</div>`;
+    addLog(t('toastEdLoaded', ns, d.target_locale, d.filtered_count), 'ok', false);
+  } catch (e) { addLog(e.message, 'err'); }
+}
+function onEdInput(el) {
+  const k = el.getAttribute('data-key');
+  const idx = el.getAttribute('data-row');
+  edState.dirty[k] = el.value;
+  document.getElementById('cat-row-' + idx).classList.add('dirty');
+  updateSaveBtn();
+}
+function edPrevPage() { if (edState.offset > 0) loadEditorPage(Math.max(0, edState.offset - edState.limit)); }
+function edNextPage() { if (edState.offset + edState.limit < edState.totalFiltered) loadEditorPage(edState.offset + edState.limit); }
+async function saveEditorDirty() {
+  if (!Object.keys(edState.dirty).length) return addLog(t('errNoDirty'), 'warn');
+  const source_folder = document.getElementById('edRefDir').value.trim();
+  try {
+    const d = await api('/api/editor/save', {namespace: edState.ns, updates: edState.dirty, resets: [], source_folder, target_locale: targetLocale});
+    addLog(t('toastEdSaved', edState.ns, d.target_locale, d.saved_count, d.rejected.length), d.rejected.length ? 'warn' : 'ok');
+    if (d.rejected.length) addLog(JSON.stringify(d.rejected), 'warn', false);
+    await loadEditorPage(edState.offset);
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function resetSingleKey(key) {
+  try {
+    await api('/api/editor/save', {namespace: edState.ns, updates: {}, resets: [key], target_locale: targetLocale});
+    addLog(t('toastEdReset', key));
+    await loadEditorPage(edState.offset);
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function runBatchReplace(previewOnly) {
+  const ns = document.getElementById('edNs').value.trim();
+  const find_text = document.getElementById('edFind').value;
+  const replace_text = document.getElementById('edRepl').value;
+  if (!ns) return addLog(t('errNeedNs'), 'warn');
+  if (!find_text) return addLog(t('errNeedFind'), 'warn');
+  const source_folder = document.getElementById('edRefDir').value.trim();
+  try {
+    const d = await api('/api/editor/batch-replace', {namespace: ns, find_text, replace_text, preview_only: previewOnly, source_folder, target_locale: targetLocale});
+    if (previewOnly) {
+      const sampleText = (d.samples || []).slice(0, 6).map(s => `${s.key}: "${s.before}" -> "${s.after}"`).join('\n');
+      addLog(t('toastBatchPrev', ns, d.matched_count) + (sampleText ? '\n' + sampleText : ''));
+    } else {
+      addLog(t('toastBatchOk', ns, d.saved_count));
+      await loadEditorPage(0);
+      await loadRegistry();
+    }
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+/* View 4: Catalog & Upgrade */
+function renderSupportedCatalog() {
+  const q = (document.getElementById('modSearch').value || '').toLowerCase();
+  const rows = catalogList.filter(x => !q || x.namespace.toLowerCase().includes(q) || (x.source || '').toLowerCase().includes(q));
+  document.getElementById('catCountNote').textContent = `${Math.min(rows.length, 200)} / ${rows.length}`;
+  document.getElementById('catBody').innerHTML = rows.slice(0, 200).map(r => `
+    <tr>
+      <td class="mono">${esc(r.namespace)}</td>
+      <td><span class="tag ${r.tier.includes('繁') ? 'tag-warn' : (r.tier.includes('AI') ? 'tag-info' : 'tag-ok')}">${esc(r.tier)}</span></td>
+      <td class="num">${r.keys}</td>
+      <td style="color:var(--text-muted)">${esc(r.source || '')}</td>
+    </tr>
+  `).join('');
+}
+async function upgradeCfpa() {
+  try {
+    const d = await api('/api/upgrade-cfpa', {});
+    addLog(`CFPA Tier 2: ${d.namespaces_verified} / ${d.keys_verified}`);
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function ingestCurated() {
+  const dir = document.getElementById('ingestDir').value.trim();
+  if (!dir) return addLog(t('errNeedFolder'), 'warn');
+  const target_tier = document.getElementById('ingestTier').value;
+  try {
+    const d = await api('/api/ingest-curated', {from_dir: dir, target_tier});
+    addLog(`${d.tier}: +${d.namespaces_ingested} / ${d.total_keys}`);
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+/* View 5: Glossary */
+async function loadGlossary() {
+  try {
+    glossaryData = await api('/api/glossary?locale=' + encodeURIComponent(targetLocale));
+    const rules = glossaryData.disambiguation_rules || [];
+    document.getElementById('cntDisambig').textContent = rules.length;
+    document.getElementById('disambigBody').innerHTML = rules.map(r => `
+      <tr><td class="mono" style="font-weight:600">${esc(r.en)}</td><td>${esc(r.context_mapping)}</td></tr>
+    `).join('');
+    renderGlossary();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+function renderGlossary() {
+  const q = (document.getElementById('termSearch').value || '').toLowerCase();
+  const rows = (glossaryData.terms || []).filter(x => !q || x.en.toLowerCase().includes(q) || x.zh_cn.includes(q) || (x.category || '').toLowerCase().includes(q));
+  document.getElementById('cntTerms').textContent = rows.length;
+  document.getElementById('gBody').innerHTML = rows.map(x => `
+    <tr>
+      <td style="font-weight:600">${esc(x.en)}</td>
+      <td style="color:var(--accent);font-weight:600">${esc(x.zh_cn)}</td>
+      <td class="mono" style="font-size:11.5px;color:var(--text-secondary)">${esc(x.category || '')}</td>
+      <td style="color:var(--text-muted)">${esc(x.note || '')}</td>
+    </tr>
+  `).join('');
+}
+
+/* Keyboard Shortcut: Ctrl+S in Visual Editor */
+document.addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's' && activeTab === 'editor') {
+    e.preventDefault();
+    saveEditorDirty();
+  }
+});
+
+applyTheme();
+applyUiLang();
+loadRegistry();
+</script>
+</body>
+</html>

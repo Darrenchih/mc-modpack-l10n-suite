@@ -1,3 +1,3 @@
-"""Universal Minecraft Modpack Localization Toolkit (v3.4.0 — Bilingual zh_cn & Taiwan zh_tw)."""
+"""Universal Minecraft Modpack Localization Toolkit (v3.5.0 — Engineered Workbench UI + Bilingual zh_cn & zh_tw)."""
 
-__version__ = "3.4.0"
+__version__ = "3.5.0"
