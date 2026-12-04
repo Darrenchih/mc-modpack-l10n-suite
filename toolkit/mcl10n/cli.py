@@ -8,7 +8,7 @@ import os
 
 from . import __version__
 from .cfpa import ensure_cfpa_packs, load_cfpa_corpus, match_cfpa_for_namespace
-from .ftbquests import apply_ftb_translations, export_ftb_ai_task_bundle, scan_ftb_quests
+from .ftbquests import apply_ftb_translations, convert_ftb_cn_to_tw, export_ftb_ai_task_bundle, scan_ftb_quests
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .popular_crawler import crawl_popular_mods
 from .registry import VerifiedModRegistry, resolve_default_library_dir, save_toolkit_library_path
@@ -31,14 +31,16 @@ def cmd_use_library(args: argparse.Namespace) -> int:
 
 
 def cmd_refresh_library(args: argparse.Namespace) -> int:
-    """Validate and activate any new translations added by the user or their AI in packs/user_custom/."""
+    """Validate and activate any new translations added by the user or their AI in packs/user_custom/ & packs/user_custom_zh_tw/."""
     reg = VerifiedModRegistry(args.library)
     res = reg.refresh_user_custom()
     print(f"独立翻译库路径: {reg.registry_dir}")
-    print(f"已校验激活 packs/user_custom/: {res['accepted_namespaces']} 个模组 / {res['total_keys']} 条纯简中词条")
-    if res["rejected"]:
-        print(f"拦截了 {len(res['rejected'])} 个不合格文件:")
-        for r in res["rejected"]:
+    print(f"已校验激活 packs/user_custom/ (zh_cn): {res['accepted_namespaces']} 个模组 / {res['total_keys']} 条纯简中词条")
+    print(f"已校验激活 packs/user_custom_zh_tw/ (zh_tw): {res.get('accepted_tw_namespaces', 0)} 个模组 / {res.get('total_tw_keys', 0)} 条纯繁中词条")
+    all_rej = list(res["rejected"]) + list(res.get("rejected_tw", []))
+    if all_rej:
+        print(f"拦截了 {len(all_rej)} 个不合格文件:")
+        for r in all_rej:
             print(f"  - {r['file']}: {r['error']}")
         return 1
     return 0
@@ -48,44 +50,56 @@ def cmd_export_ai_task(args: argparse.Namespace) -> int:
     """Export an AI-ready task bundle (PROMPT_FOR_YOUR_AI.md + pending_en/*.json) for user's own AI."""
     scan = scan_target_folder(args.target, recursive=not args.no_recursive)
     reg = VerifiedModRegistry(args.library)
-    res = reg.export_ai_task_bundle(scan, args.out_dir, mode=args.mode)
-    print(f"已导出 AI 待译任务包至: {res['out_dir']}")
+    res = reg.export_ai_task_bundle(scan, args.out_dir, mode=args.mode, target_locale=args.locale)
+    print(f"已导出 AI 待译任务包 ({res['target_locale']}) 至: {res['out_dir']}")
     print(f"待译模组: {res['mods_exported']} 个 / 实缺词条: {res['total_missing_keys']} 条")
     print(f"请将 {res['prompt_file']} 与 pending_en/ 交给你的 AI，输出文件放入: {res['target_user_custom_dir']}")
     return 0
 
 
 def cmd_apply_verified(args: argparse.Namespace) -> int:
-    """Strict allowlist + targeted folder mode: ONLY localize verified mods/keys that lack zh_cn."""
+    """Strict allowlist + targeted folder mode: ONLY localize verified mods/keys that lack target locale."""
     scan = scan_target_folder(args.target, recursive=not args.no_recursive)
     reg = VerifiedModRegistry(args.library)
-    res = reg.match_instance_strict(scan, mode=args.mode, override_builtin=args.override_builtin)
-
-    print(f"=== 定向文件夹 + 严格白名单模式 ({args.mode}, 跳过已自带完整汉化={not args.override_builtin}) ===")
+    res = reg.match_instance_strict(
+        scan,
+        mode=args.mode,
+        override_builtin=args.override_builtin,
+        target_locale=args.locale,
+    )
+    loc = res["target_locale"]
+    loc_label = "繁體中文・台灣正體 (zh_tw)" if loc == "zh_tw" else "简体中文 (zh_cn)"
+    print(f"=== 定向文件夹 + 严格白名单模式 ({args.mode}, 目标={loc_label}, 跳过已自带完整汉化={not args.override_builtin}) ===")
+    if loc == "zh_tw":
+        print(f"繁中转换引擎: {res.get('tw_engine', '')} + 台湾 Minecraft 官方词库覆写 (逐模组独立检测 lang/zh_tw.json)")
     print(f"挂载翻译库: {reg.registry_dir}")
     print(f"选定目录: {scan.instance_dir} (共发现 {scan.jar_count} 个 .jar)")
-    print(f"已自带完整汉化（自动跳过不覆盖）: {res['already_localized_mods_count']} 个命名空间")
-    print(f"已验证支持且缺简中（将补充汉化）: {res['supported_mods_count']} 个命名空间 / {res['total_applied_keys']} 条词条 / {res['total_applied_books']} 份手册")
-    print(f"未收录模组（已严格跳过）: {res['unsupported_mods_count']} 个命名空间")
+    print(f"已自带完整 {loc}（自动跳过不覆盖）: {res['already_localized_mods_count']} 个命名空间")
+    print(f"已验证支持且缺 {loc}（将补充汉化）: {res['supported_mods_count']} 个命名空间 / {res['total_applied_keys']} 条词条 / {res['total_applied_books']} 份手册")
+    print(f"未收录且无内置中文（已严格跳过）: {res['unsupported_mods_count']} 个命名空间")
 
     out_zip = args.output_zip
     if not out_zip and args.install:
         safe = (scan.modpack_name or "SelectedFolder").replace(" ", "_")
-        out_zip = os.path.join(DEFAULT_ROOT, "workspace", "dist", f"{safe}-Verified-ZH_CN.zip")
+        out_zip = os.path.join(DEFAULT_ROOT, "workspace", "dist", f"{safe}-Verified-{loc.upper()}.zip")
 
     if out_zip:
+        desc = args.description
+        if loc == "zh_tw" and desc == "MC 已验证模组简体中文汉化包 (Verified-Only)":
+            desc = "MC 已驗證模組繁體中文（台灣正體）漢化包 (Verified-Only)"
         info = build_resource_pack(
             out_zip,
             lang_files=res["matched_lang"],
             extra_assets=res["matched_books"],
             mc_version=scan.mc_version or "1.20.1",
-            description=args.description,
+            description=desc,
+            target_locale=loc,
         )
-        print(f"已生成定向白名单汉化资源包: {info['output_zip']} ({info['size_bytes']/1024:.1f} KB)")
+        print(f"已生成定向白名单汉化资源包 ({loc}): {info['output_zip']} ({info['size_bytes']/1024:.1f} KB)")
         if args.install:
             if os.path.isfile(os.path.join(scan.instance_dir, "options.txt")):
-                inst_res = install_resource_pack_and_enable(scan.instance_dir, out_zip)
-                print(f"已安装并启用: {inst_res['installed_zip']} | 一键回滚脚本: {inst_res['rollback_script']}")
+                inst_res = install_resource_pack_and_enable(scan.instance_dir, out_zip, target_locale=loc)
+                print(f"已安装并启用 ({inst_res['language_set']}): {inst_res['installed_zip']} | 一键回滚脚本: {inst_res['rollback_script']}")
             else:
                 print("提示：选定目录为独立资料夹（非完整整合包根目录），已直接输出资源包至上述路径，未改动外部配置。")
     return 0
@@ -226,14 +240,17 @@ def cmd_validate(args: argparse.Namespace) -> int:
 def cmd_ftb_scan(args: argparse.Namespace) -> int:
     """Scan any modpack's FTB Quests (auto-detects v21+ lang/ vs legacy inline SNBT)."""
     reg = VerifiedModRegistry(args.library)
-    res = scan_ftb_quests(args.target, reg)
-    print(f"=== 通用 FTB Quests 任务书扫描 ===")
+    res = scan_ftb_quests(args.target, reg, target_locale=args.locale)
+    loc = res["target_locale"]
+    print(f"=== 通用 FTB Quests 任务书扫描 ({loc}) ===")
     print(f"检测架构: {res['layout']} | 目录: {res['quests_dir'] or '未找到'}")
     print(
         f"章节/文件数: {res['files_total']} | 总词条: {res['entries_total']} | "
-        f"已有简中: {res['already_zh']} | 句库记忆可复用: {res['tm_reusable']} | "
+        f"已有 {loc}: {res['already_zh']} | 句库记忆可复用: {res['tm_reusable']} | "
         f"实缺待译: {res['missing_entries']} (当前覆盖率 {res['coverage_pct']}%)"
     )
+    if loc == "zh_tw" and res.get("has_zh_cn_files", 0) > 0:
+        print(f"提示：检测到 {res['has_zh_cn_files']} 个已有 lang/zh_cn/ 文件，可运行 `ftb-cn2tw` 一键转为台湾正体 lang/zh_tw/！")
     if res["chapters"]:
         print("缺漏最多的前 15 个章节/文件:")
         for ch in res["chapters"][:15]:
@@ -242,11 +259,22 @@ def cmd_ftb_scan(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_ftb_cn2tw(args: argparse.Namespace) -> int:
+    """One-click convert existing FTB Quests v21+ lang/zh_cn/ to authentic Taiwan Traditional lang/zh_tw/."""
+    reg = VerifiedModRegistry(args.library)
+    res = convert_ftb_cn_to_tw(args.target, reg, overwrite_existing_tw=args.overwrite)
+    print(
+        f"FTB 任务书一键转台湾正体完成 ({res['tw_engine']}): "
+        f"转换 {res['converted_files']} 文件 / {res['converted_entries']} 条 -> {res['tw_dir']}"
+    )
+    return 0
+
+
 def cmd_ftb_export_ai(args: argparse.Namespace) -> int:
     """Export an AI-ready FTB Quests task bundle with Mod Item Grounding + Dual Glossaries."""
     reg = VerifiedModRegistry(args.library)
-    res = export_ftb_ai_task_bundle(args.target, args.out_dir, reg, chapter_filter=args.chapter)
-    print(f"已导出通用 FTB 任务书 AI 待译包: {res['out_dir']}")
+    res = export_ftb_ai_task_bundle(args.target, args.out_dir, reg, chapter_filter=args.chapter, target_locale=args.locale)
+    print(f"已导出通用 FTB 任务书 AI 待译包 ({res['target_locale']}): {res['out_dir']}")
     print(
         f"格式: {res['layout']} | 导出章节: {res['files_exported']} 个 | 待译词条: {res['keys_exported']} 条 | "
         f"自动对齐游戏内真实物品名: {res['grounding_items_matched']} 条 | 提示词: {res['prompt_file']}"
@@ -257,9 +285,9 @@ def cmd_ftb_export_ai(args: argparse.Namespace) -> int:
 def cmd_ftb_apply(args: argparse.Namespace) -> int:
     """Validate & apply translated FTB Quests JSONs safely (with backup + TM persistence)."""
     reg = VerifiedModRegistry(args.library)
-    res = apply_ftb_translations(args.target, args.translated_dir, reg, save_to_tm=not args.no_tm)
+    res = apply_ftb_translations(args.target, args.translated_dir, reg, save_to_tm=not args.no_tm, target_locale=args.locale)
     print(
-        f"FTB 任务书应用完成 ({res['layout']}): 更新 {res['patched_files']} 文件 / "
+        f"FTB 任务书应用完成 ({res['layout']} / {res['target_locale']}): 更新 {res['patched_files']} 文件 / "
         f"应用 {res['applied_entries']} 条 | 拦截异常 {res['rejected_count']} 条 | "
         f"SNBT 语法错 {len(res['syntax_errors'])} | 翻译记忆库累计 {res['tm_total_entries']} 条"
     )
@@ -290,14 +318,16 @@ def build_parser() -> argparse.ArgumentParser:
     s_ai.add_argument("target", help="目标整合包或独立模组资料夹")
     s_ai.add_argument("-o", "--out-dir", required=True, help="AI 任务包输出目录")
     s_ai.add_argument("--mode", choices=["user_only", "tier1_only", "all_verified"], default="all_verified")
+    s_ai.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标汉化语言 (zh_cn / zh_tw)")
     s_ai.add_argument("--no-recursive", action="store_true")
     s_ai.set_defaults(func=cmd_export_ai_task)
 
-    s0 = sub.add_parser("apply-verified", help="【推荐】定向文件夹 + 严格白名单模式：只汉化选定资料夹内缺失简中且已验证的模组")
+    s0 = sub.add_parser("apply-verified", help="【推荐】定向文件夹 + 严格白名单模式：只汉化选定资料夹内缺失目标语言且已验证的模组")
     s0.add_argument("target", help="任意目标资料夹路径（完整整合包目录或单独的 mods/.jar 文件夹）")
     s0.add_argument("--mode", choices=["user_only", "tier1_only", "all_verified"], default="tier1_only")
+    s0.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标汉化语言 (zh_cn 简体中文 / zh_tw 台灣正體)")
     s0.add_argument("--no-recursive", action="store_true")
-    s0.add_argument("--override-builtin", action="store_true", help="强制覆盖模组自带 zh_cn（默认关闭：自动跳过已汉化模组）")
+    s0.add_argument("--override-builtin", action="store_true", help="强制覆盖模组自带目标语言（默认关闭：自动跳过已汉化模组）")
     s0.add_argument("-o", "--output-zip", default="")
     s0.add_argument("--description", default="MC 已验证模组简体中文汉化包 (Verified-Only)")
     s0.add_argument("--install", action="store_true")
@@ -352,21 +382,29 @@ def build_parser() -> argparse.ArgumentParser:
 
     s_ftb1 = sub.add_parser("ftb-scan", help="【通用FTB】自动识别 1.16–1.21+ FTB Quests 并统计各章节缺漏与句库复用")
     s_ftb1.add_argument("target", help="整合包根目录或 config/ftbquests/quests 目录")
+    s_ftb1.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标语言 (zh_cn / zh_tw)")
     s_ftb1.set_defaults(func=cmd_ftb_scan)
+
+    s_ftb_tw = sub.add_parser("ftb-cn2tw", help="【通用FTB】将 1.21+ 现有 lang/zh_cn/ 一键精校转为台湾正体 lang/zh_tw/")
+    s_ftb_tw.add_argument("target", help="整合包根目录或 config/ftbquests/quests 目录")
+    s_ftb_tw.add_argument("--overwrite", action="store_true", help="覆盖已存在的 zh_tw 词条")
+    s_ftb_tw.set_defaults(func=cmd_ftb_cn2tw)
 
     s_ftb2 = sub.add_parser("ftb-export-ai", help="【通用FTB】导出带「游戏内真实物品中文名对齐+双精校术语表」的 AI 任务包")
     s_ftb2.add_argument("target", help="整合包根目录")
     s_ftb2.add_argument("-o", "--out-dir", required=True, help="导出目录")
     s_ftb2.add_argument("--chapter", default="", help="可选：只导出路径含该关键词的章节（如 aether / mekanism）")
+    s_ftb2.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标语言 (zh_cn / zh_tw)")
     s_ftb2.set_defaults(func=cmd_ftb_export_ai)
 
-    s_ftb3 = sub.add_parser("ftb-apply", help="【通用FTB】校验并无损写回 FTB 任务译文（1.21+写lang/zh_cn；旧版自动备份回滚）")
+    s_ftb3 = sub.add_parser("ftb-apply", help="【通用FTB】校验并无损写回 FTB 任务译文（1.21+写lang/<locale>；旧版自动备份回滚）")
     s_ftb3.add_argument("target", help="整合包根目录")
     s_ftb3.add_argument("translated_dir", help="AI 译完的 translated_ftb 目录（空字符串则仅应用句库记忆复用）")
+    s_ftb3.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标语言 (zh_cn / zh_tw)")
     s_ftb3.add_argument("--no-tm", action="store_true", help="不写入跨包翻译记忆库")
     s_ftb3.set_defaults(func=cmd_ftb_apply)
 
-    s6 = sub.add_parser("serve", help="启动本地浏览器可视化汉化工作台 (v3.2)")
+    s6 = sub.add_parser("serve", help=f"启动本地浏览器可视化汉化工作台 (v{__version__})")
     s6.add_argument("--host", default="127.0.0.1")
     s6.add_argument("--port", type=int, default=8765)
     s6.add_argument("--no-browser", action="store_true")

@@ -37,11 +37,14 @@ class ModpackScanResult:
     mod_en: dict[str, dict[str, str]] = field(default_factory=dict)
     # namespace -> {key: zh_cn_str} (from mod jars)
     mod_zh: dict[str, dict[str, str]] = field(default_factory=dict)
+    # namespace -> {key: zh_tw_str} (from mod jars, scanned independently from zh_cn!)
+    mod_zh_tw: dict[str, dict[str, str]] = field(default_factory=dict)
     # namespace -> list of jar filenames
     ns_jars: dict[str, list[str]] = field(default_factory=dict)
     # enabled/local resourcepack overrides: namespace -> {key: en_us_str}
     rp_en: dict[str, dict[str, str]] = field(default_factory=dict)
     rp_zh: dict[str, dict[str, str]] = field(default_factory=dict)
+    rp_zh_tw: dict[str, dict[str, str]] = field(default_factory=dict)
     rp_sources: dict[str, list[str]] = field(default_factory=dict)
     # patchouli_books missing zh_cn: list of {jar, en_path, zh_path}
     patchouli_books: list[dict[str, Any]] = field(default_factory=list)
@@ -117,14 +120,27 @@ def scan_instance(instance_dir: str, *, include_rp_overrides: bool = True) -> Mo
                                 }
                                 if clean:
                                     res.mod_zh.setdefault(ns, {}).update(clean)
+                        elif nl.endswith("/lang/zh_tw.json") and len(parts) == 4:
+                            data = safe_load_json_bytes(z.read(n))
+                            if isinstance(data, dict):
+                                clean = {
+                                    str(k): v
+                                    for k, v in data.items()
+                                    if isinstance(v, str) and v.strip()
+                                }
+                                if clean:
+                                    res.mod_zh_tw.setdefault(ns, {}).update(clean)
                         elif "patchouli_books/" in nl and "/en_us/" in nl and nl.endswith(".json"):
                             zh_path = re.sub(r"/en_us/", "/zh_cn/", n, flags=re.IGNORECASE)
+                            zh_tw_path = re.sub(r"/en_us/", "/zh_tw/", n, flags=re.IGNORECASE)
                             res.patchouli_books.append({
                                 "jar": jar_name,
                                 "namespace": ns,
                                 "en_path": n,
                                 "zh_path": zh_path,
+                                "zh_tw_path": zh_tw_path,
                                 "has_builtin_zh": zh_path.lower() in lower_set,
+                                "has_builtin_zh_tw": zh_tw_path.lower() in lower_set,
                             })
                         elif (
                             "/lang/" not in nl
@@ -133,12 +149,15 @@ def scan_instance(instance_dir: str, *, include_rp_overrides: bool = True) -> Mo
                             and nl.endswith((".json", ".txt", ".md"))
                         ):
                             zh_path = re.sub(r"en_us", "zh_cn", n, flags=re.IGNORECASE)
+                            zh_tw_path = re.sub(r"en_us", "zh_tw", n, flags=re.IGNORECASE)
                             res.other_books.append({
                                 "jar": jar_name,
                                 "namespace": ns,
                                 "en_path": n,
                                 "zh_path": zh_path,
+                                "zh_tw_path": zh_tw_path,
                                 "has_builtin_zh": zh_path.lower() in lower_set,
+                                "has_builtin_zh_tw": zh_tw_path.lower() in lower_set,
                             })
             except Exception:
                 continue
@@ -149,7 +168,8 @@ def scan_instance(instance_dir: str, *, include_rp_overrides: bool = True) -> Mo
         enabled_rps = _read_enabled_resourcepacks(instance_dir)
         if os.path.isdir(rp_dir):
             for item in sorted(os.listdir(rp_dir)):
-                if item.lower().startswith(("otherworld-dnd-zh", "zh_cn_", "minecraft-mod-language")):
+                low_item = item.lower()
+                if low_item.startswith(("otherworld-dnd-zh", "zh_cn_", "zh_tw_", "minecraft-mod-language")) or "-verified-zh_" in low_item:
                     continue
                 if enabled_rps and f"file/{item}" not in enabled_rps:
                     continue
@@ -257,14 +277,40 @@ def scan_target_folder(folder_dir: str, *, recursive: bool = True) -> ModpackSca
                             clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
                             if clean:
                                 res.mod_zh.setdefault(ns, {}).update(clean)
+                    elif nl.endswith("/lang/zh_tw.json") and len(parts) == 4:
+                        data = safe_load_json_bytes(z.read(n))
+                        if isinstance(data, dict):
+                            clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
+                            if clean:
+                                res.mod_zh_tw.setdefault(ns, {}).update(clean)
                     elif "patchouli_books/" in nl and "/en_us/" in nl and nl.endswith(".json"):
                         zh_path = re.sub(r"/en_us/", "/zh_cn/", n, flags=re.IGNORECASE)
+                        zh_tw_path = re.sub(r"/en_us/", "/zh_tw/", n, flags=re.IGNORECASE)
                         res.patchouli_books.append({
                             "jar": jar_name,
                             "namespace": ns,
                             "en_path": n,
                             "zh_path": zh_path,
+                            "zh_tw_path": zh_tw_path,
                             "has_builtin_zh": zh_path.lower() in lower_set,
+                            "has_builtin_zh_tw": zh_tw_path.lower() in lower_set,
+                        })
+                    elif (
+                        "/lang/" not in nl
+                        and "patchouli_books/" not in nl
+                        and "en_us" in nl
+                        and nl.endswith((".json", ".txt", ".md"))
+                    ):
+                        zh_path = re.sub(r"en_us", "zh_cn", n, flags=re.IGNORECASE)
+                        zh_tw_path = re.sub(r"en_us", "zh_tw", n, flags=re.IGNORECASE)
+                        res.other_books.append({
+                            "jar": jar_name,
+                            "namespace": ns,
+                            "en_path": n,
+                            "zh_path": zh_path,
+                            "zh_tw_path": zh_tw_path,
+                            "has_builtin_zh": zh_path.lower() in lower_set,
+                            "has_builtin_zh_tw": zh_tw_path.lower() in lower_set,
                         })
         except Exception:
             continue
@@ -312,6 +358,12 @@ def _scan_rp_zip(zip_path: str, pack_name: str, res: ModpackScanResult) -> None:
                             clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
                             if clean:
                                 res.rp_zh.setdefault(ns, {}).update(clean)
+                    elif nl.endswith("/lang/zh_tw.json"):
+                        data = safe_load_json_bytes(z.read(n))
+                        if isinstance(data, dict):
+                            clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
+                            if clean:
+                                res.rp_zh_tw.setdefault(ns, {}).update(clean)
     except Exception:
         pass
 
@@ -343,6 +395,14 @@ def _scan_rp_dir(dir_path: str, pack_name: str, res: ModpackScanResult) -> None:
                 clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
                 if clean:
                     res.rp_zh.setdefault(ns, {}).update(clean)
+        tw_f = os.path.join(lang_dir, "zh_tw.json")
+        if os.path.isfile(tw_f):
+            with open(tw_f, "rb") as f:
+                data = safe_load_json_bytes(f.read())
+            if isinstance(data, dict):
+                clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
+                if clean:
+                    res.rp_zh_tw.setdefault(ns, {}).update(clean)
 
 
 def build_summary_dict(

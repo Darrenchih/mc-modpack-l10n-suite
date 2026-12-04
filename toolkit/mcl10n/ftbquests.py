@@ -27,7 +27,7 @@ import re
 from typing import Any
 
 from .packager import backup_file_if_needed, write_rollback_script
-from .registry import VerifiedModRegistry, has_traditional_chinese
+from .registry import VerifiedModRegistry, has_traditional_chinese, normalize_locale
 from .scanner import scan_instance
 from .snbt import (
     _escape_snbt_string,
@@ -37,6 +37,7 @@ from .snbt import (
     extract_snbt_spans,
     validate_snbt_syntax,
 )
+from .zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
 
 COLOR_CODE_RE = re.compile(r"[&§][0-9a-fk-or]", re.IGNORECASE)
 IMAGE_TAG_RE = re.compile(r"\{(?:image:|@)[^}]*\}")
@@ -175,13 +176,18 @@ def _is_translatable_ftb_text(s: str) -> bool:
     return bool(re.search(r"[A-Za-z]", cleaned))
 
 
-def validate_ftb_translation(src: str, dst: str) -> list[str]:
-    """Strict FTB Quests format guard."""
+def validate_ftb_translation(src: str, dst: str, *, target_locale: str = "zh_cn") -> list[str]:
+    """Strict FTB Quests format guard (locale-aware for zh_cn & zh_tw)."""
+    loc = normalize_locale(target_locale)
     errs: list[str] = []
     if not isinstance(dst, str) or not dst.strip():
         return ["EMPTY_TRANSLATION"]
-    if has_traditional_chinese(dst):
-        errs.append("TRADITIONAL_CHINESE_DETECTED")
+    if loc == "zh_tw":
+        if has_simplified_chinese(dst):
+            errs.append("SIMPLIFIED_CHINESE_DETECTED")
+    else:
+        if has_traditional_chinese(dst):
+            errs.append("TRADITIONAL_CHINESE_DETECTED")
     src_imgs = IMAGE_TAG_RE.findall(src)
     dst_imgs = IMAGE_TAG_RE.findall(dst)
     if src_imgs != dst_imgs:
@@ -192,31 +198,54 @@ def validate_ftb_translation(src: str, dst: str) -> list[str]:
 class FtbTranslationMemory:
     """Cross-modpack persistent FTB Quests sentence translation memory stored in external mc-l10n-library/ftb_tm/."""
 
-    def __init__(self, library_dir: str):
+    def __init__(
+        self,
+        library_dir: str,
+        *,
+        target_locale: str = "zh_cn",
+        tw_converter: TaiwanTraditionalConverter | None = None,
+    ):
+        self.loc = normalize_locale(target_locale)
+        self.tw_converter = tw_converter
         self.tm_dir = os.path.join(library_dir, "ftb_tm")
-        self.tm_path = os.path.join(self.tm_dir, "tm_zh_cn.json")
+        self.tm_path = os.path.join(self.tm_dir, f"tm_{self.loc}.json")
         self.entries: dict[str, dict[str, str]] = {}
+        self.cn_fallback: dict[str, dict[str, str]] = {}
         if os.path.isfile(self.tm_path):
             try:
                 with open(self.tm_path, "r", encoding="utf-8") as f:
                     self.entries = json.load(f)
             except Exception:
                 self.entries = {}
+        if self.loc == "zh_tw":
+            cn_path = os.path.join(self.tm_dir, "tm_zh_cn.json")
+            if os.path.isfile(cn_path):
+                try:
+                    with open(cn_path, "r", encoding="utf-8") as f:
+                        self.cn_fallback = json.load(f)
+                except Exception:
+                    self.cn_fallback = {}
 
     def lookup(self, en_text: str) -> str | None:
-        rec = self.entries.get(tm_hash(en_text))
-        if rec and rec.get("en") == normalize_for_tm(en_text):
-            return rec.get("zh_cn")
+        h = tm_hash(en_text)
+        norm = normalize_for_tm(en_text)
+        rec = self.entries.get(h)
+        if rec and rec.get("en") == norm:
+            return rec.get(self.loc) or rec.get("zh_cn")
+        if self.loc == "zh_tw" and self.tw_converter is not None:
+            cn_rec = self.cn_fallback.get(h)
+            if cn_rec and cn_rec.get("en") == norm and cn_rec.get("zh_cn"):
+                return self.tw_converter.convert(cn_rec["zh_cn"])
         return None
 
     def add(self, en_text: str, zh_text: str, *, source: str = "") -> None:
         if not en_text.strip() or not zh_text.strip():
             return
-        if validate_ftb_translation(en_text, zh_text):
+        if validate_ftb_translation(en_text, zh_text, target_locale=self.loc):
             return
         self.entries[tm_hash(en_text)] = {
             "en": normalize_for_tm(en_text),
-            "zh_cn": zh_text,
+            self.loc: zh_text,
             "source": source,
         }
 
@@ -231,26 +260,40 @@ def build_mod_item_grounding_table(
     registry: VerifiedModRegistry,
     *,
     mode: str = "all_verified",
+    target_locale: str = "zh_cn",
 ) -> dict[str, str]:
     """Build an English -> exact in-game Chinese name map from the instance's installed mods + external library.
 
     Covers items, blocks, entities, biomes, enchantments, and effects so FTB Quests descriptions
     reference the EXACT Chinese names players see in JEI and their inventory!
     """
+    loc = normalize_locale(target_locale)
+    tw_conv = registry.get_tw_converter() if loc == "zh_tw" else None
     grounding: dict[str, str] = {}
     if not os.path.isdir(os.path.join(instance_dir, "mods")):
         return grounding
 
     scan = scan_instance(instance_dir, include_rp_overrides=False)
-    allowed = registry.get_allowed_namespaces(mode=mode)
+    allowed = registry.get_allowed_namespaces(mode=mode, target_locale=loc)
     VALID_PREFIXES = ("item.", "block.", "entity.", "biome.", "enchantment.", "effect.", "fluid.")
 
     for ns, en_dict in scan.mod_en.items():
-        zh_dict = dict(scan.mod_zh.get(ns, {}))
-        if ns in allowed:
-            lib_zh = registry.load_namespace_translations(ns, mode=mode)
-            for k, v in lib_zh.items():
-                zh_dict.setdefault(k, v)
+        if loc == "zh_tw":
+            zh_dict = dict(scan.mod_zh_tw.get(ns, {}))
+            if ns in allowed:
+                lib_tw = registry.load_namespace_translations(ns, mode=mode, target_locale="zh_tw")
+                for k, v in lib_tw.items():
+                    zh_dict.setdefault(k, v)
+            if tw_conv is not None:
+                for k, v in scan.mod_zh.get(ns, {}).items():
+                    if k not in zh_dict:
+                        zh_dict[k] = tw_conv.convert(v)
+        else:
+            zh_dict = dict(scan.mod_zh.get(ns, {}))
+            if ns in allowed:
+                lib_zh = registry.load_namespace_translations(ns, mode=mode, target_locale="zh_cn")
+                for k, v in lib_zh.items():
+                    zh_dict.setdefault(k, v)
         for k, en_name in en_dict.items():
             if not k.startswith(VALID_PREFIXES):
                 continue
@@ -288,25 +331,34 @@ def match_grounding_for_texts(grounding_map: dict[str, str], texts: list[str], m
     return hits
 
 
-def scan_ftb_quests(instance_dir: str, registry: VerifiedModRegistry | None = None) -> dict[str, Any]:
-    """Universal FTB Quests scanner supporting both v21+ `lang/en_us/` and legacy inline `.snbt`."""
+def scan_ftb_quests(
+    instance_dir: str,
+    registry: VerifiedModRegistry | None = None,
+    *,
+    target_locale: str = "zh_cn",
+) -> dict[str, Any]:
+    """Universal FTB Quests scanner supporting both v21+ `lang/<locale>/` and legacy inline `.snbt`."""
+    loc = normalize_locale(target_locale)
     layout, quests_dir = detect_ftb_layout(instance_dir)
     if layout == "none":
         return {
             "layout": "none",
+            "target_locale": loc,
             "quests_dir": "",
             "files_total": 0,
             "entries_total": 0,
             "already_zh": 0,
             "tm_reusable": 0,
             "missing_entries": 0,
+            "has_zh_cn_files": 0,
             "coverage_pct": 0.0,
             "chapters": [],
             "missing_by_file": {},
             "tm_hits_by_file": {},
         }
 
-    tm = FtbTranslationMemory(registry.registry_dir) if registry else None
+    tw_conv = registry.get_tw_converter() if (registry and loc == "zh_tw") else None
+    tm = FtbTranslationMemory(registry.registry_dir, target_locale=loc, tw_converter=tw_conv) if registry else None
     chapters_info: list[dict[str, Any]] = []
     missing_by_file: dict[str, dict[str, str]] = {}
     tm_hits_by_file: dict[str, dict[str, str]] = {}
@@ -315,10 +367,12 @@ def scan_ftb_quests(instance_dir: str, registry: VerifiedModRegistry | None = No
     already_zh = 0
     tm_reusable = 0
     missing_entries = 0
+    has_zh_cn_files = 0
 
     if layout == "lang_v21":
         en_root = os.path.join(quests_dir, "lang", "en_us")
-        zh_root = os.path.join(quests_dir, "lang", "zh_cn")
+        zh_root = os.path.join(quests_dir, "lang", loc)
+        cn_root = os.path.join(quests_dir, "lang", "zh_cn")
         for r, _, fs in os.walk(en_root):
             for fn in sorted(fs):
                 if not fn.endswith(".snbt"):
@@ -326,6 +380,8 @@ def scan_ftb_quests(instance_dir: str, registry: VerifiedModRegistry | None = No
                 en_fp = os.path.join(r, fn)
                 rel = os.path.relpath(en_fp, en_root).replace("\\", "/")
                 zh_fp = os.path.join(zh_root, rel.replace("/", os.sep))
+                if os.path.isfile(os.path.join(cn_root, rel.replace("/", os.sep))):
+                    has_zh_cn_files += 1
 
                 en_map = parse_ftb_lang_snbt(open(en_fp, encoding="utf-8", errors="replace").read())
                 zh_map = parse_ftb_lang_snbt(open(zh_fp, encoding="utf-8", errors="replace").read()) if os.path.isfile(zh_fp) else {}
@@ -412,16 +468,86 @@ def scan_ftb_quests(instance_dir: str, registry: VerifiedModRegistry | None = No
 
     return {
         "layout": layout,
+        "target_locale": loc,
         "quests_dir": quests_dir,
         "files_total": len(chapters_info),
         "entries_total": total_entries,
         "already_zh": already_zh,
         "tm_reusable": tm_reusable,
         "missing_entries": missing_entries,
+        "has_zh_cn_files": has_zh_cn_files,
         "coverage_pct": round((already_zh + tm_reusable) / total_entries * 100.0, 2) if total_entries else 100.0,
         "chapters": sorted(chapters_info, key=lambda x: (-x["missing"], x["file"])),
         "missing_by_file": missing_by_file,
         "tm_hits_by_file": tm_hits_by_file,
+    }
+
+
+def convert_ftb_cn_to_tw(
+    instance_dir: str,
+    registry: VerifiedModRegistry,
+    *,
+    overwrite_existing_tw: bool = False,
+) -> dict[str, Any]:
+    """One-click adapt existing FTB Quests v21+ `lang/zh_cn/` into authentic Taiwan Traditional `lang/zh_tw/`."""
+    layout, quests_dir = detect_ftb_layout(instance_dir)
+    if layout != "lang_v21":
+        raise ValueError("一键简中转台湾正体仅适用于 1.21+ 原生多语言 (lang/) 架构的 FTB Quests")
+    cn_root = os.path.join(quests_dir, "lang", "zh_cn")
+    if not os.path.isdir(cn_root):
+        raise ValueError(f"未在 {quests_dir} 中找到 lang/zh_cn/ 源目录")
+
+    tw_root = os.path.join(quests_dir, "lang", "zh_tw")
+    tw_conv = registry.get_tw_converter()
+    converted_files = 0
+    converted_entries = 0
+    syntax_errors: list[dict[str, Any]] = []
+
+    for r, _, fs in os.walk(cn_root):
+        for fn in sorted(fs):
+            if not fn.endswith(".snbt"):
+                continue
+            cn_fp = os.path.join(r, fn)
+            rel = os.path.relpath(cn_fp, cn_root).replace("\\", "/")
+            tw_fp = os.path.join(tw_root, rel.replace("/", os.sep))
+
+            cn_map = parse_ftb_lang_snbt(open(cn_fp, encoding="utf-8", errors="replace").read())
+            tw_map = parse_ftb_lang_snbt(open(tw_fp, encoding="utf-8", errors="replace").read()) if os.path.isfile(tw_fp) else {}
+
+            changed = False
+            for k, v in cn_map.items():
+                if not overwrite_existing_tw and k in tw_map:
+                    continue
+                if isinstance(v, list):
+                    tw_map[k] = [tw_conv.convert(item) for item in v]
+                    converted_entries += len(v)
+                    changed = True
+                elif isinstance(v, str):
+                    tw_map[k] = tw_conv.convert(v)
+                    converted_entries += 1
+                    changed = True
+
+            if changed:
+                out_text = serialize_ftb_lang_snbt(tw_map)
+                syn = validate_snbt_syntax(out_text)
+                if syn:
+                    syntax_errors.append({"file": rel, "errors": syn})
+                    continue
+                if os.path.isfile(tw_fp):
+                    backup_file_if_needed(instance_dir, tw_fp)
+                os.makedirs(os.path.dirname(tw_fp), exist_ok=True)
+                with open(tw_fp, "w", encoding="utf-8") as f:
+                    f.write(out_text)
+                converted_files += 1
+
+    return {
+        "layout": layout,
+        "target_locale": "zh_tw",
+        "tw_engine": tw_conv.engine_name,
+        "converted_files": converted_files,
+        "converted_entries": converted_entries,
+        "syntax_errors": syntax_errors,
+        "tw_dir": tw_root,
     }
 
 
@@ -431,13 +557,11 @@ def export_ftb_ai_task_bundle(
     registry: VerifiedModRegistry,
     *,
     chapter_filter: str = "",
+    target_locale: str = "zh_cn",
 ) -> dict[str, Any]:
-    """Export an AI-ready FTB Quests translation task bundle enriched with:
-      - Exact in-game Chinese item/block/entity names from the instance's mods + library!
-      - Dual polished glossaries + 13 polysemous disambiguation rules!
-      - Clean per-file JSONs skipping already-translated and TM-reusable lines!
-    """
-    scan_res = scan_ftb_quests(instance_dir, registry)
+    """Export an AI-ready FTB Quests translation task bundle enriched with Mod Item Grounding + Glossaries."""
+    loc = normalize_locale(target_locale)
+    scan_res = scan_ftb_quests(instance_dir, registry, target_locale=loc)
     if scan_res["layout"] == "none":
         raise ValueError(f"未在 {instance_dir} 中找到 FTB Quests 目录")
 
@@ -445,7 +569,7 @@ def export_ftb_ai_task_bundle(
     pending_dir = os.path.join(out_dir, "pending_ftb")
     os.makedirs(pending_dir, exist_ok=True)
 
-    grounding_map = build_mod_item_grounding_table(instance_dir, registry)
+    grounding_map = build_mod_item_grounding_table(instance_dir, registry, target_locale=loc)
     glossary = registry.load_glossaries()
 
     exported_files: list[dict[str, Any]] = []
@@ -462,10 +586,13 @@ def export_ftb_ai_task_bundle(
 
     grounding_hits = match_grounding_for_texts(grounding_map, all_texts, max_items=150)
     glossary_block = glossary.format_prompt_block(all_texts, max_terms=120)
+    if loc == "zh_tw" and glossary_block:
+        glossary_block = registry.get_tw_converter().convert(glossary_block)
 
     meta = {
         "instance_dir": os.path.abspath(instance_dir),
         "layout": scan_res["layout"],
+        "target_locale": loc,
         "quests_dir": scan_res["quests_dir"],
         "files_exported": len(exported_files),
         "keys_exported": len(all_texts),
@@ -476,16 +603,44 @@ def export_ftb_ai_task_bundle(
     with open(os.path.join(out_dir, "ftb_task_meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
 
-    grounding_section = (
-        "## 【游戏内真实物品/方块/生物中文名对照表（必须严格一致，确保玩家在 JEI 搜得到）】\n"
-        + "\n".join(f"- {x}" for x in grounding_hits)
-        if grounding_hits
-        else ""
-    )
+    if loc == "zh_tw":
+        grounding_section = (
+            "## 【遊戲內真實物品/方塊/生物台灣正體中文名對照表（必須嚴格一致，確保玩家在 JEI 搜得到）】\n"
+            + "\n".join(f"- {x}" for x in grounding_hits)
+            if grounding_hits
+            else ""
+        )
+        prompt_md = f"""# 給你的 AI 的通用 FTB Quests 任務書繁體中文（台灣正體 zh_tw）漢化任務包
 
-    prompt_md = f"""# 给你的 AI 的通用 FTB Quests 任务书汉化任务包
+- 目標整合包：`{os.path.abspath(instance_dir)}`
+- 目標語言：**繁體中文（台灣正體 `zh_tw`）**
+- 偵測到的 FTB Quests 格式：**`{scan_res['layout']}`**（`lang_v21` = 1.21+ 原生無損多語言；`inline_legacy` = 1.16–1.20 內聯 SNBT）
+- 待翻譯章節/檔案數：**{len(exported_files)}** 個（位於 `pending_ftb/*.json`）
+- 待翻譯詞條總數：**{len(all_texts)}** 條（已自動跳過已有繁中及跨包句庫記憶命中詞條）
+
+## 輸出要求
+1. 逐個翻譯 `pending_ftb/*.json` 中 `entries` 裡的所有值，保持原 JSON 結構 `{{"file": "...", "entries": {{key: "台灣正體繁體中文譯文"}}}}`。
+2. 將翻譯好的檔案儲存到同級目錄 `translated_ftb/`（檔名保持不變）。
+3. **格式絕對紅線**：
+   - 純台灣正體繁體中文（如：獄髓、終界龍、界伏盒、生態域、地獄、設定），自然流暢 RPG/指南敘事口吻，嚴禁簡體字殘留。
+   - **100% 保留所有 `&a`/`&6`/`&l`/`&r`/`§x` 顏色與樣式碼、`\\n` 換行符、`{{image:...}}` 與 `{{@pagebreak}}` 標籤**！
+   - 譯完後執行：`python -m mcl10n ftb-apply "{os.path.abspath(instance_dir)}" "{os.path.join(os.path.abspath(out_dir), 'translated_ftb')}" --locale zh_tw` 即可自動校驗、寫入 `lang/zh_tw/` 並沉澱進跨包翻譯記憶庫！
+
+{grounding_section}
+
+{glossary_block}
+"""
+    else:
+        grounding_section = (
+            "## 【游戏内真实物品/方块/生物中文名对照表（必须严格一致，确保玩家在 JEI 搜得到）】\n"
+            + "\n".join(f"- {x}" for x in grounding_hits)
+            if grounding_hits
+            else ""
+        )
+        prompt_md = f"""# 给你的 AI 的通用 FTB Quests 任务书汉化任务包
 
 - 目标整合包：`{os.path.abspath(instance_dir)}`
+- 目标语言：**简体中文 (`zh_cn`)**
 - 检测到的 FTB Quests 格式：**`{scan_res['layout']}`**（`lang_v21` = 1.21+ 原生无损多语言；`inline_legacy` = 1.16–1.20 内联 SNBT）
 - 待翻译章节/文件数：**{len(exported_files)}** 个（位于 `pending_ftb/*.json`）
 - 待翻译词条总数：**{len(all_texts)}** 条（已自动跳过自带中文及翻译记忆库命中词条）
@@ -510,6 +665,7 @@ def export_ftb_ai_task_bundle(
         "out_dir": os.path.abspath(out_dir),
         "prompt_file": prompt_path,
         "layout": scan_res["layout"],
+        "target_locale": loc,
         "files_exported": len(exported_files),
         "keys_exported": len(all_texts),
         "tm_reusable": scan_res["tm_reusable"],
@@ -523,9 +679,11 @@ def apply_ftb_translations(
     registry: VerifiedModRegistry,
     *,
     save_to_tm: bool = True,
+    target_locale: str = "zh_cn",
 ) -> dict[str, Any]:
-    """Validate and safely apply translated FTB Quests JSONs to either v21+ `lang/zh_cn/` or legacy inline SNBT."""
-    scan_res = scan_ftb_quests(instance_dir, registry)
+    """Validate and safely apply translated FTB Quests JSONs to either v21+ `lang/<locale>/` or legacy inline SNBT."""
+    loc = normalize_locale(target_locale)
+    scan_res = scan_ftb_quests(instance_dir, registry, target_locale=loc)
     layout = scan_res["layout"]
     quests_dir = scan_res["quests_dir"]
     if layout == "none":
@@ -542,7 +700,8 @@ def apply_ftb_translations(
             if isinstance(obj, dict) and "file" in obj and isinstance(obj.get("entries"), dict):
                 tr_by_file.setdefault(obj["file"].replace("\\", "/"), {}).update(obj["entries"])
 
-    tm = FtbTranslationMemory(registry.registry_dir)
+    tw_conv = registry.get_tw_converter() if loc == "zh_tw" else None
+    tm = FtbTranslationMemory(registry.registry_dir, target_locale=loc, tw_converter=tw_conv)
     patched_files = 0
     applied_entries = 0
     rejected_entries: list[dict[str, Any]] = []
@@ -550,7 +709,7 @@ def apply_ftb_translations(
 
     if layout == "lang_v21":
         en_root = os.path.join(quests_dir, "lang", "en_us")
-        zh_root = os.path.join(quests_dir, "lang", "zh_cn")
+        zh_root = os.path.join(quests_dir, "lang", loc)
         for rel, tr_map in sorted(tr_by_file.items()):
             en_fp = os.path.join(en_root, rel.replace("/", os.sep))
             if not os.path.isfile(en_fp):
@@ -570,7 +729,7 @@ def apply_ftb_translations(
                         cand = tr_map.get(fk)
                         if not cand:
                             continue
-                        errs = validate_ftb_translation(src_line, cand)
+                        errs = validate_ftb_translation(src_line, cand, target_locale=loc)
                         if errs:
                             rejected_entries.append({"file": rel, "key": fk, "errors": errs})
                             continue
@@ -585,7 +744,7 @@ def apply_ftb_translations(
                     cand = tr_map.get(k)
                     if not cand:
                         continue
-                    errs = validate_ftb_translation(en_v, cand)
+                    errs = validate_ftb_translation(en_v, cand, target_locale=loc)
                     if errs:
                         rejected_entries.append({"file": rel, "key": k, "errors": errs})
                         continue
@@ -621,7 +780,7 @@ def apply_ftb_translations(
                 cand = tr_map.get(sp.span_id)
                 if not cand:
                     continue
-                errs = validate_ftb_translation(sp.raw_value, cand)
+                errs = validate_ftb_translation(sp.raw_value, cand, target_locale=loc)
                 if errs:
                     rejected_entries.append({"file": rel, "key": sp.span_id, "errors": errs})
                     continue
@@ -646,6 +805,7 @@ def apply_ftb_translations(
 
     return {
         "layout": layout,
+        "target_locale": loc,
         "patched_files": patched_files,
         "applied_entries": applied_entries,
         "rejected_count": len(rejected_entries),

@@ -8,13 +8,14 @@ import unittest
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LIB_ROOT = os.path.abspath(os.path.join(ROOT, "..", "library")) if os.path.isdir(os.path.abspath(os.path.join(ROOT, "..", "library"))) else os.path.abspath(os.path.join(ROOT, "..", "mc-l10n-library"))
+LIB_ROOT = os.path.abspath(os.path.join(ROOT, "..", "mc-l10n-library"))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 from mcl10n.ftbquests import (
     FtbTranslationMemory,
     apply_ftb_translations,
+    convert_ftb_cn_to_tw,
     export_ftb_ai_task_bundle,
     parse_ftb_lang_snbt,
     scan_ftb_quests,
@@ -26,6 +27,7 @@ from mcl10n.registry import VerifiedModRegistry, has_traditional_chinese
 from mcl10n.scanner import ModpackScanResult, scan_target_folder
 from mcl10n.snbt import apply_snbt_translations, extract_snbt_spans, validate_snbt_syntax
 from mcl10n.validator import validate_translation_pair
+from mcl10n.zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
 
 
 class TestToolkitV3(unittest.TestCase):
@@ -305,6 +307,127 @@ class TestToolkitV3(unittest.TestCase):
             by_k2 = {r["key"]: r for r in loaded2["rows"]}
             self.assertEqual(by_k2["item.tensura_demo.crystal"]["effective_zh"], "魔力结晶")
             self.assertEqual(by_k2["item.tensura_demo.crystal"]["source_tier"], "tier1_curated")
+
+    def test_zh_tw_converter_taiwan_mc_overrides_and_shielding(self):
+        """TaiwanTraditionalConverter must apply official Taiwan MC lexicon and preserve all format tokens."""
+        ov = os.path.join(LIB_ROOT, "glossaries", "zh_tw_taiwan_mc_overrides.json")
+        conv = TaiwanTraditionalConverter(ov)
+        src = "§6使用下界合金剑击败末影龙，把%1$s放入潜影盒，查看生物群系配置 {image:mc:a.png width:50}"
+        out = conv.convert(src)
+        self.assertIn("獄髓劍", out)
+        self.assertIn("終界龍", out)
+        self.assertIn("界伏盒", out)
+        self.assertIn("生態域", out)
+        self.assertIn("設定", out)
+        self.assertIn("§6", out)
+        self.assertIn("%1$s", out)
+        self.assertIn("{image:mc:a.png width:50}", out)
+        self.assertFalse(has_simplified_chinese(out))
+        self.assertTrue(has_simplified_chinese("简体中文配置"))
+
+    def test_zh_tw_independent_missing_detection_and_packaging(self):
+        """In zh_tw mode: mod with zh_cn but NO zh_tw MUST be detected & localized; mod with built-in zh_tw MUST be skipped."""
+        with tempfile.TemporaryDirectory() as td:
+            folder = os.path.join(td, "mods_tw_test")
+            os.makedirs(folder)
+            # Mod A: has 100% zh_cn inside jar, 0% zh_tw!
+            with zipfile.ZipFile(os.path.join(folder, "only_cn.jar"), "w") as z:
+                z.writestr("assets/only_cn/lang/en_us.json", json.dumps({"item.only_cn.ingot": "Netherite Ingot"}))
+                z.writestr("assets/only_cn/lang/zh_cn.json", json.dumps({"item.only_cn.ingot": "下界合金锭"}))
+            # Mod B: has 100% zh_tw inside jar -> MUST be skipped in zh_tw mode
+            with zipfile.ZipFile(os.path.join(folder, "has_tw.jar"), "w") as z:
+                z.writestr("assets/has_tw/lang/en_us.json", json.dumps({"item.has_tw.gem": "Gem"}))
+                z.writestr("assets/has_tw/lang/zh_tw.json", json.dumps({"item.has_tw.gem": "模組原生繁中寶石"}))
+            # Mod C: only en_us, present in Tier 1 curated library
+            with zipfile.ZipFile(os.path.join(folder, "curated_c.jar"), "w") as z:
+                z.writestr("assets/curated_c/lang/en_us.json", json.dumps({"item.curated_c.box": "Shulker Box"}))
+            # Mod D: only en_us, NOT in allowlist
+            with zipfile.ZipFile(os.path.join(folder, "unknown_d.jar"), "w") as z:
+                z.writestr("assets/unknown_d/lang/en_us.json", json.dumps({"item.unknown_d.x": "Mystery"}))
+
+            lib_dir = os.path.join(td, "ext_lib")
+            os.makedirs(os.path.join(lib_dir, "glossaries"), exist_ok=True)
+            with open(os.path.join(LIB_ROOT, "glossaries", "zh_tw_taiwan_mc_overrides.json"), encoding="utf-8") as src_f:
+                with open(os.path.join(lib_dir, "glossaries", "zh_tw_taiwan_mc_overrides.json"), "w", encoding="utf-8") as dst_f:
+                    dst_f.write(src_f.read())
+
+            reg = VerifiedModRegistry(lib_dir)
+            t1_src = os.path.join(td, "t1")
+            os.makedirs(t1_src)
+            with open(os.path.join(t1_src, "curated_c.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.curated_c.box": "潜影盒"}, f, ensure_ascii=False)
+            reg.ingest_curated_dir(t1_src, target_tier="tier1_curated")
+
+            scan = scan_target_folder(folder, recursive=False)
+            # In zh_cn mode: only_cn is skipped (already has zh_cn), curated_c is matched
+            res_cn = reg.match_instance_strict(scan, mode="tier1_only", target_locale="zh_cn")
+            self.assertEqual(res_cn["already_localized_mods_count"], 1)
+            self.assertNotIn("only_cn", res_cn["matched_lang"])
+
+            # In zh_tw mode: has_tw is skipped, BOTH only_cn (adapted from builtin zh_cn!) AND curated_c are matched!
+            res_tw = reg.match_instance_strict(scan, mode="tier1_only", target_locale="zh_tw")
+            self.assertEqual(res_tw["already_localized_mods_count"], 1)
+            self.assertNotIn("has_tw", res_tw["matched_lang"])
+            self.assertEqual(res_tw["matched_lang"]["only_cn"]["item.only_cn.ingot"], "獄髓錠")
+            self.assertEqual(res_tw["matched_lang"]["curated_c"]["item.curated_c.box"], "界伏盒")
+            self.assertNotIn("unknown_d", res_tw["matched_lang"])
+            self.assertEqual(res_tw["unsupported_mods_count"], 1)
+
+            # Package into zh_tw resource pack and verify file paths
+            zp = os.path.join(td, "tw_pack.zip")
+            info = build_resource_pack(zp, lang_files=res_tw["matched_lang"], target_locale="zh_tw")
+            self.assertEqual(info["target_locale"], "zh_tw")
+            with zipfile.ZipFile(zp) as z:
+                self.assertIn("assets/only_cn/lang/zh_tw.json", z.namelist())
+                self.assertIn("assets/curated_c/lang/zh_tw.json", z.namelist())
+
+            # Visual editor in zh_tw mode saves to user_custom_zh_tw and rejects Simplified chars
+            bad_tw = reg.save_user_custom_edits("curated_c", updates={"item.curated_c.box": "简体潜影盒"}, target_locale="zh_tw")
+            self.assertEqual(bad_tw["saved_count"], 0)
+            self.assertEqual(len(bad_tw["rejected"]), 1)
+
+            ok_tw = reg.save_user_custom_edits("curated_c", updates={"item.curated_c.box": "自訂界伏盒"}, target_locale="zh_tw")
+            self.assertEqual(ok_tw["saved_count"], 1)
+            res_tw2 = reg.match_instance_strict(scan, mode="tier1_only", target_locale="zh_tw")
+            self.assertEqual(res_tw2["matched_lang"]["curated_c"]["item.curated_c.box"], "自訂界伏盒")
+
+    def test_ftb_quests_zh_tw_cn2tw_conversion(self):
+        """FTB Quests lang_v21 zh_tw scanner & one-click cn2tw converter must adapt Taiwan MC terms cleanly."""
+        with tempfile.TemporaryDirectory() as td:
+            inst = os.path.join(td, "pack_ftb_tw")
+            en_dir = os.path.join(inst, "config", "ftbquests", "quests", "lang", "en_us", "chapters")
+            cn_dir = os.path.join(inst, "config", "ftbquests", "quests", "lang", "zh_cn", "chapters")
+            os.makedirs(en_dir)
+            os.makedirs(cn_dir)
+            with open(os.path.join(en_dir, "boss.snbt"), "w", encoding="utf-8") as f:
+                f.write('{\n\tquest.1.title: "&6Slay the Ender Dragon"\n}\n')
+            with open(os.path.join(cn_dir, "boss.snbt"), "w", encoding="utf-8") as f:
+                f.write('{\n\tquest.1.title: "&6使用下界合金剑击败末影龙"\n}\n')
+
+            lib_dir = os.path.join(td, "ext_lib")
+            os.makedirs(os.path.join(lib_dir, "glossaries"), exist_ok=True)
+            with open(os.path.join(LIB_ROOT, "glossaries", "zh_tw_taiwan_mc_overrides.json"), encoding="utf-8") as sf:
+                with open(os.path.join(lib_dir, "glossaries", "zh_tw_taiwan_mc_overrides.json"), "w", encoding="utf-8") as df:
+                    df.write(sf.read())
+            reg = VerifiedModRegistry(lib_dir)
+
+            # Scanning in zh_tw before conversion shows 1 missing & 1 zh_cn source file
+            sc_tw = scan_ftb_quests(inst, reg, target_locale="zh_tw")
+            self.assertEqual(sc_tw["missing_entries"], 1)
+            self.assertEqual(sc_tw["has_zh_cn_files"], 1)
+
+            # One-click convert lang/zh_cn -> lang/zh_tw
+            conv_res = convert_ftb_cn_to_tw(inst, reg)
+            self.assertEqual(conv_res["converted_files"], 1)
+            self.assertEqual(conv_res["syntax_errors"], [])
+
+            tw_file = os.path.join(inst, "config", "ftbquests", "quests", "lang", "zh_tw", "chapters", "boss.snbt")
+            parsed_tw = parse_ftb_lang_snbt(open(tw_file, encoding="utf-8").read())
+            self.assertEqual(parsed_tw["quest.1.title"], "&6使用獄髓劍擊敗終界龍")
+
+            sc_tw2 = scan_ftb_quests(inst, reg, target_locale="zh_tw")
+            self.assertEqual(sc_tw2["missing_entries"], 0)
+            self.assertEqual(sc_tw2["coverage_pct"], 100.0)
 
 
 if __name__ == "__main__":

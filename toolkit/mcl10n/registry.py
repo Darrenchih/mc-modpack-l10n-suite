@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import zipfile
 from datetime import datetime
 from typing import Any
@@ -12,6 +13,12 @@ from .cfpa import ensure_cfpa_packs, load_cfpa_corpus
 from .glossary import Glossary
 from .scanner import ModpackScanResult
 from .validator import validate_translation_pair
+from .zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
+
+
+def normalize_locale(target_locale: str | None) -> str:
+    loc = (target_locale or "zh_cn").strip().lower().replace("-", "_")
+    return "zh_tw" if loc in ("zh_tw", "tw", "zh_hant", "hant") else "zh_cn"
 
 TOOLKIT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(TOOLKIT_ROOT, "toolkit.config.json")
@@ -104,6 +111,7 @@ class VerifiedModRegistry:
         if self.is_v3_layout:
             self.index_path = os.path.join(self.registry_dir, "library.manifest.json")
             self.user_dir = os.path.join(self.registry_dir, "packs", "user_custom")
+            self.user_tw_dir = os.path.join(self.registry_dir, "packs", "user_custom_zh_tw")
             self.tier1_dir = os.path.join(self.registry_dir, "packs", "tier1_curated")
             self.tier2_dir = os.path.join(self.registry_dir, "packs", "tier2_cfpa_verified")
             self.books_dir = os.path.join(self.registry_dir, "books")
@@ -111,12 +119,24 @@ class VerifiedModRegistry:
         else:
             self.index_path = os.path.join(self.registry_dir, "registry_index.json")
             self.user_dir = os.path.join(self.registry_dir, "user_custom")
+            self.user_tw_dir = os.path.join(self.registry_dir, "user_custom_zh_tw")
             self.tier1_dir = os.path.join(self.registry_dir, "tier1_curated")
             self.tier2_dir = os.path.join(self.registry_dir, "tier2_cfpa_verified")
             self.books_dir = os.path.join(self.registry_dir, "verified_books")
             self.glossaries_dir = os.path.join(TOOLKIT_ROOT, "glossaries")
 
+        self._tw_converter: TaiwanTraditionalConverter | None = None
         self.index: dict[str, Any] = self._load_index()
+
+    def get_tw_converter(self) -> TaiwanTraditionalConverter:
+        if self._tw_converter is None:
+            candidates = [
+                os.path.join(self.glossaries_dir, "zh_tw_taiwan_mc_overrides.json"),
+                os.path.join(TOOLKIT_ROOT, "glossaries", "zh_tw_taiwan_mc_overrides.json"),
+            ]
+            override_fp = next((p for p in candidates if os.path.isfile(p)), None)
+            self._tw_converter = TaiwanTraditionalConverter(override_fp)
+        return self._tw_converter
 
     def _load_index(self) -> dict[str, Any]:
         if os.path.isfile(self.index_path):
@@ -126,16 +146,20 @@ class VerifiedModRegistry:
                 data.setdefault("tiers", {}).setdefault(
                     "user_custom", {"label": "用户自定义 / 个人 AI 扩展库", "path": "packs/user_custom", "namespaces": {}}
                 )
+                data["tiers"].setdefault(
+                    "user_custom_zh_tw", {"label": "用户自定义 / 个人 AI 繁中扩展库 (台灣正體最高优先级)", "path": "packs/user_custom_zh_tw", "namespaces": {}}
+                )
                 return data
             except Exception:
                 pass
         return {
-            "schema_version": "3.0.0",
+            "schema_version": "3.4.0",
             "library_name": os.path.basename(self.registry_dir) or "mc-l10n-library",
             "updated_at": "",
-            "priority_order": ["user_custom", "tier1_curated", "tier2_cfpa_verified"],
+            "priority_order": ["user_custom_zh_tw", "user_custom", "tier1_curated", "tier2_cfpa_verified"],
             "tiers": {
                 "user_custom": {"label": "用户自定义 / 个人 AI 扩展库 (最高优先级)", "path": "packs/user_custom", "namespaces": {}},
+                "user_custom_zh_tw": {"label": "用户自定义 / 个人 AI 繁中扩展库 (台灣正體最高优先级)", "path": "packs/user_custom_zh_tw", "namespaces": {}},
                 "tier1_curated": {"label": "精校已验证模组库 (Tier 1)", "path": "packs/tier1_curated", "namespaces": {}},
                 "tier2_cfpa_verified": {"label": "CFPA 社区已验证扩展库 (Tier 2)", "path": "packs/tier2_cfpa_verified", "namespaces": {}},
             },
@@ -154,7 +178,7 @@ class VerifiedModRegistry:
         paths: list[str] = []
         if os.path.isdir(self.glossaries_dir):
             for fname in sorted(os.listdir(self.glossaries_dir)):
-                if fname.endswith(".json"):
+                if fname.endswith(".json") and fname != "zh_tw_taiwan_mc_overrides.json":
                     paths.append(os.path.join(self.glossaries_dir, fname))
             custom_g = os.path.join(self.glossaries_dir, "custom")
             if os.path.isdir(custom_g):
@@ -163,14 +187,17 @@ class VerifiedModRegistry:
                         paths.append(os.path.join(custom_g, fname))
         return Glossary.from_files(paths)
 
-    def get_allowed_namespaces(self, mode: str = "tier1_only") -> set[str]:
+    def get_allowed_namespaces(self, mode: str = "tier1_only", *, target_locale: str = "zh_cn") -> set[str]:
         """Return allowlisted namespaces for mode:
-          - 'user_only':    ONLY packs/user_custom
+          - 'user_only':    ONLY packs/user_custom (+ packs/user_custom_zh_tw for zh_tw)
           - 'tier1_only':   user_custom + tier1_curated (default strict allowlist)
           - 'all_verified': user_custom + tier1_curated + tier2_cfpa_verified
         """
+        loc = normalize_locale(target_locale)
         tiers = self.index.get("tiers", {})
         u_set = set(tiers.get("user_custom", {}).get("namespaces", {}).keys())
+        if loc == "zh_tw":
+            u_set |= set(tiers.get("user_custom_zh_tw", {}).get("namespaces", {}).keys())
         if mode == "user_only":
             return u_set
         t1 = set(tiers.get("tier1_curated", {}).get("namespaces", {}).keys())
@@ -179,8 +206,18 @@ class VerifiedModRegistry:
         t2 = set(tiers.get("tier2_cfpa_verified", {}).get("namespaces", {}).keys())
         return u_set | t1 | t2
 
-    def load_namespace_translations(self, ns: str, mode: str = "tier1_only") -> dict[str, str]:
-        """Load verified translations obeying priority: user_custom > tier1_curated > tier2_cfpa_verified."""
+    def load_namespace_translations(
+        self,
+        ns: str,
+        mode: str = "tier1_only",
+        *,
+        target_locale: str = "zh_cn",
+    ) -> dict[str, str]:
+        """Load verified translations obeying priority:
+          - zh_cn: user_custom > tier1_curated > tier2_cfpa_verified
+          - zh_tw: user_custom_zh_tw > TaiwanTraditional(user_custom > tier1_curated > tier2_cfpa_verified)
+        """
+        loc = normalize_locale(target_locale)
         merged: dict[str, str] = {}
         if mode == "all_verified":
             p2 = os.path.join(self.tier2_dir, f"{ns}.json")
@@ -196,11 +233,20 @@ class VerifiedModRegistry:
         if os.path.isfile(pu):
             with open(pu, "r", encoding="utf-8") as f:
                 merged.update(json.load(f))
+
+        if loc == "zh_tw":
+            tw_conv = self.get_tw_converter()
+            merged = tw_conv.convert_dict(merged)
+            ptw = os.path.join(self.user_tw_dir, f"{ns}.json")
+            if os.path.isfile(ptw):
+                with open(ptw, "r", encoding="utf-8") as f:
+                    merged.update(json.load(f))
         return merged
 
     def refresh_user_custom(self) -> dict[str, Any]:
-        """Scan & validate all JSON files placed in `packs/user_custom/` by the user or their AI."""
+        """Scan & validate all JSON files placed in `packs/user_custom/` (zh_cn) and `packs/user_custom_zh_tw/` (zh_tw)."""
         os.makedirs(self.user_dir, exist_ok=True)
+        os.makedirs(self.user_tw_dir, exist_ok=True)
         u_meta: dict[str, Any] = {}
         accepted = 0
         rejected: list[dict[str, Any]] = []
@@ -235,11 +281,54 @@ class VerifiedModRegistry:
             except Exception as e:
                 rejected.append({"file": fn, "error": str(e)})
 
+        tw_meta: dict[str, Any] = {}
+        accepted_tw = 0
+        total_tw_keys = 0
+        rejected_tw: list[dict[str, Any]] = []
+        for fn in sorted(os.listdir(self.user_tw_dir)):
+            if not fn.endswith(".json"):
+                continue
+            ns = fn[:-5]
+            fp = os.path.join(self.user_tw_dir, fn)
+            try:
+                with open(fp, "r", encoding="utf-8-sig") as f:
+                    data = json.load(f)
+                if not isinstance(data, dict):
+                    rejected_tw.append({"file": fn, "error": "Root must be a JSON object"})
+                    continue
+                simp_keys = [k for k, v in data.items() if isinstance(v, str) and has_simplified_chinese(v)]
+                valid_cnt = sum(1 for v in data.values() if isinstance(v, str) and v.strip())
+                if valid_cnt == 0:
+                    rejected_tw.append({"file": fn, "error": "No non-empty string entries"})
+                    continue
+                if simp_keys:
+                    rejected_tw.append({"file": fn, "error": f"Contains Simplified Chinese in {len(simp_keys)} keys, e.g. {simp_keys[:5]}"})
+                    continue
+                tw_meta[ns] = {
+                    "keys": valid_cnt,
+                    "source": "User_AI_Custom_ZH_TW",
+                    "status": "VERIFIED_PASS",
+                }
+                accepted_tw += 1
+                total_tw_keys += valid_cnt
+            except Exception as e:
+                rejected_tw.append({"file": fn, "error": str(e)})
+
         self.index.setdefault("tiers", {}).setdefault(
             "user_custom", {"label": "用户自定义 / 个人 AI 扩展库 (最高优先级)", "path": "packs/user_custom", "namespaces": {}}
         )["namespaces"] = u_meta
+        self.index["tiers"].setdefault(
+            "user_custom_zh_tw", {"label": "用户自定义 / 个人 AI 繁中扩展库 (台灣正體最高优先级)", "path": "packs/user_custom_zh_tw", "namespaces": {}}
+        )["namespaces"] = tw_meta
         self.save_index()
-        return {"accepted_namespaces": accepted, "total_keys": total_keys, "rejected": rejected}
+        return {
+            "accepted_namespaces": accepted,
+            "total_keys": total_keys,
+            "rejected": rejected,
+            "accepted_tw_namespaces": accepted_tw,
+            "total_tw_keys": total_tw_keys,
+            "rejected_tw": rejected_tw,
+        }
 
     def ingest_curated_dir(
         self,
@@ -385,13 +474,15 @@ class VerifiedModRegistry:
         out_dir: str,
         *,
         mode: str = "all_verified",
+        target_locale: str = "zh_cn",
     ) -> dict[str, Any]:
         """Export an AI-ready task bundle for any user's own AI to translate unsupported/missing mods cleanly."""
+        loc = normalize_locale(target_locale)
         os.makedirs(out_dir, exist_ok=True)
         pending_dir = os.path.join(out_dir, "pending_en")
         os.makedirs(pending_dir, exist_ok=True)
 
-        allowed = self.get_allowed_namespaces(mode=mode)
+        allowed = self.get_allowed_namespaces(mode=mode, target_locale=loc)
         all_missing_texts: list[str] = []
         exported_mods: list[dict[str, Any]] = []
         total_keys = 0
@@ -400,12 +491,27 @@ class VerifiedModRegistry:
             en = dict(scan.mod_en[ns])
             if ns in scan.rp_en:
                 en.update(scan.rp_en[ns])
-            builtin_zh = dict(scan.mod_zh.get(ns, {}))
-            if ns in scan.rp_zh:
-                builtin_zh.update(scan.rp_zh[ns])
-            lib_zh = self.load_namespace_translations(ns, mode=mode) if ns in allowed else {}
+            if loc == "zh_tw":
+                builtin_target = dict(scan.mod_zh_tw.get(ns, {}))
+                if ns in scan.rp_zh_tw:
+                    builtin_target.update(scan.rp_zh_tw[ns])
+                # In zh_tw mode (except user_only), keys that already exist in mod's built-in zh_cn
+                # are automatically adapted via TaiwanTraditionalConverter; only truly missing keys need AI!
+                builtin_cn = dict(scan.mod_zh.get(ns, {}))
+                if ns in scan.rp_zh:
+                    builtin_cn.update(scan.rp_zh[ns])
+                covered_by_cn = set(builtin_cn.keys()) if mode != "user_only" else set()
+            else:
+                builtin_target = dict(scan.mod_zh.get(ns, {}))
+                if ns in scan.rp_zh:
+                    builtin_target.update(scan.rp_zh[ns])
+                covered_by_cn = set()
 
-            missing = {k: v for k, v in en.items() if k not in builtin_zh and k not in lib_zh}
+            lib_tr = self.load_namespace_translations(ns, mode=mode, target_locale=loc) if ns in allowed else {}
+            missing = {
+                k: v for k, v in en.items()
+                if k not in builtin_target and k not in lib_tr and k not in covered_by_cn
+            }
             if not missing:
                 continue
             with open(os.path.join(pending_dir, f"{ns}.json"), "w", encoding="utf-8") as f:
@@ -416,13 +522,45 @@ class VerifiedModRegistry:
 
         glossary = self.load_glossaries()
         glossary_block = glossary.format_prompt_block(all_missing_texts, max_terms=180)
-        target_custom_dir = self.user_dir
+        if loc == "zh_tw":
+            target_custom_dir = self.user_tw_dir
+            tw_conv = self.get_tw_converter()
+            if glossary_block:
+                glossary_block = tw_conv.convert(glossary_block)
+            prompt_md = f"""# 給你的 AI 的標準模組繁體中文（台灣正體 zh_tw）漢化任務包
 
-        prompt_md = f"""# 给你的 AI 的标准模组汉化任务包
+本任務包由 `mc-modpack-l10n-toolkit v3.4` 自動提取，已嚴格剔除「模組已內建完整繁中 (zh_tw.json)」「獨立翻譯庫已收錄」以及「可從內建簡中自動精準轉譯為台灣正體」的詞條。
 
-本任务包由 `mc-modpack-l10n-toolkit v3.0` 自动提取，已剔除所有「模组已自带完整简中」及「独立翻译库已收录」的词条。
+## 任務範圍
+- 目標語言：**繁體中文（台灣正體 `zh_tw`）**
+- 待翻譯模組數：**{len(exported_mods)}** 個（位於本目錄 `pending_en/<namespace>.json`）
+- 待翻譯詞條總數：**{total_keys}** 條
+- 譯文寫入目標目錄（獨立翻譯庫繁中最高優先級擴充目錄）：
+  `{target_custom_dir}`
+- 輸出檔案命名：保持原檔名 `<namespace>.json`（UTF-8 純繁體中文平鋪 JSON `{{key: value}}`）
+
+## 嚴格翻譯規範（台灣正體 Minecraft 官方標準）
+1. **純台灣正體繁體中文**：嚴禁殘留簡體字或陸版用語。請使用台灣 Minecraft 官方慣用詞：
+   - Netherite = `獄髓`、Nether = `地獄`、The End = `終界`、Ender Dragon = `終界龍`、Enderman = `終界使者`
+   - Shulker Box = `界伏盒`、Biome = `生態域`、Illager = `窳民`、Piglin = `豬布林`、Warden = `伏守者`
+   - Cobblestone = `鵝卵石`、Gravel = `礫石`、Crafting Table = `工作檯`、Config = `設定`、Server = `伺服器`
+2. **100% 保留佔位符與格式碼**：所有 `%s`、`%d`、`%.1f`、`%1$s`、`%%`、`{{...}}`、`§x`、`&x`、`\\n` 必須完整保留數量與類型。
+3. **不漏鍵、不改鍵名**：`pending_en/<namespace>.json` 裡的每個 key 必須原樣保留。
+4. **完成後啟用**：把生成的 `<namespace>.json` 放入 `{target_custom_dir}` 後，在翻譯工具點擊「校驗並重新整理翻譯庫」或執行 `python -m mcl10n refresh-library` 即可立即生效。
+
+## 自動匹配到的領域術語與分流規則（已轉台灣正體參考）
+{glossary_block or "（本次待譯模組未觸發特殊多義詞規則，請遵循標準 Minecraft 台灣正體 zh_tw 慣用語。）"}
+
+## 待譯模組清單
+""" + "\n".join(f"- `{m['namespace']}.json`（{m['missing_keys']} 條）" for m in exported_mods)
+        else:
+            target_custom_dir = self.user_dir
+            prompt_md = f"""# 给你的 AI 的标准模组汉化任务包
+
+本任务包由 `mc-modpack-l10n-toolkit v3.4` 自动提取，已剔除所有「模组已自带完整简中」及「独立翻译库已收录」的词条。
 
 ## 任务范围
+- 目标语言：**简体中文 (`zh_cn`)**
 - 待翻译模组数：**{len(exported_mods)}** 个（位于本目录 `pending_en/<namespace>.json`）
 - 待翻译词条总数：**{total_keys}** 条
 - 译文写入目标目录（独立翻译库的最高优先级扩展目录）：
@@ -448,6 +586,7 @@ class VerifiedModRegistry:
         return {
             "out_dir": os.path.abspath(out_dir),
             "prompt_file": prompt_path,
+            "target_locale": loc,
             "mods_exported": len(exported_mods),
             "total_missing_keys": total_keys,
             "target_user_custom_dir": target_custom_dir,
@@ -459,43 +598,70 @@ class VerifiedModRegistry:
         *,
         mode: str = "tier1_only",
         override_builtin: bool = False,
+        target_locale: str = "zh_cn",
     ) -> dict[str, Any]:
-        """Strictly apply ONLY verified allowlisted translations to mods/keys that lack zh_cn."""
-        allowed = self.get_allowed_namespaces(mode=mode)
+        """Strictly apply ONLY verified allowlisted translations to mods/keys that lack the target locale.
+
+        In `zh_tw` mode:
+          - Evaluates each mod against its OWN `lang/zh_tw.json` (NOT `zh_cn.json`!).
+          - A mod with 100% built-in `zh_cn.json` but 0% `zh_tw.json` IS correctly detected as needing `zh_tw`!
+          - Priority for missing `zh_tw` keys:
+              1. `packs/user_custom_zh_tw/<ns>.json` (manual/AI Taiwan Traditional overrides)
+              2. Library (`user_custom > tier1 > tier2`) adapted with official Taiwan MC glossary + OpenCC `s2twp`
+              3. Mod's own built-in `zh_cn.json` adapted via TaiwanTraditionalConverter (except in `user_only` mode)
+        """
+        loc = normalize_locale(target_locale)
+        tw_conv = self.get_tw_converter() if loc == "zh_tw" else None
+        allowed = self.get_allowed_namespaces(mode=mode, target_locale=loc)
         matched_lang: dict[str, dict[str, str]] = {}
         matched_books: dict[str, bytes] = {}
         supported_rows: list[dict[str, Any]] = []
         already_localized_rows: list[dict[str, Any]] = []
         unsupported_rows: list[dict[str, Any]] = []
 
-        u_set = set(self.index.get("tiers", {}).get("user_custom", {}).get("namespaces", {}).keys())
-        t1_set = set(self.index.get("tiers", {}).get("tier1_curated", {}).get("namespaces", {}).keys())
+        tiers = self.index.get("tiers", {})
+        utw_set = set(tiers.get("user_custom_zh_tw", {}).get("namespaces", {}).keys())
+        u_set = set(tiers.get("user_custom", {}).get("namespaces", {}).keys())
+        t1_set = set(tiers.get("tier1_curated", {}).get("namespaces", {}).keys())
 
         for ns in sorted(scan.mod_en.keys()):
             en = dict(scan.mod_en[ns])
             if ns in scan.rp_en:
                 en.update(scan.rp_en[ns])
-            builtin_zh = dict(scan.mod_zh.get(ns, {}))
-            if ns in scan.rp_zh:
-                builtin_zh.update(scan.rp_zh[ns])
 
-            missing_in_mod = {k: v for k, v in en.items() if k not in builtin_zh}
+            builtin_cn = dict(scan.mod_zh.get(ns, {}))
+            if ns in scan.rp_zh:
+                builtin_cn.update(scan.rp_zh[ns])
+
+            if loc == "zh_tw":
+                builtin_target = dict(scan.mod_zh_tw.get(ns, {}))
+                if ns in scan.rp_zh_tw:
+                    builtin_target.update(scan.rp_zh_tw[ns])
+            else:
+                builtin_target = builtin_cn
+
+            missing_in_mod = {k: v for k, v in en.items() if k not in builtin_target}
 
             if not override_builtin and len(missing_in_mod) == 0 and len(en) > 0:
                 already_localized_rows.append({
                     "namespace": ns,
                     "jars": scan.ns_jars.get(ns, []),
                     "total_en": len(en),
-                    "builtin_zh": len(builtin_zh),
+                    "builtin_zh": len(builtin_target),
                 })
                 continue
 
-            if ns in allowed:
-                reg_dict = self.load_namespace_translations(ns, mode=mode)
+            can_adapt_builtin_cn = (loc == "zh_tw" and mode != "user_only" and bool(builtin_cn))
+            if ns in allowed or can_adapt_builtin_cn:
+                reg_dict = self.load_namespace_translations(ns, mode=mode, target_locale=loc) if ns in allowed else {}
                 applied: dict[str, str] = {}
                 target_items = en.items() if override_builtin else missing_in_mod.items()
+                adapted_from_builtin_cn = 0
                 for k, src in target_items:
                     cand = reg_dict.get(k)
+                    if not cand and can_adapt_builtin_cn and tw_conv is not None and k in builtin_cn:
+                        cand = tw_conv.convert(builtin_cn[k])
+                        adapted_from_builtin_cn += 1
                     if not cand:
                         continue
                     issues = validate_translation_pair(k, src, cand)
@@ -503,18 +669,27 @@ class VerifiedModRegistry:
                         applied[k] = cand
                 if applied:
                     matched_lang[ns] = applied
-                covered_after = len(set(builtin_zh.keys()) | set(applied.keys()))
-                tier_label = (
-                    "用户/AI自定义" if ns in u_set else ("Tier 1 精校" if ns in t1_set else "Tier 2 社区已验证")
-                )
+                covered_after = len(set(builtin_target.keys()) | set(applied.keys()))
+                if loc == "zh_tw" and ns in utw_set:
+                    tier_label = "用户/AI自定义繁中"
+                elif ns in u_set:
+                    tier_label = "用户/AI自定义" if loc == "zh_cn" else "用户/AI自定义→台湾正体"
+                elif ns in t1_set:
+                    tier_label = "Tier 1 精校" if loc == "zh_cn" else "Tier 1 精校→台湾正体"
+                elif ns in allowed:
+                    tier_label = "Tier 2 社区已验证" if loc == "zh_cn" else "Tier 2 社区→台湾正体"
+                else:
+                    tier_label = "自带简中→台湾正体补全"
                 supported_rows.append({
                     "namespace": ns,
                     "tier": tier_label,
                     "jars": scan.ns_jars.get(ns, []),
                     "total_en": len(en),
-                    "builtin_zh": len(builtin_zh),
+                    "builtin_zh": len(builtin_target),
+                    "builtin_cn": len(builtin_cn),
                     "missing_before": len(missing_in_mod),
                     "registry_applied": len(applied),
+                    "adapted_from_builtin_cn": adapted_from_builtin_cn,
                     "covered_after": min(covered_after, len(en)),
                 })
             else:
@@ -522,17 +697,25 @@ class VerifiedModRegistry:
                     "namespace": ns,
                     "jars": scan.ns_jars.get(ns, []),
                     "total_en": len(en),
-                    "builtin_zh": len(builtin_zh),
+                    "builtin_zh": len(builtin_target),
                     "missing": len(missing_in_mod),
                 })
 
         already_localized_nss = {r["namespace"] for r in already_localized_rows}
         target_book_nss = (set(scan.mod_en.keys()) & allowed) - (set() if override_builtin else already_localized_nss)
-        builtin_book_zh_paths = {
-            b["zh_path"].lower()
-            for b in (scan.patchouli_books + scan.other_books)
-            if b.get("has_builtin_zh")
-        }
+        if loc == "zh_tw":
+            builtin_book_target_paths = {
+                b.get("zh_tw_path", "").lower()
+                for b in (scan.patchouli_books + scan.other_books)
+                if b.get("has_builtin_zh_tw")
+            }
+        else:
+            builtin_book_target_paths = {
+                b.get("zh_path", "").lower()
+                for b in (scan.patchouli_books + scan.other_books)
+                if b.get("has_builtin_zh")
+            }
+
         if os.path.isdir(self.books_dir):
             for r, _, fs in os.walk(self.books_dir):
                 for f in fs:
@@ -540,13 +723,22 @@ class VerifiedModRegistry:
                     rel = os.path.relpath(fp, self.books_dir).replace("\\", "/")
                     parts = rel.split("/")
                     if len(parts) >= 3 and parts[0] == "assets" and parts[1] in target_book_nss:
-                        if not override_builtin and rel.lower() in builtin_book_zh_paths:
+                        out_rel = re.sub(r"zh_cn", "zh_tw", rel, flags=re.IGNORECASE) if loc == "zh_tw" else rel
+                        if not override_builtin and out_rel.lower() in builtin_book_target_paths:
                             continue
                         with open(fp, "rb") as bf:
-                            matched_books[rel] = bf.read()
+                            raw = bf.read()
+                        if loc == "zh_tw" and tw_conv is not None:
+                            if out_rel.lower().endswith(".json"):
+                                raw = tw_conv.convert_json_bytes(raw)
+                            elif out_rel.lower().endswith((".txt", ".md")):
+                                raw = tw_conv.convert(raw.decode("utf-8-sig", errors="replace")).encode("utf-8")
+                        matched_books[out_rel] = raw
 
         return {
             "mode": mode,
+            "target_locale": loc,
+            "tw_engine": tw_conv.engine_name if tw_conv else "",
             "library_dir": self.registry_dir,
             "override_builtin": override_builtin,
             "registry_stats": self.summary(),
@@ -565,15 +757,18 @@ class VerifiedModRegistry:
     def summary(self) -> dict[str, Any]:
         tiers = self.index.get("tiers", {})
         u = tiers.get("user_custom", {}).get("namespaces", {})
+        utw = tiers.get("user_custom_zh_tw", {}).get("namespaces", {})
         t1 = tiers.get("tier1_curated", {}).get("namespaces", {})
         t2 = tiers.get("tier2_cfpa_verified", {}).get("namespaces", {})
-        union = set(u.keys()) | set(t1.keys()) | set(t2.keys())
+        union = set(u.keys()) | set(utw.keys()) | set(t1.keys()) | set(t2.keys())
         return {
-            "version": self.index.get("schema_version", "3.0.0"),
+            "version": self.index.get("schema_version", "3.4.0"),
             "library_dir": self.registry_dir,
             "updated_at": self.index.get("updated_at", ""),
             "user_custom_namespaces": len(u),
             "user_custom_keys": sum(int(v.get("keys", 0)) for v in u.values()),
+            "user_custom_tw_namespaces": len(utw),
+            "user_custom_tw_keys": sum(int(v.get("keys", 0)) for v in utw.values()),
             "tier1_namespaces": len(t1),
             "tier1_keys": sum(int(v.get("keys", 0)) for v in t1.values()),
             "tier2_namespaces": len(t2),
@@ -582,7 +777,7 @@ class VerifiedModRegistry:
             "verified_books": self.index.get("books_count", 0),
         }
 
-    # --- Visual Entry Editor API (v3.3.0) ---
+    # --- Visual Entry Editor API (v3.3.0 -> v3.4.0 bilingual zh_cn / zh_tw) ---
 
     def load_namespace_for_editor(
         self,
@@ -593,16 +788,16 @@ class VerifiedModRegistry:
         only_custom: bool = False,
         offset: int = 0,
         limit: int = 120,
+        target_locale: str = "zh_cn",
     ) -> dict[str, Any]:
-        """Load a namespace's entries across all tiers for the visual editor.
-
-        Returns exact provenance (`user_custom` / `tier1_curated` / `tier2_cfpa_verified` / `en_only`)
-        so edits only write deltas to `packs/user_custom/` and can be reset per key anytime.
-        """
+        """Load a namespace's entries across all tiers for the visual editor (supports zh_cn & zh_tw)."""
+        loc = normalize_locale(target_locale)
+        tw_conv = self.get_tw_converter() if loc == "zh_tw" else None
         en_reference = en_reference or {}
         t2: dict[str, str] = {}
         t1: dict[str, str] = {}
         uc: dict[str, str] = {}
+        utw: dict[str, str] = {}
 
         p2 = os.path.join(self.tier2_dir, f"{ns}.json")
         if os.path.isfile(p2):
@@ -616,18 +811,32 @@ class VerifiedModRegistry:
         if os.path.isfile(pu):
             with open(pu, "r", encoding="utf-8") as f:
                 uc = json.load(f)
+        if loc == "zh_tw":
+            ptw = os.path.join(self.user_tw_dir, f"{ns}.json")
+            if os.path.isfile(ptw):
+                with open(ptw, "r", encoding="utf-8") as f:
+                    utw = json.load(f)
 
-        all_keys = sorted(set(en_reference.keys()) | set(t2.keys()) | set(t1.keys()) | set(uc.keys()))
+        all_keys = sorted(set(en_reference.keys()) | set(t2.keys()) | set(t1.keys()) | set(uc.keys()) | set(utw.keys()))
         q = query.strip().lower()
         rows: list[dict[str, Any]] = []
 
         for k in all_keys:
-            base_zh = t1.get(k, t2.get(k, ""))
-            base_tier = "tier1_curated" if k in t1 else ("tier2_cfpa_verified" if k in t2 else "")
-            user_zh = uc.get(k, "")
-            has_custom = k in uc
-            effective_zh = user_zh if has_custom else base_zh
-            source_tier = "user_custom" if has_custom else (base_tier or "en_only")
+            if loc == "zh_tw" and tw_conv is not None:
+                raw_cn = uc.get(k, t1.get(k, t2.get(k, "")))
+                base_tier = "user_custom" if k in uc else ("tier1_curated" if k in t1 else ("tier2_cfpa_verified" if k in t2 else ""))
+                base_zh = tw_conv.convert(raw_cn) if raw_cn else ""
+                user_zh = utw.get(k, "")
+                has_custom = k in utw
+                effective_zh = user_zh if has_custom else base_zh
+                source_tier = "user_custom_zh_tw" if has_custom else (base_tier or "en_only")
+            else:
+                base_zh = t1.get(k, t2.get(k, ""))
+                base_tier = "tier1_curated" if k in t1 else ("tier2_cfpa_verified" if k in t2 else "")
+                user_zh = uc.get(k, "")
+                has_custom = k in uc
+                effective_zh = user_zh if has_custom else base_zh
+                source_tier = "user_custom" if has_custom else (base_tier or "en_only")
             en_val = en_reference.get(k, "")
 
             if only_custom and not has_custom:
@@ -649,8 +858,9 @@ class VerifiedModRegistry:
         page = rows[offset : offset + limit]
         return {
             "namespace": ns,
+            "target_locale": loc,
             "total_all_keys": len(all_keys),
-            "custom_keys_count": len(uc),
+            "custom_keys_count": len(utw) if loc == "zh_tw" else len(uc),
             "filtered_count": total_filtered,
             "offset": offset,
             "limit": limit,
@@ -664,14 +874,17 @@ class VerifiedModRegistry:
         updates: dict[str, str] | None = None,
         resets: list[str] | None = None,
         en_reference: dict[str, str] | None = None,
+        target_locale: str = "zh_cn",
     ) -> dict[str, Any]:
-        """Validate and save user edits strictly into `packs/user_custom/<ns>.json` without mutating Tier 1/2."""
+        """Validate and save user edits strictly into `packs/user_custom/` (zh_cn) or `packs/user_custom_zh_tw/` (zh_tw)."""
+        loc = normalize_locale(target_locale)
         updates = updates or {}
         resets = resets or []
         en_reference = en_reference or {}
 
-        os.makedirs(self.user_dir, exist_ok=True)
-        pu = os.path.join(self.user_dir, f"{ns}.json")
+        target_dir = self.user_tw_dir if loc == "zh_tw" else self.user_dir
+        os.makedirs(target_dir, exist_ok=True)
+        pu = os.path.join(target_dir, f"{ns}.json")
         uc: dict[str, str] = {}
         if os.path.isfile(pu):
             with open(pu, "r", encoding="utf-8") as f:
@@ -690,9 +903,14 @@ class VerifiedModRegistry:
             if not isinstance(val, str) or not val.strip():
                 rejected.append({"key": k, "error": "译文不能为空"})
                 continue
-            if has_traditional_chinese(val):
-                rejected.append({"key": k, "error": "包含繁体中文字符，请改为简体中文"})
-                continue
+            if loc == "zh_tw":
+                if has_simplified_chinese(val):
+                    rejected.append({"key": k, "error": "包含简体中文专属字符，请改为纯繁体中文（台湾正体）"})
+                    continue
+            else:
+                if has_traditional_chinese(val):
+                    rejected.append({"key": k, "error": "包含繁体中文字符，请改为简体中文"})
+                    continue
             if k in en_reference:
                 hard = [i for i in validate_translation_pair(k, en_reference[k], val) if i["severity"] == "error"]
                 if hard:
@@ -710,6 +928,7 @@ class VerifiedModRegistry:
         self.refresh_user_custom()
         return {
             "namespace": ns,
+            "target_locale": loc,
             "saved_count": saved_count,
             "reset_count": reset_count,
             "rejected": rejected,
@@ -724,14 +943,20 @@ class VerifiedModRegistry:
         *,
         preview_only: bool = True,
         en_reference: dict[str, str] | None = None,
+        target_locale: str = "zh_cn",
     ) -> dict[str, Any]:
         """Batch find-and-replace across a namespace (for IP/anime term customization) with preview & validation."""
+        loc = normalize_locale(target_locale)
         if not find_text:
             raise ValueError("查找文本不能为空")
-        if has_traditional_chinese(replace_text):
-            raise ValueError("替换文本包含繁体中文字符，请使用简体中文")
+        if loc == "zh_tw":
+            if has_simplified_chinese(replace_text):
+                raise ValueError("替换文本包含简体中文字符，请使用纯繁体中文（台湾正体）")
+        else:
+            if has_traditional_chinese(replace_text):
+                raise ValueError("替换文本包含繁体中文字符，请使用简体中文")
 
-        loaded = self.load_namespace_for_editor(ns, en_reference=en_reference, offset=0, limit=100000)
+        loaded = self.load_namespace_for_editor(ns, en_reference=en_reference, offset=0, limit=100000, target_locale=loc)
         matches: list[dict[str, str]] = []
         updates: dict[str, str] = {}
 
@@ -746,14 +971,16 @@ class VerifiedModRegistry:
         if preview_only or not updates:
             return {
                 "namespace": ns,
+                "target_locale": loc,
                 "preview_only": True,
                 "matched_count": len(matches),
                 "samples": matches[:30],
             }
 
-        res = self.save_user_custom_edits(ns, updates=updates, en_reference=en_reference)
+        res = self.save_user_custom_edits(ns, updates=updates, en_reference=en_reference, target_locale=loc)
         return {
             "namespace": ns,
+            "target_locale": loc,
             "preview_only": False,
             "matched_count": len(matches),
             "saved_count": res["saved_count"],

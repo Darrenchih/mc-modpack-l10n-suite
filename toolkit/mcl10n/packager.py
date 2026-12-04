@@ -33,8 +33,10 @@ def build_resource_pack(
     extra_assets: dict[str, bytes] | None = None,
     mc_version: str = "1.20.1",
     description: str = "Otherworld [Dungeons & Dragons] 官方术语简体中文全量汉化包",
+    target_locale: str = "zh_cn",
 ) -> dict[str, Any]:
-    """Package all zh_cn.json namespaces and extra assets (Patchouli/books) into a standard MC Resource Pack."""
+    """Package all lang/{target_locale}.json namespaces and extra assets (Patchouli/books) into a standard MC Resource Pack."""
+    loc = "zh_tw" if (target_locale or "zh_cn").strip().lower().replace("-", "_") in ("zh_tw", "tw", "zh_hant", "hant") else "zh_cn"
     os.makedirs(os.path.dirname(os.path.abspath(output_zip_path)), exist_ok=True)
     extra_assets = extra_assets or {}
 
@@ -57,7 +59,7 @@ def build_resource_pack(
             if not d:
                 continue
             payload = json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True)
-            z.writestr(f"assets/{ns}/lang/zh_cn.json", payload.encode("utf-8"))
+            z.writestr(f"assets/{ns}/lang/{loc}.json", payload.encode("utf-8"))
             written_namespaces += 1
             written_keys += len(d)
 
@@ -68,6 +70,7 @@ def build_resource_pack(
 
     return {
         "output_zip": os.path.abspath(output_zip_path),
+        "target_locale": loc,
         "size_bytes": os.path.getsize(output_zip_path),
         "namespaces": written_namespaces,
         "lang_keys": written_keys,
@@ -113,9 +116,11 @@ def install_resource_pack_and_enable(
     pack_zip_path: str,
     *,
     set_language_zh_cn: bool = True,
+    target_locale: str = "zh_cn",
     backup_root_name: str = "backup_before_zh_cn",
 ) -> dict[str, Any]:
     """Copy the resource pack into instance/resourcepacks and enable it at highest priority in options.txt."""
+    loc = "zh_tw" if (target_locale or "zh_cn").strip().lower().replace("-", "_") in ("zh_tw", "tw", "zh_hant", "hant") else "zh_cn"
     rp_dir = os.path.join(instance_dir, "resourcepacks")
     os.makedirs(rp_dir, exist_ok=True)
     pack_filename = os.path.basename(pack_zip_path)
@@ -136,7 +141,7 @@ def install_resource_pack_and_enable(
 
         for line in lines:
             if set_language_zh_cn and line.startswith("lang:"):
-                new_lines.append("lang:zh_cn\n")
+                new_lines.append(f"lang:{loc}\n")
                 found_lang = True
             elif line.startswith("resourcePacks:"):
                 raw = line.split(":", 1)[1].strip()
@@ -155,7 +160,7 @@ def install_resource_pack_and_enable(
                 new_lines.append(line)
 
         if set_language_zh_cn and not found_lang:
-            new_lines.append("lang:zh_cn\n")
+            new_lines.append(f"lang:{loc}\n")
         if not found_rp:
             new_lines.append(f'resourcePacks:["vanilla","{entry_token}"]\n')
 
@@ -167,7 +172,7 @@ def install_resource_pack_and_enable(
     return {
         "installed_zip": dst_zip,
         "options_updated": options_updated,
-        "language_set": "zh_cn" if set_language_zh_cn else "unchanged",
+        "language_set": loc if set_language_zh_cn else "unchanged",
         "rollback_script": rollback,
         "timestamp": datetime.now().isoformat(timespec="seconds"),
     }
