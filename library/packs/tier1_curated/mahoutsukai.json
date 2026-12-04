@@ -1,0 +1,14 @@
+{
+  "jei.category.mahoutsukai.mahoujin": "魔法阵",
+  "jei.category.mahoutsukai.scrolls": "魔力卷轴",
+  "jei.category.mahoutsukai.weapons": "魔力武器",
+  "jei.mahoutsukai.clarent.instructions": "站在龙息中时手持强化剑右键点击",
+  "mahoutsukai.config.alchemical_wildcard_class.comment": "一个默认为空的用户自定义置换类别，用于指定任意方块和方块标签。",
+  "mahoutsukai.config.alchemical_wildcard_class.name": "炼金置换通配类别方块",
+  "mahoutsukai.config.familiar_interesting_block_render_range.comment": "使魔高亮显示附近有趣方块的距离范围",
+  "mahoutsukai.config.familiar_interesting_block_render_range.name": "使魔有趣方块高亮范围",
+  "mahoutsukai.config.heavens_cup_batch_size.comment": "每次遍历工作步处理的圣杯网络节点数量",
+  "mahoutsukai.config.heavens_cup_batch_size.name": "天堂之杯遍历批处理大小",
+  "mahoutsukai.config.mystic_staff_explosion_sound.comment": "神秘法杖爆炸时是否播放音效",
+  "mahoutsukai.config.mystic_staff_explosion_sound.name": "神秘法杖爆炸音效"
+}

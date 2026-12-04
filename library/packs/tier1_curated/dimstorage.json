@@ -1,0 +1,8 @@
+{
+  "config.jade.plugin_dimstorage.dim_block_base": "为维度箱启用自定义可视化",
+  "config.jade.plugin_dimstorage.dim_tank": "为维度储罐启用自定义可视化",
+  "message.dimstorage.bind_dimchest": "右键点击以绑定维度箱",
+  "message.dimstorage.for_details": "查看详情",
+  "message.dimstorage.hold": "按住",
+  "message.dimstorage.press": "按下"
+}

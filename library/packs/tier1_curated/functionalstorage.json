@@ -1,0 +1,7 @@
+{
+  "gui.functionalstorage.armory_search": "搜索",
+  "gui.functionalstorage.fluid_drawer_hint": "流体抽屉",
+  "gui.functionalstorage.fluid_drawer_hint.empty": "%s：将容器内的流体倒入抽屉",
+  "gui.functionalstorage.fluid_drawer_hint.fill": "%s：从抽屉向容器装填流体",
+  "gui.functionalstorage.priority": "优先级"
+}

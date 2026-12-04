@@ -1,0 +1,12 @@
+{
+  "item.camol.camo_item": "伪装方块",
+  "item.camol.camo_item.camo": "伪装方块 - %s",
+  "item.camol.camo_item.hover": "右键点击方块可将其伪装为此方块；右键点击已伪装的方块可解除伪装。",
+  "item.camol.camo_item.hover_empty": "与一个方块一同合成。",
+  "item.camol.camo_item.hover_type": "使用被伪装方块的碰撞箱形状。",
+  "item.camol.solid_camo_item": "固形伪装方块",
+  "item.camol.solid_camo_item.camo": "固形伪装方块 - %s",
+  "item.camol.solid_camo_item.hover": "右键点击方块可将其伪装为此方块；右键点击已伪装的方块可解除伪装。",
+  "item.camol.solid_camo_item.hover_empty": "与一个方块一同合成。",
+  "item.camol.solid_camo_item.hover_type": "使用伪装目标方块的碰撞箱形状。"
+}

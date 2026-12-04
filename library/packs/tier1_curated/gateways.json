@@ -1,0 +1,11 @@
+{
+  "error.gateways.no_nearby_player": "由于附近没有玩家，传送门发生内爆",
+  "error.gateways.out_of_lives": "由于生命数耗尽，传送门发生内爆",
+  "rule.gateways.lives": "生命数：%s",
+  "rule.gateways.requires_nearby_player": "需要附近有玩家：%s",
+  "subtitle.gateways.gate_ambient": "传送门：环境音效",
+  "subtitle.gateways.gate_end": "传送门：结束",
+  "subtitle.gateways.gate_start": "传送门：开启",
+  "subtitle.gateways.gate_warp": "传送门：生成物体",
+  "text.gateways.errored_gate_pearl": "未知传送门：%s"
+}

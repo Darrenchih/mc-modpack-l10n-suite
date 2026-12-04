@@ -1,0 +1,8 @@
+{
+  "eu_cost_transformer.tesseract_api.percentage": "%d%%",
+  "text.tesseract_api.mi_machine_batcher_recipe": "可批量运行 %s 个配方。",
+  "text.tesseract_api.mi_machine_batcher_size_and_cost": "每次最多批量运行 %d 个，EU 电力消耗为 %s。",
+  "text.tesseract_api.spliterator": "、",
+  "text.tesseract_api.spliterator_last": "和",
+  "text.tesseract_api.tooltips_shift_required": "按住 [Shift] 查看详情"
+}

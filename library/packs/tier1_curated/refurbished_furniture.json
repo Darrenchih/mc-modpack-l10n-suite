@@ -1,0 +1,17 @@
+{
+  "backpack.refurbished_furniture.cabinet": "储物柜",
+  "backpack.refurbished_furniture.cabinet.unlock": "打开 MrCrayfish 家具模组中的任意储物柜以解锁此背包",
+  "container.refurbished_furniture.lightswitch": "电灯开关",
+  "gui.refurbished_furniture.default_mailbox_name": "邮箱",
+  "gui.refurbished_furniture.delivery_service.mailbox_queue_full": "所选邮箱的邮件队列已满",
+  "gui.refurbished_furniture.delivery_service.package_sent": "包裹已寄出！",
+  "gui.refurbished_furniture.delivery_service.undeliverable_dimension": "所选邮箱位于无法投递的维度",
+  "gui.refurbished_furniture.delivery_service.unknown_mailbox": "未知或无效的邮箱",
+  "gui.refurbished_furniture.invalid_dimension": "邮箱不能放置在此维度",
+  "gui.refurbished_furniture.invalid_mailbox": "由于不在允许的维度中，该邮箱已禁用",
+  "gui.refurbished_furniture.unknown_mailbox_owner": "未知玩家",
+  "subtitle.refurbished_furniture.cabinet.close": "柜门：关闭",
+  "subtitle.refurbished_furniture.cabinet.open": "柜门：打开",
+  "subtitle.refurbished_furniture.microwave.fan": "微波炉：嘶嘶声",
+  "subtitle.refurbished_furniture.wrench_hover_link": "悬浮连接"
+}

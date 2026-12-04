@@ -1,0 +1,23 @@
+{
+  "death.attack.productivemetalworks.foundry_damage": "%1$s 融化了",
+  "death.attack.productivemetalworks.foundry_damage.1": "%1$s 融化了",
+  "death.attack.productivemetalworks.foundry_damage.2": "%1$s 发现了一处可疑的温泉",
+  "death.attack.productivemetalworks.foundry_damage.3": "%1$s 变成了一道美味的熔融佳肴",
+  "death.attack.productivemetalworks.foundry_damage.4": "%1$s 煮过头了",
+  "death.attack.productivemetalworks.foundry_damage.5": "%1$s 烤得太久了",
+  "death.attack.productivemetalworks.foundry_damage.6": "%1$s 在铸造炉里被嫩煎了",
+  "death.attack.productivemetalworks.foundry_damage.7": "愿 %1$s 烤得安息",
+  "death.attack.productivemetalworks.foundry_damage.8": "肉汁对 %1$s 说了什么？“你让我圆满成肉”",
+  "death.attack.productivemetalworks.foundry_damage.player.1": "%1$s 在与 %2$s 玩炙烤捉迷藏时融化了",
+  "death.attack.productivemetalworks.foundry_damage.player.2": "%1$s 在与 %2$s 嬉戏时发现了一处可疑的温泉",
+  "death.attack.productivemetalworks.foundry_damage.player.3": "%1$s 在与 %2$s 野餐时变成了一道美味的熔融佳肴",
+  "death.attack.productivemetalworks.foundry_damage.player.4": "%1$s 在与 %2$s 露营时煮过头了",
+  "death.attack.productivemetalworks.foundry_damage.player.5": "%1$s 被 %2$s 烤熟了",
+  "death.attack.productivemetalworks.foundry_damage.player.6": "%2$s 眼看着 %1$s 在铸造炉里被嫩煎",
+  "death.attack.productivemetalworks.foundry_damage.player.7": "%2$s 与 %1$s 了结了一笔“牛怨”",
+  "death.attack.productivemetalworks.foundry_damage.player.8": "%2$s 将 %1$s 送入了绝望烤坑",
+  "productivemetalworks.devices.foundry_controller": "铸造炉",
+  "productivemetalworks.information.upgrade.upgrade_stability.foundry_controller": "禁用铸造炉内的流体合金化。",
+  "productivemetalworks.information.upgrade.upgrade_time.foundry_controller": "加快熔融与合金化速度。\n   可安装多个升级。",
+  "productivemetalworks.information.upgrade.upgrade_time_2.foundry_controller": "效果是另一个的两倍。"
+}

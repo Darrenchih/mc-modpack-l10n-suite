@@ -1,0 +1,6 @@
+{
+  "getittogetherdrops.configuration.checkY": "检查 Y 轴",
+  "getittogetherdrops.configuration.checkY.tooltip": "若希望掉落物同时检测其上方和下方，请设为 true；否则设为 false（\"false\" 为原版行为）。",
+  "getittogetherdrops.configuration.radius": "半径",
+  "getittogetherdrops.configuration.radius.tooltip": "掉落物检测周围可合并其他掉落物的半径（单位：方块，\"0.5\" 为原版行为）。"
+}

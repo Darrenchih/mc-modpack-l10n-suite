@@ -1,0 +1,5 @@
+{
+  "item.refinedfluidsubstitution.fluid_substitution_pattern": "流体替换样板",
+  "item.refinedfluidsubstitution.fluid_substitution_pattern.help": "允许自动合成直接使用已储存的流体，而无需装满的流体桶。",
+  "mod.refinedfluidsubstitution": "精致流体替换"
+}

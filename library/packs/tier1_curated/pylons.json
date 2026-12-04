@@ -1,0 +1,12 @@
+{
+  "block.pylons.protection_pylon": "防护晶塔",
+  "gui.pylons.protectedMobsAndBlocks": "添加要保护的生物或方块：",
+  "item.pylons.block_filter": "方块过滤器",
+  "pylons.int.jei.category.protection_pylon": "防止晶塔拥有者在所选区块范围（1x1 至 5x5 区块）内破坏方块或击杀生物。\n添加生物过滤器和方块过滤器以指定要保护的生物和方块。\n\n可通过红石自动切换开关。\n",
+  "tooltip.pylons.effect_banned": "此效果已被标签禁用。",
+  "tooltip.pylons.no_block": "右击方块以选中。",
+  "tooltip.pylons.protection": "用于防护晶塔。",
+  "tooltip.pylons.protection1": "防止你意外",
+  "tooltip.pylons.protection2": "破坏方块或击杀生物，",
+  "tooltip.pylons.protection3": "具体取决于所配置的过滤器。"
+}

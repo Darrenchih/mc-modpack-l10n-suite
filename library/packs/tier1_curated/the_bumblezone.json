@@ -1,0 +1,17 @@
+{
+  "container.the_bumblezone.crystalline_flower.search": "搜索...",
+  "container.the_bumblezone.crystalline_flower.too_many_enchants_marker": "!",
+  "item.the_bumblezone.carpenter_bee_boots_mining_enchant_tip": "（挖掘类附魔在脚部生效）",
+  "item.the_bumblezone.music_disc_hive_speed_beepop": "音乐唱片",
+  "item.the_bumblezone.music_disc_perzzona_hive": "音乐唱片",
+  "item.the_bumblezone.music_disc_string_like_a_bee": "音乐唱片",
+  "jukebox_song.the_bumblezone.hive_speed_beepop": "Punpudle - Hive-Speed Beepop",
+  "jukebox_song.the_bumblezone.perzzona_hive": "Punpudle - Perzzona Hive",
+  "jukebox_song.the_bumblezone.string_like_a_bee": "Punpudle - String like a Bee",
+  "the_bumblezone.configuration.allowforestrycompat": "林业模组兼容数据包",
+  "the_bumblezone.configuration.forestrycompat": "林业模组兼容",
+  "the_bumblezone.midnightconfig.allowForestryCompat": "允许加载内置的林业模组兼容数据包",
+  "the_bumblezone.music_disc_hive_speed_beepop.description": "仔细倾听，你依然能听到一群愤怒蜜蜂的嗡嗡声……这张稀有音乐唱片可从流浪商人或特定的蜜蜂领域结构中获得！曲目为 Punpudle 创作的《Hive-Speed Beepop》。",
+  "the_bumblezone.music_disc_perzzona_hive.description": "仔细倾听，你依然能听到一群愤怒蜜蜂的嗡嗡声……这张稀有音乐唱片可从流浪商人或特定的蜜蜂领域结构中获得！曲目为 Punpudle 创作的《Perzzona Hive》。",
+  "the_bumblezone.music_disc_string_like_a_bee.description": "仔细倾听，你依然能听到一群愤怒蜜蜂的嗡嗡声……这张稀有音乐唱片可从流浪商人或特定的蜜蜂领域结构中获得！曲目为 Punpudle 创作的《String like a Bee》。"
+}

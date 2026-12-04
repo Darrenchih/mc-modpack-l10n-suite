@@ -1,0 +1,11 @@
+{
+  "conduit.allthemodium.allthemodium_energy": "ATM能量导管",
+  "conduit.allthemodium.allthemodium_fluid": "ATM流体导管",
+  "conduit.allthemodium.allthemodium_item": "ATM物品导管",
+  "item.allthemodium.allthemodium_capacitor": "莫迪尔电容",
+  "item.allthemodium.allthemodium_grinding_ball": "莫迪姆研磨球",
+  "item.allthemodium.unobtainium_capacitor": "未得素电容",
+  "item.allthemodium.unobtainium_grinding_ball": "难得素研磨球",
+  "item.allthemodium.vibranium_capacitor": "振能电容",
+  "item.allthemodium.vibranium_grinding_ball": "振金研磨球"
+}

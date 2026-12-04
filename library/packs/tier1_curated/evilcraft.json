@@ -1,0 +1,5 @@
+{
+  "block.evilcraft.eternal_water.auto_output.disabled": "已禁用自动输出",
+  "block.evilcraft.eternal_water.auto_output.enabled": "已启用自动输出",
+  "info_book.evilcraft.second_age.evolved_blood_machinery.purifier.text4": "最后，&1净化机&0能够逆转&1鲜血灌注机&0对生物头颅造成的腐化。将其注满&4鲜血&0并放入&1凋灵骷髅头颅&0、&1苦力怕头颅&0或&1僵尸头颅&0，即可使该头颅回退到其进阶过程的上一步。"
+}

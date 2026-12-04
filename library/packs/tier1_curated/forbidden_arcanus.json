@@ -1,0 +1,12 @@
+{
+  "forbidden_arcanus.ponder.forge_building.header": "建造赫菲斯托斯锻炉",
+  "forbidden_arcanus.ponder.forge_building.text_1": "建造基础结构",
+  "forbidden_arcanus.ponder.forge_building.text_2": "9x 镶金雕纹磨制暗黑石",
+  "forbidden_arcanus.ponder.forge_building.text_3": "4x 雕纹奥术磨制暗黑石",
+  "forbidden_arcanus.ponder.forge_building.text_4": "45x 磨制暗黑石",
+  "forbidden_arcanus.ponder.forge_building.text_5": "在中心放置一个锻造台",
+  "forbidden_arcanus.ponder.forge_building.text_6": "此区域必须保持空旷，以便进行转化",
+  "forbidden_arcanus.ponder.forge_usage.header": "使用赫菲斯托斯锻炉",
+  "forbidden_arcanus.ponder.forge_usage.text_1": "暗黑石基座可以像这样放置，用于存放仪式所需的物品",
+  "forbidden_arcanus.ponder.forge_usage.text_2": "奥术水晶方尖碑也可放置在相同位置，并被动生成灵气"
+}

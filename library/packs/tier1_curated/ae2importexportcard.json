@@ -1,0 +1,5 @@
+{
+  "gui.ae2importexportcard.block_picker_amount": "方块选取数量",
+  "gui.ae2importexportcard.block_picker_amount.value": "方块选取数量：%s",
+  "item.ae2importexportcard.block_picker_card": "方块选取卡"
+}

@@ -1,0 +1,16 @@
+{
+  "moogs_structures.cloth_required.message": "Moog 的结构库配置界面需要 Cloth Config API。请安装该模组以在游戏中进行配置。",
+  "moogs_structures.cloth_required.title": "Moog 的结构库",
+  "moogs_structures.config.all_of_mod": "全部 %s",
+  "moogs_structures.config.category.replace_vanilla": "替换原版结构",
+  "moogs_structures.config.category.structures": "结构",
+  "moogs_structures.config.disabled": "已禁用",
+  "moogs_structures.config.enabled": "已启用",
+  "moogs_structures.config.mod_frequency.tooltip": "每个 %s 结构的生成频率。2x 表示约为原来的两倍，0.5x 表示约为原来的一半。",
+  "moogs_structures.config.preview": "预览",
+  "moogs_structures.config.preview.unavailable": "暂无预览：该模组未设置预览链接（mod_slug）。",
+  "moogs_structures.config.reload_notice": "更改将在重新加载世界后生效（退出至标题画面再重新进入，或运行 /reload），且仅影响新生成的区块。",
+  "moogs_structures.config.title": "Moog 的结构",
+  "moogs_structures.config.universal_frequency": "全局生成频率",
+  "moogs_structures.config.universal_frequency.tooltip": "所有 Moog 结构的全局生成频率。2x 表示约为原来的两倍，0.5x 表示约为原来的一半。"
+}

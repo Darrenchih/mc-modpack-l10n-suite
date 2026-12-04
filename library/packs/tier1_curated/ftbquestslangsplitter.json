@@ -1,0 +1,15 @@
+{
+  "ftbquestslangsplitter.commands.added_missing_lang_entries": "已添加 %s 条缺失条目至语言 %s",
+  "ftbquestslangsplitter.commands.all_lang_file_split": "所有语言文件拆分成功",
+  "ftbquestslangsplitter.commands.file_already_exists": "位于 %s 的文件已存在，已跳过……",
+  "ftbquestslangsplitter.commands.lang_file_split": "语言文件 %s 拆分成功",
+  "ftbquestslangsplitter.commands.lang_manager_force_saved": "已强制保存语言管理器",
+  "ftbquestslangsplitter.commands.no_missing_entries": "语言 %s 中没有缺失条目",
+  "ftbquestslangsplitter.commands.permission_denied": "你没有权限运行此命令",
+  "ftbquestslangsplitter.commands.purged_merged_files": "已清理合并的文件",
+  "ftbquestslangsplitter.commands.unsupported_locale": "不支持语言区域 %s",
+  "ftbquestslangsplitter.configuration.section.ftbquestslangsplitter.common.toml": "FTB Quests Lang Splitter 配置",
+  "ftbquestslangsplitter.configuration.section.ftbquestslangsplitter.common.toml.title": "FTB Quests Lang Splitter 配置",
+  "ftbquestslangsplitter.configuration.title": "FTB Quests Lang Splitter 配置",
+  "ftbquestslangsplitter.split.lang_saved_reminder": "你正处于编辑模式，且似乎刚刚保存了一个语言文件，全部完成后请记得拆分它！"
+}

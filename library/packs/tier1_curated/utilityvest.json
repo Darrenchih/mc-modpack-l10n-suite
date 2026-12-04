@@ -1,0 +1,15 @@
+{
+  "container.utilityvest.tool_vest": "工具背心",
+  "input.utilityvest.wheel.down": "向下滚动",
+  "input.utilityvest.wheel.up": "向上滚动",
+  "itemGroup.utilityvest": "实用背心",
+  "key.utilityvest.radial": "打开轮盘菜单",
+  "tooltip.utilityvest.menu.cycle": "按 %s 和 %s 循环切换快捷栏",
+  "tooltip.utilityvest.menu.insert": "按 %s 将 %s 放入背心物品栏",
+  "tooltip.utilityvest.menu.swap": "按 %s 与 %s 交换",
+  "tooltip.utilityvest.vest.radial": "按住 %s + 数字键打开快捷选择菜单",
+  "utilityvest.configuration.invert_radial_scroll": "反转轮盘滚动方向",
+  "utilityvest.configuration.radial_stack_count": "轮盘堆叠数量",
+  "utilityvest.configuration.radial_tooltip": "轮盘提示",
+  "utilityvest.configuration.remember_radial_row": "记住轮盘所在行"
+}

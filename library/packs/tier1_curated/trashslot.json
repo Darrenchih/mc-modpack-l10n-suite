@@ -1,0 +1,15 @@
+{
+  "key.trashslot.delete_all": "删除所有同类物品",
+  "key.trashslot.toggle_lock": "锁定/解锁垃圾槽",
+  "tooltip.trashslot.destroy_item": "销毁物品",
+  "tooltip.trashslot.trash_item": "丢弃物品",
+  "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible": "允许在垃圾槽不可见时删除物品",
+  "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible.tooltip": "不推荐开启，但启用后即使垃圾槽本身被隐藏，你仍可使用快捷键删除物品。",
+  "trashslot.configuration.deletionDenyList": "删除黑名单",
+  "trashslot.configuration.deletionDenyList.tooltip": "不可删除的物品列表，采用以英文逗号分隔的 \"modid:name\" 格式。",
+  "trashslot.configuration.enableDeleteKeysInCreative": "在创造模式下启用删除快捷键",
+  "trashslot.configuration.enableDeleteKeysInCreative.tooltip": "若希望删除快捷键在创造模式下同样生效，请设为 true。注意：无论即时删除设置如何，创造模式下物品都将被永久删除！",
+  "trashslot.configuration.enableHints": "启用提示",
+  "trashslot.configuration.enableHints.tooltip": "垃圾槽会在首次关闭垃圾槽或可在支持的界面上启用时显示提示。设为 false 可禁用。",
+  "trashslot.configuration.instantDeletion.tooltip": "使删除槽立即销毁物品，类似创造模式。"
+}

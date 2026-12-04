@@ -1,0 +1,12 @@
+{
+  "ccl.commands.killall.fail.player": "你无法使用此指令杀死玩家。",
+  "ccl.energy_bar.capacity": "容量：",
+  "ccl.energy_bar.energy_storage": "能量储存",
+  "ccl.energy_bar.rf": "RF",
+  "ccl.energy_bar.stored": "已储存：",
+  "ccl.fluid_tank.capacity": "容量：",
+  "ccl.fluid_tank.contains": "包含：",
+  "ccl.fluid_tank.fluid_storage": "流体储存",
+  "ccl.fluid_tank.mb": "mB",
+  "ccl.fluid_tank.stored": "已储存："
+}

@@ -16,5 +16,14 @@
   "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate": "火把生成率",
   "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate.@Tooltip[0]": "要塞中各处火把的生成率。",
   "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate.@Tooltip[1]": "默认值：0.1",
-  "text.autoconfig.betterstrongholds-fabric-1_20.title": "YUNG 的更好要塞"
+  "text.autoconfig.betterstrongholds-fabric-1_20.title": "YUNG 的更好要塞",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds": "YUNG 的更好要塞",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general": "常规设置",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.@Tooltip": "常规设置。",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin": "启用结构破损",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin.@Tooltip[0]": "允许要塞被小型面条洞穴轻微破坏。",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin.@Tooltip[1]": "注意它们不会受到大型洞穴的影响。",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.filledPortalFrameChance": "已填充传送门框架概率",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.filledPortalFrameChance.@Tooltip": "每个末地传送门框架方块在生成时已镶嵌末影之眼的概率。",
+  "text.autoconfig.betterstrongholds-fabric-1_21.title": "YUNG 的更好要塞"
 }

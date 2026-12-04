@@ -97,6 +97,8 @@
   "config.farmersdelight.world.genVillageCompostHeaps.description": "农夫乐事是否应在所有村庄生物群系中生成堆肥堆？",
   "config.farmersdelight.world.generateFDChestLoot": "生成农夫乐事箱子战利品",
   "config.farmersdelight.world.generateFDChestLoot.description": "本模组是否应将其部分物品（绳索、种子、厨刀、餐点等）作为额外箱子战利品添加到《我的世界》各处？",
+  "tag.block.farmersdelight.cabinets.wooden": "木质橱柜",
+  "tag.block.farmersdelight.mineable.knife": "可用刀挖掘",
   "tag.item.c.bread.wheat": "小麦面包",
   "tag.item.c.cooked_fishes.cod": "熟鳕鱼",
   "tag.item.c.cooked_fishes.salmon": "熟鲑鱼",

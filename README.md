@@ -20,18 +20,18 @@ mc-modpack-l10n-suite/
     ├── glossaries/           # D&D 5E 精校术语表（233条）+ Minecraft 常用字词表（194行 + 13组分流规则）+ custom/
     ├── packs/
     │   ├── user_custom/      # ★ 最高优先级：用户或个人 AI 新增模组译文 (<namespace>.json)
-    │   ├── tier1_curated/    # Tier 1 精校已验证白名单（299 个模组 / 24,994 条纯简中词条）
+    │   ├── tier1_curated/    # Tier 1 精校已验证白名单（460 个模组 / 42,804 条纯简中词条）
     │   └── tier2_cfpa_verified/  # Tier 2 CFPA 社区纯简中验证扩展库（2,084 个模组 / 373,641 条词条）
     └── books/                # 已验证的 Patchouli / 模组指南书（1,849 份）
 ```
 
-**去重总支持规模**：**2,274 个已验证模组命名空间 + 1,849 份指南手册**（含 Otherworld D&D 5E 全套、Modrinth 热门常驻模组如 Distant Horizons / JEI / Xaero / Collective / Open Parties & Claims，以及 1.21.1 主表全部 24 个零汉化模组与高频设定辅助模组）。
+**去重总支持规模**：**2,352 个已验证模组命名空间 + 1,849 份指南手册**（含 Otherworld D&D 5E 全套、Modrinth 热门常驻模组如 Distant Horizons / JEI / Xaero / Collective / Open Parties & Claims，1.21.1 主表全部 24 个零汉化模组与高频设定辅助模组，以及 **All the Mods 10 (ATM10 v8.6 / 494 Mods)** 全部 397 个模组命名空间 100% 覆盖）。
 
 ---
 
 ## 快速上手（Windows 图形化）
 
-1. 下载本仓库（或从 **Releases** 下载 `mc-modpack-l10n-suite-v3.0.0.zip` 并解压）。
+1. 下载本仓库（或从 **Releases** 下载 `mc-modpack-l10n-suite-v3.1.0.zip` 并解压）。
 2. 双击 `toolkit/run_toolkit.bat`，浏览器自动打开本地工作台 `http://127.0.0.1:8765/`。
 3. 点击 **「📁 浏览选择资料夹」** 选定任意目标文件夹（完整整合包根目录，或只放了几个 `.jar` 的独立文件夹）→ **「扫描此资料夹」** → **「生成汉化包 (.zip)」** 或 **「打包并安装启用」**。
 4. 若遇到库中尚未收录的新模组：点击 **「🤖 为我的 AI 导出未收录模组待译任务包」**，交给你自己的 AI 翻译后存入 `library/packs/user_custom/`，点 **「✅ 校验并刷新我的 AI 扩展库」** 即可激活复用！

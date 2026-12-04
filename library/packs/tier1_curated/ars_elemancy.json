@@ -1,0 +1,9 @@
+{
+  "ars_elemental.armor_set.heavy.name": "战斗法师的韧性",
+  "ars_elemental.armor_set.light.desc": "吸收对应元素的伤害后，短时间内提升法术暴击率。",
+  "ars_elemental.armor_set.light.name": "术士之怒",
+  "ars_elemental.armor_set.medium.desc": "吸收对应元素的伤害后，短时间内获得魔力消耗减免。穿戴全套时，会将部分伤害转化为魔力。",
+  "ars_elemental.armor_set.medium.name": "奥术师的智慧",
+  "ars_elemental.armor_set.school_set.desc": "学派套装加成（需穿戴 4 件同元素盔甲）。",
+  "ars_elemental.armor_set.set_bonus.desc": "盔甲套装加成（需要 2 件或 4 件）。"
+}

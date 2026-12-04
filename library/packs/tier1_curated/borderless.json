@@ -1,0 +1,23 @@
+{
+  "borderless.best": "自动为当前操作系统选择最佳全屏模式。推荐选用此全屏模式。",
+  "borderless.borderless": "无边框全屏模式会将窗口宽高设为显示器的视频模式，并移除窗口边框以模拟全屏效果。\n\n此全屏模式为 Windows 系统的最佳选项。",
+  "borderless.config.apply": "应用",
+  "borderless.config.changed": "如果未能正确应用全屏模式，请尝试重启 Minecraft。如果仍然无效，则说明你的操作系统可能未完全兼容。",
+  "borderless.config.disabled.description": "无边框窗口已禁用，当前使用标准 Minecraft 全屏模式。",
+  "borderless.config.enabled": "已启用",
+  "borderless.config.enabled.tooltip": "启用/禁用无边框窗口",
+  "borderless.config.focus_loss": "失去焦点时",
+  "borderless.config.focus_loss.do_nothing": "保持可见",
+  "borderless.config.focus_loss.minimize": "最小化",
+  "borderless.config.focus_loss.switch_to_windowed": "切换为窗口模式",
+  "borderless.config.fullscreen_mode": "全屏显示模式",
+  "borderless.config.fullscreen_mode.best": "最佳",
+  "borderless.config.fullscreen_mode.borderless": "无边框",
+  "borderless.config.fullscreen_mode.native": "原生",
+  "borderless.config.title": "无边框窗口配置",
+  "borderless.config.video_settings_button": "无边框窗口...",
+  "borderless.config.video_settings_button.tooltip": "无边框窗口的相关配置，用于提供高级全屏选项",
+  "borderless.native.do_nothing": "使用标准 Minecraft 全屏模式，但窗口在失去焦点时仍会保持可见。根据当前操作系统的不同，窗口可能会始终置顶。\n\n此全屏模式是大多数支持 X11 的 Linux 发行版的最佳选项。",
+  "borderless.native.minimize": "使用标准 Minecraft 全屏模式，并在失去焦点时最小化窗口。\n\n此全屏模式是未知操作系统的最佳选项。",
+  "borderless.native.switch_to_windowed": "使用标准 Minecraft 全屏模式，但一旦窗口失去焦点，将切换为窗口模式。"
+}

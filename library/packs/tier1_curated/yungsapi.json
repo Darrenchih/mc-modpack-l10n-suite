@@ -1,0 +1,5 @@
+{
+  "command.yungsapi.locate.replaced": "请改用 %1$s！",
+  "dataPack.yungsapi.locate_replacer.description": "向结构定位模组隐藏已被替换的原版结构。",
+  "dataPack.yungsapi.locate_replacer.name": "YUNG's API 已替换原版结构"
+}

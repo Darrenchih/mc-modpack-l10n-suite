@@ -1,7 +1,20 @@
 {
   "create.display_source.computer_display_source": "来自电脑",
+  "create.gui.stock_keeper.click_to_cycle": "点击切换",
+  "create.gui.stock_keeper.jei_sync.none": "不同步",
+  "create.gui.stock_keeper.jei_sync.none.description": "仓储管理员与配方查看器的搜索框保持独立",
+  "create.gui.stock_keeper.jei_sync.sync_both": "与配方查看器双向同步",
+  "create.gui.stock_keeper.jei_sync.sync_both.description": "仓储管理员与配方查看器的搜索框将保持同步",
+  "create.gui.stock_keeper.jei_sync.sync_from_jei": "从配方查看器同步",
+  "create.gui.stock_keeper.jei_sync.sync_from_jei.description": "在配方查看器中的搜索内容将同步到仓储管理员",
+  "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper": "从仓储管理员同步",
+  "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper.description": "在仓储管理员中的搜索内容将同步到配方查看器",
+  "create.keyinfo.alt_modifier": "Alt 修饰键",
+  "create.keyinfo.ctrl_modifier": "Ctrl 修饰键",
+  "create.keyinfo.shift_modifier": "Shift 修饰键",
   "create.track_signal.mode_controlled_by_computer": "信号模式由电脑控制",
   "death.attack.create.cuckoo_clock_explosion": "%1$s 被动手脚的布谷鸟钟炸飞了",
   "death.attack.create.cuckoo_clock_explosion.player": "%1$s 被动手脚的布谷鸟钟炸飞了",
+  "tag.item.c.foods.dough.wheat": "小麦面团",
   "tag.item.create.casing": "机壳"
 }

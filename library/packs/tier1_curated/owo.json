@@ -10,6 +10,7 @@
   "text.owo.config.search": "搜索...",
   "text.owo.config.search.matches": "%d / %d",
   "text.owo.config.search.no_matches": "无匹配项",
+  "text.owo.config.sections_tooltip": "分类",
   "text.owo.configure_hot_reload.choose_file": "选择文件",
   "text.owo.configure_hot_reload.choose_ui_model_source": "选择 UI 模型来源",
   "text.owo.configure_hot_reload.reload_from.unset": "未设置",

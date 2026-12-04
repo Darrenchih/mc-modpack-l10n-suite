@@ -4,6 +4,7 @@
   "block.comforts.hammock.no_sleep.2": "你只能在白天、晚上或在雷暴期间入眠",
   "block.comforts.hammock.no_space": "空间不足，无法容纳吊床",
   "block.comforts.no_sleep": "这只是装饰品，你无法在这里睡觉",
+  "comforts.networking.failed": "舒适用品网络通信失败：%s",
   "comforts.skipping_day": "正在睡过这一天",
   "gui.comforts.config.autoUse.description": "启用后，玩家在放置睡袋时会自动尝试使用它。",
   "gui.comforts.config.autoUse.name": "自动使用睡袋",
@@ -11,6 +12,10 @@
   "gui.comforts.config.daySleepingPercentage.name": "白天跳过睡觉比例",
   "gui.comforts.config.dayWakeTimeOffset.description": "睡过一夜后，在新时间基础上增减的时间量（以刻为单位）。",
   "gui.comforts.config.dayWakeTimeOffset.name": "夜转昼醒来时间偏移",
+  "gui.comforts.config.enableHammockRecipes.description": "如果启用，将可使用默认的吊床配方。",
+  "gui.comforts.config.enableHammockRecipes.name": "启用吊床配方",
+  "gui.comforts.config.enableSleepingBagRecipes.description": "如果启用，将可使用默认的睡袋配方。",
+  "gui.comforts.config.enableSleepingBagRecipes.name": "启用睡袋配方",
   "gui.comforts.config.hammockUse.description": "一天中可以使用吊床的时间段。",
   "gui.comforts.config.hammockUse.name": "吊床可用时间",
   "gui.comforts.config.hammocksStopPhantoms.description": "启用后，尝试在吊床上睡觉会阻止幻翼生成。",
@@ -33,5 +38,7 @@
   "gui.comforts.config.sleepingBagsStopPhantoms.name": "睡袋阻止幻翼生成",
   "item.comforts.hammock.placement.tooltip": "需要 %s 来放置。",
   "item.comforts.rope_and_nail.placement.tooltip": "用于放置吊床。",
-  "item.comforts.sleeping_bag.auto_use.tooltip": "使用时会尝试直接睡觉。\n如需放置，请潜行时使用。"
+  "item.comforts.sleeping_bag.auto_use.tooltip": "使用时会尝试直接睡觉。\n如需放置，请潜行时使用。",
+  "item.comforts.sleeping_bag.auto_use.tooltip.0": "自动尝试入睡。",
+  "item.comforts.sleeping_bag.auto_use.tooltip.1": "潜行时使用即可放置。"
 }

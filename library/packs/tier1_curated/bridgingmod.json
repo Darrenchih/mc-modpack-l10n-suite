@@ -1,0 +1,9 @@
+{
+  "config.bridgingmod.option.minBridgeDistance": "最小搭桥距离",
+  "config.bridgingmod.option.minBridgeDistance.description.0": "方块必须距离你多远才能从该处搭桥放置。",
+  "config.bridgingmod.option.minBridgeDistanceHorizontal": "最小水平距离",
+  "config.bridgingmod.option.minBridgeDistanceHorizontal.description.0": "方块必须在水平方向距离你多远才能从该处搭桥放置。",
+  "config.bridgingmod.option.minBridgeDistanceVertical": "最小垂直距离",
+  "config.bridgingmod.option.minBridgeDistanceVertical.description.0": "方块必须在垂直方向距离你多远才能从该处搭桥放置。",
+  "config.bridgingmod.value.percentage": "%1$.2f ％"
+}

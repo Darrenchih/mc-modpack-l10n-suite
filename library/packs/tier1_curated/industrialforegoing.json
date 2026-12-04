@@ -1,0 +1,8 @@
+{
+  "emi.category.industrialforegoing.dye_mixer": "染料混合机",
+  "emi.category.industrialforegoing.latex_processing_unit": "乳胶加工机",
+  "emi.category.industrialforegoing.sewage_composter": "污水堆肥机",
+  "emi.category.industrialforegoing.sludge_refiner": "污泥精炼机",
+  "emi.category.industrialforegoing.spores_recreator": "孢子再造机",
+  "text.industrialforegoing.tooltip.data": "所需数据"
+}

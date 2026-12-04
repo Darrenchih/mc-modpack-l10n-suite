@@ -335,5 +335,6 @@
   "item.regions_unexplored.magnolia_boat": "木兰木船",
   "item.regions_unexplored.magnolia_chest_boat": "木兰木运输船",
   "item.regions_unexplored.socotra_boat": "龙血木船",
-  "item.regions_unexplored.socotra_chest_boat": "龙血木运输船"
+  "item.regions_unexplored.socotra_chest_boat": "龙血木运输船",
+  "itemGroup.regions_unexplored.main": "未探之域"
 }

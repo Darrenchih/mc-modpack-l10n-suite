@@ -1,0 +1,16 @@
+{
+  "block.create_hypertube.hypertube_junction": "超速管道分流器",
+  "create_hypertube.ponder.splitter.header": "超速管道分流器",
+  "create_hypertube.ponder.splitter.text_1": "超速管道分流器最多可连接三条管道，将单条路线分支为多条路径。",
+  "create_hypertube.ponder.splitter.text_2": "在管道中穿行时，你可以使用移动键选择前往的方向。",
+  "create_hypertube.ponder.splitter.text_3": "使用扳手右键点击可循环切换分流器模式。",
+  "create_hypertube.ponder.splitter.text_4": "在延续模式下，穿行者会始终沿侧边管道前进。",
+  "create_hypertube.ponder.splitter.text_5": "在居中模式下，穿行者会始终被引导至前方管道。",
+  "create_hypertube.ponder.splitter.text_6": "红石检测器附件可在两种强制模式之间切换。",
+  "item.create_hypertube.hypertube_funnel": "超速管道漏斗",
+  "key.categories.hypertube": "机械动力：超速管道",
+  "key.hypertube.tube_escape": "超速管道脱离按钮",
+  "subtitles.create_hypertube.chose_direction": "选择方向",
+  "subtitles.create_hypertube.entrance_close": "超速管道入口关闭",
+  "subtitles.create_hypertube.entrance_open": "超速管道入口开启"
+}

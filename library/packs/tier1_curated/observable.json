@@ -1,0 +1,20 @@
+{
+  "screen.observable.client_settings": "设置",
+  "text.observable.after_save": "在 %s 打开此文件",
+  "text.observable.announce": "本整合包包含用于排查卡顿源的 Observable。访问 %s 了解使用方法。",
+  "text.observable.cmd": "Observable 是一款服务端实体性能分析工具，可帮助你找出导致服务器卡顿的原因。前往 %s 了解更多信息。",
+  "text.observable.get_btn": "获取！",
+  "text.observable.get_field": "输入分析报告 URL / 哈希值……",
+  "text.observable.maxBlockDist": "方块标签最大显示距离（方块）：",
+  "text.observable.maxEntityCount": "最大实体数量：",
+  "text.observable.maxEntityDist": "实体标签最大显示距离（方块）：",
+  "text.observable.minRate": "可视化最小耗时阈值（μs/t）：",
+  "text.observable.normalize": "归一化结果：",
+  "text.observable.profile_saved": "分析报告已保存至本地 %s",
+  "text.observable.profile_started": "正在运行 Observable 性能分析，持续 %d 秒……",
+  "text.observable.profile_uploaded": "分析报告已上传至 %s",
+  "text.observable.sampler": "使用采样器进行分析（会增加额外开销）",
+  "text.observable.suggest": "你的服务器运行似乎有些缓慢（%s TPS）。%s以查找卡顿源。",
+  "text.observable.suggest_action": "建议尝试使用 Observable",
+  "text.observable.upload_failed": "分析报告上传失败"
+}

@@ -1,0 +1,12 @@
+{
+  "gamerule.compactmachines.allow_creative_oob": "允许创造模式越界",
+  "gamerule.compactmachines.allow_creative_oob.description": "允许处于创造模式的玩家越界",
+  "gamerule.compactmachines.allow_spectator_oob": "允许旁观模式越界",
+  "gamerule.compactmachines.allow_spectator_oob.description": "允许处于旁观模式的玩家越界",
+  "gamerule.compactmachines.allow_survival_oob": "允许生存模式越界",
+  "gamerule.compactmachines.allow_survival_oob.description": "允许处于生存模式的玩家越界",
+  "gamerule.compactmachines.damage_oob": "伤害越界玩家",
+  "gamerule.compactmachines.damage_oob.description": "对越界的玩家造成伤害",
+  "gamerule.compactmachines.damage_psd_on_exit": "退出时损耗个人微缩装置",
+  "gamerule.compactmachines.damage_psd_on_exit.description": "离开房间时损耗个人微缩装置的耐久"
+}

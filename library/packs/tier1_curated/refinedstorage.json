@@ -1,0 +1,14 @@
+{
+  "gui.refinedstorage.autocrafting_monitor.state.returning_internal_storage": "正在返回内部储存",
+  "gui.refinedstorage.autocrafting_preview.style.tree": "树状图",
+  "gui.refinedstorage.crafting_grid.press_shift_cmd_to_only_show_items_used_in_crafting": "按住 SHIFT + CMD 仅显示配方中使用的物品。",
+  "gui.refinedstorage.grid.cmd_click_to_autocraft": "CMD + 点击以自动合成",
+  "gui.refinedstorage.priority.storage_help.alt_click_to_modify_extract_priority": "按住 ALT + 点击以修改取出优先级。",
+  "gui.refinedstorage.priority.storage_help.click_to_modify_insert_extract_priority": "点击以修改放入/取出优先级。",
+  "gui.refinedstorage.priority.storage_help.cmd_click_to_modify_insert_priority": "按住 CMD + 点击以修改放入优先级。",
+  "gui.refinedstorage.priority.storage_help.ctrl_click_to_modify_insert_priority": "按住 CTRL + 点击以修改放入优先级。",
+  "item.refinedstorage.controller.not_needed_because_energy_is_not_required": "精致存储已配置为无需能量即可运行。不需要此设备，它也不会产生任何效果——此处仅作信息展示。",
+  "item.refinedstorage.regulator_upgrade.cleared_configuration": "已清除配置。",
+  "text.autoconfig.refinedstorage.option.requireEnergy": "需要能量",
+  "text.autoconfig.refinedstorage.option.requireEnergy.tooltip": "网络和物品是否需要能量才能运行。如果为 false，则网络无需控制器即可运行。"
+}

@@ -1,4 +1,5 @@
 {
+  "commands.sophisticatedbackpacks.template.unsupported_host": "模板需要以背包为主体的关联储存组",
   "gui.sophisticatedbackpacks.upgrades.buttons.do_not_refill_input": "不自动补充输入槽",
   "gui.sophisticatedbackpacks.upgrades.buttons.refill_input": "自动补充输入槽"
 }
