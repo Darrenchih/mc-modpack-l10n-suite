@@ -12,6 +12,14 @@ LIB_ROOT = os.path.abspath(os.path.join(ROOT, "..", "library")) if os.path.isdir
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
+from mcl10n.ftbquests import (
+    FtbTranslationMemory,
+    apply_ftb_translations,
+    export_ftb_ai_task_bundle,
+    parse_ftb_lang_snbt,
+    scan_ftb_quests,
+    serialize_ftb_lang_snbt,
+)
 from mcl10n.glossary import Glossary
 from mcl10n.packager import build_resource_pack
 from mcl10n.registry import VerifiedModRegistry, has_traditional_chinese
@@ -173,6 +181,74 @@ class TestToolkitV3(unittest.TestCase):
     def test_traditional_chinese_detector(self):
         self.assertFalse(has_traditional_chinese("圣武士施放了火球术与魔能爆"))
         self.assertTrue(has_traditional_chinese("聖武士施放了火球術"))
+
+    def test_universal_ftb_v21_grounding_and_tm(self):
+        """Test FTB Quests v21+ lang/ scanning, Mod Item Grounding, safe zh_cn writing, and TM reuse."""
+        with tempfile.TemporaryDirectory() as td:
+            inst = os.path.join(td, "pack_121")
+            en_dir = os.path.join(inst, "config", "ftbquests", "quests", "lang", "en_us", "chapters")
+            mods_dir = os.path.join(inst, "mods")
+            os.makedirs(en_dir)
+            os.makedirs(mods_dir)
+
+            # Create a mock mod jar with Holystone Sword en_us + zh_cn so grounding picks it up!
+            with zipfile.ZipFile(os.path.join(mods_dir, "aether.jar"), "w") as z:
+                z.writestr("assets/aether/lang/en_us.json", json.dumps({"item.aether.holystone_sword": "Holystone Sword"}))
+                z.writestr("assets/aether/lang/zh_cn.json", json.dumps({"item.aether.holystone_sword": "神圣石剑"}))
+
+            en_snbt = (
+                '{\n'
+                '\tquest.AAA.title: "&7Holystone Sword"\n'
+                '\tquest.AAA.quest_desc: [\n'
+                '\t\t"Craft a &7Holystone Sword&r to fight mobs."\n'
+                '\t\t"{image:aether:textures/pic.png width:100 height:50}"\n'
+                '\t]\n'
+                '}\n'
+            )
+            with open(os.path.join(en_dir, "aether.snbt"), "w", encoding="utf-8") as f:
+                f.write(en_snbt)
+
+            reg = VerifiedModRegistry(os.path.join(td, "ext_lib"))
+            sc = scan_ftb_quests(inst, reg)
+            self.assertEqual(sc["layout"], "lang_v21")
+            self.assertEqual(sc["missing_entries"], 2)  # image tag skipped automatically
+
+            # Export AI bundle and confirm Mod Item Grounding injected "Holystone Sword => 神圣石剑"
+            bundle_dir = os.path.join(td, "ai_ftb_task")
+            exp = export_ftb_ai_task_bundle(inst, bundle_dir, reg)
+            self.assertGreaterEqual(exp["grounding_items_matched"], 1)
+            prompt_txt = open(exp["prompt_file"], encoding="utf-8").read()
+            self.assertIn("Holystone Sword => 神圣石剑", prompt_txt)
+
+            # Simulate AI output and apply cleanly to lang/zh_cn/chapters/aether.snbt
+            tr_dir = os.path.join(bundle_dir, "translated_ftb")
+            os.makedirs(tr_dir)
+            with open(os.path.join(tr_dir, "chapters__aether.snbt.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "file": "chapters/aether.snbt",
+                    "entries": {
+                        "quest.AAA.title": "&7神圣石剑",
+                        "quest.AAA.quest_desc[0]": "合成一把&7神圣石剑&r来对抗怪物。",
+                    },
+                }, f, ensure_ascii=False)
+
+            ap = apply_ftb_translations(inst, tr_dir, reg, save_to_tm=True)
+            self.assertEqual(ap["patched_files"], 1)
+            self.assertEqual(ap["applied_entries"], 2)
+            self.assertEqual(ap["syntax_errors"], [])
+            self.assertEqual(ap["tm_total_entries"], 2)
+
+            # Verify lang/zh_cn/chapters/aether.snbt preserved the image tag intact!
+            zh_file = os.path.join(inst, "config", "ftbquests", "quests", "lang", "zh_cn", "chapters", "aether.snbt")
+            self.assertTrue(os.path.isfile(zh_file))
+            parsed_zh = parse_ftb_lang_snbt(open(zh_file, encoding="utf-8").read())
+            self.assertEqual(parsed_zh["quest.AAA.title"], "&7神圣石剑")
+            self.assertEqual(parsed_zh["quest.AAA.quest_desc"][1], "{image:aether:textures/pic.png width:100 height:50}")
+
+            # Re-scan confirms 0 missing!
+            sc2 = scan_ftb_quests(inst, reg)
+            self.assertEqual(sc2["missing_entries"], 0)
+            self.assertEqual(sc2["coverage_pct"], 100.0)
 
 
 if __name__ == "__main__":

@@ -11,6 +11,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
 from . import __version__
+from .ftbquests import apply_ftb_translations, export_ftb_ai_task_bundle, scan_ftb_quests
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .registry import VerifiedModRegistry, resolve_default_library_dir, save_toolkit_library_path
 from .scanner import scan_target_folder
@@ -98,8 +99,9 @@ HTML_PAGE = """<!DOCTYPE html>
 
   <div class="tabs">
     <button class="tab active" onclick="showTab('apply')">1. 定向资料夹汉化 + AI 任务导出</button>
-    <button class="tab" onclick="showTab('upgrade')">2. 翻译库检索与升级 (Upgrade)</button>
-    <button class="tab" onclick="showTab('glossary')">3. 双精校术语库与 13 组分流规则</button>
+    <button class="tab" onclick="showTab('ftb')">2. 通用 FTB 任务书汉化 (1.16–1.21+)</button>
+    <button class="tab" onclick="showTab('upgrade')">3. 翻译库检索与升级 (Upgrade)</button>
+    <button class="tab" onclick="showTab('glossary')">4. 双精校术语库与 13 组分流规则</button>
   </div>
 
   <section id="tab-apply" class="card">
@@ -136,6 +138,29 @@ HTML_PAGE = """<!DOCTYPE html>
       </table>
     </div>
     <div style="margin-top:12px" id="statusLog" class="log">就绪：翻译工具与翻译库完全分离，支持外部 AI 自由扩展 packs/user_custom/。</div>
+  </section>
+
+  <section id="tab-ftb" class="card hidden">
+    <h2>通用 FTB Quests 任务书汉化引擎（自动兼容 1.16–1.20 内联 SNBT 与 1.21+ 原生多语言 lang/）</h2>
+    <div class="row">
+      <input id="ftbInst" type="text" placeholder="选择或粘贴含 FTB Quests 的整合包根目录（如 ATM10 或 Otherworld）" />
+      <button class="sec" onclick="pickFtbFolder()">📁 选择整合包</button>
+      <input id="ftbChapterFilter" type="text" placeholder="可选：按章节名过滤（如 aether）" style="min-width:170px;flex:0" />
+      <button onclick="runFtbScan()">扫描任务书缺口</button>
+    </div>
+    <div id="ftbStats" class="stats"></div>
+    <div class="row" style="margin-top:14px">
+      <button class="aibtn" onclick="runFtbExportAi()">🤖 导出带「游戏内真实物品名对齐」的 FTB AI 任务包</button>
+      <input id="ftbTrDir" type="text" placeholder="AI 翻译完成后的 translated_ftb 目录（留空则仅应用句库记忆复用）" />
+      <button class="okbtn" onclick="runFtbApply()">✅ 校验并安全写入任务书（自动备份 + 存入句库记忆）</button>
+    </div>
+    <div style="margin-top:12px" class="scroll">
+      <table>
+        <thead><tr><th>任务章节 / 文件</th><th>总词条</th><th>已有简中</th><th>句库记忆可复用</th><th>仍缺待译</th></tr></thead>
+        <tbody id="ftbBody"><tr><td colspan="5" style="color:var(--muted)">请先选定整合包并点击「扫描任务书缺口」。</td></tr></tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px" id="ftbLog" class="log">特性：1.21+ 直接无损写入 lang/zh_cn/（不改原任务逻辑，可随时切换语言）；导出给 AI 时自动读取该整合包全部 Mod 译名，保证任务书里的物品名与游戏内 JEI 一字不差！</div>
   </section>
 
   <section id="tab-upgrade" class="card hidden">
@@ -192,10 +217,54 @@ async function api(path, body){
   return data;
 }
 function showTab(name){
-  ['apply','upgrade','glossary'].forEach(t => document.getElementById('tab-'+t).classList.toggle('hidden', t!==name));
-  document.querySelectorAll('.tab').forEach((b,i) => b.classList.toggle('active', ['apply','upgrade','glossary'][i]===name));
+  ['apply','ftb','upgrade','glossary'].forEach(t => document.getElementById('tab-'+t).classList.toggle('hidden', t!==name));
+  document.querySelectorAll('.tab').forEach((b,i) => b.classList.toggle('active', ['apply','ftb','upgrade','glossary'][i]===name));
   if(name==='upgrade') loadRegistry();
   if(name==='glossary') loadGlossary();
+}
+function ftbLog(msg){ const el=document.getElementById('ftbLog'); el.textContent = `[${new Date().toLocaleTimeString()}] ${msg}\\n` + el.textContent; }
+async function pickFtbFolder(){
+  const d = await api('/api/pick-folder', {title: '选择含 FTB Quests 的整合包根目录'});
+  if(d.path){ document.getElementById('ftbInst').value = d.path; ftbLog('已选定整合包: ' + d.path); }
+}
+async function runFtbScan(){
+  const inst = document.getElementById('ftbInst').value.trim();
+  if(!inst) return alert('请先选择整合包目录');
+  ftbLog('正在扫描 FTB Quests 架构与各章节缺口...');
+  try {
+    const d = await api('/api/ftb-scan', {instance: inst});
+    document.getElementById('ftbStats').innerHTML = `
+      <div class="stat"><div class="label">FTB Quests 架构</div><div class="val" style="font-size:16px">${d.layout==='lang_v21'?'1.21+ 原生多语言 (lang/)':(d.layout==='inline_legacy'?'1.16–1.20 内联 SNBT':'未检测到')}</div></div>
+      <div class="stat"><div class="label">章节 / 总词条</div><div class="val">${d.files_total} / ${d.entries_total}</div></div>
+      <div class="stat"><div class="label">已有简中 + 句库复用</div><div class="val ok">${d.already_zh} + ${d.tm_reusable} (${d.coverage_pct}%)</div></div>
+      <div class="stat"><div class="label">实缺待译词条</div><div class="val warn">${d.missing_entries}</div></div>
+    `;
+    document.getElementById('ftbBody').innerHTML = (d.chapters||[]).map(c => `
+      <tr><td><code>${c.file}</code></td><td>${c.total}</td><td class="ok">${c.already_zh}</td><td class="purp">${c.tm_reusable}</td><td class="${c.missing>0?'warn':'ok'}">${c.missing}</td></tr>
+    `).join('') || '<tr><td colspan="5">未发现任务书文件。</td></tr>';
+    ftbLog(`扫描完成 (${d.layout})：总计 ${d.entries_total} 条，已有简中 ${d.already_zh}，跨包句库记忆可复用 ${d.tm_reusable}，实缺 ${d.missing_entries} 条。`);
+  } catch(e){ ftbLog('错误: ' + e.message); alert(e.message); }
+}
+async function runFtbExportAi(){
+  const inst = document.getElementById('ftbInst').value.trim();
+  const chapter = document.getElementById('ftbChapterFilter').value.trim();
+  if(!inst) return alert('请先选择整合包目录');
+  ftbLog('正在扫描整合包 Mod 物品译名并生成 FTB AI 任务包（含真实 JEI 物品名对齐）...');
+  try {
+    const d = await api('/api/ftb-export-ai', {instance: inst, chapter});
+    document.getElementById('ftbTrDir').value = d.out_dir + '\\\\translated_ftb';
+    ftbLog(`🤖 导出完成：${d.out_dir}（${d.files_exported} 章节 / ${d.keys_exported} 条待译；已自动注入 ${d.grounding_items_matched} 条游戏内真实物品中文名 + 双精校词典）。请将 PROMPT_FOR_YOUR_AI_FTB.md 交给你的 AI！`);
+  } catch(e){ ftbLog('导出失败: ' + e.message); alert(e.message); }
+}
+async function runFtbApply(){
+  const inst = document.getElementById('ftbInst').value.trim();
+  const trDir = document.getElementById('ftbTrDir').value.trim();
+  if(!inst) return alert('请先选择整合包目录');
+  try {
+    const d = await api('/api/ftb-apply', {instance: inst, translated_dir: trDir});
+    ftbLog(`✅ 写入完成 (${d.layout})：更新 ${d.patched_files} 文件 / ${d.applied_entries} 条；拦截异常 ${d.rejected_count}；句库记忆累计 ${d.tm_total_entries} 条。` + (d.rollback_script ? ` 回滚脚本: ${d.rollback_script}` : ''));
+    await runFtbScan();
+  } catch(e){ ftbLog('应用失败: ' + e.message); alert(e.message); }
 }
 async function loadRegistry(){
   try {
@@ -437,6 +506,34 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                 safe_name = (scan.modpack_name or os.path.basename(inst) or "SelectedFolder").replace(" ", "_")
                 out_dir = os.path.join(ROOT_DIR, "workspace", "ai_tasks", safe_name)
                 return self._send_json(reg.export_ai_task_bundle(scan, out_dir, mode=mode))
+
+            if parsed.path == "/api/ftb-scan":
+                inst = payload.get("instance", "").strip()
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                reg = VerifiedModRegistry()
+                res = scan_ftb_quests(inst, reg)
+                res.pop("missing_by_file", None)
+                res.pop("tm_hits_by_file", None)
+                return self._send_json(res)
+
+            if parsed.path == "/api/ftb-export-ai":
+                inst = payload.get("instance", "").strip()
+                chapter = payload.get("chapter", "").strip()
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                reg = VerifiedModRegistry()
+                safe = (os.path.basename(inst) or "Modpack").replace(" ", "_")
+                out_dir = os.path.join(ROOT_DIR, "workspace", "ftb_ai_tasks", safe)
+                return self._send_json(export_ftb_ai_task_bundle(inst, out_dir, reg, chapter_filter=chapter))
+
+            if parsed.path == "/api/ftb-apply":
+                inst = payload.get("instance", "").strip()
+                tr_dir = payload.get("translated_dir", "").strip()
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                reg = VerifiedModRegistry()
+                return self._send_json(apply_ftb_translations(inst, tr_dir, reg, save_to_tm=True))
 
             if parsed.path == "/api/upgrade-cfpa":
                 reg = VerifiedModRegistry()

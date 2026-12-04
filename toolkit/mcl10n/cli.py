@@ -8,6 +8,7 @@ import os
 
 from . import __version__
 from .cfpa import ensure_cfpa_packs, load_cfpa_corpus, match_cfpa_for_namespace
+from .ftbquests import apply_ftb_translations, export_ftb_ai_task_bundle, scan_ftb_quests
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .popular_crawler import crawl_popular_mods
 from .registry import VerifiedModRegistry, resolve_default_library_dir, save_toolkit_library_path
@@ -222,6 +223,51 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return 1 if total_errors > 0 else 0
 
 
+def cmd_ftb_scan(args: argparse.Namespace) -> int:
+    """Scan any modpack's FTB Quests (auto-detects v21+ lang/ vs legacy inline SNBT)."""
+    reg = VerifiedModRegistry(args.library)
+    res = scan_ftb_quests(args.target, reg)
+    print(f"=== 通用 FTB Quests 任务书扫描 ===")
+    print(f"检测架构: {res['layout']} | 目录: {res['quests_dir'] or '未找到'}")
+    print(
+        f"章节/文件数: {res['files_total']} | 总词条: {res['entries_total']} | "
+        f"已有简中: {res['already_zh']} | 句库记忆可复用: {res['tm_reusable']} | "
+        f"实缺待译: {res['missing_entries']} (当前覆盖率 {res['coverage_pct']}%)"
+    )
+    if res["chapters"]:
+        print("缺漏最多的前 15 个章节/文件:")
+        for ch in res["chapters"][:15]:
+            if ch["missing"] > 0:
+                print(f"  - {ch['file']:48s} 缺 {ch['missing']:4d} / {ch['total']:4d} (已有{ch['already_zh']}, TM复用{ch['tm_reusable']})")
+    return 0
+
+
+def cmd_ftb_export_ai(args: argparse.Namespace) -> int:
+    """Export an AI-ready FTB Quests task bundle with Mod Item Grounding + Dual Glossaries."""
+    reg = VerifiedModRegistry(args.library)
+    res = export_ftb_ai_task_bundle(args.target, args.out_dir, reg, chapter_filter=args.chapter)
+    print(f"已导出通用 FTB 任务书 AI 待译包: {res['out_dir']}")
+    print(
+        f"格式: {res['layout']} | 导出章节: {res['files_exported']} 个 | 待译词条: {res['keys_exported']} 条 | "
+        f"自动对齐游戏内真实物品名: {res['grounding_items_matched']} 条 | 提示词: {res['prompt_file']}"
+    )
+    return 0
+
+
+def cmd_ftb_apply(args: argparse.Namespace) -> int:
+    """Validate & apply translated FTB Quests JSONs safely (with backup + TM persistence)."""
+    reg = VerifiedModRegistry(args.library)
+    res = apply_ftb_translations(args.target, args.translated_dir, reg, save_to_tm=not args.no_tm)
+    print(
+        f"FTB 任务书应用完成 ({res['layout']}): 更新 {res['patched_files']} 文件 / "
+        f"应用 {res['applied_entries']} 条 | 拦截异常 {res['rejected_count']} 条 | "
+        f"SNBT 语法错 {len(res['syntax_errors'])} | 翻译记忆库累计 {res['tm_total_entries']} 条"
+    )
+    if res["rollback_script"]:
+        print(f"一键回滚脚本: {res['rollback_script']}")
+    return 0
+
+
 def cmd_serve(args: argparse.Namespace) -> int:
     from .web_ui import run_server
     run_server(host=args.host, port=args.port, open_browser=not args.no_browser)
@@ -304,7 +350,23 @@ def build_parser() -> argparse.ArgumentParser:
     s4.add_argument("translated_dir")
     s4.set_defaults(func=cmd_validate)
 
-    s6 = sub.add_parser("serve", help="启动本地浏览器可视化汉化工作台 (v3.0)")
+    s_ftb1 = sub.add_parser("ftb-scan", help="【通用FTB】自动识别 1.16–1.21+ FTB Quests 并统计各章节缺漏与句库复用")
+    s_ftb1.add_argument("target", help="整合包根目录或 config/ftbquests/quests 目录")
+    s_ftb1.set_defaults(func=cmd_ftb_scan)
+
+    s_ftb2 = sub.add_parser("ftb-export-ai", help="【通用FTB】导出带「游戏内真实物品中文名对齐+双精校术语表」的 AI 任务包")
+    s_ftb2.add_argument("target", help="整合包根目录")
+    s_ftb2.add_argument("-o", "--out-dir", required=True, help="导出目录")
+    s_ftb2.add_argument("--chapter", default="", help="可选：只导出路径含该关键词的章节（如 aether / mekanism）")
+    s_ftb2.set_defaults(func=cmd_ftb_export_ai)
+
+    s_ftb3 = sub.add_parser("ftb-apply", help="【通用FTB】校验并无损写回 FTB 任务译文（1.21+写lang/zh_cn；旧版自动备份回滚）")
+    s_ftb3.add_argument("target", help="整合包根目录")
+    s_ftb3.add_argument("translated_dir", help="AI 译完的 translated_ftb 目录（空字符串则仅应用句库记忆复用）")
+    s_ftb3.add_argument("--no-tm", action="store_true", help="不写入跨包翻译记忆库")
+    s_ftb3.set_defaults(func=cmd_ftb_apply)
+
+    s6 = sub.add_parser("serve", help="启动本地浏览器可视化汉化工作台 (v3.2)")
     s6.add_argument("--host", default="127.0.0.1")
     s6.add_argument("--port", type=int, default=8765)
     s6.add_argument("--no-browser", action="store_true")

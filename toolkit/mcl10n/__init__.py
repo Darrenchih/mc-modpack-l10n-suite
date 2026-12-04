@@ -6,4 +6,4 @@ Decoupled Engine + External Localization Library architecture:
 - Strict allowlist + skip-already-localized protection enabled by default.
 """
 
-__version__ = "3.0.0"
+__version__ = "3.2.0"
