@@ -24,7 +24,14 @@
   "desc.sereneseasons.summer": "夏季",
   "desc.sereneseasons.winter": "冬季",
   "desc.sereneseasons.year_round": "全年",
+  "item.season_clock.name": "季节指示器",
   "item.sereneseasons.calendar": "日历",
   "item.sereneseasons.ss_icon": "静谧四季图标",
-  "itemGroup.tabSereneSeasons": "静谧四季"
+  "item.ss_icon.name": "静谧四季标志",
+  "itemGroup.tabSereneSeasons": "静谧四季",
+  "tile.greenhouse_glass.name": "温室玻璃",
+  "tile.season_sensor_autumn.name": "季节传感器【秋】",
+  "tile.season_sensor_spring.name": "季节传感器 【春】",
+  "tile.season_sensor_summer.name": "季节传感器【夏】",
+  "tile.season_sensor_winter.name": "季节传感器【冬】"
 }

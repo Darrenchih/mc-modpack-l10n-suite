@@ -9,6 +9,7 @@
   "item.dtquark.glow_shroom_seed": "发光菇伞盖",
   "item.dtquark.serene_blossom_seed": "幽静喇叭树种子",
   "item.dtquark.sunny_blossom_seed": "阳光喇叭树种子",
+  "item.dtquark.sweet_blossom_seed": "甜蜜花树种",
   "item.dtquark.warm_blossom_seed": "温暖喇叭树种子",
   "species.dtquark.ancient": "苍灰树",
   "species.dtquark.fiery_blossom": "火热喇叭树",
@@ -16,5 +17,6 @@
   "species.dtquark.glow_shroom": "发光菇",
   "species.dtquark.serene_blossom": "幽静喇叭树",
   "species.dtquark.sunny_blossom": "阳光喇叭树",
+  "species.dtquark.sweet_blossom": "甜蜜花",
   "species.dtquark.warm_blossom": "温暖喇叭树"
 }

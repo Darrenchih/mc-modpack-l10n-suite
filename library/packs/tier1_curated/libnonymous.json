@@ -1,0 +1,5 @@
+{
+  "gui.libnonymous.label.button.redstone.tooltip.ignore": "忽略附近红石信号",
+  "gui.libnonymous.label.button.redstone.tooltip.rejected": "有附近红石信号时停止运行",
+  "gui.libnonymous.label.button.redstone.tooltip.required": "仅在有附近红石信号时运行"
+}

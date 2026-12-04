@@ -44,6 +44,7 @@
   "advancedcompass.config.gui.moddedwp.tt.4": "SHOW_ALL - 显示自己与来自其他模组的路径点",
   "advancedcompass.config.gui.moddedwp.tt.5": "HIDE_ALL - 不显示路径点",
   "advancedcompass.config.gui.moddedwp.tt.7": "支持的模组：",
+  "advancedcompass.config.gui.moddedwp.tt.8": "Xaero's minimap（Xaero的小地图）, JourneyMap（旅行地图）, Antique Atlas（古式地图）, VoxelMap（体素地图）",
   "advancedcompass.config.gui.moveboss": "移动 boss 血量条：",
   "advancedcompass.config.gui.moveboss.tt": "将原版 boss 血条移动至指南针下方",
   "advancedcompass.config.gui.overlapthreshold": "叠加角度：",

@@ -1,0 +1,15 @@
+{
+  "armorchroma.tooltip.material": "盔甲材质：%s",
+  "text.autoconfig.armorchroma.option.compressBar": "压缩护甲条",
+  "text.autoconfig.armorchroma.option.compressBar.@Tooltip": "当你的护甲值超过 20 时，将护甲条压缩为不同颜色的边框",
+  "text.autoconfig.armorchroma.option.displayedArmorCap": "护甲显示上限",
+  "text.autoconfig.armorchroma.option.displayedArmorCap.@Tooltip": "最多显示的护甲点数",
+  "text.autoconfig.armorchroma.option.enabled": "启用模组",
+  "text.autoconfig.armorchroma.option.glintIntensity": "光泽强度",
+  "text.autoconfig.armorchroma.option.renderBackground": "渲染背景",
+  "text.autoconfig.armorchroma.option.renderBackground.@Tooltip": "当你的护甲值低于 20 时显示空的护甲图标",
+  "text.autoconfig.armorchroma.option.renderGlint": "渲染附魔光泽",
+  "text.autoconfig.armorchroma.option.renderGlint.@Tooltip": "显示附魔光泽",
+  "text.autoconfig.armorchroma.option.reverse": "反转护甲显示顺序",
+  "text.autoconfig.armorchroma.title": "Armor Chroma 配置"
+}

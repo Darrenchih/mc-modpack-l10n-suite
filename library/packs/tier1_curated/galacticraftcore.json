@@ -1,0 +1,6 @@
+{
+  "gui.crafting_memory.desc.0": "这个磁性工作台可以合成更多此物品！",
+  "gui.crafting_memory.desc.1": "要记住一个配方，请先合成一个该物品。",
+  "tile.compressor_advanced.description": "电动压缩机的升级加速版。快速将锭加工成对应的压缩版本。",
+  "tile.machine4.11.name": "高级压缩机"
+}

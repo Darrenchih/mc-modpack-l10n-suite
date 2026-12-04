@@ -1,3 +1,5 @@
 {
-  "cookiecore.superflat.cookie_realmn": "CookieCore Realmn"
+  "cookiecore.superflat.cookie_realmn": "CookieCore Realmn",
+  "entity.ItemFrame.name": "物品展示框",
+  "entity.MinecartFurnace.name": "动力矿车"
 }

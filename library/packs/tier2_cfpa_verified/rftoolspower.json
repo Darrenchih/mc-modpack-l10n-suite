@@ -17,9 +17,13 @@
   "block.rftoolspower.power_monitor": "能量监视仪",
   "item.rftoolspower.blazing_rod": "充能烈焰棒",
   "item.rftoolspower.power_core1": "能量核心（低）",
+  "item.rftoolspower.power_core1.name": "能量核心（低）",
   "item.rftoolspower.power_core2": "能量核心（中）",
+  "item.rftoolspower.power_core2.name": "能量核心（中）",
   "item.rftoolspower.power_core3": "能量核心（高）",
+  "item.rftoolspower.power_core3.name": "能量核心（高）",
   "item.rftoolspower.powercell_card": "维度标记卡",
+  "itemGroup.RFToolsPower": "RFTools丨能量",
   "itemGroup.rftoolspower": "RF工具丨能量",
   "message.rftoolspower.blazing_agitator.gold": "注能升级：更好质量的充能烈焰棒",
   "message.rftoolspower.blazing_agitator.header": "烈焰激活器可以“激活”烈焰棒，以便它们可用于烈焰发电机",
@@ -63,5 +67,10 @@
   "message.rftoolspower.power_monitor.header": "能量监视仪可以根据目标方块中的能量发出红石信号",
   "message.rftoolspower.powercell_card.header": "用于连接维度能量单元",
   "message.rftoolspower.powercell_card.info": "链接：",
-  "message.rftoolspower.shiftmessage": "<按住Shift>"
+  "message.rftoolspower.shiftmessage": "<按住Shift>",
+  "message.shiftMessage": "按住 Shift",
+  "tile.rftoolspower.cell1.name": "能量单元（低）",
+  "tile.rftoolspower.cell2.name": "能量单元（中）",
+  "tile.rftoolspower.cell3.name": "能量单元（高）",
+  "tile.rftoolspower.information_screen.name": "信息屏"
 }

@@ -70,8 +70,11 @@
   "item.additionalguns.zerkalo_scope": "泽卡洛瞄准镜",
   "itemGroup.additionalguns": "更多的枪",
   "subtitle.additionalguns.enchanted_fire": "附魔枪支：开火",
+  "subtitle.additionalguns.mammoth_fire": "枪：开火",
+  "subtitle.additionalguns.mammoth_suppressed": "枪：开火（有消音器）",
   "subtitle.additionalguns.regular_fire": "枪支：开火",
   "subtitle.additionalguns.suppressed_fire": "消音枪支：开火",
+  "subtitle.additionalguns.val_fire": "枪：开火（有消音器）",
   "tooltip.additionalguns.bullet_casing_info": "该物品是合成子弹的原料，不能作为弹药使用",
   "tooltip.additionalguns.hold_shift_key": "按住%s键以查看物品信息"
 }

@@ -1,0 +1,13 @@
+{
+  "tim_core.bits.someone_else": "其他人",
+  "tim_core.buckets.boss": "首领",
+  "tim_core.buckets.common": "常见",
+  "tim_core.buckets.rare": "稀有",
+  "tim_core.buckets.ultra_rare": "极其稀有",
+  "tim_core.buckets.uncommon": "罕见",
+  "tim_core.buckets.unknown": "未知刷新池",
+  "tim_core.feedback.reserved": "该%1$s已为 %2$s 预留。",
+  "tim_core.pc_and_party_full": "你的电脑和同行宝可梦都已满。",
+  "tim_core.result.failure": "失败",
+  "tim_core.result.success": "成功"
+}

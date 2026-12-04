@@ -244,5 +244,6 @@
   "block.macawsbridgesbyg.zelkova_rail_bridge": "榉木铁轨桥",
   "block.macawsbridgesbyg.zelkova_rope_bridge_stair": "榉木索桥梯",
   "itemGroup.bridgesbyg_tab": "Macaw的桥梁：BYG",
-  "itemGroup.macawsbridgesbyg.macawsbridgesbyg_tab": "Macaw的桥梁：BYG"
+  "itemGroup.macawsbridgesbyg.macawsbridgesbyg_tab": "Macaw的桥梁：BYG",
+  "itemGroup.minecraft.bridgesbyg_tab": "Macaw的桥梁：BYG"
 }

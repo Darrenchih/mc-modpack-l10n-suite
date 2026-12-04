@@ -32,5 +32,6 @@
   "gui.tesseract.type.fluid": "流体",
   "gui.tesseract.type.items": "物品",
   "gui.tesseract.unset": "关闭",
-  "tesseract.tesseract.info": "物品，流体和能量能在各个超立方体之间传输"
+  "tesseract.tesseract.info": "物品，流体和能量能在各个超立方体之间传输",
+  "tile.tesseract.tesseract.name": "超立方体"
 }

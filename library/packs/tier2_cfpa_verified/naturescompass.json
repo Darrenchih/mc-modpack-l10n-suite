@@ -1,5 +1,6 @@
 {
   "_comment": "STRINGS - PRECIPITATION",
+  "item.naturescompass.NaturesCompass.name": "自然指南针",
   "item.naturescompass.naturescompass": "自然指南针",
   "string.naturescompass.average": "中等",
   "string.naturescompass.back": "返回",
@@ -21,6 +22,7 @@
   "string.naturescompass.name": "名称",
   "string.naturescompass.none": "无",
   "string.naturescompass.notFound": "未发现",
+  "string.naturescompass.ocean": "海洋",
   "string.naturescompass.precipitation": "降水类型",
   "string.naturescompass.radius": "半径",
   "string.naturescompass.rain": "降雨",

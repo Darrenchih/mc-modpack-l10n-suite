@@ -1,0 +1,5 @@
+{
+  "emi_ores.distribution.dimension": "仅适用于当前维度（%s），该维度可能不包含此地物",
+  "emi_ores.distribution.shift.dimension": "按住 SHIFT 查看当前维度的高度值",
+  "emi_ores.distribution.shift.relative": "按住 SHIFT 查看相对高度值"
+}

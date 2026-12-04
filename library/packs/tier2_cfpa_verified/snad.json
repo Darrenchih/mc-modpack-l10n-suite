@@ -1,5 +1,8 @@
 {
   "block.snad.red_snad": "红子沙",
   "block.snad.snad": "子沙",
-  "block.snad.suol_snad": "魂灵子沙"
+  "block.snad.suol_snad": "魂灵子沙",
+  "tile.snad.default.name": "子沙",
+  "tile.snad.name": "子沙",
+  "tile.snad.red.name": "红子沙"
 }

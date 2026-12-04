@@ -1,0 +1,6 @@
+{
+  "block.hammerlib.test_machine": "测试机器",
+  "item.hammerlib.wrench": "扳手",
+  "itemGroup.hammerlib": "Hammer Lib",
+  "key.hammerlib.render_item": "[Hammer Lib] 渲染GUI项"
+}

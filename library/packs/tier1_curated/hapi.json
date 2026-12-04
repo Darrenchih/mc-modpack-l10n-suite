@@ -1,0 +1,6 @@
+{
+  "item.hapi.creature_net": "生物捕捉网",
+  "item.hapi.creature_net.description": "已储存实体：%s",
+  "item.hapi.creature_net.function": "可用于捕捉并转移水生生物",
+  "item.hapi.creature_net.properties": "放出的生物会变为被动状态且不会自然消失"
+}

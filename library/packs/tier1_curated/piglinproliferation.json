@@ -1,0 +1,17 @@
+{
+  "entity.piglinproliferation.piglin_alchemist": "猪灵炼金师",
+  "item.piglinproliferation.piglin_alchemist_spawn_egg": "猪灵炼金师刷怪蛋",
+  "subtitles.arrow.regenhealingarrowhit": "箭矢：治疗",
+  "subtitles.entity.piglin_alchemist.admire": "猪灵炼金师：端详",
+  "subtitles.entity.piglin_alchemist.angry": "猪灵炼金师：愤怒哼叫",
+  "subtitles.entity.piglin_alchemist.celebrate": "猪灵炼金师：庆祝",
+  "subtitles.entity.piglin_alchemist.conversion": "猪灵炼金师：转化为僵尸猪灵",
+  "subtitles.entity.piglin_alchemist.death": "猪灵炼金师：死亡",
+  "subtitles.entity.piglin_alchemist.hurt": "猪灵炼金师：受伤",
+  "subtitles.entity.piglin_alchemist.idle": "猪灵炼金师：咕哝",
+  "subtitles.entity.piglin_alchemist.jealous": "猪灵炼金师：贪婪哼叫",
+  "subtitles.entity.piglin_alchemist.prepared_to_throw_potion": "猪灵炼金师：正准备投掷药水！",
+  "subtitles.entity.piglin_alchemist.retreat": "猪灵炼金师：撤退",
+  "subtitles.entity.piglin_alchemist.step": "猪灵炼金师：脚步声",
+  "subtitles.entity.piglin_alchemist.walk": "药水瓶：碰撞叮当声"
+}

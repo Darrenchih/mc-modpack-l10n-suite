@@ -1,0 +1,16 @@
+{
+  "config.spartanhudbaubles:client.alignment": "HUD 对齐方式",
+  "config.spartanhudbaubles:client.disable_hud": "禁用饰品栏 HUD 元素",
+  "config.spartanhudbaubles:client.minimal_bottom_colour": "极简皮肤：底部颜色",
+  "config.spartanhudbaubles:client.minimal_top_colour": "极简皮肤：顶部颜色",
+  "config.spartanhudbaubles:client.offset_x": "HUD X 轴偏移",
+  "config.spartanhudbaubles:client.offset_y": "HUD Y 轴偏移",
+  "config.spartanhudbaubles:client.rotate_vertical": "HUD 垂直旋转",
+  "config.spartanhudbaubles:client.show_baubles_icon": "显示饰品栏 HUD 图标",
+  "config.spartanhudbaubles:client.skin_type": "HUD 皮肤类型",
+  "config.spartanhudbaubles:client.tooltip_background_colour": "提示框皮肤：背景颜色",
+  "config.spartanhudbaubles:client.tooltip_frame_bottom_colour": "提示框皮肤：边框底部颜色",
+  "config.spartanhudbaubles:client.tooltip_frame_top_colour": "提示框皮肤：边框顶部颜色",
+  "config.spartanhudbaubles:hover_text_example": "示例物品",
+  "config.spartanhudbaubles:preview_hud": "预览 HUD"
+}

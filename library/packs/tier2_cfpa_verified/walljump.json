@@ -1,8 +1,15 @@
 {
+  "enchantment.doublejump": "二段跳",
+  "enchantment.speedboost": "移速提升",
+  "enchantment.walljump": "蹬墙跳！",
   "enchantment.walljump.doublejump": "二段跳",
   "enchantment.walljump.doublejump.desc": "在空中二段跳！",
   "enchantment.walljump.speedboost": "速度提升",
   "enchantment.walljump.speedboost.desc": "提高你的冲刺速度！",
   "enchantment.walljump.walljump": "蹬墙跳！",
-  "enchantment.walljump.walljump.desc": "墙间跳跃！"
+  "enchantment.walljump.walljump.desc": "墙间跳跃！",
+  "key.walljump.walljump": "蹬墙跳 / 攀墙",
+  "walljump.key.categories.walljump": "蹬墙跳！",
+  "walljump.key.walljump": "蹬墙跳 / 攀墙",
+  "walljump.message.remoteConfig": "§c蹬墙跳由服务器管理员管理设置。"
 }

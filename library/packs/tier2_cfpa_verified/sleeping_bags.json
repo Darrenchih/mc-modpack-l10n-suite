@@ -16,5 +16,6 @@
   "item.sleeping_bags.white_sleeping_bag": "白色睡袋",
   "item.sleeping_bags.yellow_sleeping_bag": "黄色睡袋",
   "message.sleeping_bags.cant_sleep_here": "你不能在这里睡觉",
-  "message.sleeping_bags.cant_sleep_in_air": "你只能在地面上睡觉"
+  "message.sleeping_bags.cant_sleep_in_air": "你只能在地面上睡觉",
+  "message.sleeping_bags.sleep": "%s 上床睡觉了"
 }

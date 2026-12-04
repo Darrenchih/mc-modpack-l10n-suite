@@ -1,6 +1,10 @@
 {
   "key.categories.stepup": "切换自动上坡",
   "key.stepup.desc": "切换自动上坡",
+  "mod.stepup.autojump": "自动跳跃",
+  "mod.stepup.disabled": "禁用",
+  "mod.stepup.enabled": "启用",
+  "mod.stepup.minecraft": "原版",
   "msg.stepup.config.desc": "当前自动上坡状态\n0-全部禁用，\n1-启用平滑自动上坡，\n2-启用原版自动跳跃",
   "msg.stepup.disabled": "全部禁用",
   "msg.stepup.enabled": "启用平滑自动上坡",

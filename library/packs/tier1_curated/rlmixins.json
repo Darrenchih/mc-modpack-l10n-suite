@@ -1,0 +1,21 @@
+{
+  "effects.rlmixins.cow": "哞",
+  "effects.rlmixins.curse_break": "破除诅咒",
+  "effects.rlmixins.encumbered": "负重",
+  "effects.rlmixins.lesser_fire_resistance": "烈焰淬炼",
+  "item.cleansing_talisman.name": "净化护符",
+  "item.scarlite_boots.name": "猩红石靴子",
+  "item.scarlite_chestplate.name": "猩红石胸甲",
+  "item.scarlite_helmet.name": "猩红石头盔",
+  "item.scarlite_leggings.name": "猩红石护腿",
+  "item.steel_boots.name": "钢靴子",
+  "item.steel_chestplate.name": "钢胸甲",
+  "item.steel_helmet.name": "钢头盔",
+  "item.steel_leggings.name": "钢护腿",
+  "lingering_potion.effect.curse_break": "滞留型破咒药水",
+  "potion.effect.curse_break": "破咒药水",
+  "selectWorld.dregoraCreate": "创建 Dregora 世界",
+  "selectWorld.vanillaCreate": "创建原版世界",
+  "splash_potion.effect.curse_break": "喷溅型破咒药水",
+  "tipped_arrow.effect.curse_break": "破咒药箭"
+}

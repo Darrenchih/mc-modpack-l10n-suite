@@ -1,0 +1,12 @@
+{
+  "emi.category.bakery.caking": "烘焙台",
+  "emi.category.bakery.doughing": "料理碗",
+  "emi.category.emi_letsdo_compat.cake_cut": "切蛋糕",
+  "emi.category.emi_letsdo_compat.fondue_fill": "向火锅中装入奶酪",
+  "emi.category.emi_letsdo_compat.fondue_use": "奶酪火锅使用",
+  "emi.category.emi_letsdo_compat.grape_mashing": "踩葡萄榨汁",
+  "emi.category.herbalbrews.cooking": "水壶酿造",
+  "emi.category.vinery.apple_fermenting": "苹果压榨发酵",
+  "emi.category.vinery.wine_fermentation": "木桶发酵",
+  "emi_letsdo_compat.jump_on_pot": "手持§5§n葡萄§r§r时§e§l[右键点击]§r§r锅。\\n\\n 在锅上§e§l[跳跃]§r§r以踩碎§5§n葡萄§r§r。\\n §e§l[使用]§r§r玻璃瓶装取§5§n葡萄汁§r§r。"
+}

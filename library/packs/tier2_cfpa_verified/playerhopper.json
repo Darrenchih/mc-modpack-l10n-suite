@@ -13,5 +13,6 @@
   "playerhopper.mode.inventory": "物品栏",
   "playerhopper.modechange": "模式切换至：",
   "playerhopper.player.added": "你已被添加到玩家漏斗的白名单中",
-  "playerhopper.player.removed": "你已被移除出玩家漏斗的白名单"
+  "playerhopper.player.removed": "你已被移除出玩家漏斗的白名单",
+  "tile.playerhopper.name": "玩家漏斗"
 }

@@ -1,0 +1,6 @@
+{
+  "ability.nullify_kinetic.name": "动能无效化",
+  "ability.nullify_kinetic.tooltip1": "免疫摔落伤害与动能伤害",
+  "item.arcing_orb.0.dodge": "§2赋予双击闪避能力",
+  "item.arcing_orb.0.dodge.stun": "§6闪避时击晕附近敌人 §3$dodgecost:MP"
+}

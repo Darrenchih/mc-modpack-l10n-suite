@@ -1,0 +1,13 @@
+{
+  "chat.fileExplorer.click": "点击在文件资源管理器中打开",
+  "commands.export.dynamic.fail.multiplayer": "你无法在多人游戏中导出动态内容！",
+  "commands.export.fail.already_exists": "此导出的文件夹已存在！在此查看：%s，如需重新导出请先将其删除。",
+  "commands.export.fail.unknown": "导出过程中发生了异常，更多信息请查看日志文件。",
+  "commands.export.start": "开始导出，可能会导致服务器卡顿及内存占用升高……",
+  "commands.export.success": "导出成功！在此查看文件：%s",
+  "commands.shape.fail.invalid_id": "不存在 ID 为“%s”的已配置形状",
+  "commands.shape.fail.too_complex": "该已配置形状对于分配给游戏的内存而言过于复杂，请尝试降低形状复杂度（例如减少处理器数量）或增加分配给游戏的内存。",
+  "commands.shape.fail.too_much": "该已配置形状返回的可遍历位置过多（最大 %s，当前指定 %s）",
+  "commands.shape.fill.success": "已成功用 %sx %s 填充已配置形状“%s”",
+  "modmenu.descriptionTranslation.dawn": "便于创建地物（Features）的 API。\\n同时为创作者提供实用的命令、实体和工具。"
+}

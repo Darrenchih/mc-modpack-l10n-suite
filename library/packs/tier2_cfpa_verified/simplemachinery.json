@@ -4,6 +4,7 @@
   "block.simplemachinery.regolith": "小行星表层土",
   "block.simplemachinery.sieve": "筛子",
   "block.simplemachinery.turntable": "转换台",
+  "itemGroup.simple_machinery": "简单机器",
   "itemGroup.simplemachinery.blocks": "简单机器丨方块",
   "itemGroup.simplemachinery.machines": "简单机器丨机器",
   "screen.simplemachinery.autoclave": "热压罐",
@@ -17,5 +18,8 @@
   "screen.simplemachinery.sieve": "筛子",
   "screen.simplemachinery.tooltip.fluid": "%s / %s mB",
   "screen.simplemachinery.tooltip.fluid_with_name": "%s / %s mB %s",
-  "screen.simplemachinery.turntable": "转换台"
+  "screen.simplemachinery.turntable": "转换台",
+  "tile.simplemachinery.autoclave.name": "热压罐",
+  "tile.simplemachinery.fluid_centrifuge.name": "流体离心机",
+  "tile.simplemachinery.turntable.name": "转换台"
 }

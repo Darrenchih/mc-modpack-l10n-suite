@@ -1,3 +1,9 @@
 {
-  "item.advancementbook.advancement_book": "进度书"
+  "advancementbook.config.title": "进度之书配置",
+  "block.advancementbook.advancement_bookstand": "进度书橱",
+  "item.advancement_book.name": "进度之书",
+  "item.advancementbook.advancement_book": "进度书",
+  "itemGroup.advancement_book": "进度之书",
+  "itemGroup.advancementbook.general": "进度书",
+  "tile.advancement_bookstand.name": "进度之书书架"
 }

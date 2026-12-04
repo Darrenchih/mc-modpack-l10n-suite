@@ -1,0 +1,20 @@
+{
+  "worldplaytime.config.category.general": "常规",
+  "worldplaytime.config.category.server_entry": "服务器条目",
+  "worldplaytime.config.category.world_entry": "世界条目",
+  "worldplaytime.config.header": "世界游玩时间配置",
+  "worldplaytime.config.serverPlayTimeColor": "服务器游玩时间颜色",
+  "worldplaytime.config.serverPlayTimePosition": "服务器游玩时间位置",
+  "worldplaytime.config.serverPlayTimePosition.after_name": "名称之后",
+  "worldplaytime.config.serverPlayTimePosition.behind_count": "人数之后",
+  "worldplaytime.config.serverPlayTimePosition.left": "左侧",
+  "worldplaytime.config.serverPlayTimePosition.right": "右侧",
+  "worldplaytime.config.showServerPlayTime": "显示服务器游玩时间",
+  "worldplaytime.config.showWorldPlayTime": "显示世界游玩时间",
+  "worldplaytime.config.worldPlayTimeColor": "世界游玩时间颜色",
+  "worldplaytime.config.worldPlayTimePosition": "世界游玩时间位置",
+  "worldplaytime.config.worldPlayTimePosition.left": "左侧",
+  "worldplaytime.config.worldPlayTimePosition.right": "右侧",
+  "worldplaytime.config.worldPlayTimePosition.top_right": "右上角",
+  "worldplaytime.format": "%s小时"
+}

@@ -1,0 +1,12 @@
+{
+  "entity.failed_chicken.name": "失败品改造鸡",
+  "entity.failed_cow.name": "失败品改造牛",
+  "entity.failed_pig.name": "失败品改造猪",
+  "entity.failed_sheep.name": "失败品改造羊",
+  "entity.mad_scientist.junkie.name": "疯狂科学家（瘾君子）",
+  "entity.mutant_scientist.name": "变异科学家",
+  "entity.ranged_rogue_android.name": "枪战机械人",
+  "entity.rogue_android.name": "混战机械人",
+  "entitymatteroverdrive..mad_scientist.name": "疯狂科学家",
+  "fluid.matter_plasma": "等离子物质"
+}

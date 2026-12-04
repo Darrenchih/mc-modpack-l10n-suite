@@ -11,7 +11,9 @@
   "block.telepastries.twilight_cake": "暮色蛋糕",
   "config.jade.plugin_telepastries.bites": "咬过的蛋糕",
   "itemGroup.tele_tab": "传送蛋糕",
+  "itemGroup.telepastries": "传送糕点",
   "telepastries.bites": "咬过的蛋糕",
+  "telepastries.bites.name": "咬过的蛋糕",
   "telepastries.config.title": "传送蛋糕配置",
   "telepastries.pastry.custom.invalid": "无效的蛋糕目的地：%s",
   "telepastries.pastry.custom.unbound": "自定义蛋糕未绑定维度，配置文件为",
@@ -19,5 +21,11 @@
   "telepastries.pastry.reset.failed": "%s维度没有保存点。",
   "telepastries.pastry.support.disabled": "由于未安装%s，蛋糕不可用",
   "telepastries.same_dimension": "无法传送到相同维度",
-  "telepastries.teleport_restricted": "无法传送到非主世界维度"
+  "telepastries.teleport_restricted": "无法传送到非主世界维度",
+  "tile.telepastries:end_cake.name": "末地蛋糕",
+  "tile.telepastries:hunting_dimension_cake.name": "狩猎维度蛋糕",
+  "tile.telepastries:lost_city_cake.name": "失落的城市蛋糕",
+  "tile.telepastries:nether_cake.name": "下界蛋糕",
+  "tile.telepastries:overworld_cake.name": "主世界蛋糕",
+  "tile.telepastries:twilight_cake.name": "暮色蛋糕"
 }

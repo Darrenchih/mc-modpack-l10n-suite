@@ -4,6 +4,7 @@
   "item.patchouli.guide_book": "指南书",
   "item.patchouli.guide_book.invalid": "无效书：%s",
   "item.patchouli.guide_book.undefined": "无效书：ID未定义",
+  "item.patchouli:guide_book.name": "指南书",
   "item.patchouli:intro_book.landing": "有了$(item)帕秋莉手册$()，你可以给模组和整合包写一本易读且可解锁进度的$(thing)书$()！",
   "item.patchouli:intro_book.name": "帕秋莉手册",
   "item.patchouli:intro_book.subtitle": "适用于每个人的文档",

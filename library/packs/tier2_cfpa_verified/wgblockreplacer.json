@@ -1,0 +1,5 @@
+{
+  "replaceblock": "替换方块：",
+  "replaceblock.tooltip": "被替换的方块ID",
+  "wgbr.array_length_mismatch": "数组长度不匹配！"
+}

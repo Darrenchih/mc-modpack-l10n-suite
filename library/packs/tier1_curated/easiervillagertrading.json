@@ -1,0 +1,5 @@
+{
+  "msg.cantrade": "可交易",
+  "msg.notradeinv": "缺少材料或物品栏已满",
+  "msg.tradelocked": "交易已锁定，请交易其他物品！"
+}

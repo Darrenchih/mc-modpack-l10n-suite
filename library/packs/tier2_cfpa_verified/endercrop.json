@@ -11,5 +11,8 @@
   "endercrop.wailatop.light": "光照",
   "endercrop.wailatop.moist": "湿润",
   "endercrop.wailatop.nogrowth": "无法生长",
-  "item.endercrop.ender_seeds": "末影种子"
+  "item.ender_seeds.name": "末影种子",
+  "item.endercrop.ender_seeds": "末影种子",
+  "tile.ender_crop.name": "末影作物",
+  "tile.tilled_end_stone.name": "耕过的末地石"
 }

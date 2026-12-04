@@ -1,0 +1,15 @@
+{
+  "block.hyperbox.aperture": "孔隙",
+  "block.hyperbox.hyperbox": "超维盒",
+  "block.hyperbox.hyperbox_preview": "超维盒",
+  "menu.hyperbox": "创建超维盒维度",
+  "menu.hyperbox.dimension_id_in_use": "维度 ID 已被占用",
+  "menu.hyperbox.edit_dimension": "维度 ID",
+  "menu.hyperbox.edit_name": "超维盒名称",
+  "menu.hyperbox.message.existing_id": "创建超维盒维度失败：维度 ID 已存在：%s",
+  "menu.hyperbox.message.invalid_id": "创建超维盒维度失败：位置路径中包含非 [a-z0-9/._-] 字符：%s",
+  "menu.hyperbox.message.no_id": "创建超维盒维度失败：缺少维度 ID 或维度 ID 为空",
+  "menu.hyperbox.save_and_enter": "保存并进入",
+  "menu.hyperbox.save_and_exit": "保存并退出",
+  "menu.hyperbox.use_default_name_checkbox": "使用默认名称"
+}

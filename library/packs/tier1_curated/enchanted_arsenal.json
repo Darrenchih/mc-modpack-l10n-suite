@@ -1,0 +1,22 @@
+{
+  "enchantment.enchanted_arsenal.armour_peircing.desc": "对击中目标的盔甲造成额外耐久损耗，等级决定损耗量",
+  "enchantment.enchanted_arsenal.armour_piercing": "穿甲",
+  "enchantment.enchanted_arsenal.curse_of_overpressuring": "过压诅咒",
+  "enchantment.enchanted_arsenal.curse_of_overpressuring.desc": "枪械射击时有时会出现燃气过压（使使用者暂时失明）",
+  "enchantment.enchanted_arsenal.curse_of_overrecoiling": "强后坐力诅咒",
+  "enchantment.enchanted_arsenal.curse_of_overrecoiling.desc": "枪械射击时额外的后坐力有时会使使用者喘不过气（暂时减速）",
+  "enchantment.enchanted_arsenal.enflamed": "灼烧弹壳",
+  "enchantment.enchanted_arsenal.enflamed.desc": "被击中的敌人会短时间着火",
+  "enchantment.enchanted_arsenal.hollow_point": "空尖弹",
+  "enchantment.enchanted_arsenal.hollow_point.desc": "有几率造成额外半颗心的伤害，等级越高触发几率越大",
+  "enchantment.enchanted_arsenal.illuminating": "曳光照明",
+  "enchantment.enchanted_arsenal.illuminating.desc": "使被击中的敌人短时间发光",
+  "enchantment.enchanted_arsenal.juggernaught": "重装主宰",
+  "enchantment.enchanted_arsenal.juggernaught.desc": "提升玩家的抗性但会降低移动速度",
+  "enchantment.enchanted_arsenal.lightweight": "轻量化",
+  "enchantment.enchanted_arsenal.lightweight.desc": "提升玩家的移动速度",
+  "enchantment.enchanted_arsenal.poison_tipped": "淬毒弹头",
+  "enchantment.enchanted_arsenal.poison_tipped.desc": "被击中的敌人会短时间中毒",
+  "enchantment.enchanted_arsenal.shell_shock": "炮弹震荡",
+  "enchantment.enchanted_arsenal.shell_shock.desc": "击中的目标会短时间视线受损"
+}

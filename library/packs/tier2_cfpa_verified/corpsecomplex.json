@@ -1,0 +1,10 @@
+{
+  "effect.corpsecomplex.memento_mori": "向死而生",
+  "effect.corpsecomplex.mori": "死之警示",
+  "enchantment.corpsecomplex.soulbinding": "灵魂绑定",
+  "enchantment.corpsecomplex.soulbinding.desc": "避免物品在死亡时掉落。",
+  "enchantment.corpsecomplex.soulbound": "灵魂绑定",
+  "item.corpsecomplex.scroll.name": "坟墓卷轴",
+  "item.scroll.noLocation": "你没有可以返回的死亡地点",
+  "item.scroll.noUse": "坟墓卷轴在这条命内已无法再次使用"
+}

@@ -1,0 +1,17 @@
+{
+  "advancements.cant_sleep.descr": "你无法入睡，因为有什么东西让你保持清醒……",
+  "advancements.cant_sleep.title": "我睡不着？",
+  "block.the_knocker.bridge": "桥梁",
+  "config.the_knocker.knockerconfig": "叩门者",
+  "entity.the_knocker.knocker": "叩门者",
+  "entity.the_knocker.knockerstalk": "叩门者",
+  "entity.the_knocker.knockerstalklooked": "叩门者",
+  "entity.the_knocker.knockerswim": "叩门者",
+  "item.the_knocker.bridge": "桥梁",
+  "item.the_knocker.knocker_disc": "叩门者主题唱片",
+  "item.the_knocker.knocker_disc.desc": "...",
+  "item.the_knocker.knocker_spawn_egg": "叩门者刷怪蛋",
+  "item.the_knocker.knockerswim_spawn_egg": "叩门者刷怪蛋",
+  "the_knocker.configuration.respect_difficulty": "遵循游戏难度",
+  "the_knocker.configuration.spawn_rate": "生成速率"
+}

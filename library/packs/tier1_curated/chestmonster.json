@@ -1,0 +1,22 @@
+{
+  "block.chestmonster.grid": "箱子怪",
+  "block.chestmonster.interface": "箱子怪之手",
+  "commands.chestmonster.reload.failure": "重载箱子怪配置失败",
+  "commands.chestmonster.reload.success": "已重载箱子怪配置",
+  "container.chestmonster.grid": "箱子怪",
+  "gui.chestmonster.count": "已存储：%s",
+  "gui.chestmonster.deloot": "搜刮",
+  "gui.chestmonster.deloot_short": "D",
+  "gui.chestmonster.empty": "无关联物品",
+  "gui.chestmonster.extract_hint": "左键：取出 1 个；Shift+点击：取出一组",
+  "gui.chestmonster.refresh": "刷新",
+  "gui.chestmonster.search": "搜索",
+  "gui.chestmonster.search_placeholder": "搜索...",
+  "gui.chestmonster.store_hint": "左键：存入 1 个；Shift+点击：存入一组",
+  "itemGroup.chestmonster": "箱子怪",
+  "message.chestmonster.deloot_dimension_disabled": "箱子怪的搜刮功能在当前维度已被禁用",
+  "message.chestmonster.deloot_disabled": "箱子怪的搜刮功能已被禁用",
+  "message.chestmonster.grid_already_placed": "你已在 %s, %s, %s 拥有一只箱子怪。",
+  "message.chestmonster.grid_owned_by_other": "这只箱子怪属于其他玩家。",
+  "message.chestmonster.store_disabled": "箱子怪的物品存储功能已被禁用"
+}

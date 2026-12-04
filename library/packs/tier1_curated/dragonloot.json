@@ -1,0 +1,10 @@
+{
+  "text.autoconfig.dragonloot.option.dragon_anvil_no_cap": "龙砧无上限",
+  "text.autoconfig.dragonloot.option.dragon_armor_enchantability": "龙甲附魔能力",
+  "text.autoconfig.dragonloot.option.dragon_armor_knockback_resistance": "龙甲击退抗性",
+  "text.autoconfig.dragonloot.option.dragon_armor_toughness": "龙甲韧性",
+  "tooltip.dragonloot.armor.enderman_passive": "末影人会无视你的注视",
+  "tooltip.dragonloot.armor.phantom_passive": "除非遭到攻击，否则幻翼会避开你",
+  "tooltip.dragonloot.armor.piglin_passive": "猪灵会将此盔甲视为金质装备",
+  "tooltip.dragonloot.armor.press_shift_key": "按住 %s 查看盔甲加成"
+}

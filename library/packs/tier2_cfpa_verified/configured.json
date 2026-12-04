@@ -3,6 +3,7 @@
   "configured.chat.config_updated": "%s更新了配置“%s”",
   "configured.chat.failed_config_update": "更新配置%s出现错误，此更新由%发起",
   "configured.chat.malformed_config_data": "%s在尝试更新%s时，向服务器发送了格式错误的配置数据",
+  "configured.config.client.force_configured_menu": "强制启用Configured菜单",
   "configured.gui.add_value": "新增⋯⋯",
   "configured.gui.apply": "应用",
   "configured.gui.change": "更改",

@@ -1,5 +1,10 @@
 {
+  "endercompass.configgui.checkInventory": "物品栏检测",
+  "endercompass.configgui.checkInventory.tooltip": "设为 true 则玩家需在物品栏中保有末影罗盘方可使其正常工作",
+  "endercompass.configgui.title": "末影罗盘｜配置",
   "endercompass.found.text": "要塞已找到",
   "endercompass.not_found.text": "要塞未找到",
+  "item.compassEnd.name": "末影指南针",
+  "item.ender_compass.name": "末影罗盘",
   "item.endercompass.ender_compass": "末影指南针"
 }

@@ -1,0 +1,7 @@
+{
+  "text.autoconfig.taxfreelevels.option.levelBase": "等级基准线",
+  "text.autoconfig.taxfreelevels.option.levelBase.@Tooltip": "开始扁平化计算经验消耗的玩家等级。\n基准线越低，经验税减免幅度越大。\n\n设为 0 将免除所有经验税。\n若希望游戏前期的消耗保持不变，30 是比较合理的基准值。\n\n注意：对于附魔台，基准线永远不会低于附魔台自身的等级需求。",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit": "移除铁砧上限",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit.@Tooltip": "移除铁砧的 40 级消耗上限及\n对应的“过于昂贵！”提示。",
+  "text.autoconfig.taxfreelevels.title": "免税等级"
+}

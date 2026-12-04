@@ -1,0 +1,19 @@
+{
+  "attribute.name.spell_power.air": "风系法术强度",
+  "attribute.name.spell_power.blood": "猩红法术强度",
+  "attribute.name.spell_power.earth": "大地法术能量",
+  "attribute.name.spell_power.holy": "神圣法术强度",
+  "attribute.name.spell_power.nature": "自然法术强度",
+  "attribute.name.spell_power.resistance.generic": "法术抗性",
+  "attribute.name.spell_power.shadow": "暗影法术强度",
+  "attribute.name.spell_power.unholy": "邪恶法术强度",
+  "attribute.name.spell_power.water": "水系法术强度",
+  "effect.spell_power.air": "风系强度",
+  "effect.spell_power.blood": "鲜血强度",
+  "effect.spell_power.earth": "大地之力",
+  "effect.spell_power.holy": "神圣强度",
+  "effect.spell_power.nature": "自然之力",
+  "effect.spell_power.shadow": "暗影强度",
+  "effect.spell_power.unholy": "邪恶强度",
+  "effect.spell_power.water": "水系强度"
+}

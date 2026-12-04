@@ -1,0 +1,12 @@
+{
+  "fwaystones.discover_item_paid.arg_color": "#FFFF55",
+  "fwaystones.discover_waystone.arg_color": "#55FFFF",
+  "fwaystones.learned.infinite.multiple.arg_color": "#55FFFF",
+  "fwaystones.learned.multiple.arg_color": "#55FFFF",
+  "fwaystones.local_void.tooltip.arg_color": "#FFFF55",
+  "fwaystones.missing_discover_item.arg_color": "#AA0000",
+  "fwaystones.scroll.infinite_tooltip.arg_color": "#FFFF55",
+  "fwaystones.scroll.tooltip.arg_color": "#FFFF55",
+  "fwaystones.void_totem.tooltip.arg_color": "#FFFF55",
+  "fwaystones.waystone_tooltip.name.arg_color": "#00AAAA"
+}

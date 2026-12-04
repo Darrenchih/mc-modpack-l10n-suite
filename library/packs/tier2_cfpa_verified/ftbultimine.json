@@ -1,4 +1,5 @@
 {
+  "ftbultimine.active": "FTB Ultimine已启用",
   "ftbultimine.change_shape": "按住Shift+（滚动鼠标中键或使用上/下箭头键）改变形状",
   "ftbultimine.config": "FTB Ultimine配置",
   "ftbultimine.info.active": "已激活",
@@ -11,6 +12,7 @@
   "ftbultimine.shape.shapeless": "不定形",
   "ftbultimine.shape.small_square": "小方形",
   "ftbultimine.shape.small_tunnel": "小隧道",
+  "ftbultimine.shape_changed": "FTB Ultimine当前挖掘定型为：%s",
   "item.ftbultimine.ultiminer": "Ultiminer",
   "item.ftbultimine.ultiminer.tooltip": "激活时允许使用%s",
   "key.categories.ftbultimine": "FTB Ultimine",

@@ -1,0 +1,14 @@
+{
+  "config.dogslie.prop.attemptModWolfSupport.desc": "是否允许本模组尝试为其他模组的狼添加兼容支持？（仍不支持 Doggy Talents）",
+  "config.dogslie.prop.attemptModWolfSupport.name": "尝试支持模组狼",
+  "config.dogslie.prop.dogsSpawnLying.desc": "处于坐下状态的狼生成到世界时是否直接趴下。",
+  "config.dogslie.prop.dogsSpawnLying.name": "狼生成时趴下",
+  "config.dogslie.prop.enabledPoses.desc": "已启用的趴下姿势。如果模组找不到兼容的姿势，将会随机选择一组。",
+  "config.dogslie.prop.enabledPoses.name": "已启用的趴下姿势",
+  "config.dogslie.prop.getsUpTo.desc": "狼会因为谁靠近而起身。\n0 = 无\n1 = 主人\n2 = 玩家\n3 = 任意生物实体",
+  "config.dogslie.prop.getsUpTo.name": "起身响应对象...",
+  "config.dogslie.prop.rangeBeforeGettingUp.desc": "目标靠近到使狼起身的距离（单位：方块）",
+  "config.dogslie.prop.rangeBeforeGettingUp.name": "起身触发距离",
+  "config.dogslie.prop.timeBeforeLie.desc": "狼在趴下前保持坐下的时间（单位：游戏刻）。",
+  "config.dogslie.prop.timeBeforeLie.name": "趴下前等待时间"
+}

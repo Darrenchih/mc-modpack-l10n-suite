@@ -1,0 +1,6 @@
+{
+  "item.DeathList.name": "死亡时物品栏清单",
+  "item.death_list.name": "死亡物品栏列表",
+  "tile.DEATH_BLOCK.name": "玩家墓碑",
+  "tile.grave_block.name": "玩家坟墓（在此潜行）"
+}

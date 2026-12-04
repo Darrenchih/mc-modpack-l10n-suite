@@ -1,8 +1,12 @@
 {
   "alert.tomeofblood.no_lp": "你的灵魂过于虚弱⋯⋯",
+  "ars_nouveau.glyph_desc.sentientharm": "使用恶魔意志来进一步增强你的魔法。",
+  "ars_nouveau.glyph_name.sentientharm": "感知伤害",
+  "ars_nouveau.school.blood": "血学派",
   "ars_nouveau.school.bloodmagic": "血魔法",
   "effect.tomeofblood.serene": "宁静",
   "effect.tomeofblood.vulnerable": "易伤",
+  "item.ars_nouveau.glyph_sentientharm": "魔符：感知伤害",
   "item.tomeofblood.apprentice_tome_of_blood": "学徒血之宝典",
   "item.tomeofblood.archmage_tome_of_blood": "大法师血之宝典",
   "item.tomeofblood.blood_gem": "血之宝石",

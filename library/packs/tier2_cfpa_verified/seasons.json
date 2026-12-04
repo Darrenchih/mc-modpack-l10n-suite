@@ -1,4 +1,6 @@
 {
+  "block.seasons.greenhouse_glass": "温室玻璃",
+  "block.seasons.season_detector": "季节探测器",
   "chat.seasons.available_at": "获取链接：",
   "chat.seasons.compatibility": "安装拓展可解锁Fabric Seasons的完整兼容特性。",
   "chat.seasons.extras": "安装附属以获得自定义的物品和方块来帮助你的冒险。",
@@ -7,6 +9,10 @@
   "chat.seasons.show_once": "这条信息只会显示一次。",
   "commands.seasons.query_1": "当前季节为%s",
   "commands.seasons.query_2": "距离%3$s还有%1$s天（%2$s刻）。",
+  "item.seasons.season_calendar": "季节历",
+  "tooltip.seasons.calendar_info_1": "§9当前季节：",
+  "tooltip.seasons.calendar_info_2": "§7天后进入",
+  "tooltip.seasons.crop_multipliers": "§7这株植物受到影响的程度：",
   "tooltip.seasons.fall": "秋季",
   "tooltip.seasons.faster_grow": "在此季节生长更快",
   "tooltip.seasons.normal_grow": "在此季节正常生长",

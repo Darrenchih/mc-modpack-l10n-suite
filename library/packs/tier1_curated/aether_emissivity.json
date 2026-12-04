@@ -1,0 +1,6 @@
+{
+  "config.aether_emissivity.client.emissives.emissive_phoenix_armor": "为凤凰盔甲启用发光效果",
+  "config.aether_emissivity.client.emissives.emissive_sentry_boots": "为哨兵靴子启用发光效果",
+  "config.aether_emissivity.client.emissives.emissive_shield_of_repulsion": "为排斥护盾启用发光效果",
+  "pack.aether_emissivity.mod.description": "天境：发光资源"
+}

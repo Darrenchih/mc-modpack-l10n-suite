@@ -1,0 +1,14 @@
+{
+  "chamelemobs.config.brightness.label": "暗处亮度：%s",
+  "chamelemobs.config.brightness.tooltip": "使列表中的生物在黑暗中显得更亮",
+  "chamelemobs.config.enabled.tooltip": "启用或禁用此模组",
+  "chamelemobs.config.locked.tooltip": "由服务器设置的选项",
+  "chamelemobs.config.mobs.label": "生物列表：",
+  "chamelemobs.config.mobs.tooltip": "每行一个生物，添加 /50 表示 50%% 概率，以此类推",
+  "chamelemobs.config.save.tooltip": "保存设置",
+  "chamelemobs.config.strength.label": "拟态强度：%s",
+  "chamelemobs.config.strength.tooltip": "列表中的生物融入背景环境的程度",
+  "chamelemobs.config.title": "Chamelemobs 配置",
+  "chamelemobs.config.toggle.disabled": "已禁用",
+  "chamelemobs.config.toggle.enabled": "已启用"
+}

@@ -20,6 +20,7 @@
   "button.toggle.disabled": "禁用此刷怪笼",
   "button.toggle.enabled": "启用此刷怪笼",
   "gui.spawnermod.spawner_config_screen_title": "刷怪笼设置",
+  "item.spawner_key.name": "刷怪笼钥匙",
   "item.spawnermod.iron_golem_spawn_egg": "铁傀儡刷怪蛋",
   "item.spawnermod.spawner_key": "刷怪笼钥匙",
   "tooltip.spawnermod.spawner_key_disabled": "刷怪笼钥匙已禁用"

@@ -1,0 +1,12 @@
+{
+  "satisfying_buttons.configuration.AnimationEnabled": "启用动画",
+  "satisfying_buttons.configuration.ButtonSoundPitch": "音调",
+  "satisfying_buttons.configuration.ButtonSoundVolume": "音量",
+  "satisfying_buttons.configuration.ButtonUnhoverSoundEnabled": "启用移出音效",
+  "satisfying_buttons.configuration.DarkenButtonColor": "变暗颜色",
+  "satisfying_buttons.configuration.DarkenButtonOnHover": "悬停时按钮变暗",
+  "satisfying_buttons.configuration.DarkenButtonOnHoverTime": "悬停变暗耗时",
+  "satisfying_buttons.configuration.FadeInVanillaWidgetTexture": "淡入原版纹理",
+  "satisfying_buttons.configuration.FadeInVanillaWidgetTextureOnHoverTime": "原版纹理淡入耗时",
+  "satisfying_buttons.configuration.SoundEnabled": "启用音效"
+}

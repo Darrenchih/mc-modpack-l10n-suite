@@ -1,0 +1,5 @@
+{
+  "enchantment.aggrofix.aggronizing": "仇恨机制",
+  "gamerule.useAggroFix": "使用仇恨系统",
+  "gamerule.useAggroFix.description": "切换仇恨系统开关"
+}

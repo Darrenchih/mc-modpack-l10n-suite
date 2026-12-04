@@ -1,0 +1,10 @@
+{
+  "text.autoconfig.nethermap.option.FixedEntry.height": "高度",
+  "text.autoconfig.nethermap.option.creationHeightEntries": "使用创建高度",
+  "text.autoconfig.nethermap.option.creationHeightEntries.@Tooltip": "此列表会覆盖默认设置，且可包含所有维度。",
+  "text.autoconfig.nethermap.option.fixedEntries": "使用固定高度",
+  "text.autoconfig.nethermap.option.fixedEntries.@Tooltip": "此列表会覆盖默认设置，且可包含所有维度。",
+  "text.autoconfig.nethermap.option.fixedHeight": "使用固定高度",
+  "text.autoconfig.nethermap.option.fixedHeight.@Tooltip": "为洞穴维度使用固定高度。",
+  "text.autoconfig.nethermap.option.useMapCreationHeight.@Tooltip": "在洞穴维度中使用创建地图时的高度。"
+}

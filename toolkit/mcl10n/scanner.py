@@ -25,6 +25,20 @@ def safe_load_json_bytes(raw: bytes) -> Any:
             return None
 
 
+def safe_load_lang_bytes(raw: bytes) -> dict[str, str]:
+    """Parse legacy MC 1.7–1.12.2 `.lang` (`key=value`) files into a clean dict."""
+    out: dict[str, str] = {}
+    for line in raw.decode("utf-8-sig", errors="replace").splitlines():
+        s = line.strip()
+        if not s or s.startswith("#") or s.startswith("//") or "=" not in s:
+            continue
+        k, v = s.split("=", 1)
+        k, v = k.strip(), v.strip()
+        if k and v:
+            out[k] = v
+    return out
+
+
 @dataclass
 class ModpackScanResult:
     instance_dir: str
@@ -97,8 +111,8 @@ def scan_instance(instance_dir: str, *, include_rp_overrides: bool = True) -> Mo
                             continue
                         ns = parts[1]
 
-                        if nl.endswith("/lang/en_us.json") and len(parts) == 4:
-                            data = safe_load_json_bytes(z.read(n))
+                        if nl.endswith(("/lang/en_us.json", "/lang/en_us.lang")) and len(parts) == 4:
+                            data = safe_load_json_bytes(z.read(n)) if nl.endswith(".json") else safe_load_lang_bytes(z.read(n))
                             if isinstance(data, dict):
                                 clean = {
                                     str(k): v
@@ -110,8 +124,8 @@ def scan_instance(instance_dir: str, *, include_rp_overrides: bool = True) -> Mo
                                     res.ns_jars.setdefault(ns, [])
                                     if jar_name not in res.ns_jars[ns]:
                                         res.ns_jars[ns].append(jar_name)
-                        elif nl.endswith("/lang/zh_cn.json") and len(parts) == 4:
-                            data = safe_load_json_bytes(z.read(n))
+                        elif nl.endswith(("/lang/zh_cn.json", "/lang/zh_cn.lang")) and len(parts) == 4:
+                            data = safe_load_json_bytes(z.read(n)) if nl.endswith(".json") else safe_load_lang_bytes(z.read(n))
                             if isinstance(data, dict):
                                 clean = {
                                     str(k): v
@@ -120,8 +134,8 @@ def scan_instance(instance_dir: str, *, include_rp_overrides: bool = True) -> Mo
                                 }
                                 if clean:
                                     res.mod_zh.setdefault(ns, {}).update(clean)
-                        elif nl.endswith("/lang/zh_tw.json") and len(parts) == 4:
-                            data = safe_load_json_bytes(z.read(n))
+                        elif nl.endswith(("/lang/zh_tw.json", "/lang/zh_tw.lang")) and len(parts) == 4:
+                            data = safe_load_json_bytes(z.read(n)) if nl.endswith(".json") else safe_load_lang_bytes(z.read(n))
                             if isinstance(data, dict):
                                 clean = {
                                     str(k): v
@@ -262,8 +276,8 @@ def scan_target_folder(folder_dir: str, *, recursive: bool = True) -> ModpackSca
                     if len(parts) < 3:
                         continue
                     ns = parts[1]
-                    if nl.endswith("/lang/en_us.json") and len(parts) == 4:
-                        data = safe_load_json_bytes(z.read(n))
+                    if nl.endswith(("/lang/en_us.json", "/lang/en_us.lang")) and len(parts) == 4:
+                        data = safe_load_json_bytes(z.read(n)) if nl.endswith(".json") else safe_load_lang_bytes(z.read(n))
                         if isinstance(data, dict):
                             clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
                             if clean:
@@ -271,14 +285,14 @@ def scan_target_folder(folder_dir: str, *, recursive: bool = True) -> ModpackSca
                                 res.ns_jars.setdefault(ns, [])
                                 if jar_name not in res.ns_jars[ns]:
                                     res.ns_jars[ns].append(jar_name)
-                    elif nl.endswith("/lang/zh_cn.json") and len(parts) == 4:
-                        data = safe_load_json_bytes(z.read(n))
+                    elif nl.endswith(("/lang/zh_cn.json", "/lang/zh_cn.lang")) and len(parts) == 4:
+                        data = safe_load_json_bytes(z.read(n)) if nl.endswith(".json") else safe_load_lang_bytes(z.read(n))
                         if isinstance(data, dict):
                             clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
                             if clean:
                                 res.mod_zh.setdefault(ns, {}).update(clean)
-                    elif nl.endswith("/lang/zh_tw.json") and len(parts) == 4:
-                        data = safe_load_json_bytes(z.read(n))
+                    elif nl.endswith(("/lang/zh_tw.json", "/lang/zh_tw.lang")) and len(parts) == 4:
+                        data = safe_load_json_bytes(z.read(n)) if nl.endswith(".json") else safe_load_lang_bytes(z.read(n))
                         if isinstance(data, dict):
                             clean = {str(k): v for k, v in data.items() if isinstance(v, str) and v.strip()}
                             if clean:

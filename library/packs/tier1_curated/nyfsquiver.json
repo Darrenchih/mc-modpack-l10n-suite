@@ -1,0 +1,13 @@
+{
+  "enchantment.nyfsquiver.cycling_enchant": "循环切换",
+  "enchantment.nyfsquiver.cycling_enchant.desc": "若当前槽位为空，箭袋会自动切换到下一个槽位",
+  "enchantment.nyfsquiver.meld_enchant": "隐融",
+  "enchantment.nyfsquiver.meld_enchant.desc": "物品也会受到玩家隐身效果影响",
+  "enchantment.nyfsquiver.quinfinity_enchant": "箭袋无限",
+  "enchantment.nyfsquiver.quinfinity_enchant.desc": "箭袋消耗耐久度以使箭矢不会耗尽",
+  "itemGroup.nyfsquiver": "Nyf的箭袋",
+  "keys.nyfsquiver.openquiver": "打开已装备的箭袋",
+  "nyfsquiver.quivers.info.inventory_index": "物品栏 ID：%d",
+  "nyfsquiver.quivers.info.one": "可存放 %d 组物品",
+  "nyfsquiver.quivers.info.two": "可按“%s”打开"
+}

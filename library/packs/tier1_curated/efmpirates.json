@@ -1,0 +1,12 @@
+{
+  "entity.common.armement_haki": "武装色霸气",
+  "entity.common.conqueror_haki": "霸王色霸气",
+  "item.epicfight.sanji": "山治的香烟",
+  "item.epicfight.sanji.tooltip": "“惹恼海上的厨师可是会送命的……给我好好记住。”",
+  "skill.epicfight.armement_haki": "武装色霸气",
+  "skill.epicfight.armement_haki.tooltip": "在攻击时按住“使用物品/放置方块”键即可激活武装色霸气。这会消耗耐力，使你的伤害提高50%，并使你受到的伤害降低50%。",
+  "skill.epicfight.conqueror_haki": "霸王色霸气",
+  "skill.epicfight.conqueror_haki.tooltip": "“反正他们也站不稳。”\\n\\n同时按住“使用物品/放置方块”键和“潜行”键即可激活霸王色霸气。这会对大范围内的所有实体造成10点伤害并将其击倒，但有20秒冷却时间并消耗一半耐力。",
+  "skill.epicfight.diablejambu": "恶魔风脚",
+  "skill.epicfight.diablejambu.tooltip": "“料理是神的恩赐，香料是恶魔的馈赠。看来这对你来说太辣了一点。”"
+}

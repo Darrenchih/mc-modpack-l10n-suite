@@ -56,5 +56,6 @@
   "item.food_enhancements.suspicious_substance": "迷之物质",
   "item.food_enhancements.sweet_berry_pie": "甜浆果派",
   "item.food_enhancements.sweet_berry_wine": "甜浆果酒",
-  "item.food_enhancements.toast": "吐司"
+  "item.food_enhancements.toast": "吐司",
+  "itemGroup.foodEnhancementsTab": "食物扩增"
 }

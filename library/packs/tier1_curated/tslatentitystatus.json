@@ -1,0 +1,17 @@
+{
+  "config.tes.hud.entityNamespace": "HUD 实体命名空间",
+  "config.tes.hud.self": "对自身启用 HUD",
+  "config.tes.hud.stats.fontStyle": "HUD 属性字体样式",
+  "config.tes.inWorldHud.activationDistance": "世界内 HUD 激活距离",
+  "config.tes.inWorldHud.entityNamespace": "世界内 HUD 实体命名空间",
+  "config.tes.inWorldHud.stats": "启用世界内 HUD 属性",
+  "config.tes.inWorldHud.stats.fontStyle": "世界内 HUD 属性字体样式",
+  "config.tes.particle.defaultLifespan": "默认持续时间",
+  "config.tes.particle.teamColours": "队伍颜色伤害粒子",
+  "tslatentitystatus.configuration.General Settings": "常规",
+  "tslatentitystatus.configuration.HUD Settings": "HUD",
+  "tslatentitystatus.configuration.In-World Bars Settings": "世界内状态条",
+  "tslatentitystatus.configuration.Particle Settings": "状态粒子",
+  "tslatentitystatus.midnightconfig.hudEntityNamespaceComment": "是否在 TES HUD 中于实体名称下方渲染其模组 ID",
+  "tslatentitystatus.midnightconfig.inWorldHudEntityNamespaceComment": "是否在世界内实体状态 HUD 中于实体名称下方渲染其模组 ID"
+}

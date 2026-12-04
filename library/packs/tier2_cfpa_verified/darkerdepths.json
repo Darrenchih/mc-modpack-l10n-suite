@@ -1,4 +1,7 @@
 {
+  "biome.darkerdepths.cave": "普通洞穴",
+  "biome.darkerdepths.crystal_cave": "水晶洞穴",
+  "biome.darkerdepths.glowshroom_caves": "荧光菇山洞",
   "biome.darkerdepths.glowshroom_forest": "荧光菇森林",
   "biome.darkerdepths.molten_cavern": "熔融洞窟",
   "biome.darkerdepths.sandy_catacombs": "砂质迷穴",
@@ -26,6 +29,8 @@
   "block.darkerdepths.aridrock_wall": "干裂岩墙",
   "block.darkerdepths.ash": "灰烬",
   "block.darkerdepths.ash_block": "灰烬块",
+  "block.darkerdepths.celestine_crystal": "天青石水晶",
+  "block.darkerdepths.celestine_crystal_block": "天青石水晶块",
   "block.darkerdepths.chiseled_aridrock_bricks": "雕纹干裂岩砖",
   "block.darkerdepths.chiseled_grimestone_bricks": "雕纹沉垢岩砖",
   "block.darkerdepths.chiseled_limestone_bricks": "雕纹石灰岩砖",
@@ -149,9 +154,11 @@
   "entity.darkerdepths.magma_minion": "岩浆傀儡",
   "entity.darkerdepths.petrified_boat": "石化木船",
   "entity.darkerdepths.petrified_chest_boat": "运输船",
+  "item.darkerdepths.elytrine_crystal": "翔翱水晶",
   "item.darkerdepths.glowshroom_cap": "荧光菇帽子",
   "item.darkerdepths.glowshroom_monster_spawn_egg": "荧光菇怪刷怪蛋",
   "item.darkerdepths.magma_minion_spawn_egg": "岩浆傀儡刷怪蛋",
+  "item.darkerdepths.miners_helmet": "矿工头盔",
   "item.darkerdepths.petrified_boat": "石化木船",
   "item.darkerdepths.petrified_chest_boat": "石化木运输船",
   "item.darkerdepths.raw_silver": "粗银",
@@ -159,5 +166,6 @@
   "item.darkerdepths.resinous_grime": "Resinous Grime",
   "item.darkerdepths.silver_ingot": "银锭",
   "item.darkerdepths.spawner_fragment": "刷怪笼碎片",
+  "itemGroup.DarkerDepths": "深岩之下",
   "itemGroup.darkerdepths": "深岩之下"
 }

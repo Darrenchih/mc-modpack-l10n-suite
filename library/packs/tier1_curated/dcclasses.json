@@ -1,0 +1,9 @@
+{
+  "button.dcclasses.confirm": "确认",
+  "button.dcclasses.select": "选择",
+  "text.dcclasses.attributes": "属性",
+  "text.dcclasses.items": "物品",
+  "text.dcclasses.skills": "技能",
+  "text.dcclasses.slot": "槽位：%s",
+  "title.dcclasses.screen": "职业"
+}

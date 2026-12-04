@@ -14,6 +14,7 @@
   "block.slabmachines.tool_station_slab": "台阶型工具装配站",
   "block.slabmachines.trapped_chest_slab": "台阶型陷阱箱",
   "entity.slabmachines.tnt_slab": "被激活的台阶型TNT",
+  "entity.slabmachines:slabtntprimed.name": "台阶型 TNT",
   "itemGroup.slabmachines": "台阶型设备",
   "slabmachines.config.title": "台阶型设备配置文件",
   "slabmachines:container.chest": "台阶型箱子",
@@ -29,5 +30,18 @@
   "slabmachines:slabpatternchest": "台阶型模具箱",
   "slabmachines:slabstenciltable": "台阶型模具雕刻台",
   "slabmachines:slabtoolforge": "台阶型工具锻铸砧",
-  "slabmachines:slabtoolstation": "台阶型工具装配站"
+  "slabmachines:slabtoolstation": "台阶型工具装配站",
+  "tile.slabmachines:chestslab.name": "台阶型箱子",
+  "tile.slabmachines:craftingstationslab.name": "台阶型合成站",
+  "tile.slabmachines:furnaceslab.name": "台阶型熔炉",
+  "tile.slabmachines:noteslab.name": "台阶型音符盒",
+  "tile.slabmachines:partbuilderslab.name": "台阶型部件加工台",
+  "tile.slabmachines:partchestslab.name": "台阶型部件箱",
+  "tile.slabmachines:patternchestslab.name": "台阶型模具箱",
+  "tile.slabmachines:stenciltableslab.name": "台阶型模具加工台",
+  "tile.slabmachines:tntslab.name": "台阶型 TNT",
+  "tile.slabmachines:toolforgeslab.name": "台阶型工具组装台",
+  "tile.slabmachines:toolstationslab.name": "台阶型工具装配台",
+  "tile.slabmachines:trappedchestslab.name": "台阶型陷阱箱",
+  "tile.slabmachines:workbenchslab.name": "台阶型工作台"
 }

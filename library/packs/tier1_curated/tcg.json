@@ -1,0 +1,13 @@
+{
+  "commands.tcg.give.card": "已将 %s 卡牌添加到你的物品栏！",
+  "commands.tcg.give.cardback": "已将 %s 卡背添加到你的物品栏！",
+  "commands.tcg.give.coin": "已将 %s 添加到你的物品栏！",
+  "commands.tcg.give.deck": "已将 %s 卡组添加到你的物品栏！",
+  "commands.tcg.give.pack": "已将来自 %s 系列的卡包添加到你的物品栏！",
+  "commands.tcg.invalid.card": "“%s”不是有效的卡牌。",
+  "commands.tcg.invalid.cardback": "“%s”不是有效的卡背。",
+  "commands.tcg.invalid.coin": "“%s”不是有效的硬币。",
+  "commands.tcg.invalid.deck": "“%s”不是有效的卡组。",
+  "commands.tcg.invalid.pack": "“%s”不是有效的卡包。",
+  "tcg.essence.color.random": "随机颜色"
+}

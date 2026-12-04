@@ -1,5 +1,7 @@
 {
   "_comment": "GUI",
+  "debug.zerocore.false": "False",
+  "debug.zerocore.true": "True",
   "gui.zerocore.base.control.energybar.line1": "内部能量缓存",
   "gui.zerocore.base.control.energybar.line2a": "  @0",
   "gui.zerocore.base.control.energybar.line2b": " / %1$s",
@@ -30,6 +32,7 @@
   "gui.zerocore.base.redstone.validation.invalidminmax.text": "最大值应当比最小值大",
   "gui.zerocore.base.screen.ioport.mode": "操作模式：",
   "item.zerocore.debugtool": "调试工具",
+  "item.zerocore:debugtool.name": "调试工具",
   "zerocore:api.multiblock.validation.block_not_connected": "该方块未与多方块结构控制器相连。",
   "zerocore:api.multiblock.validation.invalid_foreign_part": "该方块属于其他机械结构",
   "zerocore:api.multiblock.validation.invalid_part": "该部件与此机械结构不兼容",
@@ -42,12 +45,19 @@
   "zerocore:api.multiblock.validation.machine_too_small": "机械结构过小，在%2$s方向上至少要有%1$d个方块。",
   "zerocore:api.multiblock.validation.success": "机械结构验证成功。",
   "zerocore:api.multiblock.validation.too_few_parts": "机械结构过小。",
+  "zerocore:debugTool.block.header": "位于%2$d，%3$d，%4$d的方块在%1$s方面的调试分析报告",
+  "zerocore:debugTool.block.intro": "在矿物词典中为方块 '%2$s' 找到了 %1$d 个名字",
+  "zerocore:debugTool.block.nameentry": "- %1$s",
+  "zerocore:debugTool.block.notfound": "该方块未在矿物词典中注册",
   "zerocore:debugTool.block.tooltip1": "右击方块显示调试信息",
   "zerocore:debugTool.block.tooltip2": "默认情况下查询会在服务端执行",
   "zerocore:debugTool.block.tooltip3": "%1$s潜行：%2$s在客户端查询",
   "zerocore:debugTool.block.tooltip3a": "潜行：",
   "zerocore:debugTool.block.tooltip3b": "在客户端执行查询",
+  "zerocore:debugTool.tile.header": "位于%2$d，%3$d，%4$d的Tile Entity在%1$s方面的调试分析报告",
   "zerocore:gui.jei.missing": "需要安装JEI模组才能使用此功能",
   "zerocore:gui.manual.open": "打开手册页面",
-  "zerocore:gui.patchouli.missing": "需要安装Patchouli模组才能使用此功能"
+  "zerocore:gui.patchouli.missing": "需要安装Patchouli模组才能使用此功能",
+  "zerocore:vercheck.update1": "§6一个§l新§r§6版本§f %2$s §6可用（§f%1$s§6）：§f请更新！！！",
+  "zerocore:vercheck.update2": "§6一个§l新§r§6版本§f %2$s §6可用（§f%1$s§6）：§f %3$s"
 }

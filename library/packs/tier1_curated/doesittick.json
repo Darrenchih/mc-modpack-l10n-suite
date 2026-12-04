@@ -1,0 +1,4 @@
+{
+  "doesittick.warn.1": "本服务器已安装 Does It Tick。如果你发现刷怪塔在远离后停止运作，请尝试使用 FTB Chunks / OPAC 认领对应区块。你可以在 Does It Tick 的配置中禁用此消息",
+  "doesittick.warn.2": "已安装 Does It Tick，但未安装 FTB Chunks。如果你发现刷怪塔在远离后停止运作，请尝试安装 FTB Chunks / OPAC 并认领对应区块。你可以在 Does It Tick 的配置中禁用此消息"
+}

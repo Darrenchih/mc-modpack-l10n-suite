@@ -2,9 +2,16 @@
   "block.industrialmeat.cooked_meat_block": "熟肉块",
   "block.industrialmeat.meat_packer": "肉类打包器",
   "block.industrialmeat.raw_meat_block": "生肉块",
+  "item.cooked_meat_ingot.name": "肉锭",
+  "item.cooked_meat_nugget.name": "肉粒",
   "item.industrialmeat.cooked_meat_ingot": "肉锭",
   "item.industrialmeat.cooked_meat_nugget": "肉粒",
   "item.industrialmeat.raw_meat_ingot": "生肉锭",
   "item.industrialmeat.raw_meat_nugget": "生肉粒",
-  "itemGroup.industrialmeat": "工业肉"
+  "item.raw_meat_ingot.name": "生肉锭",
+  "item.raw_meat_nugget.name": "生肉粒",
+  "itemGroup.industrialmeat": "工业肉",
+  "tile.cooked_meat_block.name": "熟肉块",
+  "tile.meat_packer.name": "肉类打包器",
+  "tile.raw_meat_block.name": "生肉块"
 }

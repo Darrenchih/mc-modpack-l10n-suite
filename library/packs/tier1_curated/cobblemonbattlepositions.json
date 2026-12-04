@@ -1,0 +1,11 @@
+{
+  "block.cobblemonbattlepositions.player_pokemon_position": "玩家宝可梦位置",
+  "block.cobblemonbattlepositions.player_stand_position": "玩家站立位置",
+  "block.cobblemonbattlepositions.trainer_pokemon_position": "训练家宝可梦位置",
+  "block.cobblemonbattlepositions.trainer_stand_position": "训练家站立位置",
+  "itemGroup.cobblemonbattlepositions": "对战位置",
+  "tooltip.cobblemonbattlepositions.player_pokemon_position": "§7对战期间玩家宝可梦的生成位置",
+  "tooltip.cobblemonbattlepositions.player_stand_position": "§7对战期间玩家的传送位置（可选）",
+  "tooltip.cobblemonbattlepositions.trainer_pokemon_position": "§7对战期间训练家宝可梦的生成位置",
+  "tooltip.cobblemonbattlepositions.trainer_stand_position": "§7对战期间训练家的传送位置（可选）"
+}

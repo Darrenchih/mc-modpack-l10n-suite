@@ -1,0 +1,9 @@
+{
+  "block.potionblender.brewing_cauldron": "酿造炼药锅",
+  "item.potionblender.brewing_cauldron": "酿造炼药锅",
+  "item.potionblender.combined_potion": "复合药水",
+  "item.potionblender.lingering_combined_potion": "复合滞留药水",
+  "item.potionblender.splash_combined_potion": "复合喷溅药水",
+  "potionblender.recipe.merged_potion_wildcard_names": "合并了原料效果的药水",
+  "potionblender.recipe.potion_wildcard_names": "任意药水"
+}

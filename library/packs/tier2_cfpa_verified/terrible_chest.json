@@ -4,6 +4,7 @@
   "container.terrible_chest.terrible_chest": "可怖箱子",
   "gui.terrible_chest.terrible_chest.count": "数量：%,d",
   "item.terrible_chest.diamond_sphere": "扩容宝珠",
+  "item.terrible_chest.diamond_sphere.name": "扩容宝珠",
   "item.terrible_chest.terrible_bangle": "可怖手镯",
   "key.terrible_chest": "可怖箱子",
   "key.terrible_chest.sort0": "排序 0",
@@ -16,5 +17,14 @@
   "key.terrible_chest.sort7": "排序 7",
   "key.terrible_chest.sort8": "排序 8",
   "key.terrible_chest.sort9": "排序 9",
-  "message.terrible_chest.auth_error": "你没有这个箱子的使用权限。"
+  "message.terrible_chest.auth_error": "你没有这个箱子的使用权限。",
+  "terrible_chest.config.config_title": "可怕的箱子 - 配置文件",
+  "terrible_chest.config.maxPageLimit": "最大页数",
+  "terrible_chest.config.slotStackLimit": "每个插槽的最大容量",
+  "terrible_chest.config.stop_item_collection_and_deliver": "停止物品收集和传输",
+  "terrible_chest.config.transferCooldown": "物品传输时间间隔（以tick计）",
+  "terrible_chest.config.transferStackCount": "每次可传输的堆栈大小",
+  "terrible_chest.config.use_itemhandler_capability": "启用ItemHandler兼容",
+  "tile.terrible_chest.terrible_chest.name": "可怕的箱子",
+  "tile.terrible_chest.terrible_chest_2.name": "可怕的绿宝石箱子"
 }

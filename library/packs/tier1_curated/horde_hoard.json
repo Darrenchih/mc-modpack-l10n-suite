@@ -1,0 +1,9 @@
+{
+  "effect.horde_hoard.thinking": "思考中",
+  "gamerule.hordeMultiplying": "尸潮增殖",
+  "gamerule.hordeMultiplying.description": "尸潮生物会挖出更多生物",
+  "gamerule.hordeStacking": "尸潮堆叠",
+  "gamerule.hordeStacking.description": "尸潮会互相攀爬堆叠",
+  "gamerule.ironGolemRegenPower": "铁傀儡生命恢复等级",
+  "gamerule.ironGolemRegenPower.description": "铁傀儡在没有危险时获得的生命恢复效果等级。"
+}

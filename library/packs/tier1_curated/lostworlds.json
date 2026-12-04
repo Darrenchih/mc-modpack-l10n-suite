@@ -1,0 +1,17 @@
+{
+  "createWorld.customize.lostworlds.atlantis": "亚特兰蒂斯",
+  "createWorld.customize.lostworlds.atlantis.description": "这是一个普通世界，但所有地方都被洪水淹没（海平面位于 90）。请与《失落的城市》（Lost Cities）的“atlantis”配置文件配合使用",
+  "createWorld.customize.lostworlds.caves": "洞穴",
+  "createWorld.customize.lostworlds.caves.description": "在充满洞穴的世界中游玩。与《失落的城市》（Lost Cities）配合使用时，这些洞穴中将布满城市。请使用《失落的城市》的“cavern”配置文件",
+  "createWorld.customize.lostworlds.cavespheres": "洞穴球体",
+  "createWorld.customize.lostworlds.cavespheres.description": "在充满洞穴与球体的世界中游玩。与《失落的城市》（Lost Cities）配合使用时，这些洞穴中将布满城市。请使用《失落的城市》的“biosphere_caves”配置文件",
+  "createWorld.customize.lostworlds.islands": "岛屿",
+  "createWorld.customize.lostworlds.islands.description": "在充满岛屿的世界中游玩。与《失落的城市》（Lost Cities）配合使用时，使用“floating”配置文件可让这些岛屿上遍布城市。",
+  "createWorld.customize.lostworlds.normal": "普通",
+  "createWorld.customize.lostworlds.normal.description": "这是一个普通世界，但如果选择“Wastes”世界类型，则可以在荒原中游玩。请与《失落的城市》（Lost Cities）的“biosphere”配置文件配合使用",
+  "createWorld.customize.lostworlds.spheres": "球体",
+  "createWorld.customize.lostworlds.spheres.description": "在充满球体的虚空世界中游玩。与《失落的城市》（Lost Cities）配合使用时，可让这片虚空中遍布包含城市的球体。请使用《失落的城市》的“space”配置文件",
+  "createWorld.customize.lostworlds.title": "失落世界设置",
+  "generator.lostworlds.lost_worlds": "失落世界",
+  "generator.lostworlds.lost_worlds_wastes": "失落世界（荒原）"
+}

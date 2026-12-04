@@ -1,0 +1,8 @@
+{
+  "item.epicfight.infernal_gainer": "炼狱增益者",
+  "item.epicfight.infernal_gainer.tooltip": "一位兵器锻造大师曾将这些武器献给时空守护者——\n克洛诺库西，一位崇尚战斗的时空旅者战士统领。\n然而，心胸狭隘的时空守护者否定了这些武器存在的意义，\n并将其锻造者流放至遥远的异界。\n在锻造者怨恨与嫉妒的驱使下，这些恶魔武装\n誓要向亏待它们的黑暗领主复仇。\n曾经旨在带来解放的武器被剥夺了荣耀与使命，\n最终坠入错综复杂的 Minecraft 世界，期待着能找到一位\n能够驾驭其体内潜藏狂怒之力的主人。",
+  "skill.epicfight.infernal_gainer_innate": "克洛诺库西之灾 / 岩浆便便",
+  "skill.epicfight.infernal_gainer_innate.tooltip": "岩浆便便：当特殊技充能完毕时，玩家会抓住自己的屁股，\n在手心里拉出一坨，排出一团热气腾腾、熊熊燃烧的屎，\n然后朝敌人狠狠砸去。\n\n克洛诺库西之灾：升龙拳，或者说真·升龙拳。",
+  "skill.epicfight.royal_guard": "皇家护卫",
+  "skill.epicfight.royal_guard.tooltip": "精准把握格挡时机挡下任意来袭攻击，可回复消耗的体力、加快出招动作，并使你能够施展“皇家同花顺”。要使用皇家同花顺，只需在按住格挡键的同时招架攻击，然后按下攻击键即可。这将造成高额伤害并击倒敌人。"
+}

@@ -30,5 +30,22 @@
   "RS Witch Huts": "RS 女巫小屋",
   "Repurposed Structures": "Repurposed Structures - 结构微调",
   "Start exploring for structures!": "开始自然结构的探索之旅！",
-  "The Useless Portal": "无用传送门"
+  "The Useless Portal": "无用传送门",
+  "filled_map.bastion_remnant": "堡垒遗迹地图",
+  "filled_map.endcity": "末地城地图",
+  "filled_map.fortress": "下界要塞地图",
+  "filled_map.repurposed_structures:bastion_underground": "地下堡垒地图",
+  "filled_map.repurposed_structures:city_nether": "下界城地图",
+  "filled_map.repurposed_structures:fortress_jungle": "丛林要塞地图",
+  "filled_map.repurposed_structures:mansion_birch": "白桦林地府邸地图",
+  "filled_map.repurposed_structures:mansion_desert": "沙漠府邸地图",
+  "filled_map.repurposed_structures:mansion_jungle": "丛林府邸地图",
+  "filled_map.repurposed_structures:mansion_oak": "橡树林府邸地图",
+  "filled_map.repurposed_structures:mansion_savanna": "热带草原府邸地图",
+  "filled_map.repurposed_structures:mansion_snowy": "积雪府邸地图",
+  "filled_map.repurposed_structures:mansion_taiga": "针叶林府邸地图",
+  "filled_map.repurposed_structures:pyramid_end": "末地神庙地图",
+  "filled_map.repurposed_structures:ruins_nether": "下界遗迹地图",
+  "filled_map.repurposed_structures:stronghold_end": "末地要塞地图",
+  "filled_map.ruined_portal": "废弃传送门地图"
 }

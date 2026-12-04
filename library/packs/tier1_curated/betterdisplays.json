@@ -1,0 +1,20 @@
+{
+  "config.betterdisplays\\:subtitle.general": "更佳展示模组的常规设置",
+  "config.betterdisplays\\:subtitle.settings": "更佳展示模组的常规设置",
+  "config.betterdisplays\\:title.general": "常规设置",
+  "config.betterdisplays\\:title.settings": "更佳展示模组的常规设置",
+  "itemGroup.betterdisplays": "更佳展示",
+  "tile.betterdisplays\\:book_holder.name": "置书架",
+  "tile.betterdisplays\\:book_holder_acacia.name": "金合欢木置书架",
+  "tile.betterdisplays\\:book_holder_birch.name": "白桦木置书架",
+  "tile.betterdisplays\\:book_holder_dark_oak.name": "深色橡木置书架",
+  "tile.betterdisplays\\:book_holder_empty.name": "空置书架",
+  "tile.betterdisplays\\:book_holder_jungle.name": "丛林木置书架",
+  "tile.betterdisplays\\:book_holder_oak.name": "橡木置书架",
+  "tile.betterdisplays\\:book_holder_spruce.name": "云杉木置书架",
+  "tile.betterdisplays\\:display_case.name": "展示柜",
+  "tile.betterdisplays\\:display_case_framed.name": "全框展示柜",
+  "tile.betterdisplays\\:display_case_framed_no_top.name": "镶框展示柜",
+  "tile.betterdisplays\\:display_case_small.name": "小型展示柜",
+  "tile.betterdisplays\\:display_case_small_framed.name": "小型镶框展示柜"
+}

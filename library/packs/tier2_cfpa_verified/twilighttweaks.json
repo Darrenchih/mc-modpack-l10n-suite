@@ -1,5 +1,7 @@
 {
   "block.twilighttweaks.boss_spawner_remnant": "Boss刷怪笼遗迹",
+  "gui.twilighttweaks.category.uncraftingTable": "拆解",
   "item.twilighttweaks.time_powder": "时间之尘",
-  "remnant.twilighttweaks.use": "刷怪笼的一些痕迹仍然存在。"
+  "remnant.twilighttweaks.use": "刷怪笼的一些痕迹仍然存在。",
+  "tile.twilightforest.BossSpawner.9.name": "最终Boss刷怪笼"
 }

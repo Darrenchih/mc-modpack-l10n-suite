@@ -1,3 +1,4 @@
 {
-  "block.exp_ore.block_exp_ore": "经验矿石"
+  "block.exp_ore.block_exp_ore": "经验矿石",
+  "tile.block_exp_ore.name": "经验矿石"
 }

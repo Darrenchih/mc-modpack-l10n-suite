@@ -1,0 +1,9 @@
+{
+  "key.followme.category": "看我嘛",
+  "key.followme.follow.desc": "开始/停止跟随",
+  "key.followme.stop.desc": "停止所有跟随",
+  "message.followme.follow": "%1$s 现在正在跟随你。",
+  "message.followme.followingplayer": "%1$s 已经在跟随 %2$s 了。",
+  "message.followme.unfollow": "%1$s 已停止跟随你。",
+  "text.followme.following": "正在跟随"
+}

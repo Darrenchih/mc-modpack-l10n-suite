@@ -51,6 +51,10 @@
   "gui.curios.page": "页码 %d / %d",
   "gui.curios.toggle": "切换可见性",
   "gui.curios.toggle.cosmetics": "切换时装",
+  "item.curios.amulet": "奇异护符",
+  "item.curios.crown": "奇异之冠",
+  "item.curios.knuckles": "奇异指关节",
+  "item.curios.ring": "奇异戒指",
   "key.curios.category": "饰品",
   "key.curios.open.desc": "打开/关闭饰品栏"
 }

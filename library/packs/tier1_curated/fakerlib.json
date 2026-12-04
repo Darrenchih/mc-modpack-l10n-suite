@@ -1,0 +1,12 @@
+{
+  "fakerlib.cmd.not_found": "未找到 %s。",
+  "fakerlib.cmd.serialize_failure": "序列化过程中发生错误。",
+  "fakerlib.cmd.serialize_success": "已将 %s 保存至 %s。",
+  "fakerlib.toggleTrails": "切换 Patreon 拖尾特效",
+  "fakerlib.toggleTrailsOff": "关闭 Patreon 拖尾特效",
+  "fakerlib.toggleTrailsOn": "开启 Patreon 拖尾特效",
+  "fakerlib.toggleWings": "切换 Patreon 翅膀",
+  "fakerlib.toggleWingsOff": "关闭 Patreon 翅膀",
+  "fakerlib.toggleWingsOn": "开启 Patreon 翅膀",
+  "key.categories.fakerlib": "FakerLib"
+}

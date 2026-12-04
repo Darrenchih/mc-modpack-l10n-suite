@@ -1,4 +1,4 @@
-# MC Modpack Localization Suite v3.5.0（Minecraft 分离式简繁双语汉化套件）
+# MC Modpack Localization Suite v3.6.0（Minecraft 分离式简繁双语汉化套件）
 
 一套 **「翻译工具」与「独立翻译库」彻底解耦** 的 Minecraft 整合包简繁双语（`zh_cn` 简体中文 / `zh_tw` 繁體中文・台灣正體）汉化方案：
 - **双语精准独立判定 + 防覆盖保护**：`zh_cn` 模式自动跳过已自带完整 `zh_cn.json` 的模组；`zh_tw` 模式独立核对每个模组的 `lang/zh_tw.json`（不把自带简中误判为已有繁中），并结合 **台湾 Minecraft 官方术语表（獄髓、終界龍、界伏盒、生態域、地獄、設定等）+ OpenCC `s2twp`** 精准补全。
@@ -20,22 +20,22 @@ mc-modpack-l10n-suite/
 └── library/                  # 独立纯数据翻译库（可单独复制/分享/交由个人 AI 扩充）
     ├── library.manifest.json # 版本化索引清单
     ├── AI_CONTRIBUTION_GUIDE.md  # 给使用者个人 AI 阅读的标准扩展协议
-    ├── glossaries/           # D&D 5E 精校术语表 + Minecraft 常用字词表 (13组分流) + 台湾正体官方词库覆写表
+    ├── glossaries/           # D&D 5E 精校术语表 + Minecraft 常用字词表 (13组分流) + 台湾正体官方词库覆写表（含宝可梦/科技/RPG）
     ├── packs/
     │   ├── user_custom/      # ★ 最高优先级：用户或个人 AI 新增简中译文 (<namespace>.json)
     │   ├── user_custom_zh_tw/# ★ 最高优先级：用户或个人 AI 新增繁中（台灣正體）译文 (<namespace>.json)
-    │   ├── tier1_curated/    # Tier 1 精校已验证白名单（460 个模组 / 42,804 条词条）
-    │   └── tier2_cfpa_verified/  # Tier 2 CFPA 社区已验证扩展库（2,084 个模组 / 373,641 条词条）
-    └── books/                # 已验证的 Patchouli / 模组指南书（1,849 份）
+    │   ├── tier1_curated/    # Tier 1 精校已验证白名单（833 个模组 / 79,820 条词条）
+    │   └── tier2_cfpa_verified/  # Tier 2 全版本 CFPA 社区已验证扩展库（3,669 个模组 / 703,892 条词条）
+    └── books/                # 已验证的 Patchouli / 模组指南书（5,135 份）
 ```
 
-**去重总支持规模**：**2,352 个已验证模组命名空间 + 1,849 份指南手册**（覆盖 Otherworld D&D 5E、Modrinth Top 150 热门模组、1.21.1 主表全部 24 个零汉化模组，以及 **All the Mods 10 (ATM10 v8.6 / 494 Mods)** 全部 397 个模组命名空间 100% 覆盖）。
+**去重总支持规模**：**4,289 个已验证模组命名空间 + 5,135 份指南手册**（原生支持 MC `1.10.2–1.21.1+` 的 `.lang` 与 `.json` 双格式及简繁双语 `zh_cn` / `zh_tw`，**100% 覆盖世界下载量前 20 大热门整合包全部 1,702 个去重模组**，包括 RLCraft、ATM10/9/8/6、Pixelmon、Better MC BMC4、Fabulously Optimized、Prominence II、Zombie Invade 100 Days、SkyFactory 4/3、Cobblemon、COBBLEVERSE、DawnCraft、DeceasedCraft、Cave Horror Project、RAD、SevTech: Ages、Vault Hunters 等）。
 
 ---
 
 ## 快速上手（Windows 图形化）
 
-1. 下载本仓库（或解压 `mc-modpack-l10n-suite-v3.5.0.zip`）。
+1. 下载本仓库（或解压 `mc-modpack-l10n-suite-v3.6.0.zip`）。
 2. 双击 `toolkit/run_toolkit.bat`，浏览器自动打开本地工作台 `http://127.0.0.1:8765/`。
 3. 在顶栏按需切换 **「🌐 界面语言」**（简体中文 / 繁體中文）与 **「🎯 汉化输出」**（`zh_cn` / `zh_tw`）。
 4. 选定任意目标文件夹（完整整合包或单独的 `mods/` 文件夹）→ **「扫描此资料夹」** → **「生成汉化包 (.zip)」** 或 **「打包并安装启用」**。

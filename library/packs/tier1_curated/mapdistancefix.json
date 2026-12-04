@@ -1,0 +1,19 @@
+{
+  "config.mapdistancefix.category.formatting": "格式设置",
+  "config.mapdistancefix.category.general": "常规",
+  "config.mapdistancefix.option.distanceFormat": "距离格式",
+  "config.mapdistancefix.option.distanceFormat.tooltip": "用于显示距离的格式字符串。使用 ％d 表示距离数值。\n示例：“％dm”将显示为“100m”",
+  "config.mapdistancefix.option.shortUnitThreshold": "简短单位阈值",
+  "config.mapdistancefix.option.shortUnitThreshold.tooltip": "开始使用简短单位的距离（以方块为单位）",
+  "config.mapdistancefix.option.showDistance": "显示距离",
+  "config.mapdistancefix.option.showDistance.tooltip": "在玩家图标上显示到地图中心的距离",
+  "config.mapdistancefix.option.showDistanceInsideBoundaries": "在边界内显示距离",
+  "config.mapdistancefix.option.showDistanceInsideBoundaries.tooltip": "当玩家位于地图边界内时也显示距离",
+  "config.mapdistancefix.option.showDistanceWhenOffMap": "超出地图时显示距离",
+  "config.mapdistancefix.option.showDistanceWhenOffMap.tooltip": "当玩家位于地图边界外时显示距离",
+  "config.mapdistancefix.option.showStructureDistances": "显示到最近结构的距离",
+  "config.mapdistancefix.option.showStructureDistances.tooltip": "在玩家箭头下方显示到最近结构（府邸、神殿、村庄等）的距离，而非到地图中心的距离",
+  "config.mapdistancefix.option.useShortUnits": "使用简短单位",
+  "config.mapdistancefix.option.useShortUnits.tooltip": "对于较远的距离使用缩写单位（例如用“1.5k”代替“1500m”）",
+  "config.mapdistancefix.title": "地图距离修复设置"
+}

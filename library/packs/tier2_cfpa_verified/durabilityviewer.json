@@ -26,5 +26,6 @@
   "durabilityviewer.subtitle.toolBreaking": "物品即将损坏",
   "key.categories.durabilityviewer": "耐久显示",
   "key.durabilityviewer.showhide": "显示/隐藏 耐久显示",
+  "key.duraview": "显示/隐藏耐久",
   "tooltip.durability": "耐久度 %s"
 }

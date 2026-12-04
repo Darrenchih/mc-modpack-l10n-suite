@@ -1,0 +1,7 @@
+{
+  "crafting.portablecrafting": "便携合成",
+  "item.portablecrafting:crafting_core.name": "合成核心",
+  "item.portablecrafting:portable_crafter.name": "便携工作台",
+  "itemGroup.portablecrafting": "便携合成",
+  "key.open_portable_crafter.desc": "打开工作台"
+}

@@ -1,0 +1,20 @@
+{
+  "key.structurecredits.toggle_active": "切换结构消息",
+  "key.structurecredits.toggle_chat_message": "切换聊天消息模式",
+  "key.structurecredits.toggle_continuous_display": "切换持续显示",
+  "key.structurecredits.toggle_only_one_time": "切换仅显示一次",
+  "key.structurecredits.toggle_require_different": "切换需要不同结构",
+  "key.structurecredits.toggle_show_creator": "切换显示创建者",
+  "text.structurecredits.chat_message_disabled": "§7结构消息将以屏幕叠加层形式显示。",
+  "text.structurecredits.chat_message_enabled": "§7结构消息将在聊天栏中显示。",
+  "text.structurecredits.continuous_display_disabled": "§7消息将在持续时间结束后淡出。",
+  "text.structurecredits.continuous_display_enabled": "§7处于结构内时消息将保持可见。",
+  "text.structurecredits.only_one_time_disabled": "§7每次进入都将显示结构消息。",
+  "text.structurecredits.only_one_time_enabled": "§7每个结构仅显示一次消息。",
+  "text.structurecredits.overlay.by": "- 作者：",
+  "text.structurecredits.overlay.welcome": "欢迎来到：",
+  "text.structurecredits.require_different_disabled": "§7重新进入结构时可立即再次看到消息。",
+  "text.structurecredits.require_different_enabled": "§7必须先访问其他结构才能再次看到消息。",
+  "text.structurecredits.show_creator_disabled": "§7创建者名称将被隐藏。",
+  "text.structurecredits.show_creator_enabled": "§7创建者名称将被显示。"
+}

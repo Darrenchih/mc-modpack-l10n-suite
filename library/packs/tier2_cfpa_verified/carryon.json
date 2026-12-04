@@ -9,5 +9,6 @@
   "carryon.general.blacklist.forbiddenentities": "不允许玩家抱起的实体",
   "carryon.general.blacklist.forbiddentiles": "不允许玩家抱起的方块",
   "carryon.general.modeloverrides.modeloverrides": "覆写模型",
+  "key.carry.category": "Carry On",
   "key.carry.desc": "抱起实体"
 }

@@ -24,6 +24,7 @@
   "oreexcavation.config.gui.undo_replace": "撤消可替换物品",
   "oreexcavation.config.gui.undos": "撤销历史：%s",
   "oreexcavation.key.excavate": "连锁挖掘",
+  "oreexcavation.key.shape": "形状切换/编辑（Ctrl）",
   "oreexcavation.key.shape_disabled": "形状挖掘已被禁用！",
   "oreexcavation.key.shape_edit": "编辑形状",
   "oreexcavation.key.shape_msg": "连锁挖掘形状：%s",

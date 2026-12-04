@@ -1,4 +1,5 @@
 {
+  "akashictome.clickMorph": "Shift+右键以更改",
   "akashictome.click_morph": "Shift右击以更换",
   "akashictome.configuration.Allow all items to be added": "允许添加所有物品",
   "akashictome.configuration.Blacklisted Items": "黑名单物品",
@@ -9,5 +10,6 @@
   "akashictome.configuration.Whitelisted Names": "白名单名称",
   "akashictome.misc.shift_for_info": "§7按住§bSHIFT§7显示更多信息",
   "akashictome.sudo_name": "阿卡什宝典（%s）",
-  "item.akashictome.tome": "阿卡什宝典"
+  "item.akashictome.tome": "阿卡什宝典",
+  "item.akashictome:tome.name": "阿卡什宝典"
 }

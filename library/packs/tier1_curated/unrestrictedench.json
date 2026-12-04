@@ -1,0 +1,8 @@
+{
+  "unrestr_ench.config_screen.allowed.description": "强制以下附魔 ID §7（例如 §6minecraft:sharpness§7）§f与所选附魔§a兼容§f。",
+  "unrestr_ench.config_screen.category.allowed": "允许兼容列表",
+  "unrestr_ench.config_screen.category.restricted": "限制兼容列表",
+  "unrestr_ench.config_screen.op_required": "§4§l警告：§r §c你必须是服务器管理员才能编辑此项。§r",
+  "unrestr_ench.config_screen.restricted.description": "强制以下附魔 ID §7（例如 §6minecraft:sharpness§7）§f与所选附魔§c不兼容§f，优先级高于§6默认和允许兼容列表§f。",
+  "unrestr_ench.config_screen.title": "无限制附魔"
+}

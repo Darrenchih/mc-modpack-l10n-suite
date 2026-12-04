@@ -1,0 +1,22 @@
+{
+  "tenshilib.patreon.back": "返回",
+  "tenshilib.patreon.color": "颜色",
+  "tenshilib.patreon.id": "Patreon 专属特效",
+  "tenshilib.patreon.id.cat": "猫",
+  "tenshilib.patreon.id.chomusuke": "豆之助",
+  "tenshilib.patreon.id.halo": "光环",
+  "tenshilib.patreon.id.megu_hat": "惠惠的帽子",
+  "tenshilib.patreon.level.no": "需要在世界内才能使用此功能",
+  "tenshilib.patreon.location": "渲染位置",
+  "tenshilib.patreon.location.BACK": "背部",
+  "tenshilib.patreon.location.CIRCLING": "环绕旋转",
+  "tenshilib.patreon.location.CIRCLINGREVERSE": "环绕旋转（反向）",
+  "tenshilib.patreon.location.HAT": "帽子",
+  "tenshilib.patreon.location.HATNOARMOR": "无头盔时显示帽子",
+  "tenshilib.patreon.location.LEFTSHOULDER": "左肩",
+  "tenshilib.patreon.location.RIGHTSHOULDER": "右肩",
+  "tenshilib.patreon.not": "在 Patreon 上赞助我即可使用此功能。此处所有功能均为纯外观装饰",
+  "tenshilib.patreon.render": "渲染特效",
+  "tenshilib.patreon.save": "保存",
+  "tenshilib.patreon.title": "TenshiLib Patreon 自定义设置"
+}

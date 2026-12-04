@@ -73,6 +73,7 @@
   "gui.isometric-renders.use_external_renderer": "使用外置渲染器",
   "gui.isometric-renders.vram": "预计显存需求：%s/%smb（%s）",
   "gui.isometric-renders.vram_ignore": "Shift点击以忽略警告",
+  "key.isometric-renders.area_select": "[ISO]选择区域",
   "message.isometric-renders.command_hint": "提示：查看模组维基，以了解子命令及其用法",
   "message.isometric-renders.current_profile": "当前方案：%1$s",
   "message.isometric-renders.custom_lighting": "§a自定义光照：§7[§c%1$s §a%1$s §b%1$s§7]",

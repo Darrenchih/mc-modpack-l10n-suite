@@ -1,0 +1,18 @@
+{
+  "options.reset": "重置",
+  "options.skyboxify.debug": "调试模式",
+  "options.skyboxify.debug.tooltip": "启用调试日志及其他调试功能。",
+  "options.skyboxify.enabled": "已启用",
+  "options.skyboxify.enabled.tooltip": "启用/禁用自定义天空盒渲染。",
+  "options.skyboxify.filteringMode": "过滤模式",
+  "options.skyboxify.filteringMode.tooltip": "更改天空盒渲染时使用的过滤模式。",
+  "options.skyboxify.renderSky": "渲染天空",
+  "options.skyboxify.renderSky.tooltip": "启用/禁用天空渲染。",
+  "options.skyboxify.renderStars": "渲染星星",
+  "options.skyboxify.renderStars.tooltip": "当天空盒资源包启用并生效时，强制启用星星渲染。",
+  "options.skyboxify.renderSunMoon": "渲染太阳与月亮",
+  "options.skyboxify.renderSunMoon.tooltip": "启用/禁用太阳和月亮的渲染。",
+  "options.skyboxify.showOverworldForUnknownDimension": "在未知维度显示主世界天空盒",
+  "options.skyboxify.showOverworldForUnknownDimension.tooltip": "将在未知维度中显示主世界天空盒。除非天空盒另有定义，否则不会在下界或末地显示。",
+  "options.skyboxify.title": "Skyboxify 配置"
+}

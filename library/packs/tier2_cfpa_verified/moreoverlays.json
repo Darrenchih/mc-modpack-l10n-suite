@@ -33,7 +33,10 @@
   "gui.config.moreoverlays.tile": "更多叠加设置",
   "gui.config.moreoverlays.title": "More Overlays Updated设置",
   "gui.config.moreoverlays.undo": "撤消更改",
+  "gui.moreoverlays.search.disabled": "物品搜索关闭",
+  "gui.moreoverlays.search.enabled": "物品搜索开启",
   "key.moreoverlays.category": "More Overlays Updated",
   "key.moreoverlays.chunkbounds.desc": "切换区块边界显示",
+  "key.moreoverlays.invsearch.desc": "开启/关闭背包物品搜索",
   "key.moreoverlays.lightoverlay.desc": "切换亮度叠加层显示"
 }

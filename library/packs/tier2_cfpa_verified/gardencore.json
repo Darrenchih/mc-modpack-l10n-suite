@@ -1,0 +1,15 @@
+{
+  "container.compostBin": "堆肥箱",
+  "container.garden": "植物规划",
+  "item.compostPile.name": "堆肥",
+  "item.gardenTrowel.name": "园林铲",
+  "item.soilTestKit.name": "土壤测试套件",
+  "item.soilTestKitUsed.name": "使用过的土壤测试套件",
+  "itemGroup.gardenCore": "花园核心",
+  "soilkit.rainfall": "降雨量",
+  "soilkit.temperature": "温度",
+  "tile.compostBin.name": "堆肥箱",
+  "tile.gardenFarmland.name": "耕地土壤",
+  "tile.gardenSoil.name": "园林土壤",
+  "tile.potteryTable.name": "陶艺桌"
+}

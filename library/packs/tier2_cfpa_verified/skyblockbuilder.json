@@ -114,6 +114,7 @@
   "skyblockbuilder.event.player_joined": "%s 加入了你的队伍。",
   "skyblockbuilder.event.remove_player": "%s 被踢出了你的队伍。",
   "skyblockbuilder.event.rename_team": "%s 将你的队伍从 %s 重命名为 %s。",
+  "skyblockbuilder.generator.custom_skyblock": "空岛",
   "skyblockbuilder.item.structure_saver.ignore_air.desc": "选择区域内的每个空气方块都将被忽略，不会保存到模板中",
   "skyblockbuilder.item.structure_saver.ignore_air.tooltip": "忽略空气",
   "skyblockbuilder.item.structure_saver.info.tooltip": "按住 Shift 并右键单击方块以设置角落",
@@ -124,10 +125,13 @@
   "skyblockbuilder.item.structure_saver.save_to_config.desc": "模板（包括生成点）将自动添加到 templates.json5 配置中",
   "skyblockbuilder.item.structure_saver.save_to_config.tooltip": "保存到配置",
   "skyblockbuilder.schematic.saved": "原理图保存在 skyblock_exports/%s 中",
+  "skyblockbuilder.screen.button.abort": "中止",
   "skyblockbuilder.screen.button.delete": "删除",
+  "skyblockbuilder.screen.button.delete.tooltip": "丢弃位置",
   "skyblockbuilder.screen.button.open_folder.tooltip": "打开文件夹",
   "skyblockbuilder.screen.button.save": "保存",
   "skyblockbuilder.screen.open_folder.error": "无法打开文件夹：%s",
   "skyblockbuilder.screen.widget.structure_name": "结构名称",
-  "skyblockbuilder.structure_saver.pos": "位置 %s 设置在 x %s，y %s，z %s 处"
+  "skyblockbuilder.structure_saver.pos": "位置 %s 设置在 x %s，y %s，z %s 处",
+  "skyblockbuilder.unknown_player": "未知玩家"
 }

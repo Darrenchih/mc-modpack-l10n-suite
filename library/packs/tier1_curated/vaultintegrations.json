@@ -1,0 +1,8 @@
+{
+  "block.vaultintegrations.altar_conduit": "祭坛导管",
+  "item.vaultintegrations.quantity_enhancement": "数量增强",
+  "item.vaultintegrations.speed_enhancement": "速度增强",
+  "item.vaultintegrations.teleport_enhancement": "传送增强",
+  "itemGroup.vaultintegrations": "宝库集成",
+  "vaultintegrations.ae2.cmd_click_to_craft": "CMD + 点击以合成不可用物品"
+}

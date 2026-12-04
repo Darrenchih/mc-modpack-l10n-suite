@@ -1,0 +1,19 @@
+{
+  "enchantment.archon.reaping": "收割",
+  "enchantment.archon.reaping.desc": "生物死亡时会掉落灵魂",
+  "item.archon.soul": "灵魂",
+  "item.archon.soul_tome": "灵魂典籍",
+  "item.archon.spell_tome": "法术典籍",
+  "rei.archon.soulless_eye": "击杀 Boss Null 后掉落。合成并阅读魔导书以了解更多信息。",
+  "summon.archon.archer": "弓箭手",
+  "summon.archon.deathstrider": "亡灵行者",
+  "summon.archon.hound_pack": "猎犬群",
+  "summon.archon.silver_swarm": "蠹虫群",
+  "summon.archon.titan": "泰坦",
+  "summon.archon.twin_knights": "双子骑士",
+  "text.archon.current_summon": "召唤：%s",
+  "text.archon.no_summons": "此法杖没有可召唤的生物！",
+  "text.archon.summon_none": "召唤物：无",
+  "text.archon.undead.power": "灵魂能量：%s",
+  "text.archon.undead.souls": "灵魂：%s"
+}

@@ -1,0 +1,5 @@
+{
+  "gamerule.mediumcoreMode": "半极限模式",
+  "selectWorld.gameMode.mediumcore": "§e半极限§r",
+  "selectWorld.gameMode.mediumcore.info": "每次失去生命后最大生命值都会降低的生存模式。"
+}

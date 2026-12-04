@@ -203,5 +203,6 @@
   "item.mcwtrpdoors.print_tropical": "热带活板门样布",
   "item.mcwtrpdoors.print_whispering": "低语活板门样布",
   "itemGroup.mcwtrpdoors": "Macaw的活板门",
+  "itemGroup.mcwtrpdoors.trapdoorsgroup": "Macaw的活板门",
   "mcwtrpdoors.crafting.desc": "合成原料"
 }

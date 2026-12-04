@@ -1,0 +1,15 @@
+{
+  "config.illager_archer_tower_freq.name": "灾厄弓箭手塔生成频率",
+  "config.illager_centre_freq.name": "灾厄中心生成频率",
+  "config.illager_tower_freq.name": "灾厄高塔生成频率",
+  "entity.archer.name": "弓箭手",
+  "entity.enchanter.name": "附魔师",
+  "entity.furantur.name": "窃贼灾厄村民",
+  "entity.hoarder.name": "贮藏室",
+  "entity.illager_king.name": "灾厄之王",
+  "entity.necromancer.name": "死灵法师",
+  "gui.config.category.general.name": "常规",
+  "gui.config.category.general.name.tooltip": "Illagers+ 常规配置",
+  "gui.config.category.general.title": "Illagers+ 常规配置",
+  "gui.config.illagers_plus.title": "Illagers+ 配置"
+}

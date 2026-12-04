@@ -429,6 +429,29 @@ class TestToolkitV3(unittest.TestCase):
             self.assertEqual(sc_tw2["missing_entries"], 0)
             self.assertEqual(sc_tw2["coverage_pct"], 100.0)
 
+    def test_legacy_1122_lang_format_scan_and_package(self):
+        """Scanner & packager must support MC 1.12.2/1.10.2 `.lang` files in both zh_cn and zh_tw."""
+        with tempfile.TemporaryDirectory() as td:
+            folder = os.path.join(td, "rlcraft_mods")
+            os.makedirs(folder)
+            with zipfile.ZipFile(os.path.join(folder, "legacy_demo.jar"), "w") as z:
+                z.writestr("assets/legacy_demo/lang/en_us.lang", "item.dragon_blade.name=Dragon Blade\n")
+            scan = scan_target_folder(folder, recursive=False)
+            self.assertEqual(scan.mod_en["legacy_demo"]["item.dragon_blade.name"], "Dragon Blade")
+
+            zp = os.path.join(td, "legacy_tw.zip")
+            info = build_resource_pack(
+                zp,
+                lang_files={"legacy_demo": {"item.dragon_blade.name": "龍之刃"}},
+                mc_version="1.12.2",
+                target_locale="zh_tw",
+            )
+            self.assertEqual(info["namespaces"], 1)
+            with zipfile.ZipFile(zp) as z:
+                self.assertIn("assets/legacy_demo/lang/zh_tw.lang", z.namelist())
+                meta = json.loads(z.read("pack.mcmeta").decode("utf-8"))
+                self.assertEqual(meta["pack"]["pack_format"], 3)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,5 @@
+{
+  "command.flib.help.config": "查看配置文件位于：",
+  "command.flib.help.info": "这是来自核心模组 FutureLibrary 的命令。该模组提供众多 Java 特性以支持其他模组，并提供子命令以支持整合包等项目",
+  "command.flib.help.perms": "你需要管理员（OP）权限才能使用其他子命令"
+}

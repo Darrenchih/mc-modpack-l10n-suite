@@ -17,6 +17,7 @@
   "tip.bettertags.length": "NBT长度：%s",
   "tip.bettertags.minutes": "分",
   "tip.bettertags.more": "还有%s字符未显示…",
+  "tip.bettertags.notcopied": "%s没有NBT数据",
   "tip.bettertags.seconds": "秒",
   "tip.bettertags.shift": "按住%s以显示标签",
   "tip.coords": "x：%s  y：%s  z：%s",

@@ -6,11 +6,21 @@
   "description.demagnetize.demagnetizer.3": "高级消磁器有更大的范围和更多的过滤槽。",
   "itemGroup.demagnetize": "消磁",
   "label.demagnetize.demagnetizer.blacklist": "黑名单",
+  "label.demagnetize.demagnetizer.blacklist.name": "黑名单物品",
   "label.demagnetize.demagnetizer.filter": "过滤",
+  "label.demagnetize.demagnetizer.filter.name": "过滤器",
   "label.demagnetize.demagnetizer.range": "范围",
+  "label.demagnetize.demagnetizer.range.name": "范围",
   "label.demagnetize.demagnetizer.rsignored": "忽略红石信号",
+  "label.demagnetize.demagnetizer.rsignored.name": "忽略红石",
   "label.demagnetize.demagnetizer.rsoff": "红石信号关",
+  "label.demagnetize.demagnetizer.rsoff.name": "红石关闭",
   "label.demagnetize.demagnetizer.rson": "红石信号开",
+  "label.demagnetize.demagnetizer.rson.name": "红石开启",
   "label.demagnetize.demagnetizer.whitelist": "白名单",
-  "tooltip.demagnetize.configured": "将其扔进水中即可初始化配置"
+  "label.demagnetize.demagnetizer.whitelist.name": "白名单物品",
+  "tile.demagnetize.demagnetizer.name": "消磁器",
+  "tile.demagnetize.demagnetizer_advanced.name": "高级消磁器",
+  "tooltip.demagnetize.configured": "将其扔进水中即可初始化配置",
+  "tooltip.demagnetize.configured.name": "已配置"
 }

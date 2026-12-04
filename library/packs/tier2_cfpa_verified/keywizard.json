@@ -1,0 +1,13 @@
+{
+  "categories.all": "所有设置",
+  "categories.conflicts": "冲突",
+  "categories.unbound": "未绑定",
+  "gui.activeModifier": "主动修饰语",
+  "gui.bindingCategories": "绑定类别",
+  "gui.clearBinding": "清除绑定",
+  "gui.mouse": "鼠标",
+  "gui.openKeyWiz": "按键向导",
+  "gui.page": "页数",
+  "gui.resetBinding": "重置绑定",
+  "keywizard.keybind.openKeyboardWizard": "打开按键向导"
+}

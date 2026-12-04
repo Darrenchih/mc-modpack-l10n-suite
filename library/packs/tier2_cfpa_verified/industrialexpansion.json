@@ -1,0 +1,18 @@
+{
+  "item.CoalBall.name": "煤球",
+  "item.CoalChunk.name": "紧密煤块",
+  "item.CompactCoalBall.name": "压缩煤球",
+  "item.industrialexpansion.coal_ball": "煤炭球",
+  "item.industrialexpansion.coal_chunk": "大煤炭块",
+  "item.industrialexpansion.compact_coal_ball": "压缩煤球",
+  "item.industrialexpansion.quantum_boots": "量子靴子",
+  "item.industrialexpansion.quantum_helmet": "量子头盔",
+  "item.industrialexpansion.quantum_legs": "量子护腿",
+  "item.industrialexpansion.quantum_plate": "量子胸甲",
+  "item.quantumBoots.name": "量子靴子",
+  "item.quantumHelmet.name": "量子头盔",
+  "item.quantumLegs.name": "量子护腿",
+  "item.quantumPlate.name": "量子胸甲",
+  "itemGroup.industrialexpansion.tab": "工业扩展",
+  "itemGroup.tabIndustrialExpansion": "热力工业膨胀"
+}

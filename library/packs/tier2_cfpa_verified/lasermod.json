@@ -57,6 +57,7 @@
   "item.upgrade.tooltip.laser_leggings": "激光护腿",
   "item.upgrade.tooltip.laser_tool": "激光工具",
   "item.upgrade.tooltip.tier": "等级 %s",
+  "item.upgrade.tootip.laser_tool": "激光工具",
   "itemGroup.tabLaserMod": "激光",
   "itemGroup.tabLaserMod.upgrades": "激光丨升级模块",
   "key.categories.lasermod": "激光",

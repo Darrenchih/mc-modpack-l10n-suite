@@ -15,5 +15,7 @@
   "info_book.integratedrest.introduction.text2": "借此，可以通过网络协议读取网络和世界的状态，并通过向HTTP代理器发送POST请求来与之交互。",
   "info_book.integratedrest.introduction.text3": "在服务端控制台中可以看到服务器所在的地址，以及其他可能需要的信息。（默认地址为&lhttp://localhost:3000/&r）",
   "info_book.integratedrest.section.main": "REST",
-  "itemGroup.integratedrest": "Integrated REST"
+  "itemGroup.integratedrest": "Integrated REST",
+  "tile.blocks.integratedrest.http.info": "读取由外部 HTTP POST 调用提供的值。",
+  "tile.blocks.integratedrest.http.name": "HTTP 代理"
 }

@@ -1,0 +1,7 @@
+{
+  "item.sharetome:sharing_tome.name": "共享知识之书",
+  "sharetome.misc.give": "当 %s 的知识化为你自己的学识时，你的脑海中涌现出无数可能……",
+  "sharetome.misc.no_change": "你研读了这本典籍，但其中并未发现任何新知识。",
+  "sharetome.misc.write": "你将自己的见解记录在典籍中，并将其封存以供他人阅读。",
+  "sharetome.tooltip.player": "著作者：%s"
+}

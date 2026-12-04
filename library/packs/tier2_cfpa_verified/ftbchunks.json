@@ -62,6 +62,7 @@
   "ftbchunks.saturation": "饱和度",
   "ftbchunks.shadows": "阴影",
   "ftbchunks.water_height_factor": "水面权重系数",
+  "ftbchunks.waypoint_fade_distance": "路径点淡出距离",
   "ftbteamsconfig.ftbchunks.allow_fake_players": "允许伪装玩家",
   "ftbteamsconfig.ftbchunks.block_edit_mode": "方块编辑模式",
   "ftbteamsconfig.ftbchunks.block_interact_mode": "方块交互模式",

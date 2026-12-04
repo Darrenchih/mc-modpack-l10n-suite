@@ -1,0 +1,18 @@
+{
+  "entity.anomaly.anomaly_base": "异常体",
+  "entity.anomaly.anomaly_chase": "异常体",
+  "entity.anomaly.anomaly_diamond": "异常体",
+  "entity.anomaly.anomaly_ghost": "异常体",
+  "entity.anomaly.sound_entity": "音效实体",
+  "item.anomaly.anomaly_base_spawn_egg": "异常体刷怪蛋",
+  "item.anomaly.anomaly_chase_spawn_egg": "异常体刷怪蛋",
+  "item.anomaly.anomaly_diamond_spawn_egg": "异常体刷怪蛋",
+  "item.anomaly.anomaly_finder": "异常探测仪",
+  "item.anomaly.anomaly_finder.description_0": "若在半径 100 格范围内发现异常体，此调试工具会发送一条消息",
+  "item.anomaly.anomaly_finder.description_1": "必须手持",
+  "item.anomaly.anomaly_ghost_spawn_egg": "异常体刷怪蛋",
+  "subtitles.anomalyambient": "低吟",
+  "subtitles.heartbeat": "快跑",
+  "subtitles.horrorambient": "它在注视着……",
+  "subtitles.suspence": "快跑"
+}

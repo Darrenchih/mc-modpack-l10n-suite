@@ -1,0 +1,4 @@
+{
+  "controls.reset.confirm.body": "这将把所有按键绑定恢复为默认值",
+  "controls.reset.confirm.title": "确定要重置所有按键绑定吗？"
+}

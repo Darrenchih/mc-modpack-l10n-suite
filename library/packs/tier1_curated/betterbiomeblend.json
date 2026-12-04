@@ -1,0 +1,11 @@
+{
+  "bbb.biomeBlendRadius": "更佳生物群系重混",
+  "bbb.biomeBlendRadius.tooltip": "控制更佳生物群系重混所使用的混合半径。",
+  "options.biomeBlendRadius.17": "17x17（大）",
+  "options.biomeBlendRadius.19": "19x19（很大）",
+  "options.biomeBlendRadius.21": "21x21（巨大）",
+  "options.biomeBlendRadius.23": "23x23（眼花缭乱）",
+  "options.biomeBlendRadius.25": "25x25（离谱）",
+  "options.biomeBlendRadius.27": "27x27（超然）",
+  "options.biomeBlendRadius.29": "29x29（哇塞！）"
+}

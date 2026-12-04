@@ -1,0 +1,9 @@
+{
+  "reroll.exp_amount": "%f 级",
+  "reroll.exp_prompt": "花费经验：",
+  "reroll.lapis_amount": "%f 个",
+  "reroll.lapis_prompt": "花费青金石：",
+  "reroll.tooltip": "刷新附魔列表。",
+  "text.autoconfig.reroll.option.lapisPerReroll": "每次刷新花费青金石个数",
+  "text.autoconfig.reroll.option.levelsPerReroll": "每次刷新花费经验等级"
+}

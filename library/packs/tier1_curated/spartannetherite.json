@@ -1,0 +1,10 @@
+{
+  "item.spartannetherite:shield_basic_netherite.name": "覆下界合金盾",
+  "item.spartannetherite:shield_tower_netherite.name": "下界合金塔盾",
+  "jei.spartannetherite:anvil_craft.info": "在铁砧中将对应的钻石武器、1 个下界合金锭与 8 级经验合并制成。",
+  "material.spartannetherite:ingotNetherite": "下界合金锭",
+  "material.spartannetherite:netherite": "下界合金",
+  "tooltip.spartannetherite:fireproof": "防火",
+  "tooltip.spartannetherite:fireproof.desc": "在火中或岩浆中不会被摧毁",
+  "tooltip.spartannetherite:materialbonus": "材料加成"
+}

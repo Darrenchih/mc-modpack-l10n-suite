@@ -1,0 +1,7 @@
+{
+  "effect.shield_overhaul.stun": "眩晕",
+  "effect.shield_overhaul.stun.description": "目标无法移动、使用物品或攻击。",
+  "effect.shield_overhaul.stun_immunity": "击晕免疫",
+  "enchantment.shield_overhaul.vigor": "活力",
+  "enchantment.shield_overhaul.vigor.desc": "盾击造成额外的击退效果，随附魔等级提升。"
+}

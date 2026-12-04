@@ -16,6 +16,7 @@
   "command.mantle.tags_for.no_held_potion": "所持物品不是药水",
   "command.mantle.tags_for.no_tags": "无标签",
   "command.mantle.tags_for.no_targeted_entity": "范围内没有实体",
+  "command.mantle.tags_for.no_targeted_tile_entity": "范围内没有流体",
   "command.mantle.tags_for.not_found": "未知%s注册值'%s'",
   "command.mantle.tags_for.success": "'%2$s'的%1$s标签：",
   "command.mantle.view_tag.success": "标签为'%2$s'的%1$s值：",

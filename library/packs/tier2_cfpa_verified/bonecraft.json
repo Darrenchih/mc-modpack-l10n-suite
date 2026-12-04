@@ -1,0 +1,13 @@
+{
+  "item.boneaxeitem.name": "骨斧",
+  "item.bonebootsitem.name": "骨靴子",
+  "item.bonechestitem.name": "骨胸甲",
+  "item.bonehelmitem.name": "骨头盔",
+  "item.bonehoeitem.name": "骨锄",
+  "item.bonelegsitem.name": "骨护腿",
+  "item.bonepickaxeitem.name": "骨镐",
+  "item.boneshovelitem.name": "骨锹",
+  "item.bonesworditem.name": "骨剑",
+  "itemGroup.tabBonecraft": "潘马斯骨头工艺",
+  "tile.pamfossil.name": "化石"
+}

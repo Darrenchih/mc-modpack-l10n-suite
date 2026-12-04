@@ -7,6 +7,8 @@
   "battletowers.set_bonus": "套装增益：",
   "block.battletowers.boss_lock": "守卫之锁",
   "effect.battletowers.guardian_conqueror": "高塔征服者",
+  "entity.BattleTowers.Battletower Golem.name": "战斗高塔傀儡",
+  "entity.Battletower Golem.name": "战斗高塔傀儡",
   "entity.battletowers.tower_guard": "高塔护卫",
   "item.battletowers.boss_key": "守卫宝钥",
   "item.battletowers.foreign_key": "异域钥匙",

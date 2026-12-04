@@ -10,14 +10,22 @@ from datetime import datetime
 from typing import Any
 
 
-# Minecraft pack_format mapping by minor version
+# Minecraft pack_format mapping by minor version (1.7–1.21+)
 PACK_FORMAT_MAP = {
+    "1.7": 1,
+    "1.10": 2,
+    "1.12": 3,
     "1.16": 6,
     "1.18": 8,
     "1.19": 12,
     "1.20": 15,  # 1.20 / 1.20.1
     "1.21": 34,
 }
+
+
+def _is_legacy_lang_version(mc_version: str) -> bool:
+    v = (mc_version or "").strip()
+    return v.startswith(("1.7", "1.8", "1.9", "1.10", "1.11", "1.12"))
 
 
 def get_pack_format(mc_version: str) -> int:
@@ -54,12 +62,21 @@ def build_resource_pack(
     with zipfile.ZipFile(output_zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
         z.writestr("pack.mcmeta", json.dumps(pack_meta, ensure_ascii=False, indent=2))
 
+        is_legacy = _is_legacy_lang_version(mc_version)
         for ns in sorted(lang_files.keys()):
             d = lang_files[ns]
             if not d:
                 continue
-            payload = json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True)
-            z.writestr(f"assets/{ns}/lang/{loc}.json", payload.encode("utf-8"))
+            if is_legacy:
+                lang_lines = "\n".join(f"{k}={v.replace(chr(10), ' ')}" for k, v in sorted(d.items())) + "\n"
+                z.writestr(f"assets/{ns}/lang/{loc}.lang", lang_lines.encode("utf-8"))
+                # MC 1.10.2 uses mixed case zh_CN.lang / zh_TW.lang
+                if mc_version.strip().startswith(("1.7", "1.8", "1.9", "1.10")):
+                    mixed = "zh_TW" if loc == "zh_tw" else "zh_CN"
+                    z.writestr(f"assets/{ns}/lang/{mixed}.lang", lang_lines.encode("utf-8"))
+            else:
+                payload = json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True)
+                z.writestr(f"assets/{ns}/lang/{loc}.json", payload.encode("utf-8"))
             written_namespaces += 1
             written_keys += len(d)
 

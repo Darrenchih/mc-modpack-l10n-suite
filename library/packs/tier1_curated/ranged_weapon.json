@@ -1,0 +1,9 @@
+{
+  "attribute.name.ranged_weapon.damage": "远程伤害",
+  "attribute.name.ranged_weapon.haste": "拉弓速度",
+  "attribute.name.ranged_weapon.pull_time": "秒拉弓时间",
+  "effect.ranged_weapon.damage": "冲击",
+  "effect.ranged_weapon.haste": "快速射击",
+  "item.modifiers.both_hands": "手持时：",
+  "item.ranged_weapon.pull_time": "%1$s秒 拉弦时间"
+}

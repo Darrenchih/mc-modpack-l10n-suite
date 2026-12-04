@@ -1,0 +1,19 @@
+{
+  "entity.darkersouls.lightning_projectile": "闪电",
+  "entity.darkersouls.nameless_king": "无名王者",
+  "entity.darkersouls.wind_no_collision": "风暴",
+  "item.darkersouls.crown_of_tempest": "风暴王冠",
+  "item.darkersouls.dragonslayer_spear": "猎龙枪",
+  "item.darkersouls.dragonslayer_swordspear": "猎龙剑枪",
+  "item.darkersouls.golden_greaves": "黄金护腿",
+  "item.darkersouls.great_belfry": "大钟",
+  "item.darkersouls.lightning": "鸣雷槊",
+  "item.darkersouls.nameless_king_chestplate": "黄金胸甲",
+  "item.darkersouls.nameless_king_leggings": "风暴长袍",
+  "item.darkersouls.nameless_king_spawn_egg": "无名王者刷怪蛋",
+  "item.darkersouls.storm_curved_sword": "风暴曲剑",
+  "itemGroup.darksoulsarmour": "至暗之魂 - 盔甲",
+  "itemGroup.darksoulsentities": "至暗之魂 - 实体",
+  "itemGroup.darksoulsmagic": "至暗之魂 - 法术",
+  "itemGroup.darksoulsweapons": "至暗之魂 - 武器"
+}

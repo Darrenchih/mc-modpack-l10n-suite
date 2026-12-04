@@ -1,0 +1,19 @@
+{
+  "allthetrims.website": "我的网站",
+  "emi.category.allthetrims.smithing": "盔甲纹饰",
+  "item.allthetrims.dummy_armour": "任意盔甲",
+  "item.allthetrims.dummy_material": "任意材料",
+  "item.allthetrims.dummy_trim_template": "任意纹饰模板",
+  "item.allthetrims.dummy_trimmed_armour": "任意带纹饰盔甲",
+  "text.allthetrims.material": "%s质",
+  "tooltip.elytratrims.missing": "§c需要安装 Elytra Trims 才能渲染纹饰",
+  "yacl.allthetrims.category.general": "常规",
+  "yacl.allthetrims.description.debug1": "切换调试模式",
+  "yacl.allthetrims.description.debug2": "启用后将在游戏文件夹中生成调试文件",
+  "yacl.allthetrims.description.debug3": "§c需要重启游戏并进入世界才能生成调试文件",
+  "yacl.allthetrims.description.main": "主要设置",
+  "yacl.allthetrims.group.main": "主要",
+  "yacl.allthetrims.name.debug": "调试",
+  "yacl.allthetrims.title": "All The Trims 配置",
+  "yacl.allthetrims.tooltip.general": "常规设置"
+}

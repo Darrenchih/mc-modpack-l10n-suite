@@ -1,0 +1,10 @@
+{
+  "config.armorSets": "盔甲套装",
+  "config.setEffects": "套装效果",
+  "itemGroup.blockArmorModded": "方块盔甲：模组盔甲",
+  "itemGroup.blockArmorVanilla": "方块盔甲：原版盔甲",
+  "itemGroup.tabBlockArmorModded": "方块护甲：改装护甲",
+  "itemGroup.tabBlockArmorVanilla": "方块护甲：原版护甲",
+  "tile.blockarmor.moving_light_source.name": "光",
+  "tile.movingLightSource.name": "光"
+}

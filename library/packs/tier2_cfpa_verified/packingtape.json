@@ -1,6 +1,10 @@
 {
   "block.packingtape.packaged_block": "已被打包的方块",
+  "item.packingtape.itemTape.name": "封装胶带",
+  "item.packingtape.packingTape.name": "打包袋",
   "item.packingtape.tape": "打包胶带",
+  "item.packingtape.tape.name": "打包带",
+  "text.packingtape.itemTape.requiresPaper": "需要物品栏中有纸才能工作！",
   "text.packingtape.packaged.cant_place": "不能在此拆封货物！",
   "text.packingtape.packaged.contains": "包含: %s",
   "text.packingtape.packaged.missing_data": "缺少数据: %s",
@@ -9,5 +13,8 @@
   "text.packingtape.packaged.no_nbt": "没有nbt！！",
   "text.packingtape.packaged.no_tag": "没有tag！",
   "text.packingtape.packaged.unknown_block": "未知方块:",
-  "text.packingtape.tape.requires_paper": "需要纸以工作！"
+  "text.packingtape.tape.requires_paper": "需要纸以工作！",
+  "tile.packingtape.packagedBlock.name": "已封装方块",
+  "tile.packingtape.packaged_block.name": "已打包的方块",
+  "tile.packingtape.packedBlock.name": "打包的方块"
 }

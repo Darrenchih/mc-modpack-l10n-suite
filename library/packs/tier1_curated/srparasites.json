@@ -1,0 +1,18 @@
+{
+  "item.srparasites.itemthrow.name": "熄灭",
+  "itemGroup.Scape & Run: Parasites": "逃逸与寄生虫",
+  "lingering_potion.effect.srparasites:foster": "滞留型培育药水",
+  "lingering_potion.effect.srparasites:link": "滞留型链接药水",
+  "message.srparasites.armortooltips1": "当前适应度",
+  "mob_effect.srparasites:foster": "培育",
+  "mob_effect.srparasites:link": "连接模式",
+  "potion.effect.srparasites:foster": "培育药水",
+  "potion.effect.srparasites:link": "链接药水",
+  "splash_potion.effect.srparasites:foster": "喷溅型培育药水",
+  "splash_potion.effect.srparasites:link": "喷溅型链接药水",
+  "tile.srparasites.parasitebush_eye.name": "终末致盲者",
+  "tile.srparasites.parasitebush_tooh.name": "小型门齿",
+  "tipped_arrow.effect.srparasites:foster": "培育之箭",
+  "tipped_arrow.effect.srparasites:link": "链接之箭",
+  "tootip.srparasites.item.13": "一根平时难得一见的奇特骨头。"
+}

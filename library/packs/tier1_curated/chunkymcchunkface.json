@@ -1,0 +1,18 @@
+{
+  "block.chunkymcchunkface.chunk_loader": "块块麦块脸",
+  "chunkymcchunkface.blocks.text": "可用作基座的方块示例：%s",
+  "chunkymcchunkface.command.disable": "已禁用位于 %s %s %s 的区块加载器",
+  "chunkymcchunkface.command.disable.error": "禁用位于 %s %s %s 的区块加载器时出错",
+  "chunkymcchunkface.command.disableall": "已禁用维度 <%s> 中所有激活的区块加载器",
+  "chunkymcchunkface.command.disableall.empty": "无法禁用区块加载器，因为维度 <%s> 中没有已知激活的区块加载器",
+  "chunkymcchunkface.command.list": "维度 <%s> 中的区块加载器",
+  "chunkymcchunkface.command.list.empty": "<%s> 中没有已知的区块加载器",
+  "chunkymcchunkface.extend.text": "在区块加载器下方用允许的方块建造金字塔以扩大加载范围",
+  "chunkymcchunkface.shift.text": "按住 SHIFT 查看更多信息",
+  "chunkymcchunkface.waila.time.disabled": "配置中已禁用计时器",
+  "chunkymcchunkface.waila.time.online": "玩家在线，计时器未激活",
+  "chunkymcchunkface.waila.time.remaining": "剩余时间：%s秒",
+  "config.waila.plugin_chunkymcchunkface.show_time": "显示剩余时间",
+  "key.chunkymcchunkface.category": "块块麦块脸",
+  "key.chunkymcchunkface.show_bounds": "显示区块加载器半径"
+}

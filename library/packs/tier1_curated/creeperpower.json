@@ -1,0 +1,20 @@
+{
+  "block.creeperpower.basic_blast_chamber": "基础爆破室",
+  "block.creeperpower.experimental_blast_chamber": "实验性爆破室",
+  "block.creeperpower.nuke": "核弹",
+  "block.creeperpower.power_cable": "能源线缆",
+  "block.creeperpower.reinforced_blast_chamber": "强化爆破室",
+  "item.creeperpower.basic_creeper_capsule": "基础苦力怕胶囊",
+  "item.creeperpower.basic_creeper_capsule.filled": "装满的基础苦力怕胶囊",
+  "item.creeperpower.pure_gunpowder": "纯净火药",
+  "item.creeperpower.stable_creeper_capsule": "稳定苦力怕胶囊",
+  "item.creeperpower.stable_creeper_capsule.filled": "装满的稳定苦力怕胶囊",
+  "itemGroup.creeperpower": "苦力怕能源",
+  "message.creeperpower.chamber.loaded": "已装入苦力怕",
+  "message.creeperpower.chamber.occupied": "爆破室已在蓄能中",
+  "message.creeperpower.chamber.status": "%s / %s FE，已蓄能 %s%%",
+  "tooltip.creeperpower.basic_creeper_capsule.empty": "投向蓄势引爆的苦力怕。可能会失败。",
+  "tooltip.creeperpower.creeper_capsule.charged": "高压苦力怕",
+  "tooltip.creeperpower.creeper_capsule.filled": "内含一只不稳定的苦力怕",
+  "tooltip.creeperpower.stable_creeper_capsule.empty": "投向蓄势引爆的苦力怕。必定捕获。"
+}

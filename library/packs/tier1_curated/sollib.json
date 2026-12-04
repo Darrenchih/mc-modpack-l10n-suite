@@ -1,0 +1,8 @@
+{
+  "gui.sollib.badge": "Sol",
+  "gui.sollib.config.configs": "配置",
+  "gui.sollib.config.open": "打开",
+  "gui.sollib.config.reload": "重新加载",
+  "gui.sollib.config.reset": "重置",
+  "gui.sollib.config.save": "保存"
+}

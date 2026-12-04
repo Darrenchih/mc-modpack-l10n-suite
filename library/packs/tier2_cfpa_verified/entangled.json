@@ -3,6 +3,7 @@
   "entangled.block.block": "纠缠方块",
   "entangled.entangled_binder.clear": "连接已清除！",
   "entangled.entangled_binder.info": "可以将纠缠方块与其他方块绑定",
+  "entangled.entangled_binder.info.target": "已建立连接。坐标：（%1$d, %2$d, %3$d）维度：%4$s",
   "entangled.entangled_binder.info.target.known": "已连接到位于%5$s维度（%2$d，%3$d，%4$d）的%1$s",
   "entangled.entangled_binder.info.target.unknown": "连接到位于%4$s维度（%1$d，%2$d，%3$d）的方块",
   "entangled.entangled_binder.select": "方块已选择！",
@@ -20,5 +21,7 @@
   "entangled.item.item": "纠缠绑定器",
   "entangled.waila.bound_other_dimension": "已绑定至位于%5$s维度（%2$d，%3$d，%4$d）的%1$s",
   "entangled.waila.bound_same_dimension": "已绑定至（%2$d，%3$d，%4$d）的%1$s",
-  "entangled.waila.unbound": "未绑定"
+  "entangled.waila.unbound": "未绑定",
+  "item.entangled:item.name": "缠联绑定器",
+  "tile.entangled:block.name": "缠联中枢"
 }

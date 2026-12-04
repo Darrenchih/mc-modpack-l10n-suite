@@ -1,4 +1,8 @@
 {
+  "block.chunkloaders.advanced_chunk_loader": "高级区块加载器",
+  "block.chunkloaders.basic_chunk_loader": "基础区块加载器",
+  "block.chunkloaders.single_chunk_loader": "单区块加载器",
+  "block.chunkloaders.ultimate_chunk_loader": "终极区块加载器",
   "chunkloaders": "区块加载器",
   "chunkloaders.block.advanced_chunk_loader": "高级区块加载器",
   "chunkloaders.block.basic_chunk_loader": "基础区块加载器",

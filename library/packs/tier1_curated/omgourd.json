@@ -1,0 +1,6 @@
+{
+  "_comment": "若未指定本地化文本，将默认使用原版 Minecraft 的雕刻南瓜和南瓜灯名称。",
+  "block.omgourd.carved_pumpkin_1": "雕刻南瓜",
+  "block.omgourd.jack_o_lantern_1": "南瓜灯",
+  "itemGroup.omgourd": "我的瓜啊"
+}

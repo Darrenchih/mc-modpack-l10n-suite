@@ -1,0 +1,19 @@
+{
+  "command.paucal.contributor": "%s 是贡献者！赞助等级：%s。是否为开发者：%s。是否很酷：%s。共 %s 条记录。",
+  "command.paucal.contributor.not_contributor": "%s 不是贡献者",
+  "command.paucal.patSelf.bad_count": "应恰好匹配 1 名玩家，但实际匹配到了 %s 名",
+  "command.paucal.patSelf.disabled": "配置中已禁用摸头功能。",
+  "command.paucal.reload": "正在重新加载贡献者列表...",
+  "command.paucal.reload.disabled": "配置中已禁用贡献者功能。",
+  "message.paucal.patron": "嘿，%s！感谢你在 §6Patreon§r 上支持我，帮我做出更多很棒的 Minecraft 模组。:] --petrak@",
+  "paucal.subtitles.pet.bwop": "机器人：发出哔噗声",
+  "paucal.subtitles.pet.device": "设备：发出哔哔声",
+  "paucal.subtitles.pet.neko": "猫：发出呼噜声",
+  "paucal.subtitles.pet.slime": "史莱姆：发出噗叽声",
+  "paucal.subtitles.pet.splat": "啪嗒",
+  "paucal.subtitles.pet.tick": "设备：发出滴答声",
+  "paucal.subtitles.pet.ultrainstinct": "Maddy 是个梗王",
+  "paucal.subtitles.pet.wire": "导线：发出嗡嗡声",
+  "stat.paucal.headpats_gotten": "被摸头次数",
+  "stat.paucal.players_patted": "摸头次数"
+}

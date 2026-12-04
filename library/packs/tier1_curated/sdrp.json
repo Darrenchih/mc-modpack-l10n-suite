@@ -1,0 +1,22 @@
+{
+  "sdrp.compact_world": "压缩世界",
+  "sdrp.compact_world.in": "位于压缩世界中",
+  "sdrp.dungeon": "地牢世界",
+  "sdrp.dungeon.in": "位于地牢世界中",
+  "sdrp.logo": "整合包图标",
+  "sdrp.mainmenu": "主菜单",
+  "sdrp.mining": "挖矿维度",
+  "sdrp.mining.in": "位于采矿维度中",
+  "sdrp.otherside": "幽冥彼岸",
+  "sdrp.otherside.in": "位于彼端维度中",
+  "sdrp.overworld": "主世界",
+  "sdrp.overworld.in": "主世界",
+  "sdrp.paradise_lost": "失落天堂",
+  "sdrp.paradise_lost.in": "位于失落天堂中",
+  "sdrp.spatial_storage": "空间存储",
+  "sdrp.spatial_storage.in": "位于空间存储中",
+  "sdrp.the_end": "末地",
+  "sdrp.the_end.in": "末地",
+  "sdrp.the_nether": "下界",
+  "sdrp.the_nether.in": "位于下界中"
+}

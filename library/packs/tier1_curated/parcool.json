@@ -1,0 +1,5 @@
+{
+  "parcool.config.c.enable_stamina_exhaustion_penalty": "启用减缓耐力消耗",
+  "parcool.config.c.lowest_fall_distance_for_breakfall": "启用完美受身特效",
+  "parcool.config.c.show_light_hud_always": "始终显示轻量耐力 HUD"
+}

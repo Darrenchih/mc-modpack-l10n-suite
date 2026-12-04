@@ -1,0 +1,15 @@
+{
+  "item.onlyexcavators.diamond_excavator": "钻石开掘铲",
+  "item.onlyexcavators.emerald_excavator": "绿宝石挖掘铲",
+  "item.onlyexcavators.gold_excavator": "金开掘铲",
+  "item.onlyexcavators.iron_excavator": "铁开掘铲",
+  "item.onlyexcavators.lapis_excavator": "青金石挖掘铲",
+  "item.onlyexcavators.netherite_excavator": "下界合金挖掘铲",
+  "item.onlyexcavators.obsidian_excavator": "黑曜石挖掘铲",
+  "item.onlyexcavators.redstone_excavator": "红石挖掘铲",
+  "item.onlyexcavators.stone_excavator": "石开掘铲",
+  "item.onlyexcavators.wooden_excavator": "木开掘铲",
+  "itemGroup.onlyexcavators.onlyexcavators": "仅挖掘铲",
+  "key.category.onlyexcavators.showoutline": "OnlyExcavators",
+  "key.onlyexcavators.showoutline": "启用/禁用轮廓线"
+}
