@@ -8,7 +8,11 @@ import unittest
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LIB_ROOT = os.path.abspath(os.path.join(ROOT, "..", "mc-l10n-library"))
+_CANDIDATE_LIBS = [
+    os.path.abspath(os.path.join(ROOT, "..", "library")),
+    os.path.abspath(os.path.join(ROOT, "..", "mc-l10n-library")),
+]
+LIB_ROOT = next((p for p in _CANDIDATE_LIBS if os.path.isdir(p)), _CANDIDATE_LIBS[0])
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 

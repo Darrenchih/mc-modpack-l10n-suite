@@ -1,4 +1,4 @@
-# MC Modpack Localization Suite v4.1.0（Minecraft 全生态简繁双语汉化套件）
+# MC Modpack Localization Suite v4.3.0（Minecraft 全生态简繁双语汉化套件）
 
 一套 **「翻译工具」与「独立翻译库」彻底解耦** 的 Minecraft 整合包简繁双语（`zh_cn` 简体中文 / `zh_tw` 繁體中文・台灣正體）汉化方案：
 - **双语精准独立判定 + 防覆盖保护**：`zh_cn` 模式自动跳过已自带完整 `zh_cn.json` 的模组；`zh_tw` 模式独立核对每个模组的 `lang/zh_tw.json`（不把自带简中误判为已有繁中），并结合 **台湾 Minecraft 官方术语表（獄髓、終界龍、界伏盒、生態域、地獄、設定等）+ OpenCC `s2twp`** 精准补全。
@@ -9,7 +9,7 @@
 - **本地静态 UI 溢出与跨模组术语体检器（`qa-lint`）**：打包前毫秒级检测 GUI 按钮/标题宽度溢出、残缺 `§` 格式码以及跨模组同词异译冲突。
 - **社区热修补丁与云端订阅源（`.mcl10n-patch.zip` + `hotfix_feed.json`）**：支持一键导出/导入带双重 SHA-256 校验的社区补丁，并可通过 GitHub 订阅源一键检查并拉取增量更新。
 - **Windows 免 Python 单文件便携打包脚本（`build_exe.bat`）**：支持用 PyInstaller 构建单文件 `MCL10N-Workbench.exe`，普通玩家免装 Python 双击即用。
-- **工程级桌面风格 Web 工作台（v4.0.0）**：参考 Linear / Modrinth App / Crowdin 设计的左侧常驻导航栏 + 顶栏分段开关（`简体/繁體`、`zh_cn/zh_tw`、明暗双主题）+ 内置双栏 CAT 词条编辑器 + 静态 QA / 扩展扫描 / 热修订阅源集成。
+- **Lapis Cartographer 工程级 Web 工作台（v4.3.0）**：内置「深青金石鎏金 / 制图白昼 / 玄武祖母绿」三套主题、SVG 覆盖率环形仪表盘、三段式流水线导引、`Ctrl+K` 全局模组命令面板、双栏 CAT 词条编辑器（含 **Minecraft `§`/`%s` 原生提示框实时预览**）及内联 QA / 扩展诊断抽屉。
 - **内置可视化词条编辑器（零 AI 精校）**：支持中英并排编辑、IP/动漫专名一键预览与批量替换、单条恢复默认，增量写入 `packs/user_custom/` 或 `packs/user_custom_zh_tw/`，绝不污染底库。
 - **通用 FTB Quests 任务书汉化引擎（1.16–1.21+）**：自动兼容 `lang_v21` 与旧版内联 SNBT，支持游戏内真实物品名对齐（JEI 一致性）、跨整合包句库记忆复用，以及一键将现有 `lang/zh_cn/` 转为台湾正体 `lang/zh_tw/`。
 - **AI 友好自主扩展协议**：一键导出待译任务包，让用户自己的 AI 按照精校术语表与 13 组不可机翻分流规则自由扩充独立翻译库。
@@ -65,6 +65,9 @@ python -m mcl10n export-ai-task "你的整合包目录" --locale zh_tw -o ./my_a
 python -m mcl10n refresh-library
 ```
 
-## 开源与致谢
-- 社区底包部分源自 [CFPAOrg/Minecraft-Mod-Language-Package](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package) 并经严格繁简与格式占位符校验过滤。
-- 本仓库**不包含任何第三方模组 `.jar` 原文件**，仅提供纯文本语言与术语配置数据及本地化辅助工具。
+## 开源协议、致谢与免责声明
+- **双协议分层说明**：详见根目录 [LICENSE](./LICENSE) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+  - 工具源码（`toolkit/`、`.github/`）采用 **MIT License** 开源。
+  - `library/packs/tier2_cfpa_verified/` 及源自社区的指南书数据源自 [CFPAOrg/Minecraft-Mod-Language-Package](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package)，遵循 **`CC BY-NC-SA 4.0`（署名-非商业性使用-相同方式共享）** 协议，**不可用于商业/广告变现分发**。
+- 本仓库**不包含任何第三方模组 `.jar` 原文件或游戏二进制代码**，仅提供纯文本语言映射、术语参考及本地化辅助工具。
+- **官方免责声明**：`NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.`
