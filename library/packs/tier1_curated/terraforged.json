@@ -1,0 +1,17 @@
+{
+  "display.terraforged.minecraft:bastion_remnant": "堡垒遗迹",
+  "display.terraforged.minecraft:endcity": "末地城",
+  "display.terraforged.minecraft:fortress": "下界要塞",
+  "display.terraforged.minecraft:nether_fossil": "下界化石",
+  "display.terraforged.minecraft:stronghold": "要塞",
+  "display.terraforged.world.continent.continent_noise_gain": "大陆噪声增益",
+  "display.terraforged.world.continent.continent_noise_lacunarity": "大陆噪声隙度",
+  "display.terraforged.world.continent.continent_noise_octaves": "大陆噪声倍频数",
+  "display.terraforged.world.continent.continent_size_variance": "大陆大小差异",
+  "display.terraforged.world.continent.continent_skipping": "大陆跳过",
+  "tooltip.terraforged.world.continent.continent_noise_gain": "每个噪声倍频的贡献强度。",
+  "tooltip.terraforged.world.continent.continent_noise_lacunarity": "每个噪声倍频的频率乘数。",
+  "tooltip.terraforged.world.continent.continent_noise_octaves": "用于扭曲大陆形状的噪声倍频数。",
+  "tooltip.terraforged.world.continent.continent_size_variance": "增大不同大陆尺寸之间的差异。",
+  "tooltip.terraforged.world.continent.continent_skipping": "减少大陆数量以生成更广阔的海洋。"
+}

@@ -1,0 +1,16 @@
+{
+  "bdlib.config.power.activation": "激活能量",
+  "bdlib.config.power.capacity": "能量容量",
+  "bdlib.config.power.maxinput": "最大能量输入",
+  "bdlib.dumpregistry.error": "导出注册表失败：%s",
+  "bdlib.dumpregistry.saved": "注册表已导出至 %s",
+  "bdlib.format.amount.unit": "%s %s",
+  "bdlib.format.cap": "%s/%s",
+  "bdlib.format.cap.unit": "%s/%s %s",
+  "bdlib.format.rate": "%s/t",
+  "bdlib.format.rate.unit": "%s %s/t",
+  "bdlib.multiblock.incomplete.entry": "- %s %s",
+  "bdlib.multiblock.tip.output.pos": "%s, %s, %s - %s",
+  "bdlib.unit.fe": "FE",
+  "bdlib.unit.mb": "mB"
+}

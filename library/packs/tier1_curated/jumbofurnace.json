@@ -1,0 +1,9 @@
+{
+  "item.jumbofurnace.orthodimensional_hyperfurnace": "正交维度超熔炉",
+  "item.jumbofurnace.orthodimensional_hyperfurnace.tooltip": "将此放入巨型熔炉的升级槽位中，以同时熔炼更多物品",
+  "item.jumbofurnace.orthodimensional_hyperfurnace.use_message": "这个造物无法存在于你那渺小的三维宇宙中！",
+  "jumbofurnace.advancements.story.fully_upgrade_jumbo_furnace_with_hyperfurnaces.description": "用整组 64 个正交维度超熔炉升级巨型熔炉",
+  "jumbofurnace.advancements.story.fully_upgrade_jumbo_furnace_with_hyperfurnaces.title": "一路向下的熔炉",
+  "jumbofurnace.advancements.story.obtain_orthodimensional_hyperfurnace.description": "制作一个正交维度超熔炉（可以通过用末影珍珠熔炼八个巨型熔炉获得）",
+  "jumbofurnace.advancements.story.obtain_orthodimensional_hyperfurnace.title": "里面比外面大"
+}

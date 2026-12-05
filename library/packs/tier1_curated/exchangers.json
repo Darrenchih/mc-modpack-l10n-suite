@@ -1,0 +1,14 @@
+{
+  "item.exchangers.amethyst_exchanger": "紫水晶交换器",
+  "item.exchangers.copper_exchanger": "铜交换器",
+  "item.exchangers.crude_steel_exchanger": "粗钢交换器",
+  "item.exchangers.crystalline_exchanger": "晶化交换器",
+  "item.exchangers.eio_endergy_exchanger_core_tier1": "末影接口 Endergy 交换器核心（1 级）",
+  "item.exchangers.eio_endergy_exchanger_core_tier2": "末影接口 Endergy 交换器核心（2 级）",
+  "item.exchangers.eio_endergy_exchanger_core_tier3": "末影接口 Endergy 交换器核心（3 级）",
+  "item.exchangers.end_steel_exchanger": "末地钢交换器",
+  "item.exchangers.energetic_silver_exchanger": "充能银交换器",
+  "item.exchangers.melodic_exchanger": "旋律交换器",
+  "item.exchangers.stellar_exchanger": "恒星交换器",
+  "item.exchangers.vivid_exchanger": "活力交换器"
+}

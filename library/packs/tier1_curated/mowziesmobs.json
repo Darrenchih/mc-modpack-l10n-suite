@@ -1,4 +1,9 @@
 {
+  "config.mowziesmobs.bonus_damage": "附加伤害",
+  "config.mowziesmobs.generation_chance": "生成频率",
+  "config.mowziesmobs.generation_frequency": "生成频率",
+  "item.iceCrystal.text.0": "按住右键以发出冰霜旋风",
+  "item.iceCrystal.text.1": "在背包中自动恢复耐久度",
   "subtitles.mowziesmobs.elokosa.day.death": "Elokosa：死亡",
   "subtitles.mowziesmobs.elokosa.day.hurt": "Elokosa：痛叫",
   "subtitles.mowziesmobs.elokosa.day.idle": "Elokosa：啁啾",

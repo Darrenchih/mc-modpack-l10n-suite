@@ -1,0 +1,18 @@
+{
+  "advancements.rpg_series.path_choose_archer.description": "制作成箭术手册",
+  "advancements.rpg_series.path_choose_archer.title": "箭术之路",
+  "advancements.rpg_series.spell_novice_archer.description": "获得你的第一个箭术技能",
+  "advancements.rpg_series.spell_novice_archer.title": "致命射击",
+  "item.archers.aeternium_spear": "永恒合金长矛",
+  "item.archers.crystal_longbow": "水晶长弓",
+  "item.archers.crystal_shortbow": "水晶短弓",
+  "item.archers.netherite_ranger_armor_chest": "下界合金游侠外套",
+  "item.archers.netherite_ranger_armor_feet": "下界合金游侠靴子",
+  "item.archers.netherite_ranger_armor_head": "下界合金游侠兜帽",
+  "item.archers.netherite_ranger_armor_legs": "下界合金游侠护腿",
+  "item.archers.ruby_heavy_crossbow": "红宝石重弩",
+  "item.archers.ruby_rapid_crossbow": "红宝石连发弩",
+  "item.archers.ruby_spear": "红宝石长矛",
+  "spell.archers.magic_arrow.description": "射出一支穿透路径上所有敌人的魔法箭矢，对每个目标造成 {damage} 点伤害。",
+  "spell.archers.magic_arrow.name": "魔法箭"
+}

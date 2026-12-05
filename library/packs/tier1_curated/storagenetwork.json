@@ -1,0 +1,13 @@
+{
+  "block.storagenetwork.request_expanded": "扩展请求台",
+  "block.storagenetwork.request_expanded.guide": "如果此功能无法正常使用，请调小你的界面尺寸。可能仅适用于高分辨率大屏幕显示器。查看网络物品栏并完整支持滚动、取出与存入物品。自定义合成网格可从网络中提取材料。$(l:crafting_remote)点击此处查看遥控器版本$(/l)",
+  "block.storagenetwork.request_expanded.tooltip": "仅适用于超大屏幕分辨率与界面尺寸",
+  "gui.storagenetwork.operate.tooltip.eq": "网络中的总数必须相等",
+  "gui.storagenetwork.req.tooltip_cleargrid": "清空网格",
+  "item.storagenetwork.collector_remote.disabled": "收集器已禁用",
+  "item.storagenetwork.collector_remote.enabled": "收集器已启用",
+  "item.storagenetwork.expanded_remote": "扩展遥控器",
+  "item.storagenetwork.expanded_remote.guide": "如果此功能无法正常使用，请调小你的界面尺寸。可能仅适用于高分辨率大屏幕显示器。完整的远程网络访问，不受距离或维度限制。类似于$(l:inventory)存储物品栏$(/l)。也可使用快捷键打开此界面",
+  "item.storagenetwork.expanded_remote.tooltip": "仅适用于超大屏幕分辨率与界面尺寸",
+  "key.storagenetwork.collector_toggle": "切换网络收集器"
+}

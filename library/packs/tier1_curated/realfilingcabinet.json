@@ -1,0 +1,7 @@
+{
+  "commands.realfilingcabinet.error.no_item_or_block_found": "无法将物品或方块设置到文件夹",
+  "commands.realfilingcabinet.error.not_a_folder": "不是文件夹",
+  "commands.realfilingcabinet.error.not_an_empty_normal_or_dyed_folder": "不是空的普通或染色文件夹",
+  "commands.realfilingcabinet.usage.setcount": "/rfc setcount [数量]",
+  "commands.realfilingcabinet.usage.setitem": "/rfc setitem [模组ID:注册名] [损伤值]"
+}

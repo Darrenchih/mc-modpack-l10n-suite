@@ -288,6 +288,7 @@
   "jei.tooltip.config.open.full": "再次点击以打开配置界面。",
   "jei.tooltip.config.open.full.direct": "点击以打开配置界面。",
   "jei.tooltip.config.open.quick": "点击打开 JEI 快捷配置菜单。",
+  "jei.tooltip.error.recipe.transfer.disabled": "服务器配置已禁用 JEI 配方转移",
   "jei.tooltip.ingredient.list.hidden.when.not.searching": "搜索以显示材料。",
   "jei.tooltip.ingredient.list.show.always.hotkey": "%s：始终显示材料。",
   "key.jei.bookmark.context": "鼠标悬停在 JEI 界面上时",

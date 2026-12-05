@@ -14,6 +14,10 @@
   "options.spyglass-improvements.spyglassOverlay.1": "清晰",
   "options.spyglass-improvements.spyglassOverlay.2": "圆形",
   "options.spyglass-improvements.spyglassOverlay.3": "无",
+  "options.spyglass-improvements.spyglassOverlay.Circle": "圆形",
+  "options.spyglass-improvements.spyglassOverlay.Clear": "清除",
+  "options.spyglass-improvements.spyglassOverlay.Default": "默认",
+  "options.spyglass-improvements.spyglassOverlay.None": "无",
   "options.spyglass-improvements.title": "望远镜增强设置",
   "options.spyglass-improvements.zoomQuantity": "缩放步进：%s 档"
 }

@@ -1,4 +1,6 @@
 {
+  "commands.ftbquests.auto_pin.usage": "/ftbquests auto_pin",
+  "commands.ftbquests.generate_chapter_with_all_items_in_game.usage": "/ftbquests generate_chapter_with_all_items_in_game",
   "config.jade.plugin_ftbquests.barrier": "屏障",
   "ftbquest.changelog.font_scale.tooltip": "建议使用 0.25 的倍数",
   "ftbquests.bookmark_added": "已添加 %s 书签！",
@@ -116,15 +118,21 @@
   "ftbquests.quest.misc.optional_task": "可选目标",
   "ftbquests.quest.misc.repeat_cooldown": "任务重复冷却时间",
   "ftbquests.quest.misc.repeat_cooldown.tooltip": "仅当“可重复任务”为 true 时生效。\n领取该任务的所有奖励后，到可以重做其任务目标所需等待的秒数。",
+  "ftbquests.quest.or_tasks": "“或”任务逻辑",
   "ftbquests.quest.shape.none": "<无>",
   "ftbquests.quest.visibility.hide": "在前置任务可见前隐藏此任务",
   "ftbquests.quest.visibility.hide_lock_icon": "隐藏锁定图标",
   "ftbquests.quest.visibility.hide_lock_icon.tooltip": "隐藏因前置依赖而锁定时通常显示的锁定图标",
   "ftbquests.reward.claim_xp": "领取经验",
   "ftbquests.reward.ftbquests.currency.title": "§e⬤§r %s",
+  "ftbquests.task.ftbquests.item.convert_oredict": "转换为矿物词典物品",
   "ftbquests.task.ftbquests.kill.nbt_filter": "NBT 过滤",
   "ftbquests.task.ftbquests.kill.nbt_filter.tooltip": "若不为空，则对实体的 NBT 进行模糊匹配\n此处请使用标准 Minecraft SNBT 语法\n例如：{Color: 4b} 匹配黄色染色的羊",
   "ftbquests.task.ftbquests.observation.to_observe.tooltip": "要观察的方块、方块实体或实体的 ID，或方块/实体标签\n对于方块实体和实体，可选择附加 NBT 进行模糊匹配，例如\nminecraft:sheep{Color: 4b} - 一只黄色的羊\n注意：要匹配的 NBT 必须由服务端实体同步至客户端！",
+  "ftbquests.task.ftbquests.reskillable": "Reskillable 技能",
+  "ftbquests.task.ftbquests.reskillable.skill": "技能名称",
+  "ftbquests.task.ftbquests.reskillable.skill_level": "技能等级",
+  "ftbquests.task.ftbquests.reskillable.skillyouneed": "所需技能",
   "ftbquests.task.gave_item": "已提交目标物品：%s",
   "ftbquests.task.grab_item": "获取物品副本",
   "ftbquests.translation_key.chapter_subtitle": "章节副标题",
@@ -174,5 +182,8 @@
   "key.ftbquests.gui_quest_panel.edit_desc": "编辑描述",
   "key.ftbquests.gui_quest_panel.edit_quest_props": "编辑任务属性",
   "key.ftbquests.gui_quest_panel.edit_subtitle": "编辑副标题",
-  "key.ftbquests.gui_quest_panel.edit_title": "编辑标题"
+  "key.ftbquests.gui_quest_panel.edit_title": "编辑标题",
+  "tile.ftbquests.chest.deprecated": "此方块已弃用！请改用奖励收集器和任务屏幕！",
+  "tile.ftbquests.reward_collector.name": "奖励收集器",
+  "tile.ftbquests.reward_collector.tooltip": "收集可重复任务的奖励"
 }

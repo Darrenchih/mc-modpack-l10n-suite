@@ -1,0 +1,11 @@
+{
+  "block.overloaded.almost_infinite_barrel": "拟无限木桶",
+  "block.overloaded.almost_infinite_capacitor": "拟无限电容器",
+  "block.overloaded.almost_infinite_tank": "拟无限储罐",
+  "block.overloaded.instant_furnace": "瞬间熔炉",
+  "block.overloaded.true_infinite_barrel": "真无限木桶",
+  "block.overloaded.true_infinite_capacitor": "真无限电容器",
+  "block.overloaded.true_infinite_tank": "真无限储罐",
+  "overloaded.cat.key": "过载",
+  "overloaded.key.railgun100x": "磁轨炮 100 倍倍率模块"
+}

@@ -1,0 +1,11 @@
+{
+  "item.disenchanter:experience_jar.name": "经验罐",
+  "msg.cycling.txt": "循环模式",
+  "msg.extract_all_from_jar.txt": "- 潜行状态下饮用经验罐以提取所有储存的经验",
+  "msg.extract_from_jar.txt": "- 饮用经验罐以提取部分经验",
+  "msg.insert_into_jar.txt": "- 潜行状态下手持经验罐左键点击以存入部分经验",
+  "msg.overload.txt": "过载",
+  "msg.overload_detailed.txt": "过载：满容量状态下仍可进行祛魔提取经验",
+  "msg.shift_for_tooltip.txt": "按住 Shift 查看更多信息",
+  "msg.stored_xp.txt": "瓶装经验：%d/%d"
+}

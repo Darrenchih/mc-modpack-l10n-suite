@@ -1,0 +1,17 @@
+{
+  "block.platforms.shingles": "木瓦屋顶",
+  "block.platforms.stairs": "楼梯",
+  "block.platforms.steps": "台阶",
+  "block.platforms.tiles": "瓦片屋顶",
+  "config.jade.plugin_platforms.hud": "启用插件",
+  "gui.platforms.wrench.edit.apply": "全部应用",
+  "gui.platforms.wrench.edit.apply.info": "应用所有更改并关闭界面",
+  "gui.platforms.wrench.edit.direction": "更改朝向",
+  "gui.platforms.wrench.edit.place.info": "应用时；\n  从物品栏将此平台放置到可用空间中\n 如果同时启用了“移除”；\n  则会改为替换同类型但不同材质的平台",
+  "gui.platforms.wrench.edit.remove.info": "应用时；\n  从选定区域移除此类型的平台\n 如果同时启用了“放置”；\n  则会改为替换同类型但不同材质的平台",
+  "gui.platforms.wrench.edit.revert": "还原更改",
+  "info.platforms.particle.disabled": "粒子：已禁用",
+  "info.platforms.particle.enabled": "粒子：已启用",
+  "info.platforms.particle.with_redstone": "粒子：红石控制启用",
+  "info.platforms.particle.without_redstone": "粒子：红石控制禁用"
+}

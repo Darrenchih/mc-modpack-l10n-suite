@@ -13,6 +13,8 @@
   "sodium-extra.option.fog_shape.radial": "径向",
   "sodium-extra.option.fog_shape.tooltip": "控制大气地形雾气使用的摄像机距离计算方式。\n原版：匹配《我的世界》当前的渲染距离雾气形状\n圆柱形：使用水平距离并带有更高的垂直上限\n径向：使用距摄像机的真实球面距离\n平面形：使用到摄像机平面的距离（视深度）；雾气会随视角转动而偏移",
   "sodium-extra.option.fog_shape.vanilla": "原版",
+  "sodium-extra.option.more_hud_overlays": "更多 HUD 叠加层……",
+  "sodium-extra.option.more_hud_overlays.tooltip": "打开原版调试选项界面（F3+F6），可在 F3 界面上显示更多调试标签或将其设为常驻叠加层。",
   "sodium-extra.option.panini_projection": "帕尼尼投影",
   "sodium-extra.option.panini_projection.tooltip": "仅对世界渲染应用实验性的帕尼尼屏幕投影。启用 Iris 光影包或“阻止光影”时禁用。",
   "sodium-extra.option.panini_projection_quality": "帕尼尼投影质量",

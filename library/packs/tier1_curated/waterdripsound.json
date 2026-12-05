@@ -1,0 +1,13 @@
+{
+  "config.waterdripsound.blockAnimateCountMultiplier": "方块粒子数量倍率",
+  "config.waterdripsound.blockAnimateNotSupported": "§e由于模组冲突，方块粒子选项已禁用：",
+  "config.waterdripsound.blockAnimateNotSupported.effective": "§e模组“Effective”已包含此功能",
+  "config.waterdripsound.blockAnimateRangeMultiplier": "方块粒子范围倍率",
+  "config.waterdripsound.dripChance": "滴落概率",
+  "config.waterdripsound.soundCategory": "滴落音效类别",
+  "config.waterdripsound.useDripstoneSounds": "使用滴水石音效",
+  "tooltip.config.waterdripsound.blockAnimateCountMultiplier": "倍增每刻更新粒子效果的方块数量\n此值设置得越高，对性能的影响越明显！\n1.0 = 原版，数值越高意味着生成粒子的方块越多\n要保持与原版相同的密度，此值应设为范围倍率的平方\n（例如：范围 2.0 -> 数量 4.0，范围 3.0 -> 数量 9.0，以此类推）",
+  "tooltip.config.waterdripsound.blockAnimateRangeMultiplier": "倍增方块粒子效果的最大范围\n（滴水、烟雾、落叶、萤火虫、气泡柱等）\n同时也会影响部分方块的环境音效（火焰、熔岩、传送门等）\n1.0 = 原版，数值越高意味着粒子可在更远处生成",
+  "tooltip.config.waterdripsound.dripChance": "方块随机播放动画效果时生成滴落粒子的概率\n10 分之 1 = 原版，数值越高越罕见",
+  "tooltip.config.waterdripsound.useDripstoneSounds": "若启用，则使用 1.17 中加入的\n滴水石水/熔岩滴落音效。\n若不启用，则使用旧版模组的音效。"
+}

@@ -1,0 +1,4 @@
+{
+  "sensor.indlog.fluid_filter": "已过滤\\n流体量 [mB]",
+  "sensor.indlog.item_filter": "已过滤\\n物品数量"
+}

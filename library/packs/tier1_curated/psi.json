@@ -1,0 +1,13 @@
+{
+  "key.categories.psi": "Psi",
+  "psi.book.page.basicBullet.2": "无需火药",
+  "psi.cadstat.saved_vectors": "记忆",
+  "psi.datatype.player": "实体（玩家、生物）",
+  "psi.spellpiece.selector_tick_time": "选择器：刻耗时",
+  "psi.spellpiece.selector_tick_time.desc": "返回焦点维度刻耗时的平均值",
+  "psi.spellpiece.selector_tps": "选择器：TPS",
+  "psi.spellpiece.selector_tps.desc": "返回焦点维度每秒刻数的平均值",
+  "psi.statlabel.is_last": "是否为末位",
+  "psimisc.ctrl_for_stats": "§7按住 §bCTRL§7 查看组件属性",
+  "psimisc.spellmaynotfunctionasintended": "哈哈"
+}

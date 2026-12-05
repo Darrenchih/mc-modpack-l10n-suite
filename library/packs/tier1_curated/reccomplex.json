@@ -1,0 +1,5 @@
+{
+  "reccomplex.transformer.pillar.generateUpwards": "方向",
+  "reccomplex.transformer.pillar.generateUpwards.false": "向下（站立）",
+  "reccomplex.transformer.pillar.generateUpwards.true": "向上（悬挂）"
+}

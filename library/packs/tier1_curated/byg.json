@@ -1,0 +1,10 @@
+{
+  "byg.command.resetconfig.notifyrestart": "配置已重置，请重启游戏以确保所有更改生效。",
+  "byg.command.validateconfig.notifyrestart": "配置已验证，请重启游戏以确保所有更改生效。",
+  "byg.command.validateconfig.success": "配置验证成功！",
+  "byg.config.error": "BYG 配置发生错误，BYG 已改用默认设置！详情请查看 latest.log。",
+  "byg.config.error.commandvalidate": "请进行修改并执行“/byg configs validate”来验证配置更改。如果你未修复配置且验证失败，此消息将会重复出现。",
+  "byg.config.error.latestlog": "[点击此处打开 latest.log！]",
+  "byg.config.error.resetconfigs": "或者如果你没有编辑过配置而它自己损坏了，你可以执行“/byg configs reset”",
+  "byg.config.error.restart": "对配置的更改需要重启游戏才能生效。"
+}

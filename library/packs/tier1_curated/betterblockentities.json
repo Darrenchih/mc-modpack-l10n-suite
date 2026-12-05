@@ -1,0 +1,12 @@
+{
+  "bbe.config.sodium.pagetext.advanced": "高级",
+  "bbe.config.sodium.pagetext.animations": "动画",
+  "bbe.config.sodium.pagetext.general": "通用",
+  "bbe.config.sodium.pagetext.optimizations": "优化",
+  "bbe.config.storage.main.misc.shademode": "着色模式",
+  "bbe.config.storage.main.misc.shademode.tooltip": "选择用于 BBE 优化方块实体的着色方式。虽然钠（Sodium）模组因按顶点而非按面应用环境光遮蔽和光照贴图而看起来效果更好，但当方块实体在原版渲染与钠渲染之间切换时，可能会产生明显的视觉差异",
+  "bbe.config.storage.main.misc.shademode.type.sodium": "钠（Sodium）",
+  "bbe.config.storage.main.misc.shademode.type.vanilla": "原版",
+  "bbe.config.storage.main.optimize.lectern": "优化讲台",
+  "bbe.config.storage.main.optimize.lectern.tooltip": "用于开启或关闭讲台优化"
+}

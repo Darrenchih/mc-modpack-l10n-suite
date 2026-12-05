@@ -1,3 +1,4 @@
 {
-  "config.jade.plugin_gravestone.grave": "墓碑"
+  "config.jade.plugin_gravestone.grave": "墓碑",
+  "message.download": "下载"
 }

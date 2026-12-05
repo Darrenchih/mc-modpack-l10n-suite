@@ -1,0 +1,10 @@
+{
+  "block_library.stacksize": "附魔书必须为单本（堆叠数为 1）才能存入",
+  "buildertype.tunnel.name": "隧道挖掘（圆形 - 垂直）",
+  "potion.saturation": "饱和度",
+  "tile.block_miner_smart.": "忽略列表",
+  "tile.builder_pattern.source_gps_label": "来源",
+  "tile.builder_pattern.target_gps_label": "目标",
+  "tile.creative_items.name": "创造模式物品复制器",
+  "tile.creative_items.tooltip": "复制放入其中的物品"
+}

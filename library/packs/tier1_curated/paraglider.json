@@ -1,0 +1,5 @@
+{
+  "attribute.name.paragliders.max_stamina": "最大耐力",
+  "commands.paraglider.reload_player_states.fail": "重新加载玩家状态失败。",
+  "commands.paraglider.reload_player_states.success": "已重新加载玩家状态。"
+}

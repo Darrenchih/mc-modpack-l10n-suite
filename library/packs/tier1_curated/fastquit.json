@@ -11,5 +11,6 @@
   "text.autoconfig.fastquit.option.showSavingTime": "显示保存耗时",
   "text.autoconfig.fastquit.option.showSavingTime.@Tooltip": "决定是否在提示弹窗和世界列表中显示保存世界所花费的时间。",
   "text.autoconfig.fastquit.option.showToasts": "显示提示弹窗",
-  "text.autoconfig.fastquit.option.showToasts.@Tooltip": "决定世界保存完成时是否显示提示弹窗。"
+  "text.autoconfig.fastquit.option.showToasts.@Tooltip": "决定世界保存完成时是否显示提示弹窗。",
+  "text.autoconfig.fastquit.title": "FastQuit"
 }

@@ -1,0 +1,11 @@
+{
+  "block.geckolib3.botariumblock": "植物培育箱",
+  "block.geckolib3.fertilizerblock": "肥料",
+  "item.geckolib3.jackintheboxitem": "玩偶匣",
+  "item.geckolib3.pistol": "手枪",
+  "item.geckolib3.potato_boots": "马铃薯护甲靴子",
+  "item.geckolib3.potato_chest": "马铃薯护甲胸甲",
+  "item.geckolib3.potato_head": "马铃薯护甲头盔",
+  "item.geckolib3.potato_leggings": "马铃薯护甲护腿",
+  "itemGroup.geckolib3.geckolib_examples": "GeckoLib 示例"
+}

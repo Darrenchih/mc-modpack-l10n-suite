@@ -1,4 +1,7 @@
 {
+  "shulkerboxtooltip.colors.shulkerboxtooltip.default.generic_container": "通用容器",
+  "shulkerboxtooltip.config.option.preview.generic_container_preview": "通用容器预览",
+  "shulkerboxtooltip.config.option.preview.generic_container_preview.tooltip": "如果开启，带有容器数据组件但未被显式支持的物品\\n仍将显示预览，就像潜影盒一样。",
   "shulkerboxtooltip.hint.lock": "锁定提示框",
   "text.autoconfig.shulkerboxtooltip.option.controls.lockTooltipKey": "锁定提示框",
   "text.autoconfig.shulkerboxtooltip.option.controls.lockTooltipKey.tooltip": "在预览物品堆叠时按住此按键以锁定提示框。"

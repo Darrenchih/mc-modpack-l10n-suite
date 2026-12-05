@@ -1,0 +1,11 @@
+{
+  "config.weeping_angels.donator_lookup": "查询捐赠者名单？",
+  "config.weeping_angels.max_nearby": "附近最大天使数量",
+  "config.weeping_angels.nearby_radius": "附近检测半径",
+  "config.weeping_angels.snow_angels": "生成雪天使？",
+  "config.weeping_angels.spawn_dimension_blacklist": "生成维度黑名单",
+  "gui.chisel.confirm": "凿子",
+  "gui.statue.appearance": "凿刻雕像",
+  "message.weeping_angels.angel_poses": "姿态",
+  "tab.weeping_angels.main": "哭泣天使"
+}

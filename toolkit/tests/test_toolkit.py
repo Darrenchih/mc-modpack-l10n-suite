@@ -22,6 +22,7 @@ from mcl10n.ftbquests import (
     serialize_ftb_lang_snbt,
 )
 from mcl10n.glossary import Glossary
+from mcl10n.hotfix import export_hotfix_patch, import_hotfix_patch, inspect_hotfix_patch
 from mcl10n.packager import build_resource_pack
 from mcl10n.registry import VerifiedModRegistry, has_traditional_chinese
 from mcl10n.scanner import ModpackScanResult, scan_target_folder
@@ -219,7 +220,8 @@ class TestToolkitV3(unittest.TestCase):
             bundle_dir = os.path.join(td, "ai_ftb_task")
             exp = export_ftb_ai_task_bundle(inst, bundle_dir, reg)
             self.assertGreaterEqual(exp["grounding_items_matched"], 1)
-            prompt_txt = open(exp["prompt_file"], encoding="utf-8").read()
+            with open(exp["prompt_file"], encoding="utf-8") as f_p:
+                prompt_txt = f_p.read()
             self.assertIn("Holystone Sword => 神圣石剑", prompt_txt)
 
             # Simulate AI output and apply cleanly to lang/zh_cn/chapters/aether.snbt
@@ -243,7 +245,8 @@ class TestToolkitV3(unittest.TestCase):
             # Verify lang/zh_cn/chapters/aether.snbt preserved the image tag intact!
             zh_file = os.path.join(inst, "config", "ftbquests", "quests", "lang", "zh_cn", "chapters", "aether.snbt")
             self.assertTrue(os.path.isfile(zh_file))
-            parsed_zh = parse_ftb_lang_snbt(open(zh_file, encoding="utf-8").read())
+            with open(zh_file, encoding="utf-8") as f_z:
+                parsed_zh = parse_ftb_lang_snbt(f_z.read())
             self.assertEqual(parsed_zh["quest.AAA.title"], "&7神圣石剑")
             self.assertEqual(parsed_zh["quest.AAA.quest_desc"][1], "{image:aether:textures/pic.png width:100 height:50}")
 
@@ -422,7 +425,8 @@ class TestToolkitV3(unittest.TestCase):
             self.assertEqual(conv_res["syntax_errors"], [])
 
             tw_file = os.path.join(inst, "config", "ftbquests", "quests", "lang", "zh_tw", "chapters", "boss.snbt")
-            parsed_tw = parse_ftb_lang_snbt(open(tw_file, encoding="utf-8").read())
+            with open(tw_file, encoding="utf-8") as f_tw:
+                parsed_tw = parse_ftb_lang_snbt(f_tw.read())
             self.assertEqual(parsed_tw["quest.1.title"], "&6使用獄髓劍擊敗終界龍")
 
             sc_tw2 = scan_ftb_quests(inst, reg, target_locale="zh_tw")
@@ -451,6 +455,45 @@ class TestToolkitV3(unittest.TestCase):
                 self.assertIn("assets/legacy_demo/lang/zh_tw.lang", z.namelist())
                 meta = json.loads(z.read("pack.mcmeta").decode("utf-8"))
                 self.assertEqual(meta["pack"]["pack_format"], 3)
+
+    def test_community_hotfix_patch_export_verify_and_import(self):
+        """Hotfix patches must carry SHA-256 checksums, preserve both zh_cn/zh_tw, and reject tampered archives."""
+        with tempfile.TemporaryDirectory() as td:
+            lib_a = VerifiedModRegistry(os.path.join(td, "lib_author"))
+            lib_b = VerifiedModRegistry(os.path.join(td, "lib_player"))
+
+            # Author edits both zh_cn and zh_tw custom overrides
+            lib_a.save_user_custom_edits("tensura", updates={"item.tensura.orb": "魔素核心"}, target_locale="zh_cn")
+            lib_a.save_user_custom_edits("tensura", updates={"item.tensura.orb": "魔素核心（繁體特調）"}, target_locale="zh_tw")
+
+            patch_zip = os.path.join(td, "tensura-hotfix.mcl10n-patch.zip")
+            exp = export_hotfix_patch(lib_a, patch_zip, patch_name="Tensura Fix", author="Tester")
+            self.assertEqual(exp["manifest"]["stats"]["zh_cn"]["keys"], 1)
+            self.assertEqual(exp["manifest"]["stats"]["zh_tw"]["keys"], 1)
+
+            # Inspect verifies SHA-256 cleanly
+            insp = inspect_hotfix_patch(patch_zip)
+            self.assertTrue(insp["valid_integrity"])
+
+            # Player imports patch into a clean library
+            imp = import_hotfix_patch(lib_b, patch_zip)
+            self.assertEqual(imp["imported_cn_keys"], 1)
+            self.assertEqual(imp["imported_tw_keys"], 1)
+            self.assertEqual(imp["rejected"], [])
+            self.assertEqual(lib_b.load_namespace_translations("tensura", mode="user_only", target_locale="zh_cn")["item.tensura.orb"], "魔素核心")
+            self.assertEqual(lib_b.load_namespace_translations("tensura", mode="user_only", target_locale="zh_tw")["item.tensura.orb"], "魔素核心（繁體特調）")
+
+            # Tamper with zh_cn/tensura.json inside zip -> inspect/import MUST reject!
+            bad_zip = os.path.join(td, "tampered.zip")
+            with zipfile.ZipFile(patch_zip, "r") as zin, zipfile.ZipFile(bad_zip, "w") as zout:
+                for item in zin.infolist():
+                    data = zin.read(item.filename)
+                    if item.filename == "zh_cn/tensura.json":
+                        data = json.dumps({"item.tensura.orb": "被篡改的译文"}, ensure_ascii=False).encode("utf-8")
+                    zout.writestr(item, data)
+            self.assertFalse(inspect_hotfix_patch(bad_zip)["valid_integrity"])
+            with self.assertRaises(ValueError):
+                import_hotfix_patch(lib_b, bad_zip)
 
 
 if __name__ == "__main__":

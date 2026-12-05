@@ -1,0 +1,19 @@
+{
+  "config.jade.plugin_tesseract.remove_default": "超立方体 - 移除默认信息",
+  "config.jade.plugin_tesseract.tesseract": "超立方体 - 信息",
+  "gui.tesseract.info.tab.energy": "能量传输",
+  "gui.tesseract.info.tab.fluid": "流体传输",
+  "gui.tesseract.info.tab.gui": "超立方体界面",
+  "gui.tesseract.info.tab.items": "物品运输",
+  "gui.tesseract.remove.cancel": "取消",
+  "gui.tesseract.remove.remove": "移除",
+  "gui.tesseract.remove.title.energy": "移除能量频道",
+  "gui.tesseract.remove.title.fluid": "移除流体频道",
+  "gui.tesseract.remove.title.items": "移除物品频道",
+  "tesseract.block.tesseract": "超立方体",
+  "tesseract.tesseract.highlight.channel_info": "%1$s %2$s %3$s",
+  "tesseract.tesseract.highlight.channel_info.inactive": "未激活",
+  "tesseract.tesseract.highlight.channel_info.separator": "-",
+  "tesseract.tesseract.highlight.channels": "频道：",
+  "tesseract.tesseract.highlight.redstone_blocked": "被红石信号阻断"
+}

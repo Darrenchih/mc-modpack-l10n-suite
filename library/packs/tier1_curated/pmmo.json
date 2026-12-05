@@ -1,0 +1,10 @@
+{
+  "pmmo.damageBonusGunslinging": "%1$s%% 枪斗术伤害加成",
+  "pmmo.faq": "常见问题解答！",
+  "pmmo.gunslinging": "枪斗术",
+  "pmmo.milestoneTotalXp": "%1$s 的总经验已达到 %2$s！",
+  "pmmo.milestoneXpInSkill": "%1$s 在 %3$s 技能上的经验已达到 %2$s！",
+  "pmmo.notSkilledEnoughToTravelToDimension": "你的技能等级不足，无法前往 %1$s 维度！",
+  "pmmo.perks.breathrefresh": "你的技能延长了你的屏息时间",
+  "pmmo.xpValuePlace": "放置经验值"
+}

@@ -1,0 +1,20 @@
+{
+  "sound.doapi.beer_elemental_ambient": "啤酒人：呼吸",
+  "sound.doapi.beer_elemental_attack": "啤酒人：攻击",
+  "sound.doapi.beer_elemental_death": "啤酒人：死亡",
+  "sound.doapi.beer_elemental_hurt": "啤酒人：受伤",
+  "sound.doapi.breath": "吹气声",
+  "sound.doapi.brewstation_ambient": "酿造台：嗡鸣",
+  "sound.doapi.brewstation_kettle": "气泡：破裂",
+  "sound.doapi.brewstation_oven": "烤炉：噼啪作响",
+  "sound.doapi.brewstation_timer": "计时器：滴答作响",
+  "sound.doapi.brewstation_whistle": "哨子：鸣响",
+  "sound.doapi.cabinet_close": "橱柜：关闭",
+  "sound.doapi.cabinet_open": "橱柜：打开",
+  "sound.doapi.cake_cut": "切蛋糕",
+  "sound.doapi.dinner_bell": "餐铃：响起",
+  "sound.doapi.drawer_close": "抽屉：关闭",
+  "sound.doapi.drawer_open": "抽屉：打开",
+  "sound.doapi.timer_ticking": "计时器：滴答作响",
+  "sound.doapi.typewriter": "打字机：敲击声"
+}

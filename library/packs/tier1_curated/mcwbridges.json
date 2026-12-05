@@ -5,5 +5,16 @@
   "block.mcwbridges.pale_oak_rail_bridge": "苍白橡木铁路桥",
   "block.mcwbridges.pale_oak_rope_bridge_stair": "绳索苍白橡木桥阶梯",
   "block.mcwbridges.rope_pale_oak_bridge": "绳索苍白橡木桥",
-  "item.mcwbridges.iron_bridge": "铁桥"
+  "item.mcwbridges.iron_bridge": "铁桥",
+  "tile.acacia_rail_bridge_end.name": "金合欢木栏杆桥端",
+  "tile.bamboo_bridge_end.name": "竹桥端",
+  "tile.birch_rail_bridge_end.name": "白桦木栏杆桥端",
+  "tile.dark_oak_rail_bridge_end.name": "深色橡木栏杆桥端",
+  "tile.dry_bamboo_bridge.name": "去皮竹桥",
+  "tile.dry_bamboo_bridge_end.name": "干竹桥端",
+  "tile.jungle_rail_bridge_end.name": "丛林木栏杆桥端",
+  "tile.mossy_stone_brick_bridge.name": "苔藓石砖桥",
+  "tile.mossy_stone_brick_bridge_end.name": "苔石砖桥端",
+  "tile.oak_rail_bridge_end.name": "橡木栏杆桥端",
+  "tile.spruce_rail_bridge_end.name": "云杉木栏杆桥端"
 }

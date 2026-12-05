@@ -13,6 +13,8 @@
   "config.jade.plugin_jadeaddons.equipment_requirement": "装备需求标签",
   "config.jade.plugin_jadeaddons.lootr.info": "信息",
   "config.jade.plugin_jadeaddons.mcjtylib.jadeaddons": "已启用",
+  "config.jade.plugin_jadeaddons.tconstruct.casting_table": "铸件台",
+  "config.jade.plugin_jadeaddons.tconstruct.drain": "排液孔与导管",
   "entity.tconstruct.efln_ball": "EFLN",
   "entity.tconstruct.flint_shuriken": "燧石手里剑",
   "entity.tconstruct.glow_ball": "荧光球",

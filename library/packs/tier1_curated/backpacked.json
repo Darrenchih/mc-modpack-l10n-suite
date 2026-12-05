@@ -1,0 +1,5 @@
+{
+  "backpacked.gui.after_equipped_message": "%s按 %s 打开或按 %s 管理",
+  "backpacked.gui.backpacked_equipped": "已装备背包！",
+  "backpacked.gui.no_more_backpack_slots": "没有更多可用槽位"
+}

@@ -1,0 +1,17 @@
+{
+  "entity.tropicraft.failgull.name": "蠢鸥",
+  "entity.tropicraft.fish.name": "热带鱼",
+  "entity.tropicraft.mow.name": "僧帽水母",
+  "tile.tropicraft.bamboo_chest_large.name": "大型竹箱",
+  "tile.tropicraft.donation.name": "捐赠提醒烟花生成器",
+  "tile.tropicraft.donation.tooltip": "收到捐赠时燃放烟花！",
+  "tropicraft.config.~lovetropics.title": "捐赠设置",
+  "tropicraft.donations.donation": "%s 捐赠了 %s！",
+  "tropicraft.encyclopedia.lt18.title": "Love Tropics 2018",
+  "tropicraft.encyclopedia.ltinfo.desc": "Love Tropics 是由 Team Tropicraft 组织的一年一度的慈善直播活动，旨在援助受自然灾害影响的热带地区。去年（2018 年），我们为 Team Rubicon 筹集了超过 35,000 美元的善款！\\n\\n每年，我们都会将每一位捐赠者的名字记录在这本书中，以铭记他们的慷慨善举。明年也请加入我们，与你喜爱的 Mojang 开发者、主播、YouTuber 和模组开发者一起度过美好时光！\\n\\n请访问 lovetropics.com 了解更多信息。",
+  "tropicraft.encyclopedia.ltinfo.title": "什么是 Love Tropics？",
+  "tropicraft.encyclopedia.section.mobs.land.title": "陆地动物",
+  "tropicraft.encyclopedia.section.mobs.water.title": "深海之下",
+  "tropicraft.encyclopedia.section.tribes.title": "部落",
+  "tropicraft.gui.gear.tank.click": "Shift + 右键点击以放入流体罐！"
+}

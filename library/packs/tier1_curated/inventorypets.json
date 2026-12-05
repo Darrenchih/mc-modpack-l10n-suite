@@ -1,0 +1,8 @@
+{
+  "item.netherportal.lastcustom": "正在返回你在上一个维度的最后已知位置",
+  "item.netherportal.lastnether": "正在返回你在下界的最后已知位置",
+  "item.netherportal.lastoverworld": "正在返回你在主世界的最后已知位置",
+  "item.netherportal.newlocnether": "请耐心等待，正在寻找安全地点",
+  "tooltip.ip.fooderror": "错误",
+  "tooltip.ip.nohome": "请设置家的重生点"
+}

@@ -1,0 +1,8 @@
+{
+  "config.orelib.logging": "日志选项",
+  "config.orelib.logging.enableLogging": "调试日志",
+  "config.orelib.logging.enableLogging.tooltip": "启用/禁用该mod的调试日志",
+  "config.orelib.logging.enableVersionCheck": "联机版本检查",
+  "config.orelib.logging.enableVersionCheck.tooltip": "开启/禁用显示版本检查信息",
+  "config.orelib.logging.tooltip": "定义 OreLib 日志记录的行为方式"
+}

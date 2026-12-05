@@ -1,0 +1,22 @@
+{
+  "enchantment.uniqueebattle.ares_grace": "阿瑞斯的恩赐",
+  "enchantment.uniqueebattle.ares_grace.desc": "对有护甲防护的敌人造成更高伤害",
+  "enchantment.uniqueebattle.artemis_soul": "阿尔忒弥斯之魂",
+  "enchantment.uniqueebattle.artemis_soul.desc": "潜行右键点击铁砧并手持末影相关物品即可将其存储。击杀实体会将灵魂保存至工具中。灵魂会提升整体收益，但你的工具需要消耗末影能量或灵魂来维持",
+  "enchantment.uniqueebattle.deep_wounds": "深度创伤",
+  "enchantment.uniqueebattle.deep_wounds.desc": "攻击未穿戴胸甲的实体会使其流血。流血的敌人会持续受到伤害，且受到的伤害提高。",
+  "enchantment.uniqueebattle.fury": "狂怒",
+  "enchantment.uniqueebattle.fury.desc": "提高攻击速度。暴击有几率使目标的主手物品移位，甚至使其掉落",
+  "enchantment.uniqueebattle.golem_soul.desc": "以降低速度为代价获得击退抗性",
+  "enchantment.uniqueebattle.granis_soul": "格拉尼之魂",
+  "enchantment.uniqueebattle.granis_soul.desc": "按下指定按键开始冲刺。起点和终点周围的实体都会开始流血",
+  "enchantment.uniqueebattle.iron_bird": "铁鸟",
+  "enchantment.uniqueebattle.iron_bird.desc": "略微提高护甲值和盔甲韧性。在地面上时还会提供额外增益",
+  "enchantment.uniqueebattle.streakers_will": "狂奔者意志",
+  "enchantment.uniqueebattle.streakers_will.desc": "有几率损耗目标盔甲的耐久度",
+  "enchantment.uniqueebattle.wars_odium": "战争憎恶",
+  "enchantment.uniqueebattle.wars_odium.desc": "击杀生物时有几率使该生物重新生成",
+  "tooltip.uniqueebattle.stored.ender.name": "已存储末影能量 %s",
+  "tooltip.uniqueebattle.stored.ender.souls.common.name": "已存储基础灵魂 %s",
+  "tooltip.uniqueebattle.stored.ender.souls.higher.name": "已存储高阶灵魂 %s"
+}

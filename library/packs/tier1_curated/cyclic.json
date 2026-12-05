@@ -1,0 +1,18 @@
+{
+  "block.cyclic.mason_cobble.guide": "强化方块是各种装饰方块和各种机器的合成原料。",
+  "block.cyclic.mason_iron.guide": "强化方块是各种装饰方块和各种机器的合成原料。",
+  "block.cyclic.mason_plate.guide": "强化方块是各种装饰方块和各种机器的合成原料。",
+  "block.cyclic.mason_steel.guide": "强化方块是各种装饰方块和各种机器的合成原料。",
+  "buildertype.tunnel": "隧道挖掘",
+  "effect.cyclic.attack_range.description": "使近战攻击距离翻倍",
+  "effect.cyclic.butter.description": "移动或攻击时有概率掉落物品",
+  "effect.cyclic.magnetic.description": "将物品和经验吸向自己，每级增加 8 格范围",
+  "effect.cyclic.reach_distance.description": "使方块放置与挖掘距离翻倍",
+  "effect.cyclic.snowwalk.description": "行走时留下一串雪迹",
+  "effect.cyclic.stun.description": "击晕实体使其暂时无法移动",
+  "effect.cyclic.swimspeed.description": "使当前游泳速度翻倍",
+  "effect.cyclic.waterwalk.description": "防止你从水面下沉",
+  "item.cyclic.apple_ender.empty": "什么都没找到",
+  "item.cyclic.apple_honey.tooltip": "香甜饱腹",
+  "item.cyclic.tile_transporter_empty.guide": "右击任意机器或容器以搬运。$(br2)再次右击任意方块将机器或容器放出。"
+}

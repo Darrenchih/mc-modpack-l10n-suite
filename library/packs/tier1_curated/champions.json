@@ -1,0 +1,4 @@
+{
+  "champions.general.client.namevisibility": "名称可见性",
+  "champions.general.client.namevisibility.tooltip": "设为 true 以渲染精英怪的名称"
+}

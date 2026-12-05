@@ -1,0 +1,10 @@
+{
+  "aligned_x": "沿 X 轴对齐",
+  "aligned_xz": "位于原点",
+  "aligned_z": "沿 Z 轴对齐",
+  "enchantment.charm.clumsiness_curse.desc": "使用武器和工具时有时会未命中。",
+  "enchantment.charm.haunting_curse.desc": "使用武器和工具时有时会在附近生成怪物。",
+  "enchantment.charm.homing.desc": "锄会被制作锄头所用材料对应的矿石吸引。",
+  "enchantment.charm.rusting_curse.desc": "盔甲、武器和工具会受到比平时更多的耐久损耗。",
+  "enchantment.charm.salvage.desc": "盔甲、武器和工具在耗尽耐久时不会消失，而是会掉落出来。"
+}

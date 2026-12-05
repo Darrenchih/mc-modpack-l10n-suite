@@ -17,6 +17,7 @@ from .ftbquests import (
     export_ftb_ai_task_bundle,
     scan_ftb_quests,
 )
+from .hotfix import export_hotfix_patch, import_hotfix_patch, inspect_hotfix_patch
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .registry import VerifiedModRegistry, normalize_locale, resolve_default_library_dir, save_toolkit_library_path
 from .scanner import scan_target_folder
@@ -43,6 +44,20 @@ def _open_native_folder_dialog(title: str = "选择资料夹") -> str:
         folder = filedialog.askdirectory(title=title)
         root.destroy()
         return folder or ""
+    except Exception:
+        return ""
+
+
+def _open_native_file_dialog(title: str = "选择补丁文件") -> str:
+    try:
+        import tkinter as tk
+        from tkinter import filedialog
+        root = tk.Tk()
+        root.withdraw()
+        root.attributes("-topmost", True)
+        fp = filedialog.askopenfilename(title=title, filetypes=[("MCL10N Hotfix Patch", "*.zip"), ("All files", "*.*")])
+        root.destroy()
+        return fp or ""
     except Exception:
         return ""
 
@@ -121,6 +136,42 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
             if parsed.path == "/api/pick-folder":
                 chosen = _open_native_folder_dialog(payload.get("title", "选择资料夹"))
                 return self._send_json({"path": chosen})
+
+            if parsed.path == "/api/pick-file":
+                chosen = _open_native_file_dialog(payload.get("title", "选择补丁文件"))
+                return self._send_json({"path": chosen})
+
+            if parsed.path == "/api/patch/export":
+                reg = VerifiedModRegistry()
+                patch_name = (payload.get("patch_name") or "Community Hotfix Patch").strip()
+                author = (payload.get("author") or "").strip()
+                desc = (payload.get("description") or "").strip()
+                ns_raw = (payload.get("namespaces") or "").strip()
+                ns_list = [x.strip() for x in ns_raw.split(",") if x.strip()] if ns_raw else None
+                safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in patch_name)[:48] or "hotfix"
+                out_zip = os.path.join(ROOT_DIR, "workspace", "patches", f"{safe}.mcl10n-patch.zip")
+                return self._send_json(export_hotfix_patch(
+                    reg,
+                    out_zip,
+                    patch_name=patch_name,
+                    author=author,
+                    description=desc,
+                    namespaces=ns_list,
+                    include_tier1_if_named=bool(payload.get("include_tier1", False)),
+                ))
+
+            if parsed.path == "/api/patch/inspect":
+                pz = (payload.get("patch_zip") or "").strip()
+                return self._send_json(inspect_hotfix_patch(pz))
+
+            if parsed.path == "/api/patch/import":
+                pz = (payload.get("patch_zip") or "").strip()
+                reg = VerifiedModRegistry()
+                return self._send_json(import_hotfix_patch(
+                    reg,
+                    pz,
+                    overwrite_existing=bool(payload.get("overwrite", True)),
+                ))
 
             if parsed.path == "/api/use-library":
                 lib_dir = payload.get("library_dir", "").strip()

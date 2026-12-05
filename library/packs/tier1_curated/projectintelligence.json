@@ -1,0 +1,11 @@
+{
+  "pi.button.language_override_mod.info": "当前已为此模组启用语言覆盖。点击此处配置覆盖设置。",
+  "pi.button.language_override_page.info": "当前已为此页面启用语言覆盖。点击此处配置覆盖设置。",
+  "pi.error.page_not_localized_alt_version.info": "或者尝试其他模组版本（右键点击页面 -> 覆盖模组版本）",
+  "pi.page.cm.override_mod_version": "覆盖模组版本",
+  "pi.pagebtn.version_override": "已启用模组版本覆盖",
+  "pi.pagebtn.version_override.info": "点击此处配置版本覆盖。",
+  "pi.popup.select_version": "选择版本",
+  "pi.style.icon.prop": "图标",
+  "pi.style.page_back_button.prop": "上级页面按钮"
+}

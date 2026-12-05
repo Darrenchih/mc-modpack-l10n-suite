@@ -420,6 +420,8 @@
   "gamerule.boneImpSpawn.description": "恶魔小骷髅生成",
   "gamerule.bonescallerSpawn": "骷髅召唤师生成",
   "gamerule.bonescallerSpawn.description": "骷髅召唤师生成",
+  "gamerule.chaoticSpringEvent": "常驻混乱之春活动",
+  "gamerule.chaoticSpringEvent.description": "无论一年中的什么时间或日期，都激活“混乱之春”活动。只要此游戏规则设为 True，该活动就会保持开启",
   "gamerule.chillingHorrorEvent": "寒栗惊魂事件",
   "gamerule.chillingHorrorEvent.description": "无论处于一年中的哪个时间或日期，均激活寒栗惊魂事件。只要该游戏规则设为 True，该事件就会一直保持激活状态",
   "gamerule.corpseFishSpawn": "腐尸鱼生成",

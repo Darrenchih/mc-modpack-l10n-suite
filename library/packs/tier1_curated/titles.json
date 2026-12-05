@@ -1,0 +1,16 @@
+{
+  "chat.title.add": "%s 解锁了称号（%s）",
+  "gui.titles.titlearchive.empty": "你已购买所有可用称号",
+  "item.archiveFragment.name": "档案碎片",
+  "item.titleArchive.name": "称号档案",
+  "keybind.titles.openTitleSelection": "打开称号选择界面",
+  "title.minecraft.adventure.root": "冒险家",
+  "title.minecraft.end.enter_end_gateway": "虚空行者",
+  "title.minecraft.husbandry.break_diamond_hoe": "农学家",
+  "title.minecraft.husbandry.root": "农夫",
+  "title.minecraft.husbandry.tame_an_animal": "爱宠之人",
+  "title.minecraft.story.enter_the_nether": "地狱行者",
+  "title.minecraft.story.mine_stone": "尼安德特人",
+  "title.minecraft.story.root": "工匠",
+  "titles.modid": "头衔"
+}

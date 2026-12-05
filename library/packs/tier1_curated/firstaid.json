@@ -1,0 +1,12 @@
+{
+  "firstaid.config.enchantmenthandling": "附魔处理",
+  "firstaid.config.enchantmenthandling.tooltip": "指定如何应用附魔",
+  "firstaid.config.flash": "生命值变化时 HUD 闪烁",
+  "firstaid.config.flash.tooltip": "如果设为 true，当生命值发生变化时，界面叠加层会短暂闪烁。仅影响 PLAYER_MODEL 叠加层",
+  "firstaid.config.locationalarmor": "部位护甲",
+  "firstaid.config.locationalarmor.tooltip": "指定部位护甲的计算方式",
+  "firstaid.config.visibledurationticks": "生命值变化后 HUD 显示刻数",
+  "firstaid.config.visibledurationticks.tooltip": "指定在生命值发生变化（治疗/受伤）后，界面叠加层应保持可见的刻数（20 刻 = 1 秒）。\\n如果设为 -1，则 HUD 始终可见",
+  "firstaid.specificarmor.take": "-%s 部位护甲值",
+  "firstaid.specifictoughness.take": "-%s 部位盔甲韧性"
+}

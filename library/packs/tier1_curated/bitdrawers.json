@@ -1,0 +1,6 @@
+{
+  "bitDrawers.config.prop.bitdrawerBaseStorage": "比特抽屉基础容量",
+  "bitDrawers.config.prop.bitdrawerBaseStorage.tooltip": "比特抽屉的基础存储容量（组）。",
+  "bitDrawers.config.prop.enableDebugLogging": "启用调试日志",
+  "bitDrawers.config.prop.enableDebugLogging.tooltip": "允许向日志文件中输入本模组的更多信息。"
+}

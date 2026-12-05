@@ -1,0 +1,23 @@
+{
+  "bookapi.hammercore:manual:blocks": "方块",
+  "bookapi.hammercore:manual:items": "物品",
+  "gui.hammercore:manual/items/battery.desc": "该物品可储存 2M RF/FE。",
+  "gui.hammercore:manual/items/battery.title": "蓄电池",
+  "gui.hammercore:manual/items/calculatron.desc": "这个强大的物品能够计算非常复杂的表达式。试试看吧！",
+  "gui.hammercore:manual/items/calculatron.title": "计算器",
+  "gui.hammercore:manual/items/wrench.desc": "HammerCore 添加了 WrenchAPI，使 APengu 的模组无需依赖 BuildCraft API。该物品是一个简易扳手，可用于支持此 API 的方块实体。",
+  "gui.hammercore:manual/items/wrench.title": "扳手",
+  "item.hammercore:battery.name": "蓄电池",
+  "item.hammercore:battery.tooltip0": "潜行点击蓄电器以",
+  "item.hammercore:battery.tooltip1": "切换共享模式。",
+  "item.hammercore:iron_gear.name": "铁齿轮",
+  "item.hammercore:iron_gear.tooltip0": "作用类似齿轮！",
+  "item.hammercore:iwrench.name": "i扳手",
+  "item.hammercore:iwrench.tooltip0": "由 HammerCore WrenchAPI 提供支持。",
+  "item.hammercore:manual.tooltip0": "包含所有所需信息",
+  "item.hammercore:manual.tooltip1": "供生存模式使用",
+  "item.hammercore:wrench.name": "扳手",
+  "item.hammercore:wrench.tooltip0": "由 HammerCore WrenchAPI 提供支持。",
+  "tile.hammercore:chunk_loader.name": "区块加载器",
+  "tile.hammercore:tesseract.name": "[开发中] 超立方体"
+}

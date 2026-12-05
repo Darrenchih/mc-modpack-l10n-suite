@@ -1,0 +1,17 @@
+{
+  "chat.wearablebackpacks.cantEquip.bauble": "身体栏位已装备饰品时，无法再装备背包。",
+  "config.wearablebackpacks.effect.doEffect": "施加药水效果",
+  "config.wearablebackpacks.effect.doEffect.tooltip": "是否在玩家背负背包时对其施加药水效果。",
+  "config.wearablebackpacks.effect.effectAmplifier": "药水效果等级",
+  "config.wearablebackpacks.effect.effectAmplifier.tooltip": "在玩家背负背包时施加的药水效果等级。",
+  "config.wearablebackpacks.effect.effectName": "药水效果名称",
+  "config.wearablebackpacks.effect.effectName.tooltip": "在玩家背负背包时施加的药水效果资源路径。（例如：minecraft:weakness）",
+  "config.wearablebackpacks.general.equipAsBauble": "作为饰品装备",
+  "config.wearablebackpacks.general.equipAsBauble.tooltip": "是否应将背包作为饰品装备。",
+  "config.wearablebackpacks.general.ignoreCancellation": "背包忽略事件取消",
+  "config.wearablebackpacks.general.ignoreCancellation.tooltip": "放置和破坏背包时是否尝试忽略事件取消？（用于修复 Lycanite Boss 竞技场吞掉背包的问题）",
+  "config.wearablebackpacks.size.sizeColumn": "背包列数大小",
+  "config.wearablebackpacks.size.sizeColumn.tooltip": "普通背包的列数大小。对已放置或已装备的背包不会生效，直到其重新变回物品。",
+  "config.wearablebackpacks.size.sizeRow": "背包行数大小",
+  "config.wearablebackpacks.size.sizeRow.tooltip": "普通背包的行数大小。对已放置或已装备的背包不会生效，直到其重新变回物品。"
+}

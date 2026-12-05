@@ -1,0 +1,22 @@
+{
+  "item.titanium.casing.name": "%s外壳",
+  "item.titanium.chunk.name": "%s碎块",
+  "item.titanium.clump.name": "%s碎块",
+  "item.titanium.crushed.name": "压碎的 %s",
+  "item.titanium.dense_plate.name": "致密%s板",
+  "item.titanium.dense_rod.name": "致密%s棒",
+  "item.titanium.dust.name": "%s粉",
+  "item.titanium.flakes.name": "%s碎屑",
+  "item.titanium.gear.name": "%s齿轮",
+  "item.titanium.grindings.name": "%s磨粉",
+  "item.titanium.ingot.name": "%s锭",
+  "item.titanium.nugget.name": "%s粒",
+  "item.titanium.pebbles.name": "%s卵石",
+  "item.titanium.plate.name": "%s板",
+  "item.titanium.purified.name": "提纯%s磨粉",
+  "item.titanium.reinforced_plate.name": "强化%s板",
+  "item.titanium.rod.name": "%s棒",
+  "item.titanium.smalldust.name": "小堆%s粉",
+  "item.titanium.stone.name": "%s石",
+  "itemGroup.titanium.resources": "钛资源"
+}

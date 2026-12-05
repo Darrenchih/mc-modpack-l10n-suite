@@ -1,0 +1,6 @@
+{
+  "effect.apotheosis.acient_knowledge.description": "击杀实体获得的经验值翻4倍。效果每提高一级额外翻4倍。",
+  "effect.apotheosis.sundering.description": "每级使受到的伤害增加 20%。该效果与抗性提升相反，意味着破甲 II 药水可以完全抵消抗性提升 II 的所有收益。",
+  "effect.farmersdelight.nourished.description": "防止玩家因恢复生命值以外的任何其他原因而消耗饥饿值或饱和度。",
+  "effect.savageandravage.frostbite.description": "对目标施加严重的缓慢效果以及非常缓慢的持续伤害。"
+}

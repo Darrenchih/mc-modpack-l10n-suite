@@ -1,0 +1,12 @@
+{
+  "fpsreducer.config.hudPosAdj.hudInfo.6": "简洁",
+  "fpsreducer.config.menu.noActFps": "无操作时最大帧率",
+  "fpsreducer.config.tooltip.guiScreenFps": "在物品栏界面和菜单界面等 GUI 屏幕中的最大帧率。",
+  "fpsreducer.config.tooltip.idleFps": "空闲状态下的最大帧率。当持续一段时间没有任何操作时，帧率将降至此值。",
+  "fpsreducer.config.tooltip.noActFps": "无操作时的最大帧率。检测到无操作后，帧率将立即限制为此值。",
+  "fpsreducer.config.tooltip.profile.cooling1": "§e配置文件：§o智能降温（低）§r\n根据情况主动控制负载。（适用于能以 60fps 或更高帧率运行的电脑。）除“节能”配置文件的行为外，当角色静止、处于物品栏界面或任何 GUI 界面时，帧率将被限制为 60fps。受视频设置中的垂直同步和最大帧率设置影响，效果可能会有所减弱。",
+  "fpsreducer.config.tooltip.profile.cooling2": "§e配置文件：§o智能降温（高）§r\n根据情况进行更强力的负载抑制。（适用于配置较低的电脑。）除“节能”配置文件的行为外，当角色静止、处于物品栏界面或任何 GUI 界面时，帧率将被限制为 30fps。",
+  "fpsreducer.config.tooltip.profile.eco": "§e配置文件：§o节能§r\n与 FPS Reducer 1 的默认设置几乎相同。当客户端处于后台、ESC 菜单或 10 分钟无操作时，将降低帧率。",
+  "fpsreducer.config.tooltip.profile.modest": "§e配置文件：§o适度节能§r\n当客户端处于后台或 ESC 菜单时，将降低帧率。（默认）",
+  "fpsreducer.config.tooltip.waitingTime": "无操作时客户端进入空闲状态前的等待时间。将滑块移至最右侧可关闭此功能。"
+}

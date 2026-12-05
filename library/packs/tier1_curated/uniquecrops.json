@@ -1,0 +1,8 @@
+{
+  "tile.uniquecrops.olddiamond.name": "古式钻石块",
+  "tile.uniquecrops.oldgold.name": "古式金块",
+  "tile.uniquecrops.oldiron.name": "古式铁块",
+  "uniquecrops.enchanting.incompatible": "附魔不兼容。附魔：",
+  "uniquecrops.enchanting.nomatch": "该物品与开始附魔时手持的物品不匹配。",
+  "uniquecrops.enchanting.nothing": "你没有可附魔的物品。"
+}

@@ -1,0 +1,6 @@
+{
+  "tooltip.uniquee.stored.feather.name": "已存储羽毛：%s",
+  "tooltip.uniquee.stored.gold.name": "已存储黄金：%s",
+  "tooltip.uniquee.stored.lava.name": "已存储熔岩：%s",
+  "tooltip.uniquee.stored.repair.name": "已存储修复次数：%s"
+}

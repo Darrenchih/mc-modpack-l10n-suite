@@ -1,0 +1,8 @@
+{
+  "block.betternether.mushroom_fir_trimmed_chest": "镶边蘑菇冷杉箱子",
+  "block.betternether.mushroom_fir_trunk": "蘑菇冷杉树干",
+  "gamerule.growLargeAnchorTrees": "生长大型锚树",
+  "gamerule.growLargeAnchorTrees.description": "控制地面上种植的 2x2 锚树树苗是否会向上长成巨型锚树。不影响自然生成的树木。",
+  "gamerule.growLargeWillows": "生长大型柳树",
+  "gamerule.growLargeWillows.description": "控制 2x2 柳树树苗是否会长成巨型柳树。不影响自然生成的树木。"
+}

@@ -1,0 +1,14 @@
+{
+  "storagedrawers.config.blocks.framedBlocks": "镶框方块",
+  "storagedrawers.config.blocks.framedBlocks.tooltip": "配置各个镶框方块。",
+  "storagedrawers.config.framedBlocks.consumeDecorationItems": "消耗装饰物品",
+  "storagedrawers.config.framedBlocks.consumeDecorationItems.tooltip": "更改在镶框台中用于装饰的物品是否会被消耗。保留为 true 则消耗物品（默认行为）。",
+  "storagedrawers.config.framedBlocks.enableFramedDrawers": "启用镶框抽屉",
+  "storagedrawers.config.framedBlocks.enableFramedDrawers.tooltip": "使用自定义材质的抽屉。",
+  "storagedrawers.config.framedBlocks.enableFramedTrims": "启用镶框装饰边",
+  "storagedrawers.config.framedBlocks.enableFramedTrims.tooltip": "使用自定义材质的装饰边。",
+  "storagedrawers.config.framedBlocks.enableFramingTable": "启用镶框台",
+  "storagedrawers.config.framedBlocks.enableFramingTable.tooltip": "用于设置镶框抽屉、镶框装饰边及其他附属方块材质的方块。",
+  "storagedrawers.config.prop.enableControllerIO": "启用控制器输入输出",
+  "storagedrawers.config.prop.enableControllerIOe.tooltip": "其他方块可以向抽屉控制器输入物品或从中提取物品。"
+}

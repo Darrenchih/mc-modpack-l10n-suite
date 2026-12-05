@@ -1,0 +1,11 @@
+{
+  "arcade.buildersaddition.game.breakout": "打砖块",
+  "arcade.buildersaddition.game.credits": "制作人员名单",
+  "arcade.buildersaddition.game.minesweaper": "扫雷",
+  "arcade.buildersaddition.game.snake": "蛇",
+  "arcade.buildersaddition.game.tetris": "俄罗斯方块",
+  "arcade.buildersaddition.menu.select": "使用 [UP] 和 [DOWN] 选择游戏",
+  "arcade.buildersaddition.menu.start": "按 [ENTER] 或 [SPACE] 开始游戏",
+  "block.minecraft.stonecutter": "台锯",
+  "container.stonecutter": "台锯"
+}

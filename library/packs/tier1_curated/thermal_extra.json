@@ -1,0 +1,20 @@
+{
+  "block.thermal_extra.device_harvester": "作物收割机",
+  "info.thermal_extra.advanced_refinery.0": "一台复杂的蒸馏器，能将流体精炼成更细分的产品。",
+  "info.thermal_extra.advanced_refinery.1": "支持比精密分馏蒸馏器更多的物品与流体输出。",
+  "info.thermal_extra.advanced_refinery.2": "从你的油类中榨取更多价值。",
+  "info.thermal_extra.device_harvester.0": "当作物及其他植物成熟可收获时将其破坏收割。",
+  "info.thermal_extra.device_harvester.1": "请注意，此设备仅负责破坏作物；你需要另行准备收集掉落物的方法。",
+  "info.thermal_extra.device_harvester.2": "算不上能完全取代农民村民。",
+  "info.thermal_extra.dynamo_frost.1": "或许是一个通往极度炎热干燥、急需冰块之地的传送门。",
+  "info.thermal_extra.endothermic_dehydrator.1": "也可以浓缩流体，产出效力更强的流体。",
+  "info.thermal_extra.endothermic_dehydrator.2": "自动晾干架。",
+  "info.thermal_extra.lava_gen.1": "需要相邻的熔岩源才能运作。在下界中效果更佳。",
+  "info.thermal_extra.lava_gen.2": "别去熔岩里游泳。",
+  "info.thermal_extra.machine_fluid_mixer.1": "可能会产出第二种流体作为副产物。",
+  "info.thermal_extra.machine_fluid_mixer.2": "自动搅锅器。不含锅。",
+  "info.thermal_extra.machine_metal_infuser.1": "部分配方可能会留下需要处理的废液。",
+  "info.thermal_extra.machine_metal_infuser.2": "绝对不是电路组装机。",
+  "info.thermal_extra.machine_nitratic_igniter.1": "能将矿石破碎成小块以便熔炼。",
+  "info.thermal_extra.machine_nitratic_igniter.2": "不建议使用核能 TNT！"
+}

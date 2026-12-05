@@ -1,0 +1,6 @@
+{
+  "culinaryconstruct.general.breadblacklist": "面包黑名单",
+  "culinaryconstruct.general.breadblacklist.tooltip": "不可作为面包的物品黑名单列表",
+  "tooltip.culinaryconstruct.nutrition": "营养值",
+  "tooltip.culinaryconstruct.saturation": "饱和度"
+}

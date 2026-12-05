@@ -1,0 +1,10 @@
+{
+  "compatskills.error.cyberware.install": "你试图安装的组件中至少有一项超出了你的理解范围。",
+  "compatskills.error.tconstruct.craft.part": "锤子每落下一次，材料的抗拒便越发强烈。",
+  "compatskills.error.tconstruct.craft.tool": "无论指导书如何详尽，新手都无法打造出传世杰作。",
+  "compatskills.error.tconstruct.modify": "耗费了无数心血后，你依然没能琢磨出如何按自己的意愿改造这件工具。",
+  "compatskills.error.wizardry.center": "你未达到你试图升级的物品所需的要求。",
+  "compatskills.error.wizardry.crystal": "你未达到你试图使用的水晶所需的要求。",
+  "compatskills.error.wizardry.spell": "你未达到你试图安装的法术所需的要求。",
+  "compatskills.error.wizardry.upgrade": "你未达到你试图使用的升级所需的要求。"
+}

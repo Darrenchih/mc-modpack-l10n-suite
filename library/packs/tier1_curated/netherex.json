@@ -1,0 +1,14 @@
+{
+  "config.netherex:biome.general": "通用生物群系设置",
+  "config.netherex:biome.general.tooltip": "影响所有生物群系的设置",
+  "config.netherex:biome.general.useGlobalBiomeConfigs": "使用全局生物群系配置",
+  "config.netherex:biome.general.useGlobalBiomeConfigs.tooltip": "使用全局生物群系配置",
+  "config.netherex:biome.general.usePerWorldBiomeConfigs": "使用分世界生物群系配置",
+  "config.netherex:biome.general.usePerWorldBiomeConfigs.tooltip": "使用分世界生物群系配置",
+  "config.netherex:entity.pigtificate": "猪教士设置",
+  "config.netherex:entity.pigtificate.tooltip": "仅影响猪教士的设置",
+  "config.netherex:entity.pigtificate.useGlobalTradeConfigs": "使用全局交易配置",
+  "config.netherex:entity.pigtificate.useGlobalTradeConfigs.tooltip": "使用全局交易配置",
+  "config.netherex:entity.pigtificate.usePerWorldTradeConfigs": "使用分世界交易配置",
+  "config.netherex:entity.pigtificate.usePerWorldTradeConfigs.tooltip": "使用分世界交易配置"
+}

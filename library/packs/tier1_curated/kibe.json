@@ -1,0 +1,16 @@
+{
+  "chat.kibe.measuring_tape.clear": "已清除测量数据",
+  "chat.kibe.measuring_tape.measuring_between_dimensions": "无法跨维度测量！",
+  "chat.kibe.measuring_tape.result": "测量结果：%s",
+  "chat.kibe.measuring_tape.unit": "格",
+  "item.kibe.measuring_tape": "卷尺",
+  "tooltip.kibe.check_for_owner": "检查所有者",
+  "tooltip.kibe.check_for_owner_status": "§9检查所有者：%s",
+  "tooltip.kibe.lore.check_for_owner": "§5§o区块加载器仅在所有者在线时工作。",
+  "tooltip.kibe.lore.measuring_tape.measuring_2": "右击另一个方块以完成测量",
+  "tooltip.kibe.lore.measuring_tape.measuring_3": "潜行右击以清除测量",
+  "tooltip.kibe.lore.measuring_tape.measuring_from": "正在从 [%s, %s, %s] 开始测量",
+  "tooltip.kibe.lore.measuring_tape.measuring_to": "正在测量从 [%s, %s, %s] 到 [%s, %s, %s] 的距离",
+  "tooltip.kibe.lore.measuring_tape.start": "右击一个方块以开始测量！",
+  "tooltip.kibe.lore.not_owner": "§c§o你不是此区块加载器的所有者"
+}

@@ -1,0 +1,12 @@
+{
+  "item.oxidized.copper_barometer": "铜制气压计",
+  "text.oxidized.clearweather": "降水将在 %s 秒后开始",
+  "text.oxidized.rain": "降雨将在 %s 秒后结束",
+  "text.oxidized.rose_gold_template": "玫瑰金升级",
+  "text.oxidized.rose_gold_template.base_desc": "添加金质工具",
+  "text.oxidized.rose_gold_template.ing_desc": "添加铜锭",
+  "text.oxidized.rose_gold_template_applies": "金制装备",
+  "text.oxidized.rose_gold_template_ingredient": "铜锭",
+  "text.oxidized.snow": "降雪将在 %s 秒后结束",
+  "text.oxidized.thunderstorm": "雷暴将在 %s 秒后结束"
+}

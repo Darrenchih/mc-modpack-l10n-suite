@@ -1,0 +1,15 @@
+{
+  "config.invmove.emi.backgroundHide.recipe": "配方界面",
+  "config.invmove.emi.movement.recipe": "配方界面",
+  "config.invmove.ponder.movement.holdPonderAllowMovement": "按住以思索",
+  "config.invmove.ponder.movement.holdPonderAllowMovement.notAvailable": "§6§o完整的“思索”支持需要机械动力（Create）6.0.7+。\\n部分功能（“按住以思索”选项）已禁用。",
+  "config.invmove.ponder.movement.index": "思索索引",
+  "config.invmove.ponder.movement.ponder": "思索界面",
+  "config.invmove.ponder.movement.tag": "思索类别",
+  "key.invmove.module.emi": "EMI",
+  "key.invmove.module.ponder": "沉思",
+  "tooltip.config.invmove.ponder.movement.holdPonderAllowMovement": "控制在物品上按下“思索”键时是否允许移动。",
+  "tooltip.config.invmove.ponder.movement.index": "这是一个暂停界面，所以这个选项可能会被覆盖。",
+  "tooltip.config.invmove.ponder.movement.ponder": "这是一个暂停界面，所以这个选项可能会被覆盖。",
+  "tooltip.config.invmove.ponder.movement.tag": "这是一个暂停界面，所以这个选项可能会被覆盖。"
+}

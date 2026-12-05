@@ -1,0 +1,19 @@
+{
+  "gui.config.category.debug": "调试设置",
+  "gui.config.category.debug.tooltip": "调试设置",
+  "gui.config.category.options": "选项",
+  "gui.config.category.options.tooltip": "选项",
+  "gui.config.debug.debug": "调试模式",
+  "gui.config.debug.debug.tooltip": "调试模式。除非你是开发者或被告知需要开启，否则不要将此项设为 true。",
+  "gui.config.debug.dragon_entity_id": "实体 ID",
+  "gui.config.debug.dragon_entity_id.tooltip": "覆盖龙的实体 ID，以修复与其他模组手动分配 ID 冲突的问题。-1 = 自动。",
+  "gui.config.maintitle": "龙骑士配置",
+  "gui.config.options.eggs_in_chest": "箱中龙蛋",
+  "gui.config.options.eggs_in_chest.tooltip": "在生成的箱子中生成龙蛋",
+  "gui.config.options.orb_highlight_target": "目标高亮",
+  "gui.config.options.orb_highlight_target.tooltip": "龙珠在目标周围显示高亮",
+  "gui.config.options.orb_holder_immune": "龙珠持有者免疫",
+  "gui.config.options.orb_holder_immune.tooltip": "龙珠持有者是否免疫龙息？",
+  "gui.config.options.orb_target_auto_lock": "目标自动锁定",
+  "gui.config.options.orb_target_auto_lock.tooltip": "点击龙珠将锁定目标，直到松开为止"
+}

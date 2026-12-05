@@ -383,8 +383,13 @@ def scan_ftb_quests(
                 if os.path.isfile(os.path.join(cn_root, rel.replace("/", os.sep))):
                     has_zh_cn_files += 1
 
-                en_map = parse_ftb_lang_snbt(open(en_fp, encoding="utf-8", errors="replace").read())
-                zh_map = parse_ftb_lang_snbt(open(zh_fp, encoding="utf-8", errors="replace").read()) if os.path.isfile(zh_fp) else {}
+                with open(en_fp, encoding="utf-8", errors="replace") as f_en:
+                    en_map = parse_ftb_lang_snbt(f_en.read())
+                if os.path.isfile(zh_fp):
+                    with open(zh_fp, encoding="utf-8", errors="replace") as f_zh:
+                        zh_map = parse_ftb_lang_snbt(f_zh.read())
+                else:
+                    zh_map = {}
 
                 f_tot = f_zh = f_tm = f_miss = 0
                 for k, v in en_map.items():
@@ -440,7 +445,8 @@ def scan_ftb_quests(
                     continue
                 fp = os.path.join(r, fn)
                 rel = os.path.relpath(fp, quests_dir).replace("\\", "/")
-                txt = open(fp, encoding="utf-8", errors="replace").read()
+                with open(fp, encoding="utf-8", errors="replace") as f_src:
+                    txt = f_src.read()
                 spans = extract_snbt_spans(txt, rel)
                 f_tot = f_zh = f_tm = f_miss = 0
                 for sp in spans:
@@ -511,8 +517,13 @@ def convert_ftb_cn_to_tw(
             rel = os.path.relpath(cn_fp, cn_root).replace("\\", "/")
             tw_fp = os.path.join(tw_root, rel.replace("/", os.sep))
 
-            cn_map = parse_ftb_lang_snbt(open(cn_fp, encoding="utf-8", errors="replace").read())
-            tw_map = parse_ftb_lang_snbt(open(tw_fp, encoding="utf-8", errors="replace").read()) if os.path.isfile(tw_fp) else {}
+            with open(cn_fp, encoding="utf-8", errors="replace") as f_cn:
+                cn_map = parse_ftb_lang_snbt(f_cn.read())
+            if os.path.isfile(tw_fp):
+                with open(tw_fp, encoding="utf-8", errors="replace") as f_tw:
+                    tw_map = parse_ftb_lang_snbt(f_tw.read())
+            else:
+                tw_map = {}
 
             changed = False
             for k, v in cn_map.items():
@@ -715,8 +726,13 @@ def apply_ftb_translations(
             if not os.path.isfile(en_fp):
                 continue
             zh_fp = os.path.join(zh_root, rel.replace("/", os.sep))
-            en_map = parse_ftb_lang_snbt(open(en_fp, encoding="utf-8", errors="replace").read())
-            zh_map = parse_ftb_lang_snbt(open(zh_fp, encoding="utf-8", errors="replace").read()) if os.path.isfile(zh_fp) else {}
+            with open(en_fp, encoding="utf-8", errors="replace") as f_en:
+                en_map = parse_ftb_lang_snbt(f_en.read())
+            if os.path.isfile(zh_fp):
+                with open(zh_fp, encoding="utf-8", errors="replace") as f_zh:
+                    zh_map = parse_ftb_lang_snbt(f_zh.read())
+            else:
+                zh_map = {}
 
             changed = False
             for k, en_v in en_map.items():
@@ -773,7 +789,8 @@ def apply_ftb_translations(
             if not os.path.isfile(fp):
                 continue
             orig_backup = backup_file_if_needed(instance_dir, fp)
-            src_text = open(orig_backup, encoding="utf-8", errors="replace").read()
+            with open(orig_backup, encoding="utf-8", errors="replace") as f_bk:
+                src_text = f_bk.read()
             spans = extract_snbt_spans(src_text, rel)
             valid_map: dict[str, str] = {}
             for sp in spans:

@@ -1,4 +1,7 @@
 {
   "commands.config.getwithtype": "%s 的 %s 类型配置位于 %s",
-  "commands.config.noconfig": "未找到 %s 的 %s 类型配置"
+  "commands.config.noconfig": "未找到 %s 的 %s 类型配置",
+  "neoforge.configuration.uitext.breadcrumb.order": "%1$s %2$s %3$s",
+  "neoforge.configuration.uitext.breadcrumb.separator": ">",
+  "neoforge.configuration.uitext.longstring": "此值过长，无法在界面中编辑。请在配置文件中进行编辑。"
 }

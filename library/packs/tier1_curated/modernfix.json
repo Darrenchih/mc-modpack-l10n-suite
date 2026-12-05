@@ -28,7 +28,9 @@
   "modernfix.option.mixin.perf.ingredient_item_deduplication": "在包含大量配方的整合包中，通过共享相同的配方材料而非为每个配方单独存储一份副本来减少内存占用。如果配方开始要求错误的物品或数量，请尝试禁用此选项。",
   "modernfix.option.mixin.perf.memoize_creative_tab_build": "以兼容 JEI/EMI 等模组时序要求的方式，改进原版现有的创造模式标签页内容缓存机制。这可以减轻在整合包中首次打开创造模式物品栏时的卡顿。",
   "modernfix.option.mixin.perf.potential_spawns_alloc": "优化用于查找潜在可生成生物的 Forge 事件。当没有模组修改潜在生成列表时，可减少内存分配以及重建加权列表的开销。",
+  "modernfix.option.mixin.perf.release_protochunks": "在仅含原初区块（protochunk）的持有者空闲一段时间后将其挂起，释放生成期 Future，从而降低区块加载与世界穿梭时的内存压力。",
   "modernfix.option.mixin.perf.ticking_chunk_alloc": "优化原版中的区块刻（chunk ticking）逻辑，以减少内存分配。",
   "modernfix.option.mixin.perf.worldgen_allocation": "优化原版中的部分世界生成逻辑，以减少对象分配。",
+  "modernfix.option.no_description": "当前语言下没有 %s 的可用描述。",
   "modernfix.redirector_installed": "ModernFix 检测到已安装 Redirector。已知 Redirector 会引发许多难以排查的奇怪问题，强烈建议将其移除。"
 }

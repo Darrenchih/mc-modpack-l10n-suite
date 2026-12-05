@@ -41,6 +41,18 @@
   "chefsdelight.config.taiga_cook_house": "针叶林厨师小屋",
   "chefsdelight.config.taiga_cook_house.tooltip": "厨师小屋在针叶林村庄房屋池中的权重（生成概率）。0 = 禁用。默认：1。",
   "chefsdelight.config.title": "厨师乐事配置",
+  "chefsdelight.configuration.desert_chef_house": "沙漠主厨小屋",
+  "chefsdelight.configuration.desert_cook_house": "沙漠厨师小屋",
+  "chefsdelight.configuration.plains_chef_house": "平原主厨小屋",
+  "chefsdelight.configuration.plains_cook_house": "平原厨师小屋",
+  "chefsdelight.configuration.savanna_chef_house": "热带草原主厨小屋",
+  "chefsdelight.configuration.savanna_cook_house": "热带草原厨师小屋",
+  "chefsdelight.configuration.snowy_chef_house": "雪地主厨小屋",
+  "chefsdelight.configuration.snowy_cook_house": "雪地厨师小屋",
+  "chefsdelight.configuration.taiga_chef_house": "针叶林主厨小屋",
+  "chefsdelight.configuration.taiga_cook_house": "针叶林厨师小屋",
+  "chefsdelight.configuration.title": "厨师乐事配置",
+  "chefsdelight.configuration.village_house_weights": "村庄房屋权重",
   "entity.minecraft.villager.chef": "主厨",
   "entity.minecraft.villager.cook": "厨师"
 }

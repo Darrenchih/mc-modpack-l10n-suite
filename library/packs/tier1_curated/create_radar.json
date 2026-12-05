@@ -1,0 +1,12 @@
+{
+  "block.create_radar.network_filterer": "网络过滤器控制器",
+  "create_radar.data_link.link_to_monitor": "链接至显示器或火炮底座",
+  "create_radar.monitor_coords": "(X: %1$s; Y: %2$s; Z: %3$s)",
+  "create_radar.network_filter.filter_removed": "已从网络移除过滤器！",
+  "create_radar.network_filter.invalid": "无效物品！",
+  "create_radar.network_filter.invalid_block": "不是网络方块",
+  "create_radar.network_filter.success": "已成功将过滤器添加至网络！",
+  "create_radar.network_filter.valid_block": "已绑定至网络！",
+  "display_link.set": "目标已设置",
+  "display_link.success": "成功！"
+}

@@ -756,6 +756,17 @@
             <span data-i18n="btnSyncCfpa">同步 CFPA 社区库</span>
           </button>
         </div>
+        <div class="cmd-bar" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border)">
+          <span style="font-size:12px;font-weight:600;color:var(--text-secondary)" data-i18n="lblHotfix">社区热修补丁包 (.mcl10n-patch.zip)</span>
+          <input id="patchName" class="input" style="width:170px" type="text" data-i18n-ph="patchNamePh" placeholder="补丁名（如 Tensura-Fix）" />
+          <button class="btn" onclick="exportHotfixPatch()">
+            <svg class="ic"><use href="#ic-package"/></svg>
+            <span data-i18n="btnExportPatch">导出自定义热修补丁</span>
+          </button>
+          <input id="patchZipPath" class="input grow mono" type="text" data-i18n-ph="patchZipPh" placeholder="选择他人分享的 .mcl10n-patch.zip 路径..." />
+          <button class="btn" onclick="pickPatchFile()" data-i18n="btnBrowse">浏览</button>
+          <button class="btn btn-primary" onclick="importHotfixPatch()" data-i18n="btnImportPatch">校验并导入补丁</button>
+        </div>
       </div>
 
       <div class="table-panel">
@@ -880,6 +891,11 @@ const I18N = {
     ingestPh: '本地已翻译好的 <namespace>.json 目录路径',
     optIngestUser: '导入至用户/AI自定义库', optIngestT1: '导入至 Tier 1 精校库',
     btnIngest: '校验并导入', btnSyncCfpa: '同步 CFPA 社区库',
+    lblHotfix: '社区热修补丁 (.mcl10n-patch.zip)', patchNamePh: '补丁名（如 Tensura-Fix）',
+    btnExportPatch: '导出自定义热修补丁', patchZipPh: '选择他人分享的 .mcl10n-patch.zip 路径...',
+    btnImportPatch: '校验并导入补丁',
+    toastPatchExport: (zp, cn, tw) => `已导出 SHA-256 社区热修补丁：简中 ${cn} 条 · 繁中 ${tw} 条 → ${zp}`,
+    toastPatchImport: (name, cn, tw, rej) => `已安全导入社区补丁「${name}」：简中 +${cn} 条 · 繁中 +${tw} 条（拦截 ${rej}）`,
     modSearchPh: '检索外部翻译库已支持的模组命名空间...',
     thCatNs: '模组命名空间', thCnt: '词条数', thSrc: '来源',
     hDisambig: '一词多义分流规则（严禁机翻直翻）', thPolyEn: '英文多义词', thPolyMap: '按语境分流译法',
@@ -957,6 +973,11 @@ const I18N = {
     ingestPh: '本機已翻譯好的 <namespace>.json 目錄路徑',
     optIngestUser: '匯入至使用者/AI自訂庫', optIngestT1: '匯入至 Tier 1 精校庫',
     btnIngest: '校驗並匯入', btnSyncCfpa: '同步 CFPA 社群庫',
+    lblHotfix: '社群熱修補丁 (.mcl10n-patch.zip)', patchNamePh: '補丁名（如 Tensura-Fix）',
+    btnExportPatch: '匯出自訂熱修補丁', patchZipPh: '選擇他人分享的 .mcl10n-patch.zip 路徑...',
+    btnImportPatch: '校驗並匯入補丁',
+    toastPatchExport: (zp, cn, tw) => `已匯出 SHA-256 社群熱修補丁：簡中 ${cn} 條 · 繁中 ${tw} 條 → ${zp}`,
+    toastPatchImport: (name, cn, tw, rej) => `已安全匯入社群補丁「${name}」：簡中 +${cn} 條 · 繁中 +${tw} 條（攔截 ${rej}）`,
     modSearchPh: '檢索外部翻譯庫已支援的模組命名空間...',
     thCatNs: '模組命名空間', thCnt: '詞條數', thSrc: '來源',
     hDisambig: '一詞多義分流規則（嚴禁機翻直翻）', thPolyEn: '英文多義詞', thPolyMap: '依語境分流譯法',
@@ -1455,6 +1476,27 @@ async function ingestCurated() {
   try {
     const d = await api('/api/ingest-curated', {from_dir: dir, target_tier});
     addLog(`${d.tier}: +${d.namespaces_ingested} / ${d.total_keys}`);
+    await loadRegistry();
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function pickPatchFile() {
+  const d = await api('/api/pick-file', {title: 'Hotfix Patch (.zip)'});
+  if (d.path) document.getElementById('patchZipPath').value = d.path;
+}
+async function exportHotfixPatch() {
+  const patch_name = document.getElementById('patchName').value.trim() || 'Community-Hotfix';
+  try {
+    const d = await api('/api/patch/export', {patch_name});
+    const st = d.manifest.stats;
+    addLog(t('toastPatchExport', d.output_zip, st.zh_cn.keys, st.zh_tw.keys));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function importHotfixPatch() {
+  const patch_zip = document.getElementById('patchZipPath').value.trim();
+  if (!patch_zip) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/patch/import', {patch_zip, overwrite: true});
+    addLog(t('toastPatchImport', d.patch_name, d.imported_cn_keys, d.imported_tw_keys, (d.rejected || []).length), (d.rejected || []).length ? 'warn' : 'ok');
     await loadRegistry();
   } catch (e) { addLog(e.message, 'err'); }
 }

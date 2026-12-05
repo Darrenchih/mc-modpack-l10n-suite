@@ -1,0 +1,20 @@
+{
+  "attribute.envirocore.dimensional": "维度",
+  "attribute.envirocore.interdimensional": "次元",
+  "block.envirocore.creative_energy_source": "创造能量源",
+  "block.envirocore.dimensional_modifier": "维度修饰符",
+  "block.envirocore.interdimensional_modifier": "跨维度修饰符",
+  "block.envirocore.null_io": "空 I/O",
+  "info.envirocore.endcrystalminer": "由末地维度中的晶体采掘机获取。",
+  "info.envirocore.mica": "由末地或下界维度中的资源/岩石资源采掘机获取。",
+  "item.envirocore.crystal_lens": "水晶透镜",
+  "jei.envirocore.lens_grinder.title": "透镜磨制机",
+  "jei.envirocore.memory_programmer.title": "内存编程器",
+  "jei.envirocore.void_miner.title": "虚空矿工",
+  "label.envirocore.dragonimmune": "免疫末影龙",
+  "label.envirocore.emptymodifier": "修饰符不包含任何属性，请在组装机中合成",
+  "label.envirocore.focus_lens": "透镜",
+  "label.envirocore.stacksize": "堆叠数量",
+  "label.envirocore.stored": "已存储",
+  "label.envirocore.witherimmune": "免疫凋灵"
+}

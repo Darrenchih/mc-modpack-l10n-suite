@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "library_name": "MC Verified Localization Library (mc-l10n-library)",
-  "updated_at": "2026-12-04T10:47:47",
+  "updated_at": "2026-12-04T23:07:54",
   "priority_order": [
     "user_custom",
     "tier1_curated",
@@ -58,9 +58,9 @@
           "status": "VERIFIED_PASS"
         },
         "ali": {
-          "keys": 4,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 47,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "alshanex_familiars": {
@@ -88,9 +88,9 @@
           "status": "VERIFIED_PASS"
         },
         "aquamirae": {
-          "keys": 36,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 105,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "armor_of_remnants": {
@@ -172,9 +172,9 @@
           "status": "VERIFIED_PASS"
         },
         "bettermineshafts": {
-          "keys": 119,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 178,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "bettermodsbutton": {
@@ -202,9 +202,9 @@
           "status": "VERIFIED_PASS"
         },
         "bhmenu": {
-          "keys": 57,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 58,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "biomeswevegone": {
@@ -226,9 +226,9 @@
           "status": "VERIFIED_PASS"
         },
         "born_in_chaos_v1": {
-          "keys": 868,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 870,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "bosses_of_mass_destruction": {
@@ -280,9 +280,9 @@
           "status": "VERIFIED_PASS"
         },
         "certain_questing_additions": {
-          "keys": 12,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 26,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "charmofundying": {
@@ -328,9 +328,9 @@
           "status": "VERIFIED_PASS"
         },
         "create": {
-          "keys": 18,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 202,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "create_alexscaves_compat": {
@@ -466,9 +466,9 @@
           "status": "VERIFIED_PASS"
         },
         "example_mod": {
-          "keys": 16,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 30,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "extrabounties": {
@@ -484,9 +484,9 @@
           "status": "VERIFIED_PASS"
         },
         "fancymenu": {
-          "keys": 1,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 55,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "fantasy_armor": {
@@ -538,9 +538,9 @@
           "status": "VERIFIED_PASS"
         },
         "fragmentum": {
-          "keys": 1,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 18,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "ftbchunks": {
@@ -556,9 +556,9 @@
           "status": "VERIFIED_PASS"
         },
         "ftbquests": {
-          "keys": 176,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 187,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "ftbteams": {
@@ -664,9 +664,9 @@
           "status": "VERIFIED_PASS"
         },
         "iris": {
-          "keys": 6,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 7,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "irons_spellbooks": {
@@ -694,9 +694,9 @@
           "status": "VERIFIED_PASS"
         },
         "jadeaddons": {
-          "keys": 36,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 38,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "jadecolonies": {
@@ -754,9 +754,9 @@
           "status": "VERIFIED_PASS"
         },
         "loot_journal": {
-          "keys": 2,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 40,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "lootbeams": {
@@ -778,15 +778,15 @@
           "status": "VERIFIED_PASS"
         },
         "midnightlib": {
-          "keys": 6,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "minecells": {
-          "keys": 44,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 52,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "minecolonies": {
@@ -838,9 +838,9 @@
           "status": "VERIFIED_PASS"
         },
         "modernfix": {
-          "keys": 32,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 34,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "moonlight": {
@@ -862,9 +862,9 @@
           "status": "VERIFIED_PASS"
         },
         "mowziesmobs": {
-          "keys": 12,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 17,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "multipiston": {
@@ -880,9 +880,9 @@
           "status": "VERIFIED_PASS"
         },
         "mynethersdelight": {
-          "keys": 2,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 50,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "neruina": {
@@ -976,9 +976,9 @@
           "status": "VERIFIED_PASS"
         },
         "quark": {
-          "keys": 5,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "realmrpg_demons": {
@@ -1006,9 +1006,9 @@
           "status": "VERIFIED_PASS"
         },
         "resourcepackoverrides": {
-          "keys": 9,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 12,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "runiclib": {
@@ -1066,9 +1066,9 @@
           "status": "VERIFIED_PASS"
         },
         "sodium": {
-          "keys": 201,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 248,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "sodiumdynamiclights": {
@@ -1090,9 +1090,9 @@
           "status": "VERIFIED_PASS"
         },
         "sophisticatedcore": {
-          "keys": 11,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 27,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "sophisticatedstorage": {
@@ -1114,9 +1114,9 @@
           "status": "VERIFIED_PASS"
         },
         "spyglass_improvements": {
-          "keys": 17,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 21,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "structure_gel": {
@@ -1168,9 +1168,9 @@
           "status": "VERIFIED_PASS"
         },
         "toms_storage": {
-          "keys": 4,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
+          "keys": 26,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "transmog": {
@@ -1264,9 +1264,9 @@
           "status": "VERIFIED_PASS"
         },
         "distanthorizons": {
-          "keys": 444,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
+          "keys": 487,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "drippyloadingscreen": {
@@ -1306,15 +1306,15 @@
           "status": "VERIFIED_PASS"
         },
         "fastquit": {
-          "keys": 13,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
+          "keys": 14,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "forgeconfigapiport": {
-          "keys": 2,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
+          "keys": 5,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "inventoryprofilesnext": {
@@ -1324,9 +1324,9 @@
           "status": "VERIFIED_PASS"
         },
         "jei": {
-          "keys": 371,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
+          "keys": 372,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "lambdynlights": {
@@ -1366,9 +1366,9 @@
           "status": "VERIFIED_PASS"
         },
         "particlerain": {
-          "keys": 25,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
+          "keys": 108,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "presencefootsteps": {
@@ -1396,9 +1396,9 @@
           "status": "VERIFIED_PASS"
         },
         "shulkerboxtooltip": {
-          "keys": 3,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "xaerobetterpvp": {
@@ -1456,9 +1456,9 @@
           "status": "VERIFIED_PASS"
         },
         "chefsdelight": {
-          "keys": 44,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 56,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "chloride": {
@@ -1468,15 +1468,15 @@
           "status": "VERIFIED_PASS"
         },
         "clienttweaks": {
-          "keys": 99,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 142,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "cobblenav": {
-          "keys": 70,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 168,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "craftingtweaks": {
@@ -1522,9 +1522,9 @@
           "status": "VERIFIED_PASS"
         },
         "dynamictrees": {
-          "keys": 6,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 54,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "emi_loot": {
@@ -1582,9 +1582,9 @@
           "status": "VERIFIED_PASS"
         },
         "gravestone": {
-          "keys": 1,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "guardvillagers": {
@@ -1630,9 +1630,9 @@
           "status": "VERIFIED_PASS"
         },
         "mcwbridges": {
-          "keys": 7,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 18,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "mcwwindows": {
@@ -1678,9 +1678,9 @@
           "status": "VERIFIED_PASS"
         },
         "polytone": {
-          "keys": 3,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 106,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "railways": {
@@ -1738,15 +1738,15 @@
           "status": "VERIFIED_PASS"
         },
         "spartanshields": {
-          "keys": 104,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 141,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "spartanweaponry": {
-          "keys": 15,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 254,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "stendhal": {
@@ -1774,15 +1774,15 @@
           "status": "VERIFIED_PASS"
         },
         "tipsmod": {
-          "keys": 1,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 18,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "travelersbackpack": {
-          "keys": 23,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "User_Listed_Unlocalized_24Main_Plus_Utility_Mods",
+          "keys": 33,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "ukus-armor-hud": {
@@ -1906,9 +1906,9 @@
           "status": "VERIFIED_PASS"
         },
         "artifacts": {
-          "keys": 26,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 88,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "astralsorcery": {
@@ -2194,9 +2194,9 @@
           "status": "VERIFIED_PASS"
         },
         "gateways": {
-          "keys": 9,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 31,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "generatorgalore": {
@@ -2674,9 +2674,9 @@
           "status": "VERIFIED_PASS"
         },
         "sodium-extra": {
-          "keys": 40,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
+          "keys": 42,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         },
         "stepcrafter": {
@@ -5017,6 +5017,1146 @@
           "keys": 188,
           "mc_version": "1.10.2-1.21.1",
           "source": "World_Top20_Modpacks_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "advgenerators": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "alchemistry": {
+          "keys": 26,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "alloy_forgery": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "ancientbeasts": {
+          "keys": 311,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "ancientspellcraft": {
+          "keys": 827,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "angelring": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "archers": {
+          "keys": 16,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "atmadditions": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "backpacked": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "baconators": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "bakery": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "bambooeverything": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "bdlib": {
+          "keys": 14,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "betterarcheology": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "betterblockentities": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "betternether": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "bitdrawers": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "bloodmagic": {
+          "keys": 164,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "bloodmagicguide": {
+          "keys": 34,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "blue_skies": {
+          "keys": 57,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "botania": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "buildcraft": {
+          "keys": 35,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "buildersaddition": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "byg": {
+          "keys": 8,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "carrots": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "cartographer": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "cavern": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "champions": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "charm": {
+          "keys": 8,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "chemlib": {
+          "keys": 44,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "cobblecuisine": {
+          "keys": 525,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "cofh_core": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "colossalchests": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "compatskills": {
+          "keys": 8,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "crabbersdelight": {
+          "keys": 29,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "create_radar": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "creativecrafter": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "culinaryconstruct": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "customnpcs": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "cyclic": {
+          "keys": 16,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "cyclicmagic": {
+          "keys": 8,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "debugify": {
+          "keys": 22,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "decorative_blocks": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "deepresonance": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "diet": {
+          "keys": 26,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "ding": {
+          "keys": 12,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "disenchanter": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "doapi": {
+          "keys": 18,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dragonmounts": {
+          "keys": 17,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dropthemeat": {
+          "keys": 20,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dsurround": {
+          "keys": 36,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dtbop": {
+          "keys": 16,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dttraverse": {
+          "keys": 7,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dungeontactics": {
+          "keys": 138,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "dustydecorations": {
+          "keys": 677,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "ebwizardry": {
+          "keys": 110,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "embers": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "enchanted": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "endrem": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "enlightened_end": {
+          "keys": 217,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "ensorcellation": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "envirocore": {
+          "keys": 18,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "everycomp": {
+          "keys": 282,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "exchangers": {
+          "keys": 12,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "fairylights": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "findme": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "firstaid": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "fishingmadebetter": {
+          "keys": 80,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "fpsreducer": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "ftbic": {
+          "keys": 84,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "galosphere": {
+          "keys": 96,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "geckolib3": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "golems": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "grapplemod": {
+          "keys": 39,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "hammercore": {
+          "keys": 21,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "hatchery": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "hexcasting": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "immersiveengineering": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "immersivepetroleum": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "indlog": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "infernalexp": {
+          "keys": 29,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "inmis": {
+          "keys": 66,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "interiors": {
+          "keys": 40,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "inventoryessentials": {
+          "keys": 23,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "inventorypets": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "invmove_compat": {
+          "keys": 13,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "jeed": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "journeymap": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "jumbofurnace": {
+          "keys": 7,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "kibe": {
+          "keys": 14,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "levelup2": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "loottweaker": {
+          "keys": 5,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "lost_aether": {
+          "keys": 19,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "magistuarmory": {
+          "keys": 200,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mantle": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mcdw": {
+          "keys": 33,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "metalbarrels": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mightyarchitect": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mobends": {
+          "keys": 23,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "modmenu": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "modularrouters": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "moreminecarts": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mospells": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mujmajnkraftsbettersurvival": {
+          "keys": 49,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mystcraft": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mysticalmechanics": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mythicbotany": {
+          "keys": 5,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "mythicbotany_lexicon": {
+          "keys": 88,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "naturalist": {
+          "keys": 353,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "neoncraft2": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "netherex": {
+          "keys": 12,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "nomowanderer": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "nourished_nether": {
+          "keys": 40,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "nuclearcraft": {
+          "keys": 1090,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "openblocks": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "openterraingenerator": {
+          "keys": 23,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "orelib": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "overloaded": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "oxidized": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "packmenu": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "paraglider": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "parry": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "pedestals": {
+          "keys": 54,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "platforms": {
+          "keys": 15,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "pmmo": {
+          "keys": 8,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "potioncore": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "progressivebosses": {
+          "keys": 17,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "projecte": {
+          "keys": 37,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "projectintelligence": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "psi": {
+          "keys": 11,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "puffish_attributes": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "radenchants": {
+          "keys": 60,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "randomloot": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "randompatches": {
+          "keys": 129,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "randomtweaks": {
+          "keys": 27,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "reacharound": {
+          "keys": 27,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "realfilingcabinet": {
+          "keys": 5,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "reccomplex": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "reeses-sodium-options": {
+          "keys": 86,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "resourcefulbees": {
+          "keys": 267,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "revampedwolf": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "rogues": {
+          "keys": 8,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "roots": {
+          "keys": 97,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "rscircuits": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "rustic": {
+          "keys": 92,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "scanner": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "sgjourney": {
+          "keys": 208,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "shetiphiancore": {
+          "keys": 58,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "simpleplanes": {
+          "keys": 23,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "simplyjetpacks": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "somanyenchantments": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "soot": {
+          "keys": 90,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "stalwart_dungeons": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "storagedrawers": {
+          "keys": 12,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "storagenetwork": {
+          "keys": 11,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "structurecompass": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tcomplement": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tconstruct": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "terraforged": {
+          "keys": 15,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tesseract": {
+          "keys": 17,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tetra": {
+          "keys": 456,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "thaumicaugmentation": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "thaumicwonders": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "thermal_extra": {
+          "keys": 18,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tiered": {
+          "keys": 230,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "titanium": {
+          "keys": 20,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "titles": {
+          "keys": 14,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tropicraft": {
+          "keys": 15,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "tumbleweed": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "twigs": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "uniquebase": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "uniquecrops": {
+          "keys": 6,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "uniquee": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "uniqueebattle": {
+          "keys": 20,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "untamedwilds": {
+          "keys": 41,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "usefulbackpacks": {
+          "keys": 26,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "uteamcore": {
+          "keys": 4,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "vampirismguide": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "vt": {
+          "keys": 528,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "wands": {
+          "keys": 270,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "wanionlib": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "waterdripsound": {
+          "keys": 11,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "wearablebackpacks": {
+          "keys": 15,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "weeping_angels": {
+          "keys": 9,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "whatareyouvotingfor": {
+          "keys": 10,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "windchimes": {
+          "keys": 2,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "wizards": {
+          "keys": 30,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "worldutils": {
+          "keys": 3,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "xlfoodmod": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
+          "status": "VERIFIED_PASS"
+        },
+        "xpbook": {
+          "keys": 1,
+          "mc_version": "1.10.2-1.21.1",
+          "source": "World_Top20_Incremental_Curated",
           "status": "VERIFIED_PASS"
         }
       }

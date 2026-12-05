@@ -1,0 +1,7 @@
+{
+  "loottweaker.config.warnings.category": "警告",
+  "loottweaker.config.warnings.deprecation": "弃用提示",
+  "loottweaker.config.warnings.newTableMinecraftNamespace": "newTable() Minecraft 命名空间",
+  "loottweaker.config.workarounds.category": "变通方案",
+  "loottweaker.config.workarounds.forceInitClasses": "强制初始化的类"
+}

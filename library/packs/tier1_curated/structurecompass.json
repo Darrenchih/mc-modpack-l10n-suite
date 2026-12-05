@@ -1,0 +1,6 @@
+{
+  "_comment": "快捷键",
+  "structurecompass.locate.structure_prohibited": "你没有权限定位此结构",
+  "structurecompass.screen.selection.selected": "已选择结构，右键点击指南针即可定位",
+  "structurecompass.structure.locating": "正在尝试定位 %s，请稍候..."
+}

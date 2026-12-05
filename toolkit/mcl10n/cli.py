@@ -9,6 +9,7 @@ import os
 from . import __version__
 from .cfpa import ensure_cfpa_packs, load_cfpa_corpus, match_cfpa_for_namespace
 from .ftbquests import apply_ftb_translations, convert_ftb_cn_to_tw, export_ftb_ai_task_bundle, scan_ftb_quests
+from .hotfix import export_hotfix_patch, import_hotfix_patch, inspect_hotfix_patch
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .popular_crawler import crawl_popular_mods
 from .registry import VerifiedModRegistry, resolve_default_library_dir, save_toolkit_library_path
@@ -296,6 +297,41 @@ def cmd_ftb_apply(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_export_patch(args: argparse.Namespace) -> int:
+    """Export user custom zh_cn / zh_tw overrides into a SHA-256 verified community hotfix patch zip."""
+    reg = VerifiedModRegistry(args.library)
+    ns_list = [x.strip() for x in args.namespaces.split(",") if x.strip()] if args.namespaces else None
+    res = export_hotfix_patch(
+        reg,
+        args.output_zip,
+        patch_name=args.name,
+        author=args.author,
+        description=args.description,
+        namespaces=ns_list,
+        include_tier1_if_named=args.include_tier1,
+    )
+    st = res["manifest"]["stats"]
+    print(f"已导出社区热修补丁包: {res['output_zip']} ({res['size_bytes']/1024:.1f} KB)")
+    print(f"  zh_cn: {st['zh_cn']['namespaces']} 模组 / {st['zh_cn']['keys']} 条 | zh_tw: {st['zh_tw']['namespaces']} 模组 / {st['zh_tw']['keys']} 条")
+    return 0
+
+
+def cmd_import_patch(args: argparse.Namespace) -> int:
+    """Verify SHA-256 integrity and safely merge a community hotfix patch into packs/user_custom*."""
+    reg = VerifiedModRegistry(args.library)
+    if args.inspect_only:
+        info = inspect_hotfix_patch(args.patch_zip)
+        print(json.dumps(info, ensure_ascii=False, indent=2))
+        return 0 if info["valid_integrity"] else 1
+    res = import_hotfix_patch(reg, args.patch_zip, overwrite_existing=not args.no_overwrite)
+    print(
+        f"社区热修补丁导入完成 ({res['patch_name']}): "
+        f"zh_cn +{res['imported_cn_namespaces']} 模组/{res['imported_cn_keys']} 条 | "
+        f"zh_tw +{res['imported_tw_namespaces']} 模组/{res['imported_tw_keys']} 条 | 拦截 {len(res['rejected'])} 条"
+    )
+    return 0
+
+
 def cmd_serve(args: argparse.Namespace) -> int:
     from .web_ui import run_server
     run_server(host=args.host, port=args.port, open_browser=not args.no_browser)
@@ -403,6 +439,21 @@ def build_parser() -> argparse.ArgumentParser:
     s_ftb3.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标语言 (zh_cn / zh_tw)")
     s_ftb3.add_argument("--no-tm", action="store_true", help="不写入跨包翻译记忆库")
     s_ftb3.set_defaults(func=cmd_ftb_apply)
+
+    s_ep = sub.add_parser("export-patch", help="将自定义精校词条导出为带 SHA-256 校验的社区热修补丁包 (.mcl10n-patch.zip)")
+    s_ep.add_argument("-o", "--output-zip", required=True, help="输出补丁 zip 路径")
+    s_ep.add_argument("--name", default="Community Hotfix Patch", help="补丁名称")
+    s_ep.add_argument("--author", default="", help="作者名")
+    s_ep.add_argument("--description", default="", help="补丁说明")
+    s_ep.add_argument("--namespaces", default="", help="可选：逗号分隔的模组命名空间过滤")
+    s_ep.add_argument("--include-tier1", action="store_true", help="当指定 --namespaces 时，若 user_custom 无记录则从 Tier 1 导出")
+    s_ep.set_defaults(func=cmd_export_patch)
+
+    s_ip = sub.add_parser("import-patch", help="校验 SHA-256 与繁简纯度并安全导入社区热修补丁包至 user_custom")
+    s_ip.add_argument("patch_zip", help="社区热修补丁 .zip 路径")
+    s_ip.add_argument("--inspect-only", action="store_true", help="仅预览和校验完整性，不写入本地库")
+    s_ip.add_argument("--no-overwrite", action="store_true", help="不覆盖本地 user_custom 中已存在的同名键")
+    s_ip.set_defaults(func=cmd_import_patch)
 
     s6 = sub.add_parser("serve", help=f"启动本地浏览器可视化汉化工作台 (v{__version__})")
     s6.add_argument("--host", default="127.0.0.1")
