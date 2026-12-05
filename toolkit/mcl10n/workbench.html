@@ -1,42 +1,168 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="lapis">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="MCL10N — Minecraft 整合包本地化工程工作台：白名单校验、FTB 任务书、可视化词条精校、静态 QA 体检与双语资源包构建。" />
+<meta name="description" content="MCL10N Studio — Minecraft 整合包本地化工程工作台：白名单校验、FTB 任务书、可视化词条精校、实时 MC Tooltip 预览、静态 QA 体检与双语资源包构建。" />
 <title>MCL10N 汉化工作台</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1419'/%3E%3Cpath d='M16 5 6 10.5v11L16 27l10-5.5v-11L16 5z' fill='none' stroke='%2310b981' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M6 10.5 16 16l10-5.5M16 27V16' fill='none' stroke='%2310b981' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a101d'/%3E%3Cpath d='M16 5 6 10.5v11L16 27l10-5.5v-11L16 5z' fill='none' stroke='%23f0b429' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M6 10.5 16 16l10-5.5M16 27V16' fill='none' stroke='%232dd4bf' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   /* ==========================================================================
-     MCL10N Studio Design System Tokens
-     Palette: Obsidian Basalt + Mineral Emerald + Lapis Cobalt + Warm Amber
-     Contrast floor: WCAG AA >= 4.5:1 across all text & control states
+     MCL10N Studio v4.3.0 — "Lapis Cartographer" Design System
+     3 Distinct Studio Themes:
+       1. lapis   (Default): Deep Lapis Obsidian + Burnished Gold + Mineral Teal
+       2. light   : Swiss Drafting Vellum + Royal Cobalt + Forest Emerald
+       3. emerald : Obsidian Basalt + Mineral Emerald
+     Contrast floor: WCAG AA >= 4.5:1 on every interactive & text pair
      ========================================================================== */
-  :root, [data-theme="dark"] {
+  :root, [data-theme="lapis"] {
     color-scheme: dark;
-    --canvas: #0f1419;
-    --surface-1: #151c24;
-    --surface-2: #1c2530;
-    --surface-3: #24303e;
-    --surface-elevated: #19222d;
+    --canvas: #09101d;
+    --canvas-dot: rgba(148, 163, 184, 0.11);
+    --surface-1: #10192b;
+    --surface-2: #17233b;
+    --surface-3: #20304f;
+    --surface-elevated: #142036;
+    --bevel: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 
-    --border: rgba(148, 163, 184, 0.14);
+    --border: rgba(148, 163, 184, 0.16);
+    --border-strong: rgba(148, 163, 184, 0.30);
+    --border-subtle: rgba(148, 163, 184, 0.09);
+
+    --text: #f1f5f9;
+    --text-secondary: #a9bacf;
+    --text-muted: #7f95b2;
+
+    --accent: #f0b429;
+    --accent-hover: #f7c948;
+    --accent-active: #d99b16;
+    --accent-fg: #0b111e;
+    --accent-tint: rgba(240, 180, 41, 0.14);
+    --accent-border: rgba(240, 180, 41, 0.38);
+
+    --ok: #2dd4bf;
+    --ok-tint: rgba(45, 212, 191, 0.14);
+    --ok-border: rgba(45, 212, 191, 0.36);
+
+    --info: #38bdf8;
+    --info-tint: rgba(56, 189, 248, 0.14);
+    --info-border: rgba(56, 189, 248, 0.34);
+
+    --warn: #fb923c;
+    --warn-tint: rgba(251, 146, 60, 0.15);
+    --warn-border: rgba(251, 146, 60, 0.36);
+
+    --danger: #fb7185;
+    --danger-tint: rgba(251, 113, 133, 0.15);
+    --danger-border: rgba(251, 113, 133, 0.38);
+
+    --shadow-panel: 0 4px 16px rgba(3, 7, 18, 0.32);
+    --shadow-pop: 0 18px 44px rgba(2, 6, 23, 0.62);
+    --backdrop: rgba(4, 8, 18, 0.72);
+    --row-hover: rgba(240, 180, 41, 0.055);
+    --rail-glow: linear-gradient(180deg, rgba(240, 180, 41, 0.08) 0%, rgba(16, 25, 43, 0) 140px);
+
+    --font-sans: "IBM Plex Sans", "PingFang TC", "Microsoft JhengHei", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+
+    --r-sm: 5px;
+    --r-md: 8px;
+    --r-lg: 12px;
+    --r-pill: 999px;
+
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-fast: 140ms;
+    --dur-med: 240ms;
+    --header-h: 58px;
+    --sidebar-w: 262px;
+  }
+
+  [data-theme="light"] {
+    color-scheme: light;
+    --canvas: #eef2f7;
+    --canvas-dot: rgba(15, 23, 42, 0.08);
+    --surface-1: #ffffff;
+    --surface-2: #e7edf5;
+    --surface-3: #d8e2ee;
+    --surface-elevated: #ffffff;
+    --bevel: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    --border: rgba(15, 23, 42, 0.11);
+    --border-strong: rgba(15, 23, 42, 0.24);
+    --border-subtle: rgba(15, 23, 42, 0.07);
+
+    --text: #0f172a;
+    --text-secondary: #3b4c62;
+    --text-muted: #56687f;
+
+    --accent: #1d4ed8;
+    --accent-hover: #1e40af;
+    --accent-active: #1e3a8a;
+    --accent-fg: #ffffff;
+    --accent-tint: rgba(29, 78, 216, 0.10);
+    --accent-border: rgba(29, 78, 216, 0.30);
+
+    --ok: #047857;
+    --ok-tint: rgba(4, 120, 87, 0.10);
+    --ok-border: rgba(4, 120, 87, 0.30);
+
+    --info: #0369a1;
+    --info-tint: rgba(3, 105, 161, 0.10);
+    --info-border: rgba(3, 105, 161, 0.28);
+
+    --warn: #b45309;
+    --warn-tint: rgba(180, 83, 9, 0.11);
+    --warn-border: rgba(180, 83, 9, 0.30);
+
+    --danger: #b91c1c;
+    --danger-tint: rgba(185, 28, 28, 0.10);
+    --danger-border: rgba(185, 28, 28, 0.28);
+
+    --shadow-panel: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --shadow-pop: 0 16px 38px rgba(15, 23, 42, 0.16);
+    --backdrop: rgba(15, 23, 42, 0.42);
+    --row-hover: rgba(29, 78, 216, 0.045);
+    --rail-glow: linear-gradient(180deg, rgba(29, 78, 216, 0.05) 0%, rgba(255, 255, 255, 0) 140px);
+  }
+
+  [data-theme="emerald"] {
+    color-scheme: dark;
+    --canvas: #0d1317;
+    --canvas-dot: rgba(148, 163, 184, 0.09);
+    --surface-1: #131c21;
+    --surface-2: #1a262d;
+    --surface-3: #23333c;
+    --surface-elevated: #172228;
+    --bevel: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+    --border: rgba(148, 163, 184, 0.15);
     --border-strong: rgba(148, 163, 184, 0.28);
     --border-subtle: rgba(148, 163, 184, 0.08);
 
-    --text: #edf2f7;
-    --text-secondary: #a5b4c6;
-    --text-muted: #7f92a8;
+    --text: #edf4f2;
+    --text-secondary: #9fb5b0;
+    --text-muted: #78908b;
 
     --accent: #10b981;
-    --accent-hover: #059669;
-    --accent-active: #047857;
-    --accent-fg: #031912;
+    --accent-hover: #34d399;
+    --accent-active: #059669;
+    --accent-fg: #041a13;
     --accent-tint: rgba(16, 185, 129, 0.14);
     --accent-border: rgba(16, 185, 129, 0.36);
+
+    --ok: #34d399;
+    --ok-tint: rgba(52, 211, 153, 0.14);
+    --ok-border: rgba(52, 211, 153, 0.35);
 
     --info: #60a5fa;
     --info-tint: rgba(96, 165, 250, 0.14);
@@ -50,73 +176,18 @@
     --danger-tint: rgba(248, 113, 113, 0.15);
     --danger-border: rgba(248, 113, 113, 0.36);
 
-    --shadow-pop: 0 12px 32px rgba(0, 0, 0, 0.48);
-    --backdrop: rgba(8, 12, 16, 0.72);
-    --row-hover: rgba(148, 163, 184, 0.06);
-
-    --font-sans: "IBM Plex Sans", "PingFang TC", "Microsoft JhengHei", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
-    --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
-
-    --space-1: 4px;
-    --space-2: 8px;
-    --space-3: 12px;
-    --space-4: 16px;
-    --space-5: 20px;
-    --space-6: 24px;
-
-    --r-sm: 4px;
-    --r-md: 6px;
-    --r-lg: 10px;
-    --r-pill: 999px;
-
-    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-    --dur-fast: 140ms;
-    --dur-med: 220ms;
-    --header-h: 56px;
-    --sidebar-w: 256px;
-  }
-
-  [data-theme="light"] {
-    color-scheme: light;
-    --canvas: #f2f5f8;
-    --surface-1: #ffffff;
-    --surface-2: #e9eff5;
-    --surface-3: #dce5ef;
-    --surface-elevated: #ffffff;
-
-    --border: rgba(15, 23, 42, 0.10);
-    --border-strong: rgba(15, 23, 42, 0.22);
-    --border-subtle: rgba(15, 23, 42, 0.06);
-
-    --text: #0f172a;
-    --text-secondary: #3f4f63;
-    --text-muted: #58697e;
-
-    --accent: #047857;
-    --accent-hover: #065f46;
-    --accent-active: #064e3b;
-    --accent-fg: #ffffff;
-    --accent-tint: rgba(4, 120, 87, 0.10);
-    --accent-border: rgba(4, 120, 87, 0.32);
-
-    --info: #1d4ed8;
-    --info-tint: rgba(29, 78, 216, 0.10);
-    --info-border: rgba(29, 78, 216, 0.28);
-
-    --warn: #b45309;
-    --warn-tint: rgba(180, 83, 9, 0.11);
-    --warn-border: rgba(180, 83, 9, 0.30);
-
-    --danger: #b91c1c;
-    --danger-tint: rgba(185, 28, 28, 0.10);
-    --danger-border: rgba(185, 28, 28, 0.28);
-
-    --shadow-pop: 0 12px 32px rgba(15, 23, 42, 0.14);
-    --backdrop: rgba(15, 23, 42, 0.45);
-    --row-hover: rgba(15, 23, 42, 0.035);
+    --shadow-panel: 0 4px 16px rgba(0, 0, 0, 0.32);
+    --shadow-pop: 0 18px 44px rgba(0, 0, 0, 0.56);
+    --backdrop: rgba(5, 10, 12, 0.72);
+    --row-hover: rgba(16, 185, 129, 0.055);
+    --rail-glow: linear-gradient(180deg, rgba(16, 185, 129, 0.07) 0%, rgba(19, 28, 33, 0) 140px);
   }
 
   *, *::before, *::after { box-sizing: border-box; }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--surface-3) transparent;
+  }
   html, body { height: 100%; margin: 0; }
   body {
     font-family: var(--font-sans);
@@ -134,12 +205,8 @@
   .num { font-variant-numeric: tabular-nums; }
   .mono { font-family: var(--font-mono); }
   .hidden { display: none !important; }
-  .sr-only {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-  }
+  .theme-switching, .theme-switching * { transition: none !important; }
 
-  /* Skip to Content Link (Ship Floor Accessibility) */
   .skip-link {
     position: fixed; top: -48px; left: 16px; z-index: 2000;
     background: var(--accent); color: var(--accent-fg);
@@ -149,13 +216,8 @@
   }
   .skip-link:focus { top: 12px; outline: 2px solid var(--text); outline-offset: 2px; }
 
-  /* Global Keyboard Focus Ring */
-  :focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-  /* Uniform Stroke Icons */
   svg.ic {
     width: 16px; height: 16px; stroke: currentColor; fill: none;
     stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0;
@@ -164,14 +226,14 @@
   svg.ic-lg { width: 18px; height: 18px; }
 
   kbd {
-    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
-    padding: 1px 5px; border-radius: var(--r-sm);
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    padding: 1px 6px; border-radius: var(--r-sm);
     background: var(--surface-2); border: 1px solid var(--border-strong);
-    color: var(--text-secondary);
+    color: var(--text-secondary); line-height: 1.4;
   }
 
   /* ==========================================================================
-     App Shell Layout
+     App Shell
      ========================================================================== */
   .app-shell {
     display: grid;
@@ -183,7 +245,7 @@
 
   /* Left Navigation Rail */
   .sidebar {
-    background: var(--surface-1);
+    background: var(--rail-glow), var(--surface-1);
     border-right: 1px solid var(--border);
     display: flex; flex-direction: column;
     min-height: 0; user-select: none;
@@ -197,28 +259,31 @@
   }
   .brand-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
   .brand-mark {
-    width: 28px; height: 28px; border-radius: var(--r-md);
+    width: 32px; height: 32px; border-radius: var(--r-md);
     background: var(--accent-tint); border: 1px solid var(--accent-border);
     color: var(--accent); display: grid; place-items: center; flex-shrink: 0;
+    box-shadow: var(--bevel);
   }
-  .brand-name { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
+  .brand-titles { display: flex; flex-direction: column; min-width: 0; }
+  .brand-name { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); line-height: 1.15; }
+  .brand-sub { font-size: 11px; color: var(--text-muted); font-family: var(--font-mono); line-height: 1.2; }
   .ver-tag {
-    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
-    color: var(--text-secondary); background: var(--surface-2);
-    border: 1px solid var(--border); padding: 2px 7px; border-radius: var(--r-sm);
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    color: var(--accent); background: var(--accent-tint);
+    border: 1px solid var(--accent-border); padding: 2px 7px; border-radius: var(--r-pill);
   }
 
-  .nav-scroll { flex: 1; overflow-y: auto; padding: var(--space-3) 10px; }
+  .nav-scroll { flex: 1; overflow-y: auto; padding: var(--space-3) 12px; }
   .nav-group-label {
-    font-size: 11px; font-weight: 600; letter-spacing: 0.05em;
-    color: var(--text-muted); padding: 12px 10px 6px;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.06em;
+    color: var(--text-muted); padding: 14px 10px 6px;
   }
-  .nav-group-label:first-child { padding-top: 4px; }
+  .nav-group-label:first-child { padding-top: 2px; }
 
   .nav-item {
-    width: 100%; min-height: 38px;
+    width: 100%; min-height: 40px;
     display: flex; align-items: center; gap: 10px;
-    padding: 8px 11px; margin-bottom: 3px;
+    padding: 8px 12px; margin-bottom: 4px;
     border-radius: var(--r-md); border: 1px solid transparent;
     background: transparent; color: var(--text-secondary);
     font: inherit; font-size: 13.5px; font-weight: 500; text-align: left;
@@ -232,41 +297,50 @@
   }
   .nav-item.active {
     background: var(--surface-2); color: var(--text); font-weight: 600;
-    border-color: var(--border);
+    border-color: var(--border-strong); box-shadow: var(--bevel);
   }
   .nav-item.active::before {
-    content: ""; position: absolute; left: -1px; top: 7px; bottom: 7px; width: 3px;
+    content: ""; position: absolute; left: -1px; top: 8px; bottom: 8px; width: 3px;
     background: var(--accent); border-radius: 2px;
   }
   .nav-item.active svg.ic { color: var(--accent); }
+  .nav-badge {
+    margin-left: auto; font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    color: var(--text-muted); background: var(--canvas);
+    border: 1px solid var(--border); padding: 1px 6px; border-radius: var(--r-pill);
+  }
+  .nav-item.active .nav-badge { color: var(--accent); border-color: var(--accent-border); background: var(--accent-tint); }
 
-  /* Sidebar Mounted Library Dock */
+  /* Sidebar Library Dock */
   .lib-dock {
     border-top: 1px solid var(--border);
-    padding: var(--space-3);
-    background: var(--surface-1);
-    display: flex; flex-direction: column; gap: var(--space-2);
-    flex-shrink: 0;
+    padding: 12px; background: var(--surface-1);
+    display: flex; flex-direction: column; gap: 8px; flex-shrink: 0;
+  }
+  .lib-dock-card {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--r-md); padding: 10px;
+    display: flex; flex-direction: column; gap: 7px; box-shadow: var(--bevel);
   }
   .lib-dock-head {
     display: flex; align-items: center; justify-content: space-between; gap: 6px;
-    font-size: 12px; color: var(--text-muted); font-weight: 600;
+    font-size: 11.5px; color: var(--text-muted); font-weight: 600;
   }
-  .lib-dock-count {
-    font-family: var(--font-mono); font-size: 12px; color: var(--accent); font-weight: 600;
-  }
+  .lib-dock-count { font-family: var(--font-mono); font-size: 12px; color: var(--ok); font-weight: 700; }
   .lib-dock-path {
-    font-family: var(--font-mono); font-size: 11.5px; color: var(--text-secondary);
-    background: var(--surface-2); border: 1px solid var(--border);
-    border-radius: var(--r-sm); padding: 6px 8px;
+    font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary);
+    background: var(--canvas); border: 1px solid var(--border-subtle);
+    border-radius: var(--r-sm); padding: 5px 8px;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .lib-dock-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 
-  /* Main Workspace Column */
+  /* Main Workspace Column (Drafting Dot Grid Background) */
   .main-col {
     display: flex; flex-direction: column; min-width: 0; min-height: 0;
-    background: var(--canvas);
+    background-color: var(--canvas);
+    background-image: radial-gradient(var(--canvas-dot) 1px, transparent 1px);
+    background-size: 22px 22px;
   }
 
   /* Top Command Bar */
@@ -278,25 +352,37 @@
   }
   .topbar-left { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
   .topbar-title {
-    font-size: 16px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25;
+    font-size: 16.5px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .topbar-sub {
     font-size: 12px; color: var(--text-muted); line-height: 1.3;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
-  .topbar-right { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 
-  /* Segmented Language / Locale Controls */
+  /* Ctrl+K Quick Command Trigger */
+  .cmdk-trigger {
+    display: inline-flex; align-items: center; gap: 8px;
+    height: 34px; padding: 0 11px; border-radius: var(--r-md);
+    border: 1px solid var(--border-strong); background: var(--canvas);
+    color: var(--text-secondary); font: inherit; font-size: 12.5px; cursor: pointer;
+    transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .cmdk-trigger:hover { border-color: var(--accent-border); color: var(--text); background: var(--surface-2); }
+  }
+
+  /* Segmented Controls */
   .seg-wrap { display: flex; align-items: center; gap: 6px; }
-  .seg-label { font-size: 12px; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
+  .seg-label { font-size: 11.5px; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
   .seg {
-    display: inline-flex; background: var(--surface-2); border: 1px solid var(--border);
+    display: inline-flex; background: var(--canvas); border: 1px solid var(--border);
     border-radius: var(--r-md); padding: 2px; gap: 2px;
   }
   .seg button {
     border: none; background: transparent; color: var(--text-secondary);
-    font: inherit; font-size: 12px; font-weight: 500; min-height: 28px; padding: 0 10px;
+    font: inherit; font-size: 12px; font-weight: 500; min-height: 28px; padding: 0 9px;
     border-radius: var(--r-sm); cursor: pointer; white-space: nowrap;
     transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
   }
@@ -304,7 +390,7 @@
     .seg button:hover { color: var(--text); }
   }
   .seg button.active {
-    background: var(--surface-3); color: var(--text); font-weight: 600;
+    background: var(--surface-2); color: var(--text); font-weight: 600;
     box-shadow: inset 0 0 0 1px var(--border-strong);
   }
   .seg.seg-accent button.active {
@@ -312,74 +398,98 @@
     box-shadow: inset 0 0 0 1px var(--accent-border);
   }
 
+  /* Theme Swatch Selector */
+  .theme-group {
+    display: inline-flex; align-items: center; gap: 4px;
+    background: var(--canvas); border: 1px solid var(--border);
+    border-radius: var(--r-md); padding: 3px;
+  }
+  .theme-dot-btn {
+    width: 26px; height: 26px; border-radius: var(--r-sm);
+    border: 1px solid transparent; background: transparent;
+    display: grid; place-items: center; cursor: pointer; padding: 0;
+    transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  }
+  .theme-dot-btn.active { background: var(--surface-2); border-color: var(--border-strong); }
+  .swatch { width: 13px; height: 13px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.25); }
+  .swatch-lapis { background: conic-gradient(#f0b429 0 180deg, #162447 180deg 360deg); }
+  .swatch-light { background: conic-gradient(#1d4ed8 0 180deg, #f8fafc 180deg 360deg); border-color: rgba(15,23,42,0.3); }
+  .swatch-emerald { background: conic-gradient(#10b981 0 180deg, #0d1317 180deg 360deg); }
+
   /* ==========================================================================
-     Controls: Buttons, Inputs, Selects, Checkboxes
+     Controls: Buttons, Inputs, Selects
      ========================================================================== */
   .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-    min-height: 36px; padding: 0 13px; border-radius: var(--r-md);
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    height: 36px; padding: 0 14px; border-radius: var(--r-md);
     border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text);
     font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; white-space: nowrap;
+    box-shadow: var(--bevel);
     transition: background-color var(--dur-fast) var(--ease-out),
                 border-color var(--dur-fast) var(--ease-out),
                 color var(--dur-fast) var(--ease-out),
-                opacity var(--dur-fast) var(--ease-out);
+                transform var(--dur-fast) var(--ease-out);
   }
   @media (hover: hover) and (pointer: fine) {
     .btn:hover:not(:disabled) { background: var(--surface-3); border-color: var(--border-strong); }
   }
+  .btn:active:not(:disabled) { transform: translateY(1px); }
   .btn:disabled { opacity: 0.45; cursor: not-allowed; }
   .btn-primary {
-    background: var(--accent); color: var(--accent-fg); border-color: transparent; font-weight: 600;
+    background: var(--accent); color: var(--accent-fg); border-color: transparent; font-weight: 700;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.28);
   }
   @media (hover: hover) and (pointer: fine) {
     .btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
   }
   .btn-primary:active:not(:disabled) { background: var(--accent-active); }
-  .btn-subtle {
-    background: var(--surface-1); border-color: var(--border); color: var(--text-secondary);
-  }
+  .btn-subtle { background: var(--surface-1); border-color: var(--border); color: var(--text-secondary); box-shadow: none; }
   @media (hover: hover) and (pointer: fine) {
     .btn-subtle:hover:not(:disabled) { background: var(--surface-2); color: var(--text); border-color: var(--border-strong); }
   }
-  .btn-ghost { background: transparent; border-color: transparent; color: var(--text-secondary); }
+  .btn-ghost { background: transparent; border-color: transparent; color: var(--text-secondary); box-shadow: none; }
   @media (hover: hover) and (pointer: fine) {
     .btn-ghost:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
   }
-  .btn-sm { min-height: 30px; padding: 0 10px; font-size: 12.5px; }
-  .btn-icon { width: 34px; min-height: 34px; padding: 0; }
+  .btn-sm { height: 30px; padding: 0 10px; font-size: 12.5px; }
+  .btn-xs { height: 26px; padding: 0 8px; font-size: 11.5px; }
 
   .input, .select {
-    height: 36px; padding: 0 11px; border-radius: var(--r-md);
+    height: 36px; padding: 0 12px; border-radius: var(--r-md);
     border: 1px solid var(--border-strong); background: var(--canvas); color: var(--text);
     font: inherit; font-size: 13px; line-height: 1.25; outline: none;
-    transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
+    transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
   }
   .input:focus, .select:focus {
     border-color: var(--accent);
     box-shadow: 0 0 0 2px var(--accent-tint);
   }
   .input::placeholder { color: var(--text-muted); }
-  .select { cursor: pointer; }
+  .select {
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 30px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+  }
   .select option { background: var(--surface-1); color: var(--text); }
 
   .chk-label {
-    display: inline-flex; align-items: center; gap: 7px; min-height: 32px;
-    font-size: 13px; color: var(--text-secondary); cursor: pointer; user-select: none;
-    white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 7px; height: 32px;
+    font-size: 13px; color: var(--text-secondary); cursor: pointer; user-select: none; white-space: nowrap;
   }
   .chk-label input { width: 15px; height: 15px; accent-color: var(--accent); margin: 0; cursor: pointer; }
 
   /* ==========================================================================
-     Workspace Viewport & Structured Panels
+     Workspace Layout, Pipeline Stepper & Cockpit Cards
      ========================================================================== */
-  main.workspace-root {
-    flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden;
-  }
+  main.workspace-root { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
   .viewport {
     flex: 1; min-height: 0; overflow-y: auto;
     padding: var(--space-4) var(--space-5) var(--space-5);
-    display: flex; flex-direction: column; gap: var(--space-3);
+    display: flex; flex-direction: column; gap: 14px;
     scroll-padding-top: 48px;
   }
   .viewport.no-pad { padding: 0; overflow: hidden; }
@@ -387,60 +497,123 @@
   .panel {
     background: var(--surface-1); border: 1px solid var(--border);
     border-radius: var(--r-lg); padding: var(--space-4);
+    box-shadow: var(--bevel), var(--shadow-panel);
   }
-  .panel-compact { padding: var(--space-3) var(--space-4); }
-
-  .cmd-bar {
-    display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap;
-  }
+  .panel-compact { padding: 12px 16px; }
+  .cmd-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .cmd-bar .grow { flex: 1; min-width: 220px; }
-  .cmd-divider {
-    width: 1px; height: 22px; background: var(--border); margin: 0 2px; flex-shrink: 0;
+
+  /* Unified Path Input Capsule */
+  .path-capsule {
+    display: flex; align-items: stretch; flex: 1; min-width: 280px;
+    background: var(--canvas); border: 1px solid var(--border-strong);
+    border-radius: var(--r-md); overflow: hidden;
+    transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+  }
+  .path-capsule:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-tint); }
+  .path-capsule input {
+    flex: 1; min-width: 0; height: 36px; border: none; background: transparent;
+    color: var(--text); padding: 0 12px; font-family: var(--font-mono); font-size: 13px; outline: none;
+  }
+  .path-capsule input::placeholder { color: var(--text-muted); font-family: var(--font-sans); }
+  .path-capsule button {
+    border: none; border-left: 1px solid var(--border); background: var(--surface-2);
+    color: var(--text-secondary); padding: 0 12px; font: inherit; font-size: 12.5px; font-weight: 500;
+    display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+    transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .path-capsule button:hover { background: var(--surface-3); color: var(--text); }
   }
 
-  /* Asymmetric Telemetry & Action Strip (Signature Workbench Focal Element) */
-  .telemetry-panel {
-    display: grid; grid-template-columns: minmax(320px, 1.35fr) minmax(280px, 1fr);
-    gap: var(--space-4); align-items: center;
+  /* 3-Step Authentic Workflow Pipeline Bar */
+  .pipeline-strip {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 9px 16px; background: var(--surface-1);
+    border: 1px solid var(--border); border-radius: var(--r-lg);
+    flex-wrap: wrap; box-shadow: var(--bevel);
   }
-  .metric-row { display: flex; flex-wrap: wrap; gap: 18px; align-items: baseline; }
-  .metric-item { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text-secondary); }
-  .metric-item strong { color: var(--text); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
-  .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
-  .dot-builtin { background: var(--info); }
-  .dot-matched { background: var(--accent); }
-  .dot-missing { background: var(--warn); }
+  .pipeline-steps { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .p-step {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12.5px; color: var(--text-muted); font-weight: 500;
+  }
+  .p-num {
+    width: 22px; height: 22px; border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+    background: var(--surface-2); border: 1px solid var(--border-strong); color: var(--text-secondary);
+  }
+  .p-step.active { color: var(--text); font-weight: 600; }
+  .p-step.active .p-num { background: var(--accent-tint); border-color: var(--accent-border); color: var(--accent); }
+  .p-step.done { color: var(--ok); }
+  .p-step.done .p-num { background: var(--ok-tint); border-color: var(--ok-border); color: var(--ok); }
+  .p-sep { width: 22px; height: 1px; background: var(--border-strong); }
+
+  /* Signature Cockpit Hero: SVG Coverage Ring + Telemetry + Action Deck */
+  .cockpit-panel {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 20px; align-items: center;
+    padding: 16px 20px;
+  }
+  .ring-wrap {
+    position: relative; width: 92px; height: 92px; flex-shrink: 0;
+    display: grid; place-items: center;
+  }
+  .ring-svg { width: 92px; height: 92px; transform: rotate(-90deg); }
+  .ring-track { fill: none; stroke: var(--surface-2); stroke-width: 8; }
+  .ring-seg-ok {
+    fill: none; stroke: var(--ok); stroke-width: 8; stroke-linecap: round;
+    transition: stroke-dashoffset 600ms var(--ease-out);
+  }
+  .ring-seg-accent {
+    fill: none; stroke: var(--accent); stroke-width: 8; stroke-linecap: round;
+    transition: stroke-dashoffset 600ms var(--ease-out);
+  }
+  .ring-center {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+  }
+  .ring-val { font-family: var(--font-mono); font-size: 19px; font-weight: 700; line-height: 1.1; color: var(--text); }
+  .ring-lbl { font-size: 10.5px; color: var(--text-muted); font-weight: 600; margin-top: 2px; }
+
+  .cockpit-metrics { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, minmax(90px, 1fr)); gap: 12px; }
+  .kpi-cell {
+    display: flex; flex-direction: column; gap: 2px;
+    padding-left: 10px; border-left: 2px solid var(--border);
+  }
+  .kpi-cell.is-info { border-left-color: var(--info); }
+  .kpi-cell.is-ok { border-left-color: var(--ok); }
+  .kpi-cell.is-warn { border-left-color: var(--warn); }
+  .kpi-cell.is-accent { border-left-color: var(--accent); }
+  .kpi-label { font-size: 11.5px; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
+  .kpi-num { font-family: var(--font-mono); font-size: 20px; font-weight: 700; line-height: 1.15; color: var(--text); }
 
   .progress-track {
-    height: 9px; border-radius: var(--r-pill); background: var(--surface-2);
-    overflow: hidden; display: flex; margin-top: 10px;
-    border: 1px solid var(--border);
+    height: 8px; border-radius: var(--r-pill); background: var(--canvas);
+    overflow: hidden; display: flex; border: 1px solid var(--border);
   }
-  .prog-seg-builtin { background: var(--info); height: 100%; transition: width 420ms var(--ease-out); }
-  .prog-seg-matched { background: var(--accent); height: 100%; transition: width 420ms var(--ease-out); }
-  .prog-seg-missing { background: var(--warn); height: 100%; transition: width 420ms var(--ease-out); }
+  .prog-seg-builtin { background: var(--info); height: 100%; transition: width 480ms var(--ease-out); }
+  .prog-seg-matched { background: var(--ok); height: 100%; transition: width 480ms var(--ease-out); }
+  .prog-seg-missing { background: var(--warn); height: 100%; transition: width 480ms var(--ease-out); }
 
-  .action-stack {
-    display: flex; flex-direction: column; gap: 8px; align-items: flex-end;
-  }
+  .action-stack { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
   .action-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 
-  /* Live Diagnostic / Extras Result Drawer (Hidden when idle -> Zero Clutter) */
+  /* Live Diagnostic / Extras Result Drawer */
   .diag-banner {
     background: var(--surface-elevated);
-    border: 1px solid var(--border-strong);
-    border-left: 3px solid var(--info);
-    border-radius: var(--r-lg);
-    padding: var(--space-3) var(--space-4);
-    display: flex; flex-direction: column; gap: 10px;
+    border: 1px solid var(--border-strong); border-left: 3px solid var(--info);
+    border-radius: var(--r-lg); padding: 12px 16px;
+    display: flex; flex-direction: column; gap: 10px; box-shadow: var(--bevel);
   }
-  .diag-banner.is-ok { border-left-color: var(--accent); }
+  .diag-banner.is-ok { border-left-color: var(--ok); }
   .diag-banner.is-warn { border-left-color: var(--warn); }
-  .diag-head {
-    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-  }
+  .diag-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .diag-title { font-size: 13.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; }
-  .diag-grid { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+  .diag-grid { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
   .diag-list {
     font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary);
     background: var(--canvas); border: 1px solid var(--border); border-radius: var(--r-md);
@@ -448,27 +621,26 @@
   }
 
   /* ==========================================================================
-     Tables & Sub-Tabs
+     Tables, Mini Progress Bars & Subtabs
      ========================================================================== */
   .table-panel {
     background: var(--surface-1); border: 1px solid var(--border); border-radius: var(--r-lg);
     display: flex; flex-direction: column; flex: 1; min-height: 240px; overflow: hidden;
+    box-shadow: var(--bevel), var(--shadow-panel);
   }
   .subtabs {
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    border-bottom: 1px solid var(--border); padding: 0 var(--space-4);
-    background: var(--surface-1); flex-wrap: wrap; min-height: 44px;
+    border-bottom: 1px solid var(--border); padding: 0 16px;
+    background: var(--surface-1); flex-wrap: wrap; min-height: 46px;
   }
   .subtab-list { display: flex; gap: 4px; align-items: stretch; }
   .subtab {
     background: transparent; border: none; border-bottom: 2px solid transparent;
-    padding: 11px 12px; color: var(--text-secondary); font: inherit; font-size: 13px;
+    padding: 12px 12px; color: var(--text-secondary); font: inherit; font-size: 13px;
     font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
     transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
   }
-  @media (hover: hover) and (pointer: fine) {
-    .subtab:hover { color: var(--text); }
-  }
+  @media (hover: hover) and (pointer: fine) { .subtab:hover { color: var(--text); } }
   .subtab.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
 
   .count-chip {
@@ -477,281 +649,267 @@
   }
   .subtab.active .count-chip { background: var(--accent-tint); color: var(--accent); }
 
-  .table-scroll {
-    flex: 1; overflow: auto; min-height: 0;
-    scroll-padding-top: 40px;
-  }
+  .table-scroll { flex: 1; overflow: auto; min-height: 0; scroll-padding-top: 42px; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  th, td {
-    padding: 9px 14px; border-bottom: 1px solid var(--border-subtle);
-    text-align: left; vertical-align: middle;
-  }
+  th, td { padding: 9px 14px; border-bottom: 1px solid var(--border-subtle); text-align: left; vertical-align: middle; }
   th {
     position: sticky; top: 0; z-index: 2; background: var(--surface-2);
     color: var(--text-secondary); font-size: 11.5px; font-weight: 600;
-    letter-spacing: 0.02em; border-bottom: 1px solid var(--border);
-    white-space: nowrap;
+    letter-spacing: 0.02em; border-bottom: 1px solid var(--border); white-space: nowrap;
   }
-  * {
-    scrollbar-width: thin;
-    scrollbar-color: var(--surface-3) transparent;
-  }
-  @media (hover: hover) and (pointer: fine) {
-    tbody tr:hover { background: var(--row-hover); }
-  }
-  .empty-state {
-    padding: 40px 20px; text-align: center; color: var(--text-muted); font-size: 13.5px;
-  }
+  @media (hover: hover) and (pointer: fine) { tbody tr:hover { background: var(--row-hover); } }
+  .empty-state { padding: 42px 20px; text-align: center; color: var(--text-muted); font-size: 13.5px; }
 
-  /* Tags / Semantic Badges */
+  .mini-bar-cell { display: flex; align-items: center; gap: 8px; }
+  .mini-bar {
+    width: 58px; height: 5px; border-radius: var(--r-pill);
+    background: var(--surface-2); overflow: hidden; flex-shrink: 0;
+  }
+  .mini-bar-fill { height: 100%; background: var(--ok); border-radius: var(--r-pill); }
+
   .tag {
     display: inline-flex; align-items: center; gap: 4px;
-    padding: 2px 8px; border-radius: var(--r-sm); font-size: 11.5px; font-weight: 500;
-    border: 1px solid var(--border); background: var(--surface-2); color: var(--text-secondary);
-    white-space: nowrap;
+    padding: 2px 8px; border-radius: var(--r-sm); font-size: 11.5px; font-weight: 600;
+    border: 1px solid var(--border); background: var(--surface-2); color: var(--text-secondary); white-space: nowrap;
   }
-  .tag-ok { background: var(--accent-tint); border-color: var(--accent-border); color: var(--accent); }
+  .tag-ok { background: var(--ok-tint); border-color: var(--ok-border); color: var(--ok); }
+  .tag-accent { background: var(--accent-tint); border-color: var(--accent-border); color: var(--accent); }
   .tag-warn { background: var(--warn-tint); border-color: var(--warn-border); color: var(--warn); }
   .tag-info { background: var(--info-tint); border-color: var(--info-border); color: var(--info); }
-  .tag-err { background: var(--danger-tint); border-color: var(--danger-border); color: var(--danger); }
 
   .ns-link {
-    background: transparent; border: none; padding: 2px 4px; margin: -2px -4px;
+    background: transparent; border: none; padding: 2px 5px; margin: -2px -5px;
     border-radius: var(--r-sm); font-family: var(--font-mono); font-size: 12.5px;
-    color: var(--text); font-weight: 500; cursor: pointer; text-align: left;
+    color: var(--text); font-weight: 600; cursor: pointer; text-align: left;
     transition: color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
   }
-  @media (hover: hover) and (pointer: fine) {
-    .ns-link:hover { color: var(--accent); background: var(--accent-tint); }
-  }
+  @media (hover: hover) and (pointer: fine) { .ns-link:hover { color: var(--accent); background: var(--accent-tint); } }
 
-  /* Filter Pills (Library Catalog) */
   .filter-pills { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
   .pill {
-    min-height: 28px; padding: 0 10px; border-radius: var(--r-pill);
+    height: 29px; padding: 0 11px; border-radius: var(--r-pill);
     border: 1px solid var(--border); background: transparent; color: var(--text-secondary);
     font: inherit; font-size: 12px; font-weight: 500; cursor: pointer;
-    transition: background-color var(--dur-fast) var(--ease-out),
-                border-color var(--dur-fast) var(--ease-out),
-                color var(--dur-fast) var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
   }
-  @media (hover: hover) and (pointer: fine) {
-    .pill:hover { background: var(--surface-2); color: var(--text); }
-  }
-  .pill.active {
-    background: var(--accent-tint); border-color: var(--accent-border);
-    color: var(--accent); font-weight: 600;
-  }
+  @media (hover: hover) and (pointer: fine) { .pill:hover { background: var(--surface-2); color: var(--text); } }
+  .pill.active { background: var(--accent-tint); border-color: var(--accent-border); color: var(--accent); font-weight: 600; }
 
-  /* Library Operations Asymmetric 2-Zone Grid */
-  .ops-grid {
-    display: grid; grid-template-columns: 1.15fr 1fr; gap: var(--space-3);
-  }
-  .ops-group {
+  /* View 4 Compact Tabbed Operations Deck */
+  .ops-deck {
     background: var(--surface-1); border: 1px solid var(--border); border-radius: var(--r-lg);
-    padding: var(--space-3) var(--space-4); display: flex; flex-direction: column; gap: 10px;
+    overflow: hidden; box-shadow: var(--bevel), var(--shadow-panel);
   }
-  .ops-group-title {
-    font-size: 12.5px; font-weight: 600; color: var(--text-secondary);
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  .ops-deck-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 0 16px; border-bottom: 1px solid var(--border); background: var(--surface-2);
+    flex-wrap: wrap;
   }
+  .ops-deck-body { padding: 12px 16px; }
+
+  .lib-comp-bar {
+    height: 9px; border-radius: var(--r-pill); background: var(--canvas);
+    border: 1px solid var(--border); overflow: hidden; display: flex; margin-top: 10px;
+  }
+  .comp-t1 { background: var(--ok); height: 100%; }
+  .comp-t2 { background: var(--info); height: 100%; }
+  .comp-u { background: var(--accent); height: 100%; }
 
   /* ==========================================================================
-     CAT Split-Pane Visual Entry Editor
+     View 3: CAT Split-Pane Visual Editor + Live Authentic Minecraft Tooltip Preview
      ========================================================================== */
-  .cat-shell {
-    display: grid; grid-template-columns: 264px 1fr; height: 100%; min-height: 0;
-  }
+  .cat-shell { display: grid; grid-template-columns: 268px 1fr; height: 100%; min-height: 0; }
   .cat-mods {
     border-right: 1px solid var(--border); background: var(--surface-1);
     display: flex; flex-direction: column; min-height: 0;
   }
-  .cat-mods-head {
-    padding: var(--space-3); border-bottom: 1px solid var(--border);
-    display: flex; flex-direction: column; gap: 8px;
-  }
-  .cat-mods-meta {
-    display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted);
-  }
+  .cat-mods-head { padding: 12px; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
+  .cat-mods-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); }
   .cat-mods-list { flex: 1; overflow-y: auto; padding: 6px; }
   .cat-mod-btn {
-    width: 100%; min-height: 34px;
+    width: 100%; min-height: 35px;
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    padding: 6px 9px; margin-bottom: 2px; border-radius: var(--r-sm);
+    padding: 6px 10px; margin-bottom: 2px; border-radius: var(--r-sm);
     border: 1px solid transparent; background: transparent; color: var(--text-secondary);
     font: inherit; font-size: 12.5px; text-align: left; cursor: pointer;
     transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
   }
-  @media (hover: hover) and (pointer: fine) {
-    .cat-mod-btn:hover { background: var(--surface-2); color: var(--text); }
-  }
-  .cat-mod-btn.active {
-    background: var(--accent-tint); border-color: var(--accent-border);
-    color: var(--text); font-weight: 600;
-  }
+  @media (hover: hover) and (pointer: fine) { .cat-mod-btn:hover { background: var(--surface-2); color: var(--text); } }
+  .cat-mod-btn.active { background: var(--accent-tint); border-color: var(--accent-border); color: var(--text); font-weight: 600; }
   .cat-mod-name { font-family: var(--font-mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .cat-mod-meta { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); flex-shrink: 0; }
 
   .cat-work { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--canvas); }
   .cat-toolbar {
-    padding: var(--space-3) var(--space-4); background: var(--surface-1);
-    border-bottom: 1px solid var(--border);
+    padding: 12px 16px; background: var(--surface-1); border-bottom: 1px solid var(--border);
     display: flex; flex-direction: column; gap: 10px; flex-shrink: 0;
   }
   .cat-batch-drawer {
     padding: 10px 12px; background: var(--surface-2); border: 1px solid var(--border);
     border-radius: var(--r-md); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
   }
-  .cat-grid { flex: 1; overflow-y: auto; min-height: 0; scroll-padding-top: 40px; }
+  .cat-grid { flex: 1; overflow-y: auto; min-height: 0; scroll-padding-top: 42px; }
   .cat-row {
     display: grid;
-    grid-template-columns: minmax(180px, 0.9fr) minmax(180px, 0.95fr) minmax(260px, 1.5fr) 128px;
-    gap: 12px; align-items: center; padding: 10px var(--space-4);
+    grid-template-columns: minmax(180px, 0.85fr) minmax(180px, 0.9fr) minmax(280px, 1.6fr) 128px;
+    gap: 12px; align-items: start; padding: 11px 16px;
     border-bottom: 1px solid var(--border-subtle); background: var(--surface-1);
   }
-  .cat-row:nth-child(even) { background: var(--canvas); }
-  .cat-row.dirty { box-shadow: inset 3px 0 0 var(--accent); background: var(--accent-tint); }
+  .cat-row:nth-child(even) { background: rgba(16, 25, 43, 0.52); }
+  [data-theme="light"] .cat-row:nth-child(even) { background: #f8fafc; }
+  [data-theme="emerald"] .cat-row:nth-child(even) { background: #10171b; }
+  .cat-row.dirty { box-shadow: inset 3px 0 0 var(--accent); background: var(--accent-tint) !important; }
   .cat-head {
     position: sticky; top: 0; z-index: 3; background: var(--surface-2) !important;
     font-size: 11.5px; font-weight: 600; color: var(--text-secondary);
-    padding: 9px var(--space-4); border-bottom: 1px solid var(--border);
+    padding: 9px 16px; border-bottom: 1px solid var(--border); align-items: center;
   }
-  .cat-key { font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); word-break: break-all; }
-  .cat-en { font-size: 13px; color: var(--text-muted); word-break: break-word; }
+  .cat-key { font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); word-break: break-all; padding-top: 6px; }
+  .cat-en { font-size: 13px; color: var(--text-muted); word-break: break-word; padding-top: 5px; }
+  .cat-edit-col { display: flex; flex-direction: column; gap: 6px; }
   .cat-input {
-    width: 100%; min-height: 34px; padding: 6px 10px; border-radius: var(--r-sm);
-    border: 1px solid var(--border-strong); background: var(--surface-1); color: var(--text);
+    width: 100%; height: 34px; padding: 0 10px; border-radius: var(--r-sm);
+    border: 1px solid var(--border-strong); background: var(--canvas); color: var(--text);
     font: inherit; font-size: 13px; outline: none;
     transition: border-color var(--dur-fast) var(--ease-out);
   }
   .cat-input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-tint); }
+
+  /* Authentic Minecraft Tooltip Live Preview Chip (Grounded Signature Detail) */
+  .mc-tip {
+    display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px;
+    padding: 5px 10px; border-radius: 4px;
+    background: #100010; color: #f8fafc;
+    border: 1.5px solid #3c1675;
+    box-shadow: inset 0 0 0 1px rgba(139, 92, 246, 0.35);
+    font-family: var(--font-sans); font-size: 12.5px; line-height: 1.45;
+  }
+  .mc-ph {
+    display: inline-block; padding: 0 4px; margin: 0 1px; border-radius: 3px;
+    background: rgba(240, 180, 41, 0.22); border: 1px solid rgba(240, 180, 41, 0.55);
+    color: #fcd34d; font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+  }
   .cat-footer {
-    min-height: 50px; padding: 0 var(--space-4); background: var(--surface-1);
-    border-top: 1px solid var(--border);
-    display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    flex-shrink: 0; flex-wrap: wrap;
+    min-height: 52px; padding: 0 16px; background: var(--surface-1); border-top: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-shrink: 0; flex-wrap: wrap;
   }
 
   /* ==========================================================================
-     Bottom Collapsible Activity Console
+     Bottom Activity Console, Toasts & Native Dialogs (Library + Ctrl+K)
      ========================================================================== */
-  .console-bar {
-    background: var(--surface-1); border-top: 1px solid var(--border); flex-shrink: 0;
-  }
+  .console-bar { background: var(--surface-1); border-top: 1px solid var(--border); flex-shrink: 0; }
   .console-head {
-    width: 100%; min-height: 34px; padding: 0 var(--space-4);
+    width: 100%; height: 34px; padding: 0 16px;
     border: none; background: transparent; color: var(--text-muted);
     font: inherit; font-size: 12px; cursor: pointer;
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
   }
-  @media (hover: hover) and (pointer: fine) {
-    .console-head:hover { color: var(--text-secondary); background: var(--surface-2); }
-  }
-  .console-head-left {
-    display: inline-flex; align-items: center; gap: 8px; min-width: 0; overflow: hidden;
-  }
-  .console-latest {
-    color: var(--text-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
-  }
+  @media (hover: hover) and (pointer: fine) { .console-head:hover { color: var(--text-secondary); background: var(--surface-2); } }
+  .console-head-left { display: inline-flex; align-items: center; gap: 8px; min-width: 0; overflow: hidden; }
+  .console-latest { color: var(--text-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .console-body {
-    height: 164px; overflow-y: auto; padding: 10px var(--space-4);
+    height: 164px; overflow-y: auto; padding: 10px 16px;
     background: var(--canvas); border-top: 1px solid var(--border);
     font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary);
     white-space: pre-wrap; line-height: 1.6;
   }
 
-  /* ==========================================================================
-     Toast Notifications & Native Modal Dialog
-     ========================================================================== */
   .toast-stack {
     position: fixed; right: 20px; bottom: 48px; z-index: 999;
     display: flex; flex-direction: column; gap: 8px; max-width: 440px; pointer-events: none;
   }
   .toast {
     pointer-events: auto; background: var(--surface-elevated); color: var(--text);
-    border: 1px solid var(--border-strong); border-left: 3px solid var(--accent);
+    border: 1px solid var(--border-strong); border-left: 3px solid var(--ok);
     border-radius: var(--r-md); padding: 11px 14px; font-size: 13px; line-height: 1.45;
-    box-shadow: var(--shadow-pop);
-    animation: toastIn var(--dur-med) var(--ease-out);
+    box-shadow: var(--shadow-pop); animation: toastIn var(--dur-med) var(--ease-out);
   }
   .toast.err { border-left-color: var(--danger); }
   .toast.warn { border-left-color: var(--warn); }
-  @keyframes toastIn {
-    from { opacity: 0; transform: translateY(6px) scale(0.98); }
-    to { opacity: 1; transform: translateY(0) scale(1); }
-  }
+  @keyframes toastIn { from { opacity: 0; transform: translateY(6px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
   dialog.modal-dialog {
-    width: min(540px, 92vw); padding: 0; margin: auto;
+    width: min(560px, 92vw); padding: 0; margin: auto;
     background: var(--surface-1); color: var(--text);
     border: 1px solid var(--border-strong); border-radius: var(--r-lg);
     box-shadow: var(--shadow-pop); overflow: hidden;
   }
   dialog.modal-dialog::backdrop { background: var(--backdrop); }
   dialog.modal-dialog[open] { animation: modalIn var(--dur-med) var(--ease-out); }
-  @keyframes modalIn {
-    from { opacity: 0; transform: scale(0.96); }
-    to { opacity: 1; transform: scale(1); }
-  }
-  .modal-body {
-    padding: var(--space-5); display: flex; flex-direction: column; gap: 14px;
-  }
-  .modal-title { font-size: 16px; font-weight: 600; }
+  @keyframes modalIn { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: scale(1); } }
+  .modal-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .modal-title { font-size: 16px; font-weight: 700; }
   .modal-desc { font-size: 13px; color: var(--text-secondary); }
   .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
 
-  /* ==========================================================================
-     Responsive Breakpoints (1024px Tablet / 768px / 375px Mobile)
-     ========================================================================== */
-  @media (max-width: 1120px) {
-    .telemetry-panel { grid-template-columns: 1fr; }
-    .action-stack { align-items: flex-start; }
-    .action-row { justify-content: flex-start; }
-    .ops-grid { grid-template-columns: 1fr; }
+  /* Command Palette (Ctrl+K) */
+  dialog.cmdk-dialog { width: min(600px, 94vw); margin-top: 10vh; }
+  .cmdk-input-wrap {
+    display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+    border-bottom: 1px solid var(--border); background: var(--surface-2);
+  }
+  .cmdk-input {
+    flex: 1; border: none; background: transparent; color: var(--text);
+    font: inherit; font-size: 14.5px; outline: none;
+  }
+  .cmdk-list { max-height: 360px; overflow-y: auto; padding: 8px; }
+  .cmdk-item {
+    width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 9px 12px; border-radius: var(--r-md); border: 1px solid transparent;
+    background: transparent; color: var(--text-secondary); font: inherit; font-size: 13px;
+    cursor: pointer; text-align: left;
+  }
+  .cmdk-item.sel, .cmdk-item:hover { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+  .cmdk-item-l { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+  .cmdk-foot {
+    padding: 8px 16px; border-top: 1px solid var(--border); background: var(--surface-2);
+    font-size: 11.5px; color: var(--text-muted); display: flex; align-items: center; justify-content: space-between;
   }
 
+  /* ==========================================================================
+     Responsive Breakpoints
+     ========================================================================== */
+  @media (max-width: 1180px) {
+    .cockpit-panel { grid-template-columns: auto 1fr; }
+    .action-stack { grid-column: 1 / -1; align-items: flex-start; }
+    .action-row { justify-content: flex-start; }
+    .kpi-strip { grid-template-columns: repeat(2, minmax(110px, 1fr)); }
+  }
   @media (max-width: 960px) {
-    :root { --sidebar-w: 62px; }
+    :root { --sidebar-w: 64px; }
     .brand { justify-content: center; padding: 0; }
-    .brand-name, .ver-tag, .nav-group-label, .nav-item span,
-    .lib-dock-head, .lib-dock-path, .lib-dock-actions span { display: none; }
+    .brand-titles, .ver-tag, .nav-group-label, .nav-item span, .nav-badge,
+    .lib-dock-head, .lib-dock-path, .lib-dock-actions span, .cmdk-txt { display: none; }
     .nav-scroll { padding: 10px 8px; }
     .nav-item { justify-content: center; padding: 0; min-height: 42px; }
     .lib-dock { padding: 8px; }
+    .lib-dock-card { padding: 6px; }
     .lib-dock-actions { grid-template-columns: 1fr; }
     .lib-dock-actions .btn { padding: 0; }
     .topbar-sub { display: none; }
     .cat-shell { grid-template-columns: 1fr; }
     .cat-mods { max-height: 175px; border-right: none; border-bottom: 1px solid var(--border); }
-    .cat-row { grid-template-columns: minmax(140px, 0.8fr) minmax(140px, 0.8fr) minmax(180px, 1.4fr) 98px; gap: 8px; }
+    .cat-row { grid-template-columns: minmax(140px, 0.8fr) minmax(140px, 0.8fr) minmax(180px, 1.4fr) 104px; gap: 8px; }
   }
-
   @media (max-width: 640px) {
     .app-shell { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-    .sidebar {
-      border-right: none; border-bottom: 1px solid var(--border);
-      flex-direction: row; align-items: center; overflow-x: auto;
-    }
+    .sidebar { border-right: none; border-bottom: 1px solid var(--border); flex-direction: row; align-items: center; overflow-x: auto; }
     .brand { height: 48px; padding: 0 12px; border-bottom: none; border-right: 1px solid var(--border); }
     .nav-scroll { display: flex; flex-direction: row; gap: 4px; padding: 4px 8px; overflow-x: auto; flex: 1; }
     .nav-item { width: auto; min-width: 44px; min-height: 44px; padding: 0 10px; margin: 0; }
     .nav-item.active::before { left: 8px; right: 8px; top: auto; bottom: 0; width: auto; height: 2.5px; }
     .lib-dock { display: none; }
-    .topbar { padding: 0 12px; gap: 8px; flex-wrap: wrap; height: auto; min-height: 52px; padding-block: 8px; }
-    .seg-label { display: none; }
+    .topbar { padding: 8px 12px; gap: 8px; flex-wrap: wrap; height: auto; }
+    .seg-label, .cmdk-trigger kbd { display: none; }
     .viewport { padding: 12px; }
-    .btn, .input, .select { min-height: 44px; }
+    .cockpit-panel { grid-template-columns: 1fr; justify-items: start; }
+    .btn, .input, .select { height: 42px; }
     .cat-head { display: none; }
     .cat-row { grid-template-columns: 1fr; gap: 6px; padding: 12px; }
   }
-
   @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-      transition-duration: 0.01ms !important;
-    }
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   }
 </style>
 </head>
@@ -759,7 +917,7 @@
 
 <a href="#mainWorkspace" class="skip-link" data-i18n="skipToMain">跳至主工作区</a>
 
-<!-- Uniform 1.75px Stroke SVG Sprite (Zero Emojis) -->
+<!-- Uniform 1.75px Stroke SVG Sprite -->
 <svg style="display:none" aria-hidden="true">
   <symbol id="ic-cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></symbol>
   <symbol id="ic-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
@@ -777,12 +935,12 @@
   <symbol id="ic-swap" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
   <symbol id="ic-undo" viewBox="0 0 24 24"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></symbol>
   <symbol id="ic-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></symbol>
-  <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></symbol>
-  <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
   <symbol id="ic-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></symbol>
   <symbol id="ic-chevron-l" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
   <symbol id="ic-chevron-r" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
   <symbol id="ic-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="ic-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
 </svg>
 
 <div class="app-shell">
@@ -790,14 +948,17 @@
   <aside class="sidebar" aria-label="Primary Navigation">
     <div class="brand">
       <div class="brand-left">
-        <div class="brand-mark" aria-hidden="true"><svg class="ic"><use href="#ic-cube"/></svg></div>
-        <span class="brand-name">MCL10N</span>
+        <div class="brand-mark" aria-hidden="true"><svg class="ic ic-lg"><use href="#ic-cube"/></svg></div>
+        <div class="brand-titles">
+          <span class="brand-name">MCL10N</span>
+          <span class="brand-sub">L10N STUDIO</span>
+        </div>
       </div>
       <span class="ver-tag" id="verTag">v__APP_VERSION__</span>
     </div>
 
     <nav class="nav-scroll" aria-label="工作台视图切换">
-      <div class="nav-group-label" data-i18n="navGroupWork">工作台</div>
+      <div class="nav-group-label" data-i18n="navGroupWork">本地化工作台</div>
       <button type="button" class="nav-item active" data-tab="apply" aria-current="page" data-i18n-title="navApply" title="定向资料夹汉化" onclick="showTab('apply')">
         <svg class="ic" aria-hidden="true"><use href="#ic-folder"/></svg>
         <span data-i18n="navApply">定向资料夹汉化</span>
@@ -809,12 +970,14 @@
       <button type="button" class="nav-item" data-tab="editor" data-i18n-title="navEditor" title="可视化词条编辑器" onclick="showTab('editor')">
         <svg class="ic" aria-hidden="true"><use href="#ic-edit"/></svg>
         <span data-i18n="navEditor">可视化词条编辑器</span>
+        <span class="nav-badge hidden" id="navDirtyBadge">0</span>
       </button>
 
       <div class="nav-group-label" data-i18n="navGroupLib">翻译库与规范</div>
       <button type="button" class="nav-item" data-tab="upgrade" data-i18n-title="navUpgrade" title="独立翻译库检索" onclick="showTab('upgrade')">
         <svg class="ic" aria-hidden="true"><use href="#ic-layers"/></svg>
         <span data-i18n="navUpgrade">独立翻译库检索</span>
+        <span class="nav-badge" id="navCatCount">—</span>
       </button>
       <button type="button" class="nav-item" data-tab="glossary" data-i18n-title="navGlossary" title="精校术语与分流规则" onclick="showTab('glossary')">
         <svg class="ic" aria-hidden="true"><use href="#ic-list"/></svg>
@@ -823,20 +986,22 @@
     </nav>
 
     <div class="lib-dock">
-      <div class="lib-dock-head">
-        <span data-i18n="dockLibTitle">已挂载独立翻译库</span>
-        <span class="lib-dock-count num" id="dockModCount">...</span>
-      </div>
-      <div class="lib-dock-path" id="dockLibPath" title="">—</div>
-      <div class="lib-dock-actions">
-        <button type="button" class="btn btn-sm" id="btnOpenLibModal" onclick="openLibModal(this)">
-          <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
-          <span data-i18n="btnSwitchLib">切换库</span>
-        </button>
-        <button type="button" class="btn btn-sm" onclick="refreshCustom()">
-          <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-refresh"/></svg>
-          <span data-i18n="btnRefreshShort">刷新 AI 库</span>
-        </button>
+      <div class="lib-dock-card">
+        <div class="lib-dock-head">
+          <span data-i18n="dockLibTitle">已挂载独立翻译库</span>
+          <span class="lib-dock-count num" id="dockModCount">...</span>
+        </div>
+        <div class="lib-dock-path" id="dockLibPath" title="">—</div>
+        <div class="lib-dock-actions">
+          <button type="button" class="btn btn-sm" id="btnOpenLibModal" onclick="openLibModal(this)">
+            <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
+            <span data-i18n="btnSwitchLib">切换库</span>
+          </button>
+          <button type="button" class="btn btn-sm" onclick="refreshCustom()">
+            <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-refresh"/></svg>
+            <span data-i18n="btnRefreshShort">刷新 AI 库</span>
+          </button>
+        </div>
       </div>
     </div>
   </aside>
@@ -849,6 +1014,12 @@
         <span class="topbar-sub" id="topSub" data-i18n="subApply">严格白名单校验 · 自动跳过自带完整目标语言模组</span>
       </div>
       <div class="topbar-right">
+        <button type="button" class="cmdk-trigger" id="btnCmdk" onclick="openCmdk(this)">
+          <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-search"/></svg>
+          <span class="cmdk-txt" data-i18n="cmdkHint">快速搜索模组 / 命令</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+
         <div class="seg-wrap">
           <span class="seg-label" data-i18n="uiLangShort">界面</span>
           <div class="seg" role="group" aria-label="界面显示语言">
@@ -863,22 +1034,39 @@
             <button type="button" id="locBtnTw" aria-pressed="false" onclick="setTargetLocale('zh_tw')">zh_tw</button>
           </div>
         </div>
-        <button type="button" class="btn btn-icon btn-ghost" id="btnTheme" onclick="toggleTheme()" aria-label="切换明暗主题" title="切换明暗主题">
-          <svg class="ic" id="icTheme" aria-hidden="true"><use href="#ic-sun"/></svg>
-        </button>
+        <div class="theme-group" role="group" aria-label="工坊主题切换">
+          <button type="button" class="theme-dot-btn active" data-set-theme="lapis" onclick="setTheme('lapis')" data-i18n-title="themeLapis" title="深青金石鎏金" aria-label="深青金石鎏金"><span class="swatch swatch-lapis"></span></button>
+          <button type="button" class="theme-dot-btn" data-set-theme="light" onclick="setTheme('light')" data-i18n-title="themeLight" title="制图白昼" aria-label="制图白昼"><span class="swatch swatch-light"></span></button>
+          <button type="button" class="theme-dot-btn" data-set-theme="emerald" onclick="setTheme('emerald')" data-i18n-title="themeEmerald" title="玄武祖母绿" aria-label="玄武祖母绿"><span class="swatch swatch-emerald"></span></button>
+        </div>
       </div>
     </header>
 
     <main id="mainWorkspace" class="workspace-root" tabindex="-1">
-      <!-- VIEW 1: Modpack Scanner, Diagnostics & Packager -->
+      <!-- VIEW 1: Modpack Localization Cockpit -->
       <section id="tab-apply" class="viewport" aria-label="定向资料夹汉化">
+        <!-- Step Pipeline Guide -->
+        <div class="pipeline-strip" aria-label="汉化执行流程">
+          <div class="pipeline-steps">
+            <span class="p-step active" id="stepScan"><span class="p-num">01</span><span data-i18n="step1">扫描白名单</span></span>
+            <span class="p-sep" aria-hidden="true"></span>
+            <span class="p-step" id="stepQa"><span class="p-num">02</span><span data-i18n="step2">体检与扩展扫描</span></span>
+            <span class="p-sep" aria-hidden="true"></span>
+            <span class="p-step" id="stepPkg"><span class="p-num">03</span><span data-i18n="step3">生成资源包并启用</span></span>
+          </div>
+          <span class="mono" style="font-size:12px;color:var(--text-muted)" id="applyEngineNote">READY</span>
+        </div>
+
+        <!-- Unified Command Capsule -->
         <div class="panel panel-compact">
           <div class="cmd-bar">
-            <input id="instPath" class="input grow mono" type="text" data-i18n-ph="instPh" placeholder="粘贴或浏览整合包根目录 / 独立 mods 资料夹" />
-            <button type="button" class="btn" onclick="pickFolder()">
-              <svg class="ic" aria-hidden="true"><use href="#ic-folder"/></svg>
-              <span data-i18n="btnBrowse">浏览</span>
-            </button>
+            <div class="path-capsule">
+              <input id="instPath" type="text" data-i18n-ph="instPh" placeholder="粘贴或浏览整合包根目录 / 独立 mods 资料夹" />
+              <button type="button" onclick="pickFolder()">
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
+                <span data-i18n="btnBrowse">浏览</span>
+              </button>
+            </div>
             <select id="modeSel" class="select" aria-label="匹配白名单模式">
               <option value="all_verified" data-i18n="modeAll">全部已验证库 (Tier 1 + Tier 2 + AI)</option>
               <option value="tier1_only" data-i18n="modeT1">严格白名单 (Tier 1 + AI 自定义)</option>
@@ -893,13 +1081,37 @@
           </div>
         </div>
 
-        <div class="panel telemetry-panel" id="applySummary">
-          <div>
-            <div class="metric-row" id="applyMetrics">
-              <span class="metric-item"><span class="dot dot-builtin" aria-hidden="true"></span><span data-i18n="mBuiltin">自带完整</span> <strong class="num" id="mBuiltinVal">—</strong></span>
-              <span class="metric-item"><span class="dot dot-matched" aria-hidden="true"></span><span data-i18n="mMatched">可补充</span> <strong class="num" id="mMatchedVal">—</strong></span>
-              <span class="metric-item"><span class="dot dot-missing" aria-hidden="true"></span><span data-i18n="mUnsup">未收录</span> <strong class="num" id="mUnsupVal">—</strong></span>
-              <span class="metric-item"><span data-i18n="mKeysBooks">补充词条 / 手册</span> <strong class="num" id="mKeysVal">—</strong></span>
+        <!-- Signature Telemetry Cockpit: Radial Coverage Ring + KPIs + Action Deck -->
+        <div class="panel cockpit-panel" id="applySummary">
+          <div class="ring-wrap" role="img" aria-label="覆盖率环形仪表盘">
+            <svg class="ring-svg" viewBox="0 0 100 100">
+              <circle class="ring-track" cx="50" cy="50" r="40" />
+              <circle class="ring-seg-ok" id="ringArc" cx="50" cy="50" r="40" stroke-dasharray="251.33" stroke-dashoffset="251.33" />
+            </svg>
+            <div class="ring-center">
+              <span class="ring-val num" id="ringVal">—</span>
+              <span class="ring-lbl" id="ringLbl" data-i18n="ringReady">底库就绪</span>
+            </div>
+          </div>
+
+          <div class="cockpit-metrics">
+            <div class="kpi-strip" id="applyMetrics">
+              <div class="kpi-cell is-info">
+                <span class="kpi-label" id="lblKpi1" data-i18n="mBuiltin">自带完整</span>
+                <span class="kpi-num num" id="mBuiltinVal">—</span>
+              </div>
+              <div class="kpi-cell is-ok">
+                <span class="kpi-label" id="lblKpi2" data-i18n="mMatched">可补充</span>
+                <span class="kpi-num num" id="mMatchedVal">—</span>
+              </div>
+              <div class="kpi-cell is-warn">
+                <span class="kpi-label" id="lblKpi3" data-i18n="mUnsup">未收录</span>
+                <span class="kpi-num num" id="mUnsupVal">—</span>
+              </div>
+              <div class="kpi-cell is-accent">
+                <span class="kpi-label" id="lblKpi4" data-i18n="mKeysBooks">补充词条 / 手册</span>
+                <span class="kpi-num num" id="mKeysVal">—</span>
+              </div>
             </div>
             <div class="progress-track" role="img" aria-label="整合包覆盖率分段进度条">
               <div class="prog-seg-builtin" id="pbBuiltin" style="width:0%"></div>
@@ -936,7 +1148,7 @@
           </div>
         </div>
 
-        <!-- Inline Live QA & Extras Diagnostic Drawer (Shown on demand) -->
+        <!-- Inline Live QA & Extras Diagnostic Drawer -->
         <div class="diag-banner hidden" id="diagBanner" aria-live="polite">
           <div class="diag-head">
             <span class="diag-title" id="diagTitle"></span>
@@ -958,27 +1170,27 @@
                 <span class="count-chip num" id="cntUnsup">0</span>
               </button>
             </div>
-            <span class="mono" style="font-size:12px;color:var(--text-muted)" id="applyEngineNote"></span>
+            <span style="font-size:12px;color:var(--text-muted)" data-i18n="clickModHint">点击任意模组直达可视化精校</span>
           </div>
           <div class="table-scroll" id="panelSup">
             <table>
               <thead>
                 <tr>
-                  <th data-i18n="thNs">命名空间（点击精校）</th>
-                  <th data-i18n="thTier" style="width:150px">来源层</th>
+                  <th data-i18n="thNs">命名空间</th>
+                  <th data-i18n="thTier" style="width:148px">来源层</th>
                   <th data-i18n="thMod">所属 Mod</th>
-                  <th data-i18n="thTot" style="width:96px">总词条</th>
-                  <th data-i18n="thApplied" style="width:110px">补充词条</th>
+                  <th data-i18n="thAppliedRatio" style="width:170px">补充 / 总词条</th>
+                  <th style="width:84px;text-align:right" data-i18n="thActShort">操作</th>
                 </tr>
               </thead>
-              <tbody id="supBody"><tr><td colspan="5" class="empty-state" data-i18n="emptyScan">选择目标资料夹并点击「扫描分析」开始检测。</td></tr></tbody>
+              <tbody id="supBody"><tr><td colspan="5" class="empty-state" data-i18n="emptyScan">选择目标资料夹并点击「扫描分析」开始检测，或按 Ctrl+K 快速检索已收录模组。</td></tr></tbody>
             </table>
           </div>
           <div class="table-scroll hidden" id="panelUnsup">
             <table>
               <thead>
                 <tr>
-                  <th data-i18n="thNsPlain">命名空间</th>
+                  <th data-i18n="thNs">命名空间</th>
                   <th data-i18n="thMod">所属 Mod</th>
                   <th data-i18n="thTot" style="width:96px">总词条</th>
                   <th data-i18n="thMiss" style="width:104px">缺失词条</th>
@@ -995,11 +1207,13 @@
       <section id="tab-ftb" class="viewport hidden" aria-label="通用 FTB 任务书">
         <div class="panel panel-compact">
           <div class="cmd-bar">
-            <input id="ftbInst" class="input grow mono" type="text" data-i18n-ph="ftbInstPh" placeholder="选择含 FTB Quests 的整合包根目录（如 ATM10）" />
-            <button type="button" class="btn" onclick="pickFtbFolder()">
-              <svg class="ic" aria-hidden="true"><use href="#ic-folder"/></svg>
-              <span data-i18n="btnBrowse">浏览</span>
-            </button>
+            <div class="path-capsule">
+              <input id="ftbInst" type="text" data-i18n-ph="ftbInstPh" placeholder="选择含 FTB Quests 的整合包根目录（如 ATM10）" />
+              <button type="button" onclick="pickFtbFolder()">
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
+                <span data-i18n="btnBrowse">浏览</span>
+              </button>
+            </div>
             <input id="ftbChapterFilter" class="input" type="text" style="width:190px" data-i18n-ph="ftbChPh" placeholder="按章节名过滤..." />
             <button type="button" class="btn btn-primary" onclick="runFtbScan()">
               <svg class="ic" aria-hidden="true"><use href="#ic-search"/></svg>
@@ -1008,29 +1222,43 @@
           </div>
         </div>
 
-        <div class="panel telemetry-panel">
-          <div>
-            <div class="metric-row">
-              <span class="metric-item"><span data-i18n="mFtbLayout">架构</span> <strong class="mono" style="font-size:13px" id="ftbLayoutVal">—</strong></span>
-              <span class="metric-item"><span class="dot dot-builtin" aria-hidden="true"></span><span data-i18n="thFtbHas">已有译文</span> <strong class="num" id="ftbHasVal">—</strong></span>
-              <span class="metric-item"><span class="dot dot-matched" aria-hidden="true"></span><span data-i18n="thFtbTm">句库复用</span> <strong class="num" id="ftbTmVal">—</strong></span>
-              <span class="metric-item"><span class="dot dot-missing" aria-hidden="true"></span><span data-i18n="thFtbMiss">实缺待译</span> <strong class="num" id="ftbMissVal">—</strong></span>
+        <div class="panel cockpit-panel">
+          <div class="ring-wrap" role="img" aria-label="FTB 任务书覆盖率">
+            <svg class="ring-svg" viewBox="0 0 100 100">
+              <circle class="ring-track" cx="50" cy="50" r="40" />
+              <circle class="ring-seg-accent" id="ftbRingArc" cx="50" cy="50" r="40" stroke-dasharray="251.33" stroke-dashoffset="251.33" />
+            </svg>
+            <div class="ring-center">
+              <span class="ring-val num" id="ftbRingVal">—</span>
+              <span class="ring-lbl">FTB</span>
             </div>
-            <div class="progress-track" role="img" aria-label="FTB 任务书翻译进度条">
+          </div>
+
+          <div class="cockpit-metrics">
+            <div class="kpi-strip">
+              <div class="kpi-cell is-accent"><span class="kpi-label" data-i18n="mFtbLayout">架构</span><span class="kpi-num mono" style="font-size:15px;padding-top:4px" id="ftbLayoutVal">—</span></div>
+              <div class="kpi-cell is-info"><span class="kpi-label" data-i18n="thFtbHas">已有译文</span><span class="kpi-num num" id="ftbHasVal">—</span></div>
+              <div class="kpi-cell is-ok"><span class="kpi-label" data-i18n="thFtbTm">句库复用</span><span class="kpi-num num" id="ftbTmVal">—</span></div>
+              <div class="kpi-cell is-warn"><span class="kpi-label" data-i18n="thFtbMiss">实缺待译</span><span class="kpi-num num" id="ftbMissVal">—</span></div>
+            </div>
+            <div class="progress-track">
               <div class="prog-seg-builtin" id="ftbPbHas" style="width:0%"></div>
               <div class="prog-seg-matched" id="ftbPbTm" style="width:0%"></div>
               <div class="prog-seg-missing" id="ftbPbMiss" style="width:0%"></div>
             </div>
           </div>
-          <div class="action-row">
-            <button type="button" class="btn" onclick="runFtbCn2Tw()">
-              <svg class="ic" aria-hidden="true"><use href="#ic-swap"/></svg>
-              <span data-i18n="btnFtbCn2Tw">现有简中转台湾正体</span>
-            </button>
-            <button type="button" class="btn" onclick="runFtbExportAi()">
-              <svg class="ic" aria-hidden="true"><use href="#ic-spark"/></svg>
-              <span data-i18n="btnFtbExport">导出 FTB AI 任务包</span>
-            </button>
+
+          <div class="action-stack">
+            <div class="action-row">
+              <button type="button" class="btn" onclick="runFtbCn2Tw()">
+                <svg class="ic" aria-hidden="true"><use href="#ic-swap"/></svg>
+                <span data-i18n="btnFtbCn2Tw">现有简中转台湾正体</span>
+              </button>
+              <button type="button" class="btn" onclick="runFtbExportAi()">
+                <svg class="ic" aria-hidden="true"><use href="#ic-spark"/></svg>
+                <span data-i18n="btnFtbExport">导出 FTB AI 任务包</span>
+              </button>
+            </div>
           </div>
         </div>
 
@@ -1062,7 +1290,7 @@
         </div>
       </section>
 
-      <!-- VIEW 3: CAT Split-Pane Visual Entry Editor -->
+      <!-- VIEW 3: CAT Split-Pane Visual Entry Editor + Live MC Tooltip Preview -->
       <section id="tab-editor" class="viewport no-pad hidden" aria-label="可视化词条编辑器">
         <div class="cat-shell">
           <aside class="cat-mods" aria-label="模组列表">
@@ -1079,18 +1307,19 @@
           <div class="cat-work">
             <div class="cat-toolbar">
               <div class="cmd-bar">
-                <input id="edNs" class="input mono" style="width:200px" type="text" data-i18n-ph="edNsPh" placeholder="命名空间..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
-                <input id="edSearch" class="input grow" type="search" data-i18n-ph="edSearchPh" placeholder="搜索键名、英文原词或中文译文..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
+                <input id="edNs" class="input mono" style="width:156px" type="text" data-i18n-ph="edNsPh" placeholder="命名空间..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
+                <input id="edSearch" class="input grow" style="min-width:160px" type="search" data-i18n-ph="edSearchPh" placeholder="搜索键名、英文原词或中文译文..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
                 <label class="chk-label"><input id="edOnlyCustom" type="checkbox" onchange="loadEditorPage(0)" /><span data-i18n="lblOnlyCustom">仅看自定义</span></label>
-                <button type="button" class="btn" id="btnBatchToggle" aria-expanded="false" onclick="toggleBatchDrawer()">
-                  <svg class="ic" aria-hidden="true"><use href="#ic-swap"/></svg>
+                <label class="chk-label"><input id="edShowAllMcTip" type="checkbox" onchange="renderEditorRows()" /><span data-i18n="lblMcTipAll">MC 预览</span></label>
+                <button type="button" class="btn btn-sm" id="btnBatchToggle" aria-expanded="false" onclick="toggleBatchDrawer()">
+                  <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-swap"/></svg>
                   <span data-i18n="btnBatchToggle">批量替换</span>
                 </button>
-                <button type="button" class="btn" onclick="pickEdRefDir()">
-                  <svg class="ic" aria-hidden="true"><use href="#ic-folder"/></svg>
+                <button type="button" class="btn btn-sm" onclick="pickEdRefDir()">
+                  <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
                   <span data-i18n="btnLinkEn">关联 en_us</span>
                 </button>
-                <button type="button" class="btn btn-primary" onclick="loadEditorPage(0)" data-i18n="btnLoadEd">加载</button>
+                <button type="button" class="btn btn-sm btn-primary" onclick="loadEditorPage(0)" data-i18n="btnLoadEd">加载</button>
               </div>
 
               <div class="cat-batch-drawer hidden" id="batchDrawer">
@@ -1107,10 +1336,10 @@
               <div class="cat-row cat-head">
                 <div data-i18n="thKey">键名 (Key)</div>
                 <div data-i18n="thEn">英文参考 (en_us)</div>
-                <div><span data-i18n="thEdVal">目标译文</span> <kbd>Ctrl+S</kbd></div>
+                <div><span data-i18n="thEdVal">目标译文（含 MC 颜色码实时预览）</span> <kbd>Ctrl+S</kbd></div>
                 <div style="text-align:right" data-i18n="thAct">来源 / 操作</div>
               </div>
-              <div id="edBody"><div class="empty-state" data-i18n="emptyEd">从左侧列表点击任意模组，或输入命名空间开始精校。</div></div>
+              <div id="edBody"><div class="empty-state" data-i18n="emptyEd">从左侧列表点击任意模组，或按 Ctrl+K 搜索命名空间进入精校。</div></div>
             </div>
 
             <div class="cat-footer">
@@ -1134,52 +1363,56 @@
         </div>
       </section>
 
-      <!-- VIEW 4: Library Catalog, Hotfix Patch & Cloud Feed -->
+      <!-- VIEW 4: Library Catalog + Compact Tabbed Operations Deck -->
       <section id="tab-upgrade" class="viewport hidden" aria-label="独立翻译库检索">
         <div class="panel panel-compact">
-          <div class="metric-row" id="regMetrics"></div>
+          <div class="kpi-strip" id="regMetrics"></div>
+          <div class="lib-comp-bar" id="libCompBar" aria-label="翻译库层级构成比例">
+            <div class="comp-t1" id="compT1" style="width:0%"></div>
+            <div class="comp-t2" id="compT2" style="width:0%"></div>
+            <div class="comp-u" id="compU" style="width:0%"></div>
+          </div>
         </div>
 
-        <div class="ops-grid">
-          <div class="ops-group">
-            <div class="ops-group-title">
-              <span data-i18n="opsLocalTitle">本地译文导入与 CFPA 同步</span>
-              <button type="button" class="btn btn-sm btn-primary" onclick="upgradeCfpa()">
-                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-refresh"/></svg>
-                <span data-i18n="btnSyncCfpa">同步 CFPA 社区库</span>
-              </button>
+        <!-- Compact Single-Strip Tabbed Operations Deck (Eliminates Bulky Form Wall) -->
+        <div class="ops-deck">
+          <div class="ops-deck-head">
+            <div class="subtab-list" role="tablist">
+              <button type="button" role="tab" aria-selected="true" class="subtab active" data-ops="local" onclick="switchOpsTab('local')" data-i18n="opsTabLocal">本地导入与 CFPA</button>
+              <button type="button" role="tab" aria-selected="false" class="subtab" data-ops="patch" onclick="switchOpsTab('patch')" data-i18n="opsTabPatch">社区热修补丁 (.zip)</button>
+              <button type="button" role="tab" aria-selected="false" class="subtab" data-ops="feed" onclick="switchOpsTab('feed')" data-i18n="opsTabFeed">云端热修订阅源</button>
             </div>
-            <div class="cmd-bar">
+            <button type="button" class="btn btn-sm btn-primary" onclick="upgradeCfpa()">
+              <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-refresh"/></svg>
+              <span data-i18n="btnSyncCfpa">同步 CFPA 社区库</span>
+            </button>
+          </div>
+          <div class="ops-deck-body">
+            <div class="cmd-bar" id="ops-local">
               <input id="ingestDir" class="input grow mono" type="text" data-i18n-ph="ingestPh" placeholder="本地已翻译好的 <namespace>.json 目录路径" />
-            </div>
-            <div class="cmd-bar">
-              <select id="ingestTier" class="select grow" aria-label="导入目标层级">
+              <select id="ingestTier" class="select" aria-label="导入目标层级">
                 <option value="user_custom" data-i18n="optIngestUser">导入至用户/AI自定义库</option>
                 <option value="tier1_curated" data-i18n="optIngestT1">导入至 Tier 1 精校库</option>
               </select>
-              <button type="button" class="btn" onclick="ingestCurated()" data-i18n="btnIngest">校验并导入</button>
+              <button type="button" class="btn btn-primary" onclick="ingestCurated()" data-i18n="btnIngest">校验并导入</button>
             </div>
-          </div>
 
-          <div class="ops-group">
-            <div class="ops-group-title">
-              <span data-i18n="lblHotfix">社区热修补丁 (.mcl10n-patch.zip) 与云端订阅</span>
-            </div>
-            <div class="cmd-bar">
-              <input id="patchName" class="input grow" type="text" data-i18n-ph="patchNamePh" placeholder="补丁名（如 Tensura-Fix）" />
-              <button type="button" class="btn btn-sm" onclick="exportHotfixPatch()">
+            <div class="cmd-bar hidden" id="ops-patch">
+              <input id="patchName" class="input" style="width:200px" type="text" data-i18n-ph="patchNamePh" placeholder="补丁名（如 Tensura-Fix）" />
+              <button type="button" class="btn" onclick="exportHotfixPatch()">
                 <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-package"/></svg>
                 <span data-i18n="btnExportPatch">导出热修补丁</span>
               </button>
+              <div class="path-capsule" style="min-width:240px">
+                <input id="patchZipPath" type="text" data-i18n-ph="patchZipPh" placeholder="导入 .mcl10n-patch.zip 路径..." />
+                <button type="button" onclick="pickPatchFile()" data-i18n="btnBrowse">浏览</button>
+              </div>
+              <button type="button" class="btn btn-primary" onclick="importHotfixPatch()" data-i18n="btnImportPatch">导入补丁</button>
             </div>
-            <div class="cmd-bar">
-              <input id="patchZipPath" class="input grow mono" type="text" data-i18n-ph="patchZipPh" placeholder="导入 .mcl10n-patch.zip 路径..." />
-              <button type="button" class="btn btn-sm" onclick="pickPatchFile()" data-i18n="btnBrowse">浏览</button>
-              <button type="button" class="btn btn-sm btn-primary" onclick="importHotfixPatch()" data-i18n="btnImportPatch">导入补丁</button>
-            </div>
-            <div class="cmd-bar">
+
+            <div class="cmd-bar hidden" id="ops-feed">
               <input id="feedUrl" class="input grow mono" type="text" data-i18n-ph="feedUrlPh" placeholder="粘贴 GitHub hotfix_feed.json URL 或本地路径..." />
-              <button type="button" class="btn btn-sm" onclick="checkHotfixFeed()" data-i18n="btnCheckFeed">检查订阅更新</button>
+              <button type="button" class="btn btn-primary" onclick="checkHotfixFeed()" data-i18n="btnCheckFeed">检查订阅更新</button>
             </div>
           </div>
         </div>
@@ -1201,10 +1434,11 @@
             <table>
               <thead>
                 <tr>
-                  <th data-i18n="thCatNs">模组命名空间（点击进入精校）</th>
-                  <th data-i18n="thTier" style="width:168px">层级</th>
-                  <th data-i18n="thCnt" style="width:104px">词条数</th>
+                  <th data-i18n="thCatNs">模组命名空间</th>
+                  <th data-i18n="thTier" style="width:160px">层级</th>
+                  <th data-i18n="thCnt" style="width:100px">词条数</th>
                   <th data-i18n="thSrc">来源</th>
+                  <th style="width:86px;text-align:right" data-i18n="thActShort">操作</th>
                 </tr>
               </thead>
               <tbody id="catBody"></tbody>
@@ -1238,7 +1472,7 @@
             <input id="termSearch" class="input" style="width:280px;max-width:100%" type="search" data-i18n-ph="termSearchPh" placeholder="搜索 D&D 5E / Minecraft 术语..." oninput="renderGlossary()" />
             <div class="cmd-bar" style="flex:1;min-width:260px">
               <input id="glossarySyncUrl" class="input grow mono" type="text" data-i18n-ph="glossSyncPh" placeholder="云端术语表 URL 或本地 JSON 路径..." />
-              <button type="button" class="btn" onclick="syncGlossaryRemote()" data-i18n="btnSyncGloss">同步云端术语</button>
+              <button type="button" class="btn btn-primary" onclick="syncGlossaryRemote()" data-i18n="btnSyncGloss">同步云端术语</button>
               <span class="count-chip num" id="cntTerms">0</span>
             </div>
           </div>
@@ -1275,14 +1509,14 @@
   </div>
 </div>
 
-<!-- Native Accessible Modal Dialog for Switching Library -->
+<!-- Native Modal Dialog: Switch Library -->
 <dialog class="modal-dialog" id="libModal" aria-labelledby="modalLibHeading">
   <div class="modal-body">
     <h2 class="modal-title" id="modalLibHeading" data-i18n="modalLibTitle">挂载独立翻译库目录</h2>
     <p class="modal-desc" data-i18n="modalLibDesc">翻译引擎与翻译库完全解耦，可随时切换指向任意 mc-l10n-library 目录。</p>
-    <div class="cmd-bar">
-      <input id="libPath" class="input grow mono" type="text" data-i18n-ph="libPh" placeholder="..\mc-l10n-library" />
-      <button type="button" class="btn" onclick="pickLibrary()" data-i18n="btnBrowse">浏览</button>
+    <div class="path-capsule">
+      <input id="libPath" type="text" data-i18n-ph="libPh" placeholder="..\mc-l10n-library" />
+      <button type="button" onclick="pickLibrary()" data-i18n="btnBrowse">浏览</button>
     </div>
     <div class="modal-actions">
       <button type="button" class="btn" onclick="closeLibModal()" data-i18n="btnCancel">取消</button>
@@ -1291,25 +1525,54 @@
   </div>
 </dialog>
 
+<!-- Native Modal Dialog: Ctrl+K Global Command & Mod Jump Palette -->
+<dialog class="modal-dialog cmdk-dialog" id="cmdkModal" aria-label="全局快速命令与模组检索">
+  <div class="cmdk-input-wrap">
+    <svg class="ic" style="color:var(--accent)" aria-hidden="true"><use href="#ic-search"/></svg>
+    <input id="cmdkInput" class="cmdk-input" type="text" data-i18n-ph="cmdkPh" placeholder="输入模组命名空间直达精校，或搜索功能视图..." oninput="renderCmdkList()" onkeydown="onCmdkKey(event)" />
+    <kbd>ESC</kbd>
+  </div>
+  <div class="cmdk-list" id="cmdkList"></div>
+  <div class="cmdk-foot">
+    <span data-i18n="cmdkFoot">↑↓ 选择 · Enter 执行 / 打开模组精校</span>
+    <span class="mono" id="cmdkStat"></span>
+  </div>
+</dialog>
+
 <input id="edRefDir" type="hidden" value="" />
 <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
 
 <script>
 const APP_VER = '__APP_VERSION__';
+const RING_C = 251.33;
+
+const MC_COLORS = {
+  '0':'#52525b','1':'#3b82f6','2':'#22c55e','3':'#06b6d4','4':'#ef4444','5':'#a855f7',
+  '6':'#f59e0b','7':'#cbd5e1','8':'#94a3b8','9':'#60a5fa','a':'#4ade80','b':'#22d3ee',
+  'c':'#f87171','d':'#e879f9','e':'#fde047','f':'#ffffff'
+};
+
 const I18N = {
   zh_cn: {
     pageTitle: `MCL10N 汉化工作台 v${APP_VER}`,
     skipToMain: '跳至主工作区',
-    navGroupWork: '工作台', navGroupLib: '翻译库与规范',
+    navGroupWork: '本地化工作台', navGroupLib: '翻译库与规范',
     navApply: '定向资料夹汉化', navFtb: '通用 FTB 任务书', navEditor: '可视化词条编辑器',
     navUpgrade: '独立翻译库检索', navGlossary: '精校术语与分流规则',
     subApply: '严格白名单校验 · 自动跳过自带完整目标语言模组',
     subFtb: '兼容 1.16–1.20 内联 SNBT 与 1.21+ 原生多语言 lang/ · 对齐 JEI 真实译名',
-    subEditor: '零 AI 实时精校 · 仅增量写入 user_custom / user_custom_zh_tw',
+    subEditor: '零 AI 实时精校 · 支持 MC 颜色码与占位符即时预览',
     subUpgrade: '检索已收录模组、导入本地译文、管理热修补丁或同步 CFPA 社区库',
     subGlossary: 'D&D 5E 与 Minecraft 官方术语及多义词分流规则',
     dockLibTitle: '已挂载独立翻译库', btnSwitchLib: '切换库', btnRefreshShort: '刷新 AI 库',
     uiLangShort: '界面', targetShort: '输出',
+    cmdkHint: '快速搜索模组 / 命令', cmdkPh: '输入模组命名空间直达精校，或搜索功能视图...', cmdkFoot: '↑↓ 选择 · Enter 执行 / 打开模组精校',
+    themeLapis: '深青金石鎏金（默认）', themeLight: '制图白昼', themeEmerald: '玄武祖母绿',
+    step1: '扫描白名单', step2: '体检与扩展扫描', step3: '生成资源包并启用',
+    ringReady: '底库就绪', ringCovered: '综合覆盖',
+    clickModHint: '点击任意模组直达可视化精校', btnEditRow: '精校',
+    lblMcTipAll: 'MC 预览',
+    opsTabLocal: '本地导入与 CFPA', opsTabPatch: '社区热修补丁 (.zip)', opsTabFeed: '云端热修订阅源',
     instPh: '粘贴或浏览整合包根目录 / 独立 mods 资料夹',
     btnBrowse: '浏览', btnScan: '扫描分析',
     modeAll: '全部已验证库 (Tier 1 + Tier 2 + AI)',
@@ -1319,6 +1582,7 @@ const I18N = {
     glossSyncPh: '云端术语表 URL 或本地 JSON 路径...', btnSyncGloss: '同步云端术语',
     toastGlossSync: (slug, n, unch) => unch ? `术语表 ${slug} 已是最新（${n} 条）` : `已同步云端术语表 ${slug}（${n} 条术语）`,
     mBuiltin: '自带完整', mMatched: '可补充', mUnsup: '未收录', mKeysBooks: '补充词条 / 手册',
+    mLibT1: 'Tier 1 精校', mLibT2: 'Tier 2 社区', mLibCustom: 'AI 自定义', mLibBooks: '精校手册',
     btnPkgLocal: '生成资源包 (.zip)', btnPkgInstall: '打包并安装启用', btnExportAi: '导出 AI 任务包',
     btnQaLint: 'UI 溢出与术语体检', btnExtrasScan: '扫 KubeJS / 菜单 / 手册',
     btnExtrasExportAi: '导出扩展 AI 任务包', btnKubeCn2Tw: 'KubeJS 简转繁', btnClose: '关闭',
@@ -1328,15 +1592,14 @@ const I18N = {
     diagKubeLang: 'KubeJS 缺漏词条', diagKubeJs: 'JS 脚本提示', diagFancyMenu: 'FancyMenu 缺漏', diagPatchouli: 'Patchouli 缺页',
     toastExtrasExport: (dir, n) => `已导出扩展 AI 任务包（${n} 项待译）→ ${dir}`,
     toastKubeCn2Tw: (files, cnt) => `KubeJS 简转繁完成：更新 ${files} 个文件 / ${cnt} 词条`,
-    opsLocalTitle: '本地译文导入与 CFPA 同步',
     fltAll: '全部', fltT1: 'Tier 1 精校', fltT2: 'Tier 2 社区', fltCustom: 'AI 自定义',
-    lblFeed: '云端热修订阅源 (hotfix_feed.json)', feedUrlPh: '粘贴 GitHub hotfix_feed.json URL 或本地路径...', btnCheckFeed: '检查订阅更新',
+    feedUrlPh: '粘贴 GitHub hotfix_feed.json URL 或本地路径...', btnCheckFeed: '检查订阅更新',
     toastQa: (score, ov, fmt, cf) => `静态 QA 体检得分 ${score}/100：UI 溢出 ${ov} · 格式异常 ${fmt} · 术语冲突 ${cf}`,
     toastExtras: (kjs, js, fm, pa) => `扩展扫描：KubeJS 缺 ${kjs} 条 · JS 提示 ${js} 条 · FancyMenu 缺 ${fm} 条 · Patchouli 缺 ${pa} 页`,
     toastFeed: (tot, upd) => `云端热修订阅源：共 ${tot} 个补丁，发现 ${upd} 个可用更新`,
     stMatched: '已验证可补充', stUnsup: '未收录模组（待 AI 扩展）',
-    thNs: '命名空间（点击精校）', thNsPlain: '命名空间', thTier: '来源层', thMod: '所属 Mod', thTot: '总词条', thApplied: '补充词条', thMiss: '缺失词条', thStatus: '状态',
-    emptyScan: '选择目标资料夹并点击「扫描分析」开始检测。', emptyData: '暂无数据。',
+    thNs: '命名空间', thTier: '来源层', thMod: '所属 Mod', thTot: '总词条', thAppliedRatio: '补充 / 总词条', thActShort: '操作', thMiss: '缺失词条', thStatus: '状态',
+    emptyScan: '选择目标资料夹并点击「扫描分析」开始检测，或按 Ctrl+K 快速检索已收录模组。', emptyData: '暂无数据。',
     ftbInstPh: '选择含 FTB Quests 的整合包根目录（如 ATM10）', ftbChPh: '按章节名过滤...',
     btnFtbScan: '扫描任务书', mFtbLayout: '架构', thFtbHas: '已有译文', thFtbTm: '句库复用', thFtbMiss: '实缺待译',
     btnFtbCn2Tw: '现有简中转台湾正体', btnFtbExport: '导出 FTB AI 任务包',
@@ -1348,19 +1611,18 @@ const I18N = {
     lblOnlyCustom: '仅看自定义', btnBatchToggle: '批量替换', btnLinkEn: '关联 en_us', btnLoadEd: '加载',
     lblBatch: '批量替换', edFindPh: '查找文本（如 魔力）', edReplPh: '替换为（如 魔素）',
     btnPreviewRepl: '预览命中', btnApplyRepl: '确认替换并保存',
-    thKey: '键名 (Key)', thEn: '英文参考 (en_us)', thEdVal: '目标译文', thAct: '来源 / 操作',
-    emptyEd: '从左侧列表点击任意模组，或输入命名空间开始精校。', edMetaInit: '未加载模组',
+    thKey: '键名 (Key)', thEn: '英文参考 (en_us)', thEdVal: '目标译文（含 MC 颜色码实时预览）', thAct: '来源 / 操作',
+    emptyEd: '从左侧列表点击任意模组，或按 Ctrl+K 搜索命名空间进入精校。', edMetaInit: '未加载模组',
     btnPrev: '上一页', btnNext: '下一页',
     ingestPh: '本地已翻译好的 <namespace>.json 目录路径',
     optIngestUser: '导入至用户/AI自定义库', optIngestT1: '导入至 Tier 1 精校库',
     btnIngest: '校验并导入', btnSyncCfpa: '同步 CFPA 社区库',
-    lblHotfix: '社区热修补丁 (.mcl10n-patch.zip) 与云端订阅', patchNamePh: '补丁名（如 Tensura-Fix）',
-    btnExportPatch: '导出热修补丁', patchZipPh: '导入 .mcl10n-patch.zip 路径...',
-    btnImportPatch: '导入补丁',
+    patchNamePh: '补丁名（如 Tensura-Fix）', btnExportPatch: '导出热修补丁',
+    patchZipPh: '导入 .mcl10n-patch.zip 路径...', btnImportPatch: '导入补丁',
     toastPatchExport: (zp, cn, tw) => `已导出 SHA-256 热修补丁：简中 ${cn} 条 · 繁中 ${tw} 条 → ${zp}`,
     toastPatchImport: (name, cn, tw, rej) => `已安全导入社区补丁「${name}」：简中 +${cn} 条 · 繁中 +${tw} 条（拦截 ${rej}）`,
     modSearchPh: '检索外部翻译库已支持的模组命名空间...',
-    thCatNs: '模组命名空间（点击进入精校）', thCnt: '词条数', thSrc: '来源',
+    thCatNs: '模组命名空间', thCnt: '词条数', thSrc: '来源',
     hDisambig: '一词多义分流规则（严禁机翻直翻）', thPolyEn: '英文多义词', thPolyMap: '按语境分流译法',
     termSearchPh: '搜索 D&D 5E / Minecraft 术语...', thTermEn: '英文原词', thTermZh: '标准中文译名', thTermCat: '类别', thTermNote: '备注',
     consoleTitle: '活动日志', consoleExpand: '展开', consoleCollapse: '收起',
@@ -1389,26 +1651,32 @@ const I18N = {
     errNoDirty: '当前页没有尚未保存的修改',
     errNeedFind: '请先输入要查找的文本',
     regMetricHtml: (s) => `
-      <span class="metric-item"><span>简中自定义</span> <strong class="num">${s.user_custom_namespaces}</strong></span>
-      <span class="metric-item"><span>繁中自定义</span> <strong class="num">${s.user_custom_tw_namespaces||0}</strong></span>
-      <span class="metric-item"><span>Tier 1 精校</span> <strong class="num">${s.tier1_namespaces} (${s.tier1_keys})</strong></span>
-      <span class="metric-item"><span>Tier 2 社区</span> <strong class="num">${s.tier2_namespaces}</strong></span>
-      <span class="metric-item"><span>去重总支持 / 手册</span> <strong class="num" style="color:var(--accent)">${s.total_unique_namespaces} / ${s.verified_books}</strong></span>
+      <div class="kpi-cell is-ok"><span class="kpi-label">Tier 1 精校</span><span class="kpi-num num">${s.tier1_namespaces} <small style="font-size:12px;color:var(--text-muted);font-weight:500">(${s.tier1_keys})</small></span></div>
+      <div class="kpi-cell is-info"><span class="kpi-label">Tier 2 社区</span><span class="kpi-num num">${s.tier2_namespaces}</span></div>
+      <div class="kpi-cell is-warn"><span class="kpi-label">简 / 繁 AI 自定义</span><span class="kpi-num num">${s.user_custom_namespaces} / ${s.user_custom_tw_namespaces||0}</span></div>
+      <div class="kpi-cell is-accent"><span class="kpi-label">去重总模组 / 精校手册</span><span class="kpi-num num" style="color:var(--accent)">${s.total_unique_namespaces} / ${s.verified_books}</span></div>
     `
   },
   zh_tw: {
     pageTitle: `MCL10N 漢化工作台 v${APP_VER}`,
     skipToMain: '跳至主工作區',
-    navGroupWork: '工作台', navGroupLib: '翻譯庫與規範',
+    navGroupWork: '本地化工作台', navGroupLib: '翻譯庫與規範',
     navApply: '定向資料夾漢化', navFtb: '通用 FTB 任務書', navEditor: '視覺化詞條編輯器',
     navUpgrade: '獨立翻譯庫檢索', navGlossary: '精校術語與分流規則',
     subApply: '嚴格白名單校驗 · 自動跳過已內建完整目標語言模組',
     subFtb: '相容 1.16–1.20 內聯 SNBT 與 1.21+ 原生多語言 lang/ · 對齊 JEI 真實譯名',
-    subEditor: '零 AI 即時精校 · 僅增量寫入 user_custom / user_custom_zh_tw',
+    subEditor: '零 AI 即時精校 · 支援 MC 顏色碼與佔位符即時預覽',
     subUpgrade: '檢索已收錄模組、匯入本機譯文、管理熱修補丁或同步 CFPA 社群庫',
     subGlossary: 'D&D 5E 與 Minecraft 官方術語及多義詞分流規則',
     dockLibTitle: '已掛載獨立翻譯庫', btnSwitchLib: '切換庫', btnRefreshShort: '重整 AI 庫',
     uiLangShort: '介面', targetShort: '輸出',
+    cmdkHint: '快速搜尋模組 / 命令', cmdkPh: '輸入模組命名空間直達精校，或搜尋功能視圖...', cmdkFoot: '↑↓ 選擇 · Enter 執行 / 開啟模組精校',
+    themeLapis: '深青金石鎏金（預設）', themeLight: '製圖白晝', themeEmerald: '玄武祖母綠',
+    step1: '掃描白名單', step2: '體檢與擴充掃描', step3: '產生資源包並啟用',
+    ringReady: '底庫就緒', ringCovered: '綜合覆蓋',
+    clickModHint: '點擊任意模組直達視覺化精校', btnEditRow: '精校',
+    lblMcTipAll: 'MC 預覽',
+    opsTabLocal: '本機匯入與 CFPA', opsTabPatch: '社群熱修補丁 (.zip)', opsTabFeed: '雲端熱修訂閱源',
     instPh: '貼上或瀏覽整合包根目錄 / 獨立 mods 資料夾',
     btnBrowse: '瀏覽', btnScan: '掃描分析',
     modeAll: '全部已驗證庫 (Tier 1 + Tier 2 + AI)',
@@ -1418,6 +1686,7 @@ const I18N = {
     glossSyncPh: '雲端術語表 URL 或本機 JSON 路徑...', btnSyncGloss: '同步雲端術語',
     toastGlossSync: (slug, n, unch) => unch ? `術語表 ${slug} 已是最新（${n} 條）` : `已同步雲端術語表 ${slug}（${n} 條術語）`,
     mBuiltin: '內建完整', mMatched: '可補全', mUnsup: '未收錄', mKeysBooks: '補充詞條 / 手冊',
+    mLibT1: 'Tier 1 精校', mLibT2: 'Tier 2 社群', mLibCustom: 'AI 自訂', mLibBooks: '精校手冊',
     btnPkgLocal: '產生資源包 (.zip)', btnPkgInstall: '打包並安裝啟用', btnExportAi: '匯出 AI 任務包',
     btnQaLint: 'UI 溢出與術語體檢', btnExtrasScan: '掃 KubeJS / 選單 / 手冊',
     btnExtrasExportAi: '匯出擴充 AI 任務包', btnKubeCn2Tw: 'KubeJS 簡轉繁', btnClose: '關閉',
@@ -1427,15 +1696,14 @@ const I18N = {
     diagKubeLang: 'KubeJS 缺漏詞條', diagKubeJs: 'JS 腳本提示', diagFancyMenu: 'FancyMenu 缺漏', diagPatchouli: 'Patchouli 缺頁',
     toastExtrasExport: (dir, n) => `已匯出擴充 AI 任務包（${n} 項待譯）→ ${dir}`,
     toastKubeCn2Tw: (files, cnt) => `KubeJS 簡轉繁完成：更新 ${files} 個檔案 / ${cnt} 詞條`,
-    opsLocalTitle: '本機譯文匯入與 CFPA 同步',
     fltAll: '全部', fltT1: 'Tier 1 精校', fltT2: 'Tier 2 社群', fltCustom: 'AI 自訂',
-    lblFeed: '雲端熱修訂閱源 (hotfix_feed.json)', feedUrlPh: '貼上 GitHub hotfix_feed.json URL 或本機路徑...', btnCheckFeed: '檢查訂閱更新',
+    feedUrlPh: '貼上 GitHub hotfix_feed.json URL 或本機路徑...', btnCheckFeed: '檢查訂閱更新',
     toastQa: (score, ov, fmt, cf) => `靜態 QA 體檢得分 ${score}/100：UI 溢出 ${ov} · 格式異常 ${fmt} · 術語衝突 ${cf}`,
     toastExtras: (kjs, js, fm, pa) => `擴充掃描：KubeJS 缺 ${kjs} 條 · JS 提示 ${js} 條 · FancyMenu 缺 ${fm} 條 · Patchouli 缺 ${pa} 頁`,
     toastFeed: (tot, upd) => `雲端熱修訂閱源：共 ${tot} 個補丁，發現 ${upd} 個可用更新`,
     stMatched: '已驗證可補全', stUnsup: '未收錄模組（待 AI 擴充）',
-    thNs: '命名空間（點擊精校）', thNsPlain: '命名空間', thTier: '來源層', thMod: '所屬 Mod', thTot: '總詞條', thApplied: '補充詞條', thMiss: '缺失詞條', thStatus: '狀態',
-    emptyScan: '選擇目標資料夾並點擊「掃描分析」開始偵測。', emptyData: '暫無資料。',
+    thNs: '命名空間', thTier: '來源層', thMod: '所屬 Mod', thTot: '總詞條', thAppliedRatio: '補充 / 總詞條', thActShort: '操作', thMiss: '缺失詞條', thStatus: '狀態',
+    emptyScan: '選擇目標資料夾並點擊「掃描分析」開始偵測，或按 Ctrl+K 快速檢索已收錄模組。', emptyData: '暫無資料。',
     ftbInstPh: '選擇含 FTB Quests 的整合包根目錄（如 ATM10）', ftbChPh: '依章節名篩選...',
     btnFtbScan: '掃描任務書', mFtbLayout: '架構', thFtbHas: '已有譯文', thFtbTm: '句庫復用', thFtbMiss: '實缺待譯',
     btnFtbCn2Tw: '現有簡中轉台灣正體', btnFtbExport: '匯出 FTB AI 任務包',
@@ -1447,19 +1715,18 @@ const I18N = {
     lblOnlyCustom: '僅看自訂', btnBatchToggle: '批次取代', btnLinkEn: '關聯 en_us', btnLoadEd: '載入',
     lblBatch: '批次取代', edFindPh: '尋找文字（如 魔力）', edReplPh: '取代為（如 魔素）',
     btnPreviewRepl: '預覽命中', btnApplyRepl: '確認取代並儲存',
-    thKey: '鍵名 (Key)', thEn: '英文參考 (en_us)', thEdVal: '目標譯文', thAct: '來源 / 操作',
-    emptyEd: '從左側清單點擊任意模組，或輸入命名空間開始精校。', edMetaInit: '未載入模組',
+    thKey: '鍵名 (Key)', thEn: '英文參考 (en_us)', thEdVal: '目標譯文（含 MC 顏色碼即時預覽）', thAct: '來源 / 操作',
+    emptyEd: '從左側清單點擊任意模組，或按 Ctrl+K 搜尋命名空間進入精校。', edMetaInit: '未載入模組',
     btnPrev: '上一頁', btnNext: '下一頁',
     ingestPh: '本機已翻譯好的 <namespace>.json 目錄路徑',
     optIngestUser: '匯入至使用者/AI自訂庫', optIngestT1: '匯入至 Tier 1 精校庫',
     btnIngest: '校驗並匯入', btnSyncCfpa: '同步 CFPA 社群庫',
-    lblHotfix: '社群熱修補丁 (.mcl10n-patch.zip) 與雲端訂閱', patchNamePh: '補丁名（如 Tensura-Fix）',
-    btnExportPatch: '匯出熱修補丁', patchZipPh: '匯入 .mcl10n-patch.zip 路徑...',
-    btnImportPatch: '匯入補丁',
+    patchNamePh: '補丁名（如 Tensura-Fix）', btnExportPatch: '匯出熱修補丁',
+    patchZipPh: '匯入 .mcl10n-patch.zip 路徑...', btnImportPatch: '匯入補丁',
     toastPatchExport: (zp, cn, tw) => `已匯出 SHA-256 熱修補丁：簡中 ${cn} 條 · 繁中 ${tw} 條 → ${zp}`,
     toastPatchImport: (name, cn, tw, rej) => `已安全匯入社群補丁「${name}」：簡中 +${cn} 條 · 繁中 +${tw} 條（攔截 ${rej}）`,
     modSearchPh: '檢索外部翻譯庫已支援的模組命名空間...',
-    thCatNs: '模組命名空間（點擊進入精校）', thCnt: '詞條數', thSrc: '來源',
+    thCatNs: '模組命名空間', thCnt: '詞條數', thSrc: '來源',
     hDisambig: '一詞多義分流規則（嚴禁機翻直翻）', thPolyEn: '英文多義詞', thPolyMap: '依語境分流譯法',
     termSearchPh: '搜尋 D&D 5E / Minecraft 術語...', thTermEn: '英文原詞', thTermZh: '標準中文譯名', thTermCat: '類別', thTermNote: '備註',
     consoleTitle: '活動日誌', consoleExpand: '展開', consoleCollapse: '收合',
@@ -1488,11 +1755,10 @@ const I18N = {
     errNoDirty: '目前頁面沒有尚未儲存的修改',
     errNeedFind: '請先輸入要尋找的文字',
     regMetricHtml: (s) => `
-      <span class="metric-item"><span>簡中自訂</span> <strong class="num">${s.user_custom_namespaces}</strong></span>
-      <span class="metric-item"><span>繁中自訂</span> <strong class="num">${s.user_custom_tw_namespaces||0}</strong></span>
-      <span class="metric-item"><span>Tier 1 精校</span> <strong class="num">${s.tier1_namespaces} (${s.tier1_keys})</strong></span>
-      <span class="metric-item"><span>Tier 2 社群</span> <strong class="num">${s.tier2_namespaces}</strong></span>
-      <span class="metric-item"><span>去重總支援 / 手冊</span> <strong class="num" style="color:var(--accent)">${s.total_unique_namespaces} / ${s.verified_books}</strong></span>
+      <div class="kpi-cell is-ok"><span class="kpi-label">Tier 1 精校</span><span class="kpi-num num">${s.tier1_namespaces} <small style="font-size:12px;color:var(--text-muted);font-weight:500">(${s.tier1_keys})</small></span></div>
+      <div class="kpi-cell is-info"><span class="kpi-label">Tier 2 社群</span><span class="kpi-num num">${s.tier2_namespaces}</span></div>
+      <div class="kpi-cell is-warn"><span class="kpi-label">簡 / 繁 AI 自訂</span><span class="kpi-num num">${s.user_custom_namespaces} / ${s.user_custom_tw_namespaces||0}</span></div>
+      <div class="kpi-cell is-accent"><span class="kpi-label">去重總模組 / 精校手冊</span><span class="kpi-num num" style="color:var(--accent)">${s.total_unique_namespaces} / ${s.verified_books}</span></div>
     `
   }
 };
@@ -1507,9 +1773,10 @@ const TAB_META = {
 
 let uiLang = localStorage.getItem('mcl10n_ui_lang') || 'zh_cn';
 let targetLocale = localStorage.getItem('mcl10n_target_locale') || 'zh_cn';
-let theme = localStorage.getItem('mcl10n_theme') || 'dark';
+let theme = localStorage.getItem('mcl10n_theme_v43') || 'lapis';
 let activeTab = 'apply';
 let consoleOpen = false;
+let hasScannedInstance = false;
 let logs = [];
 let catalogList = [];
 let catalogTierFilter = 'all';
@@ -1517,6 +1784,9 @@ let lastRegistrySummary = null;
 let glossaryData = {terms: [], disambiguation_rules: []};
 let edState = {ns: '', offset: 0, limit: 80, totalFiltered: 0, dirty: {}, rows: []};
 let modalOpener = null;
+let cmdkOpener = null;
+let cmdkItems = [];
+let cmdkSel = 0;
 
 function t(k, ...args) {
   const v = (I18N[uiLang] || I18N.zh_cn)[k];
@@ -1524,6 +1794,56 @@ function t(k, ...args) {
 }
 function esc(s) {
   return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function setRing(elId, pct) {
+  const el = document.getElementById(elId);
+  if (!el) return;
+  const clamped = Math.max(0, Math.min(100, pct));
+  el.style.strokeDashoffset = String(RING_C * (1 - clamped / 100));
+}
+
+function setPipelineState(stepId, state) {
+  const el = document.getElementById(stepId);
+  if (!el) return;
+  el.classList.remove('active', 'done');
+  if (state) el.classList.add(state);
+}
+
+/* Authentic Minecraft Tooltip (§ / & formatting + %s placeholder highlighter) */
+function hasMcSyntax(str) {
+  return /([§&][0-9a-fk-or]|%(?:\d+\$)?[sdfx%]|\$\([^)]*\))/i.test(str || '');
+}
+function renderMcTooltipHtml(raw) {
+  const str = String(raw || '');
+  let color = '#f8fafc', bold = false, italic = false, under = false, strike = false;
+  let out = '';
+  const flushSpan = (txt) => {
+    if (!txt) return;
+    const style = `color:${color};${bold ? 'font-weight:700;' : ''}${italic ? 'font-style:italic;' : ''}${under || strike ? `text-decoration:${under ? 'underline ' : ''}${strike ? 'line-through' : ''};` : ''}`;
+    const safe = esc(txt).replace(/(%(?:\d+\$)?(?:\.\d+)?[sdfx%]|\$\([^)]*\))/g, '<span class="mc-ph">$1</span>');
+    out += `<span style="${style}">${safe}</span>`;
+  };
+  let buf = '';
+  for (let i = 0; i < str.length; i++) {
+    const ch = str[i];
+    if ((ch === '§' || ch === '&') && i + 1 < str.length) {
+      const code = str[i + 1].toLowerCase();
+      if (MC_COLORS[code] || 'klmnor'.includes(code)) {
+        flushSpan(buf); buf = '';
+        if (MC_COLORS[code]) { color = MC_COLORS[code]; bold = italic = under = strike = false; }
+        else if (code === 'l') bold = true;
+        else if (code === 'o') italic = true;
+        else if (code === 'n') under = true;
+        else if (code === 'm') strike = true;
+        else if (code === 'r') { color = '#f8fafc'; bold = italic = under = strike = false; }
+        i++; continue;
+      }
+    }
+    buf += ch;
+  }
+  flushSpan(buf);
+  return `<div class="mc-tip" aria-label="Minecraft Tooltip Preview">${out || '<span style="color:#94a3b8">—</span>'}</div>`;
 }
 
 function addLog(msg, kind = 'ok', showToast = true) {
@@ -1539,11 +1859,7 @@ function addLog(msg, kind = 'ok', showToast = true) {
     div.className = 'toast' + (kind === 'err' ? ' err' : (kind === 'warn' ? ' warn' : ''));
     div.textContent = msg;
     stack.appendChild(div);
-    setTimeout(() => {
-      div.style.opacity = '0';
-      div.style.transition = 'opacity 180ms ease-out';
-      setTimeout(() => div.remove(), 200);
-    }, 3800);
+    setTimeout(() => { div.style.opacity = '0'; div.style.transition = 'opacity 180ms ease-out'; setTimeout(() => div.remove(), 200); }, 3800);
   }
 }
 
@@ -1554,14 +1870,17 @@ function toggleConsole() {
   document.getElementById('consoleToggleTxt').textContent = consoleOpen ? t('consoleCollapse') : t('consoleExpand');
 }
 
-function applyTheme() {
+function setTheme(name) {
+  theme = ['lapis', 'light', 'emerald'].includes(name) ? name : 'lapis';
+  localStorage.setItem('mcl10n_theme_v43', theme);
+  document.documentElement.classList.add('theme-switching');
   document.documentElement.setAttribute('data-theme', theme);
-  document.getElementById('icTheme').innerHTML = theme === 'dark' ? '<use href="#ic-sun"/>' : '<use href="#ic-moon"/>';
-}
-function toggleTheme() {
-  theme = theme === 'dark' ? 'light' : 'dark';
-  localStorage.setItem('mcl10n_theme', theme);
-  applyTheme();
+  document.querySelectorAll('[data-set-theme]').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-set-theme') === theme);
+  });
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    document.documentElement.classList.remove('theme-switching');
+  }));
 }
 
 function applyUiLang() {
@@ -1662,10 +1981,19 @@ function switchApplySubtab(which) {
   document.getElementById('panelUnsup').classList.toggle('hidden', isSup);
 }
 
-/* Inline Diagnostic Banner Helpers */
-function closeDiagBanner() {
-  document.getElementById('diagBanner').classList.add('hidden');
+function switchOpsTab(which) {
+  ['local', 'patch', 'feed'].forEach(id => {
+    document.getElementById('ops-' + id).classList.toggle('hidden', id !== which);
+  });
+  document.querySelectorAll('[data-ops]').forEach(btn => {
+    const on = btn.getAttribute('data-ops') === which;
+    btn.classList.toggle('active', on);
+    btn.setAttribute('aria-selected', String(on));
+  });
 }
+
+/* Inline Diagnostic Banner */
+function closeDiagBanner() { document.getElementById('diagBanner').classList.add('hidden'); }
 function showDiagBanner({kind = 'info', title, metricsHtml, detailsText = '', actionsHtml = ''}) {
   const banner = document.getElementById('diagBanner');
   banner.className = 'diag-banner' + (kind === 'ok' ? ' is-ok' : (kind === 'warn' ? ' is-warn' : ''));
@@ -1674,24 +2002,43 @@ function showDiagBanner({kind = 'info', title, metricsHtml, detailsText = '', ac
   document.getElementById('diagActions').innerHTML = actionsHtml +
     `<button type="button" class="btn btn-sm btn-ghost" onclick="closeDiagBanner()" aria-label="${t('btnClose')}"><svg class="ic ic-sm" aria-hidden="true"><use href="#ic-x"/></svg></button>`;
   const det = document.getElementById('diagDetails');
-  if (detailsText) {
-    det.textContent = detailsText;
-    det.classList.remove('hidden');
-  } else {
-    det.textContent = '';
-    det.classList.add('hidden');
-  }
+  if (detailsText) { det.textContent = detailsText; det.classList.remove('hidden'); }
+  else { det.textContent = ''; det.classList.add('hidden'); }
 }
 
-/* Library Management & Accessible Native <dialog> */
+/* Library Summary & Idle Cockpit Population */
 function renderRegistrySummary(s) {
   lastRegistrySummary = s;
   document.getElementById('dockModCount').textContent = `${s.total_unique_namespaces} ${t('unitMods')}`;
+  document.getElementById('navCatCount').textContent = s.total_unique_namespaces;
   const pathEl = document.getElementById('dockLibPath');
   pathEl.textContent = s.library_dir || '—';
   pathEl.title = s.library_dir || '';
   document.getElementById('libPath').value = s.library_dir || '';
   document.getElementById('regMetrics').innerHTML = t('regMetricHtml', s);
+
+  const tot = Math.max(1, (s.tier1_namespaces || 0) + (s.tier2_namespaces || 0) + (s.user_custom_namespaces || 0));
+  document.getElementById('compT1').style.width = ((s.tier1_namespaces || 0) / tot * 100) + '%';
+  document.getElementById('compT2').style.width = ((s.tier2_namespaces || 0) / tot * 100) + '%';
+  document.getElementById('compU').style.width = ((s.user_custom_namespaces || 0) / tot * 100) + '%';
+
+  /* Populate View 1 Cockpit with live library readiness when idle (no dead '—' screen!) */
+  if (!hasScannedInstance) {
+    document.getElementById('ringVal').textContent = s.total_unique_namespaces;
+    document.getElementById('ringLbl').textContent = t('ringReady');
+    setRing('ringArc', 100);
+    document.getElementById('lblKpi1').textContent = t('mLibT1');
+    document.getElementById('lblKpi2').textContent = t('mLibT2');
+    document.getElementById('lblKpi3').textContent = t('mLibCustom');
+    document.getElementById('lblKpi4').textContent = t('mLibBooks');
+    document.getElementById('mBuiltinVal').textContent = s.tier1_namespaces;
+    document.getElementById('mMatchedVal').textContent = s.tier2_namespaces;
+    document.getElementById('mUnsupVal').textContent = (s.user_custom_namespaces || 0) + (s.user_custom_tw_namespaces || 0);
+    document.getElementById('mKeysVal').textContent = s.verified_books;
+    document.getElementById('pbBuiltin').style.width = ((s.tier1_namespaces || 0) / tot * 100) + '%';
+    document.getElementById('pbMatched').style.width = ((s.tier2_namespaces || 0) / tot * 100) + '%';
+    document.getElementById('pbMissing').style.width = (((s.user_custom_namespaces || 0) + (s.user_custom_tw_namespaces || 0)) / tot * 100) + '%';
+  }
 }
 
 async function loadRegistry() {
@@ -1704,26 +2051,14 @@ async function loadRegistry() {
   } catch (e) { addLog(e.message, 'err'); }
 }
 
+/* Native Dialog: Library Switcher */
 const libModal = document.getElementById('libModal');
-libModal.addEventListener('close', () => {
-  if (modalOpener && typeof modalOpener.focus === 'function') modalOpener.focus();
-});
-libModal.addEventListener('click', (e) => {
-  if (e.target === libModal) closeLibModal();
-});
-function openLibModal(opener) {
-  modalOpener = opener || document.activeElement;
-  if (!libModal.open) libModal.showModal();
-  document.getElementById('libPath').focus();
-}
-function closeLibModal() {
-  if (libModal.open) libModal.close();
-}
+libModal.addEventListener('close', () => { if (modalOpener && modalOpener.focus) modalOpener.focus(); });
+libModal.addEventListener('click', (e) => { if (e.target === libModal) closeLibModal(); });
+function openLibModal(opener) { modalOpener = opener || document.activeElement; if (!libModal.open) libModal.showModal(); document.getElementById('libPath').focus(); }
+function closeLibModal() { if (libModal.open) libModal.close(); }
 
-async function pickLibrary() {
-  const d = await api('/api/pick-folder', {title: 'mc-l10n-library'});
-  if (d.path) document.getElementById('libPath').value = d.path;
-}
+async function pickLibrary() { const d = await api('/api/pick-folder', {title: 'mc-l10n-library'}); if (d.path) document.getElementById('libPath').value = d.path; }
 async function mountLibrary() {
   const p = document.getElementById('libPath').value.trim();
   if (!p) return addLog(t('errNeedFolder'), 'warn');
@@ -1743,11 +2078,62 @@ async function refreshCustom() {
   } catch (e) { addLog(e.message, 'err'); }
 }
 
-/* View 1: Modpack Scanner, Diagnostics & Packager */
-async function pickFolder() {
-  const d = await api('/api/pick-folder', {title: 'Target Folder'});
-  if (d.path) document.getElementById('instPath').value = d.path;
+/* Native Dialog: Ctrl+K Command Palette */
+const cmdkModal = document.getElementById('cmdkModal');
+cmdkModal.addEventListener('close', () => { if (cmdkOpener && cmdkOpener.focus) cmdkOpener.focus(); });
+cmdkModal.addEventListener('click', (e) => { if (e.target === cmdkModal) closeCmdk(); });
+function openCmdk(opener) {
+  cmdkOpener = opener || document.activeElement;
+  document.getElementById('cmdkInput').value = '';
+  cmdkSel = 0;
+  renderCmdkList();
+  if (!cmdkModal.open) cmdkModal.showModal();
+  document.getElementById('cmdkInput').focus();
 }
+function closeCmdk() { if (cmdkModal.open) cmdkModal.close(); }
+function renderCmdkList() {
+  const q = (document.getElementById('cmdkInput').value || '').trim().toLowerCase();
+  const baseActions = [
+    {kind: 'view', icon: '#ic-folder', label: t('navApply'), meta: 'View 1', run: () => showTab('apply')},
+    {kind: 'view', icon: '#ic-book', label: t('navFtb'), meta: 'View 2', run: () => showTab('ftb')},
+    {kind: 'view', icon: '#ic-edit', label: t('navEditor'), meta: 'View 3', run: () => showTab('editor')},
+    {kind: 'view', icon: '#ic-layers', label: t('navUpgrade'), meta: 'View 4', run: () => showTab('upgrade')},
+    {kind: 'view', icon: '#ic-list', label: t('navGlossary'), meta: 'View 5', run: () => showTab('glossary')},
+    {kind: 'act', icon: '#ic-swap', label: 'zh_cn ↔ zh_tw', meta: targetLocale, run: () => setTargetLocale(targetLocale === 'zh_cn' ? 'zh_tw' : 'zh_cn')},
+    {kind: 'act', icon: '#ic-refresh', label: t('btnRefreshShort'), meta: 'Library', run: () => refreshCustom()}
+  ].filter(a => !q || a.label.toLowerCase().includes(q) || a.meta.toLowerCase().includes(q));
+
+  const modHits = catalogList
+    .filter(m => !q ? false : m.namespace.toLowerCase().includes(q))
+    .slice(0, 14)
+    .map(m => ({kind: 'mod', icon: '#ic-edit', label: m.namespace, meta: `${m.tier} · ${m.keys}`, run: () => jumpToEditor(m.namespace)}));
+
+  cmdkItems = q ? [...modHits, ...baseActions] : [...baseActions, ...catalogList.slice(0, 6).map(m => ({kind: 'mod', icon: '#ic-edit', label: m.namespace, meta: `${m.tier} · ${m.keys}`, run: () => jumpToEditor(m.namespace)}))];
+  if (cmdkSel >= cmdkItems.length) cmdkSel = 0;
+  document.getElementById('cmdkStat').textContent = `${catalogList.length} ${t('unitMods')}`;
+  document.getElementById('cmdkList').innerHTML = cmdkItems.map((it, idx) => `
+    <button type="button" class="cmdk-item ${idx === cmdkSel ? 'sel' : ''}" onclick="execCmdk(${idx})">
+      <span class="cmdk-item-l">
+        <svg class="ic ic-sm" aria-hidden="true"><use href="${it.icon}"/></svg>
+        <span class="${it.kind === 'mod' ? 'mono' : ''}">${esc(it.label)}</span>
+      </span>
+      <span class="tag">${esc(it.meta)}</span>
+    </button>
+  `).join('') || `<div class="empty-state">${t('emptyData')}</div>`;
+}
+function execCmdk(idx) {
+  const it = cmdkItems[idx];
+  closeCmdk();
+  if (it) it.run();
+}
+function onCmdkKey(e) {
+  if (e.key === 'ArrowDown') { e.preventDefault(); cmdkSel = (cmdkSel + 1) % Math.max(1, cmdkItems.length); renderCmdkList(); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); cmdkSel = (cmdkSel - 1 + Math.max(1, cmdkItems.length)) % Math.max(1, cmdkItems.length); renderCmdkList(); }
+  else if (e.key === 'Enter' && cmdkItems.length) { e.preventDefault(); execCmdk(cmdkSel); }
+}
+
+/* View 1: Scanner, Diagnostics & Packager */
+async function pickFolder() { const d = await api('/api/pick-folder', {title: 'Target Folder'}); if (d.path) document.getElementById('instPath').value = d.path; }
 async function runStrictScan() {
   const inst = document.getElementById('instPath').value.trim();
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
@@ -1757,10 +2143,21 @@ async function runStrictScan() {
   document.getElementById('btnMatch').disabled = true;
   try {
     const d = await api('/api/strict-scan', {instance: inst, mode, recursive, target_locale: targetLocale, template_match});
+    hasScannedInstance = true;
     const b = d.already_localized_mods_count || 0;
     const m = d.supported_mods_count || 0;
     const u = d.unsupported_mods_count || 0;
     const tot = Math.max(1, b + m + u);
+    const covPct = Math.round(((b + m) / tot) * 100);
+
+    document.getElementById('ringVal').textContent = covPct + '%';
+    document.getElementById('ringLbl').textContent = t('ringCovered');
+    setRing('ringArc', covPct);
+
+    document.getElementById('lblKpi1').textContent = t('mBuiltin');
+    document.getElementById('lblKpi2').textContent = t('mMatched');
+    document.getElementById('lblKpi3').textContent = t('mUnsup');
+    document.getElementById('lblKpi4').textContent = t('mKeysBooks');
     document.getElementById('mBuiltinVal').textContent = b;
     document.getElementById('mMatchedVal').textContent = m;
     document.getElementById('mUnsupVal').textContent = u;
@@ -1772,15 +2169,26 @@ async function runStrictScan() {
     document.getElementById('cntUnsup').textContent = u;
     document.getElementById('applyEngineNote').textContent = d.tw_engine ? `${d.target_locale} · ${d.tw_engine}` : d.target_locale;
 
-    document.getElementById('supBody').innerHTML = (d.supported_rows || []).map(r => `
-      <tr>
-        <td><button type="button" class="ns-link" onclick="jumpToEditor('${esc(r.namespace)}')">${esc(r.namespace)}</button></td>
-        <td><span class="tag tag-ok">${esc(r.tier)}</span></td>
-        <td style="color:var(--text-muted)">${esc((r.jars || []).join(', '))}</td>
-        <td class="num">${r.total_en}</td>
-        <td class="num" style="color:var(--accent);font-weight:600">${r.registry_applied}</td>
-      </tr>
-    `).join('') || `<tr><td colspan="5" class="empty-state">${t('emptyData')}</td></tr>`;
+    setPipelineState('stepScan', 'done');
+    setPipelineState('stepQa', 'active');
+
+    document.getElementById('supBody').innerHTML = (d.supported_rows || []).map(r => {
+      const pct = Math.min(100, Math.round((r.registry_applied / Math.max(1, r.total_en)) * 100));
+      return `
+        <tr>
+          <td><button type="button" class="ns-link" onclick="jumpToEditor('${esc(r.namespace)}')">${esc(r.namespace)}</button></td>
+          <td><span class="tag tag-ok">${esc(r.tier)}</span></td>
+          <td style="color:var(--text-muted)">${esc((r.jars || []).join(', '))}</td>
+          <td>
+            <div class="mini-bar-cell">
+              <div class="mini-bar"><div class="mini-bar-fill" style="width:${pct}%"></div></div>
+              <span class="num mono" style="font-size:12px"><strong style="color:var(--ok)">${r.registry_applied}</strong> / ${r.total_en}</span>
+            </div>
+          </td>
+          <td style="text-align:right"><button type="button" class="btn btn-xs btn-subtle" onclick="jumpToEditor('${esc(r.namespace)}')">${t('btnEditRow')}</button></td>
+        </tr>
+      `;
+    }).join('') || `<tr><td colspan="5" class="empty-state">${t('emptyData')}</td></tr>`;
 
     document.getElementById('unsupBody').innerHTML = (d.unsupported_rows || []).map(r => `
       <tr>
@@ -1790,7 +2198,7 @@ async function runStrictScan() {
         <td class="num" style="color:var(--warn)">${r.missing}</td>
         <td><span class="tag tag-warn">${t('skipped')}</span></td>
       </tr>
-    `).join('') || `<tr><td colspan="5" class="empty-state" style="color:var(--accent)">100% Covered</td></tr>`;
+    `).join('') || `<tr><td colspan="5" class="empty-state" style="color:var(--ok)">100% Covered</td></tr>`;
 
     addLog(t('toastScanDone', d.target_locale, m, d.total_applied_keys, b, u));
   } catch (e) { addLog(e.message, 'err'); }
@@ -1805,6 +2213,7 @@ async function runStrictPackage(install, outputInTarget) {
   const template_match = document.getElementById('tmplChk').checked;
   try {
     const d = await api('/api/strict-package', {instance: inst, mode, recursive, install, output_in_target: !!outputInTarget, target_locale: targetLocale, template_match});
+    setPipelineState('stepPkg', 'done');
     addLog(t('toastPkgDone', d.target_locale, d.output_zip, d.namespaces, d.lang_keys));
   } catch (e) { addLog(e.message, 'err'); }
 }
@@ -1826,14 +2235,16 @@ async function runQaLint() {
   const mode = document.getElementById('modeSel').value;
   try {
     const d = await api('/api/qa-lint', {instance: inst, mode, target_locale: targetLocale});
+    setPipelineState('stepQa', 'done');
+    setPipelineState('stepPkg', 'active');
     const lines = (d.conflict_samples || []).slice(0, 12).map(c => `${c.en}  =>  ${c.variants.map(v => `${v.zh} (${v.namespace})`).join(' | ')}`);
     showDiagBanner({
       kind: d.health_score >= 85 ? 'ok' : 'warn',
       title: t('diagQaTitle', d.health_score),
       metricsHtml: `
-        <span class="metric-item"><span>${t('diagQaOverflow')}</span> <strong class="num" style="color:${d.overflow_count ? 'var(--warn)' : 'var(--accent)'}">${d.overflow_count}</strong></span>
-        <span class="metric-item"><span>${t('diagQaFormat')}</span> <strong class="num" style="color:${d.format_count ? 'var(--danger)' : 'var(--accent)'}">${d.format_count}</strong></span>
-        <span class="metric-item"><span>${t('diagQaConflict')}</span> <strong class="num" style="color:${d.conflict_count ? 'var(--warn)' : 'var(--accent)'}">${d.conflict_count}</strong></span>
+        <span class="kpi-label">${t('diagQaOverflow')}: <strong class="mono" style="color:${d.overflow_count ? 'var(--warn)' : 'var(--ok)'}">${d.overflow_count}</strong></span>
+        <span class="kpi-label">${t('diagQaFormat')}: <strong class="mono" style="color:${d.format_count ? 'var(--danger)' : 'var(--ok)'}">${d.format_count}</strong></span>
+        <span class="kpi-label">${t('diagQaConflict')}: <strong class="mono" style="color:${d.conflict_count ? 'var(--warn)' : 'var(--ok)'}">${d.conflict_count}</strong></span>
       `,
       detailsText: lines.join('\n')
     });
@@ -1847,6 +2258,7 @@ async function runExtrasScan() {
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
   try {
     const d = await api('/api/extras-scan', {instance: inst, target_locale: targetLocale});
+    setPipelineState('stepQa', 'done');
     const kjs = d.kubejs_lang.missing_keys || 0;
     const js = d.kubejs_scripts.translatable_strings || 0;
     const fm = d.fancymenu.missing_entries || 0;
@@ -1855,10 +2267,10 @@ async function runExtrasScan() {
       kind: (kjs + js + fm + pa) === 0 ? 'ok' : 'info',
       title: t('diagExtrasTitle'),
       metricsHtml: `
-        <span class="metric-item"><span>${t('diagKubeLang')}</span> <strong class="num">${kjs}</strong></span>
-        <span class="metric-item"><span>${t('diagKubeJs')}</span> <strong class="num">${js}</strong></span>
-        <span class="metric-item"><span>${t('diagFancyMenu')}</span> <strong class="num">${fm}</strong></span>
-        <span class="metric-item"><span>${t('diagPatchouli')}</span> <strong class="num">${pa}</strong></span>
+        <span class="kpi-label">${t('diagKubeLang')}: <strong class="mono" style="color:var(--text)">${kjs}</strong></span>
+        <span class="kpi-label">${t('diagKubeJs')}: <strong class="mono" style="color:var(--text)">${js}</strong></span>
+        <span class="kpi-label">${t('diagFancyMenu')}: <strong class="mono" style="color:var(--text)">${fm}</strong></span>
+        <span class="kpi-label">${t('diagPatchouli')}: <strong class="mono" style="color:var(--text)">${pa}</strong></span>
       `,
       actionsHtml: `
         <button type="button" class="btn btn-sm" onclick="runExtrasKubeCn2Tw()">${t('btnKubeCn2Tw')}</button>
@@ -1868,7 +2280,6 @@ async function runExtrasScan() {
     addLog(t('toastExtras', kjs, js, fm, pa));
   } catch (e) { addLog(e.message, 'err'); }
 }
-
 async function runExtrasExportAi() {
   const inst = document.getElementById('instPath').value.trim();
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
@@ -1877,7 +2288,6 @@ async function runExtrasExportAi() {
     addLog(t('toastExtrasExport', d.out_dir, d.total_items_exported || 0));
   } catch (e) { addLog(e.message, 'err'); }
 }
-
 async function runExtrasKubeCn2Tw() {
   const inst = document.getElementById('instPath').value.trim();
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
@@ -1886,7 +2296,6 @@ async function runExtrasKubeCn2Tw() {
     addLog(t('toastKubeCn2Tw', d.converted_files || 0, d.converted_keys || 0));
   } catch (e) { addLog(e.message, 'err'); }
 }
-
 async function checkHotfixFeed() {
   const feed_url = document.getElementById('feedUrl').value.trim();
   if (!feed_url) return addLog(t('errNeedFolder'), 'warn');
@@ -1904,16 +2313,16 @@ async function checkHotfixFeed() {
 }
 
 /* View 2: FTB Quests */
-async function pickFtbFolder() {
-  const d = await api('/api/pick-folder', {title: 'FTB Quests Instance'});
-  if (d.path) document.getElementById('ftbInst').value = d.path;
-}
+async function pickFtbFolder() { const d = await api('/api/pick-folder', {title: 'FTB Quests Instance'}); if (d.path) document.getElementById('ftbInst').value = d.path; }
 async function runFtbScan() {
   const inst = document.getElementById('ftbInst').value.trim();
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
   try {
     const d = await api('/api/ftb-scan', {instance: inst, target_locale: targetLocale});
     const tot = Math.max(1, d.entries_total || 0);
+    const cov = Math.round(((d.already_zh + d.tm_reusable) / tot) * 100);
+    document.getElementById('ftbRingVal').textContent = cov + '%';
+    setRing('ftbRingArc', cov);
     document.getElementById('ftbLayoutVal').textContent = d.layout;
     document.getElementById('ftbHasVal').textContent = d.already_zh;
     document.getElementById('ftbTmVal').textContent = d.tm_reusable;
@@ -1926,8 +2335,8 @@ async function runFtbScan() {
         <td class="mono">${esc(c.file)}</td>
         <td class="num">${c.total}</td>
         <td class="num" style="color:var(--info)">${c.already_zh}</td>
-        <td class="num" style="color:var(--accent)">${c.tm_reusable}</td>
-        <td class="num" style="color:${c.missing > 0 ? 'var(--warn)' : 'var(--accent)'}">${c.missing}</td>
+        <td class="num" style="color:var(--ok)">${c.tm_reusable}</td>
+        <td class="num" style="color:${c.missing > 0 ? 'var(--warn)' : 'var(--ok)'}">${c.missing}</td>
       </tr>
     `).join('') || `<tr><td colspan="5" class="empty-state">${t('emptyData')}</td></tr>`;
     addLog(t('toastFtbScan', d.layout, d.target_locale, d.entries_total, d.already_zh, d.missing_entries));
@@ -1964,7 +2373,7 @@ async function runFtbApply() {
   } catch (e) { addLog(e.message, 'err'); }
 }
 
-/* View 3: CAT Split-Pane Visual Entry Editor */
+/* View 3: CAT Split-Pane Visual Editor */
 function renderEditorModList() {
   const q = (document.getElementById('edModFilter').value || '').toLowerCase();
   const filtered = catalogList.filter(x => !q || x.namespace.toLowerCase().includes(q));
@@ -1976,10 +2385,7 @@ function renderEditorModList() {
     </button>
   `).join('');
 }
-function selectEditorMod(ns) {
-  document.getElementById('edNs').value = ns;
-  loadEditorPage(0);
-}
+function selectEditorMod(ns) { document.getElementById('edNs').value = ns; loadEditorPage(0); }
 function toggleBatchDrawer() {
   const drawer = document.getElementById('batchDrawer');
   const open = drawer.classList.toggle('hidden') === false;
@@ -1999,6 +2405,40 @@ function updateSaveBtn() {
   const dst = targetLocale === 'zh_tw' ? 'user_custom_zh_tw' : 'user_custom';
   const el = document.getElementById('btnEdSaveTxt');
   if (el) el.textContent = t('saveBtn', dst, n);
+  const badge = document.getElementById('navDirtyBadge');
+  if (badge) { badge.textContent = n; badge.classList.toggle('hidden', n === 0); }
+}
+function renderEditorRows() {
+  if (!edState.rows || !edState.rows.length) {
+    document.getElementById('edBody').innerHTML = `<div class="empty-state">${t('emptyData')}</div>`;
+    return;
+  }
+  const showAllTip = document.getElementById('edShowAllMcTip').checked;
+  const tierTag = (st) => {
+    if (st === 'user_custom_zh_tw') return `<span class="tag tag-warn">${t('tierUserTw')}</span>`;
+    if (st === 'user_custom') return `<span class="tag tag-info">${t('tierUser')}</span>`;
+    if (st === 'tier1_curated') return `<span class="tag tag-ok">${t('tierT1')}</span>`;
+    if (st === 'tier2_cfpa_verified') return `<span class="tag">${t('tierT2')}</span>`;
+    return `<span class="tag">${t('tierEn')}</span>`;
+  };
+  document.getElementById('edBody').innerHTML = edState.rows.map((r, i) => {
+    const val = (r.key in edState.dirty) ? edState.dirty[r.key] : r.effective_zh;
+    const needTip = showAllTip || hasMcSyntax(val);
+    return `
+      <div class="cat-row ${(r.key in edState.dirty) ? 'dirty' : ''}" id="cat-row-${i}">
+        <div class="cat-key">${esc(r.key)}</div>
+        <div class="cat-en">${esc(r.en || '—')}</div>
+        <div class="cat-edit-col">
+          <input class="cat-input" type="text" value="${esc(val)}" data-row="${i}" data-key="${esc(r.key)}" aria-label="${esc(r.key)}" oninput="onEdInput(this)" />
+          <div id="mc-tip-${i}">${needTip ? renderMcTooltipHtml(val) : ''}</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;justify-content:flex-end;padding-top:3px">
+          ${tierTag(r.source_tier)}
+          ${r.has_custom ? `<button type="button" class="btn btn-sm btn-ghost" title="${t('resetBtn')}" aria-label="${t('resetBtn')} ${esc(r.key)}" onclick="resetSingleKey('${esc(r.key)}')"><svg class="ic ic-sm" aria-hidden="true"><use href="#ic-undo"/></svg></button>` : ''}
+        </div>
+      </div>
+    `;
+  }).join('');
 }
 async function loadEditorPage(offset) {
   const ns = document.getElementById('edNs').value.trim();
@@ -2013,24 +2453,7 @@ async function loadEditorPage(offset) {
     renderEditorModList();
     const endIdx = Math.min(d.offset + d.rows.length, d.filtered_count);
     document.getElementById('edMeta').textContent = `${ns} [${d.target_locale}] · ${d.filtered_count ? d.offset + 1 : 0}–${endIdx} / ${d.filtered_count} (total ${d.total_all_keys}, custom ${d.custom_keys_count})`;
-    const tierTag = (st) => {
-      if (st === 'user_custom_zh_tw') return `<span class="tag tag-warn">${t('tierUserTw')}</span>`;
-      if (st === 'user_custom') return `<span class="tag tag-info">${t('tierUser')}</span>`;
-      if (st === 'tier1_curated') return `<span class="tag tag-ok">${t('tierT1')}</span>`;
-      if (st === 'tier2_cfpa_verified') return `<span class="tag">${t('tierT2')}</span>`;
-      return `<span class="tag">${t('tierEn')}</span>`;
-    };
-    document.getElementById('edBody').innerHTML = d.rows.map((r, i) => `
-      <div class="cat-row" id="cat-row-${i}">
-        <div class="cat-key">${esc(r.key)}</div>
-        <div class="cat-en">${esc(r.en || '—')}</div>
-        <div><input class="cat-input" type="text" value="${esc(r.effective_zh)}" data-row="${i}" data-key="${esc(r.key)}" aria-label="${esc(r.key)}" oninput="onEdInput(this)" /></div>
-        <div style="display:flex;align-items:center;gap:6px;justify-content:flex-end">
-          ${tierTag(r.source_tier)}
-          ${r.has_custom ? `<button type="button" class="btn btn-sm btn-ghost" title="${t('resetBtn')}" aria-label="${t('resetBtn')} ${esc(r.key)}" onclick="resetSingleKey('${esc(r.key)}')"><svg class="ic ic-sm" aria-hidden="true"><use href="#ic-undo"/></svg></button>` : ''}
-        </div>
-      </div>
-    `).join('') || `<div class="empty-state">${t('emptyData')}</div>`;
+    renderEditorRows();
     addLog(t('toastEdLoaded', ns, d.target_locale, d.filtered_count), 'ok', false);
   } catch (e) { addLog(e.message, 'err'); }
 }
@@ -2039,6 +2462,11 @@ function onEdInput(el) {
   const idx = el.getAttribute('data-row');
   edState.dirty[k] = el.value;
   document.getElementById('cat-row-' + idx).classList.add('dirty');
+  const tipSlot = document.getElementById('mc-tip-' + idx);
+  if (tipSlot) {
+    const showAll = document.getElementById('edShowAllMcTip').checked;
+    tipSlot.innerHTML = (showAll || hasMcSyntax(el.value)) ? renderMcTooltipHtml(el.value) : '';
+  }
   updateSaveBtn();
 }
 function edPrevPage() { if (edState.offset > 0) loadEditorPage(Math.max(0, edState.offset - edState.limit)); }
@@ -2103,11 +2531,12 @@ function renderSupportedCatalog() {
   document.getElementById('catBody').innerHTML = rows.slice(0, 200).map(r => `
     <tr>
       <td><button type="button" class="ns-link" onclick="jumpToEditor('${esc(r.namespace)}')">${esc(r.namespace)}</button></td>
-      <td><span class="tag ${r.tier.includes('繁') ? 'tag-warn' : (r.tier.includes('AI') ? 'tag-info' : (r.tier.includes('Tier 1') ? 'tag-ok' : ''))}">${esc(r.tier)}</span></td>
-      <td class="num">${r.keys}</td>
+      <td><span class="tag ${r.tier.includes('繁') ? 'tag-warn' : (r.tier.includes('AI') ? 'tag-accent' : (r.tier.includes('Tier 1') ? 'tag-ok' : 'tag-info'))}">${esc(r.tier)}</span></td>
+      <td class="num mono">${r.keys}</td>
       <td style="color:var(--text-muted)">${esc(r.source || '')}</td>
+      <td style="text-align:right"><button type="button" class="btn btn-xs btn-subtle" onclick="jumpToEditor('${esc(r.namespace)}')">${t('btnEditRow')}</button></td>
     </tr>
-  `).join('') || `<tr><td colspan="4" class="empty-state">${t('emptyData')}</td></tr>`;
+  `).join('') || `<tr><td colspan="5" class="empty-state">${t('emptyData')}</td></tr>`;
 }
 async function upgradeCfpa() {
   try {
@@ -2126,10 +2555,7 @@ async function ingestCurated() {
     await loadRegistry();
   } catch (e) { addLog(e.message, 'err'); }
 }
-async function pickPatchFile() {
-  const d = await api('/api/pick-file', {title: 'Hotfix Patch (.zip)'});
-  if (d.path) document.getElementById('patchZipPath').value = d.path;
-}
+async function pickPatchFile() { const d = await api('/api/pick-file', {title: 'Hotfix Patch (.zip)'}); if (d.path) document.getElementById('patchZipPath').value = d.path; }
 async function exportHotfixPatch() {
   const patch_name = document.getElementById('patchName').value.trim() || 'Community-Hotfix';
   try {
@@ -2155,7 +2581,7 @@ async function loadGlossary() {
     const rules = glossaryData.disambiguation_rules || [];
     document.getElementById('cntDisambig').textContent = rules.length;
     document.getElementById('disambigBody').innerHTML = rules.map(r => `
-      <tr><td class="mono" style="font-weight:600">${esc(r.en)}</td><td>${esc(r.context_mapping)}</td></tr>
+      <tr><td class="mono" style="font-weight:600;color:var(--accent)">${esc(r.en)}</td><td>${esc(r.context_mapping)}</td></tr>
     `).join('');
     renderGlossary();
   } catch (e) { addLog(e.message, 'err'); }
@@ -2167,7 +2593,7 @@ function renderGlossary() {
   document.getElementById('gBody').innerHTML = rows.map(x => `
     <tr>
       <td style="font-weight:600">${esc(x.en)}</td>
-      <td style="color:var(--accent);font-weight:600">${esc(x.zh_cn)}</td>
+      <td style="color:var(--ok);font-weight:600">${esc(x.zh_cn)}</td>
       <td class="mono" style="font-size:12px;color:var(--text-secondary)">${esc(x.category || '')}</td>
       <td style="color:var(--text-muted)">${esc(x.note || '')}</td>
     </tr>
@@ -2183,8 +2609,13 @@ async function syncGlossaryRemote() {
   } catch (e) { addLog(e.message, 'err'); }
 }
 
-/* Keyboard Shortcuts: Ctrl+S in Editor, '/' Quick Search */
+/* Global Keyboard Shortcuts: Ctrl+K Command Palette, Ctrl+S Save, '/' Quick Search */
 document.addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+    e.preventDefault();
+    if (cmdkModal.open) closeCmdk(); else openCmdk();
+    return;
+  }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's' && activeTab === 'editor') {
     e.preventDefault();
     saveEditorDirty();
@@ -2195,14 +2626,11 @@ document.addEventListener('keydown', (e) => {
     if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
     const map = {editor: 'edSearch', upgrade: 'modSearch', glossary: 'termSearch'};
     const targetId = map[activeTab];
-    if (targetId) {
-      e.preventDefault();
-      document.getElementById(targetId).focus();
-    }
+    if (targetId) { e.preventDefault(); document.getElementById(targetId).focus(); }
   }
 });
 
-applyTheme();
+setTheme(theme);
 applyUiLang();
 loadRegistry();
 </script>
