@@ -1,3 +1,3 @@
-"""Universal Minecraft Modpack Localization Toolkit (v4.0.0 — Full Ecosystem Suite)."""
+"""Universal Minecraft Modpack Localization Toolkit (v4.1.0 — Cloud Glossary Sync, Dynamic Regex Matcher & CI/CD)."""
 
-__version__ = "4.0.0"
+__version__ = "4.1.0"

@@ -9,6 +9,7 @@ import os
 from . import __version__
 from .cfpa import ensure_cfpa_packs, load_cfpa_corpus, match_cfpa_for_namespace
 from .ftbquests import apply_ftb_translations, convert_ftb_cn_to_tw, export_ftb_ai_task_bundle, scan_ftb_quests
+from .glossary_sync import sync_remote_glossary
 from .hotfix import (
     build_hotfix_feed,
     check_hotfix_feed,
@@ -81,6 +82,7 @@ def cmd_apply_verified(args: argparse.Namespace) -> int:
         mode=args.mode,
         override_builtin=args.override_builtin,
         target_locale=args.locale,
+        enable_template_match=getattr(args, "template_match", False),
     )
     loc = res["target_locale"]
     loc_label = "繁體中文・台灣正體 (zh_tw)" if loc == "zh_tw" else "简体中文 (zh_cn)"
@@ -426,6 +428,64 @@ def cmd_hotfix_feed_check(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_glossary_sync(args: argparse.Namespace) -> int:
+    """Sync a remote GitHub/HTTP or local JSON glossary into glossaries/custom/."""
+    reg = VerifiedModRegistry(args.library)
+    res = sync_remote_glossary(reg, args.source, alias=args.alias)
+    status = "已是最新（无需重写）" if res["unchanged"] else "已同步更新"
+    print(f"云端术语表{status}: {res['slug']} ({res['terms_count']} 条术语 / {res['rules_count']} 条分流规则) -> {res['path']}")
+    return 0
+
+
+def cmd_ci_build(args: argparse.Namespace) -> int:
+    """CI/CD one-shot modpack auto-localization pipeline: builds zh_cn + zh_tw packs + QA lint report."""
+    reg = VerifiedModRegistry(args.library)
+    ref = reg.refresh_user_custom()
+    if ref["rejected"] or ref.get("rejected_tw"):
+        print(f"[CI FAIL] user_custom 校验失败: {ref['rejected']} {ref.get('rejected_tw')}")
+        return 1
+
+    scan = scan_target_folder(args.target, recursive=True)
+    os.makedirs(args.out_dir, exist_ok=True)
+    safe = (scan.modpack_name or os.path.basename(os.path.abspath(args.target)) or "Modpack").replace(" ", "_")
+
+    report: dict[str, object] = {"modpack": safe, "jar_count": scan.jar_count, "outputs": {}}
+    for loc in ("zh_cn", "zh_tw"):
+        mres = reg.match_instance_strict(
+            scan,
+            mode=args.mode,
+            target_locale=loc,
+            enable_template_match=args.template_match,
+        )
+        out_zip = os.path.join(args.out_dir, f"{safe}-Verified-{loc.upper()}.zip")
+        desc = f"{safe} {'台灣正體繁體中文' if loc == 'zh_tw' else '简体中文'} CI 自动汉化包"
+        pinfo = build_resource_pack(
+            out_zip,
+            lang_files=mres["matched_lang"],
+            extra_assets=mres["matched_books"],
+            mc_version=scan.mc_version or "1.20.1",
+            description=desc,
+            target_locale=loc,
+        )
+        qa = run_modpack_qa_lint(scan, reg, mode=args.mode, target_locale=loc)
+        report["outputs"][loc] = {
+            "zip": pinfo["output_zip"],
+            "namespaces": pinfo["namespaces"],
+            "lang_keys": pinfo["lang_keys"],
+            "template_matched_keys": mres.get("template_matched_keys", 0),
+            "qa_health_score": qa["health_score"],
+            "qa_overflow": qa["overflow_count"],
+            "qa_conflicts": qa["conflict_count"],
+        }
+        print(f"[CI {loc}] {pinfo['namespaces']} 模组 / {pinfo['lang_keys']} 词条 (模板匹配 +{mres.get('template_matched_keys', 0)}) -> {pinfo['output_zip']}")
+
+    rep_path = os.path.join(args.out_dir, "ci_l10n_report.json")
+    with open(rep_path, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+    print(f"[CI OK] 完整构建与体检报告已输出: {rep_path}")
+    return 0
+
+
 def cmd_serve(args: argparse.Namespace) -> int:
     from .web_ui import run_server
     run_server(host=args.host, port=args.port, open_browser=not args.no_browser)
@@ -458,6 +518,7 @@ def build_parser() -> argparse.ArgumentParser:
     s0.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn", help="目标汉化语言 (zh_cn 简体中文 / zh_tw 台灣正體)")
     s0.add_argument("--no-recursive", action="store_true")
     s0.add_argument("--override-builtin", action="store_true", help="强制覆盖模组自带目标语言（默认关闭：自动跳过已汉化模组）")
+    s0.add_argument("--template-match", action="store_true", help="启用动态数字/百分比正则模板匹配补充动态文本")
     s0.add_argument("-o", "--output-zip", default="")
     s0.add_argument("--description", default="MC 已验证模组简体中文汉化包 (Verified-Only)")
     s0.add_argument("--install", action="store_true")
@@ -587,6 +648,18 @@ def build_parser() -> argparse.ArgumentParser:
     s_fc.add_argument("feed_url", help="hotfix_feed.json 的 URL 或本地路径")
     s_fc.add_argument("--install-all", action="store_true", help="自动下载、校验 SHA-256 并安装全部可用更新")
     s_fc.set_defaults(func=cmd_hotfix_feed_check)
+
+    s_gs = sub.add_parser("glossary-sync", help="【云端术语】从 GitHub/HTTP URL 或本地路径同步团队术语表至 glossaries/custom/")
+    s_gs.add_argument("source", help="远端 JSON 术语表 URL 或本地路径")
+    s_gs.add_argument("--alias", default="", help="可选：本地保存别名")
+    s_gs.set_defaults(func=cmd_glossary_sync)
+
+    s_ci = sub.add_parser("ci-build", help="【CI/CD】整合包作者一键打包即汉化：校验库 + 同时生成 zh_cn/zh_tw 资源包 + QA 报告")
+    s_ci.add_argument("target", help="整合包根目录或 mods 目录")
+    s_ci.add_argument("--out-dir", required=True, help="CI 产物输出目录")
+    s_ci.add_argument("--mode", choices=["user_only", "tier1_only", "all_verified"], default="all_verified")
+    s_ci.add_argument("--template-match", action="store_true", help="启用动态变量正则模板匹配")
+    s_ci.set_defaults(func=cmd_ci_build)
 
     s6 = sub.add_parser("serve", help=f"启动本地浏览器可视化汉化工作台 (v{__version__})")
     s6.add_argument("--host", default="127.0.0.1")

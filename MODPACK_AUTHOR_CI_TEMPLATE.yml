@@ -1,0 +1,45 @@
+# Drop this workflow into ANY Minecraft Modpack GitHub repo (`.github/workflows/auto-l10n.yml`)
+# Every push/release automatically builds verified Simplified (zh_cn) & Taiwan Traditional (zh_tw)
+# resource packs + runs UI overflow & cross-mod terminology QA linting ("打包即汉化").
+
+name: Modpack Auto-Localization (MCL10N CI/CD)
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+jobs:
+  build-l10n-packs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout modpack repository
+        uses: actions/checkout@v4
+
+      - name: Checkout MCL10N Suite (toolkit + 4,289-mod library)
+        uses: actions/checkout@v4
+        with:
+          # Replace with your published mc-modpack-l10n-suite repo URL
+          repository: YOUR_ORG/mc-modpack-l10n-suite
+          path: .mcl10n-suite
+
+      - name: Setup Python 3.12 + OpenCC
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install opencc-python-reimplemented
+
+      - name: Auto-generate zh_cn & zh_tw verified resource packs + QA report
+        run: |
+          python -m mcl10n --library .mcl10n-suite/library ci-build "." \
+            --out-dir "./dist-l10n" \
+            --mode all_verified \
+            --template-match
+        env:
+          PYTHONPATH: .mcl10n-suite/toolkit
+
+      - name: Upload localized resource packs & QA report
+        uses: actions/upload-artifact@v4
+        with:
+          name: modpack-l10n-packs
+          path: ./dist-l10n/*

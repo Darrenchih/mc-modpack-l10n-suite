@@ -13,6 +13,7 @@ from typing import Any
 from .cfpa import ensure_cfpa_packs, load_cfpa_corpus
 from .glossary import Glossary
 from .scanner import ModpackScanResult
+from .template_matcher import DynamicTemplateMatcher
 from .validator import validate_translation_pair
 from .zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
 
@@ -608,6 +609,7 @@ class VerifiedModRegistry:
         mode: str = "tier1_only",
         override_builtin: bool = False,
         target_locale: str = "zh_cn",
+        enable_template_match: bool = False,
     ) -> dict[str, Any]:
         """Strictly apply ONLY verified allowlisted translations to mods/keys that lack the target locale.
 
@@ -632,6 +634,21 @@ class VerifiedModRegistry:
         utw_set = set(tiers.get("user_custom_zh_tw", {}).get("namespaces", {}).keys())
         u_set = set(tiers.get("user_custom", {}).get("namespaces", {}).keys())
         t1_set = set(tiers.get("tier1_curated", {}).get("namespaces", {}).keys())
+
+        # Optional: compile dynamic numeric-variable regex templates from verified pairs in this scan
+        tmpl_matcher: DynamicTemplateMatcher | None = None
+        template_matched_keys = 0
+        if enable_template_match:
+            tmpl_matcher = DynamicTemplateMatcher()
+            for ns_t, en_t in scan.mod_en.items():
+                zh_t = dict(scan.mod_zh.get(ns_t, {}))
+                if ns_t in allowed:
+                    zh_t.update(self.load_namespace_translations(ns_t, mode=mode, target_locale="zh_cn"))
+                for kt, ev in en_t.items():
+                    zv = zh_t.get(kt)
+                    if zv:
+                        tmpl_matcher.add_verified_pair(ev, zv)
+            tmpl_matcher.finalize()
 
         for ns in sorted(scan.mod_en.keys()):
             en = dict(scan.mod_en[ns])
@@ -671,6 +688,11 @@ class VerifiedModRegistry:
                     if not cand and can_adapt_builtin_cn and tw_conv is not None and k in builtin_cn:
                         cand = tw_conv.convert(builtin_cn[k])
                         adapted_from_builtin_cn += 1
+                    if not cand and tmpl_matcher is not None:
+                        dyn_cn = tmpl_matcher.match_dynamic(k, src)
+                        if dyn_cn:
+                            cand = tw_conv.convert(dyn_cn) if (loc == "zh_tw" and tw_conv is not None) else dyn_cn
+                            template_matched_keys += 1
                     if not cand:
                         continue
                     issues = validate_translation_pair(k, src, cand)
@@ -755,6 +777,7 @@ class VerifiedModRegistry:
             "already_localized_mods_count": len(already_localized_rows),
             "unsupported_mods_count": len(unsupported_rows),
             "total_applied_keys": sum(len(v) for v in matched_lang.values()),
+            "template_matched_keys": template_matched_keys,
             "total_applied_books": len(matched_books),
             "supported_rows": supported_rows,
             "already_localized_rows": already_localized_rows,

@@ -21,7 +21,9 @@ from mcl10n.ftbquests import (
     scan_ftb_quests,
     serialize_ftb_lang_snbt,
 )
+from mcl10n.cli import main as cli_main
 from mcl10n.glossary import Glossary
+from mcl10n.glossary_sync import sync_remote_glossary
 from mcl10n.hotfix import (
     build_hotfix_feed,
     check_hotfix_feed,
@@ -41,6 +43,7 @@ from mcl10n.scripts_ext import (
     scan_modpack_extras,
 )
 from mcl10n.snbt import apply_snbt_translations, extract_snbt_spans, validate_snbt_syntax
+from mcl10n.template_matcher import DynamicTemplateMatcher
 from mcl10n.validator import validate_translation_pair
 from mcl10n.zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
 
@@ -623,6 +626,86 @@ class TestToolkitV3(unittest.TestCase):
             self.assertEqual(rep["conflict_count"], 1)
             self.assertEqual(rep["conflict_samples"][0]["en"], "Steel Dust")
             self.assertGreater(estimate_mc_pixel_width("超级长按钮"), 40)
+
+    def test_remote_glossary_sync_and_dedup_hash(self):
+        """sync_remote_glossary must parse flat/structured JSON glossaries, mount in custom/, and detect unchanged SHA-256."""
+        with tempfile.TemporaryDirectory() as td:
+            lib = VerifiedModRegistry(os.path.join(td, "lib"))
+            remote_json = os.path.join(td, "team_anime_glossary.json")
+            with open(remote_json, "w", encoding="utf-8") as f:
+                json.dump({
+                    "meta": {"name": "Tensura Team Glossary"},
+                    "terms": [
+                        {"en": "Magicule", "zh_cn": "魔素", "category": "lore", "note": "转生史莱姆官方译名"},
+                        {"en": "Ultimate Skill", "zh_cn": "究极技能", "category": "skill"},
+                    ],
+                }, f, ensure_ascii=False)
+
+            r1 = sync_remote_glossary(lib, remote_json)
+            self.assertFalse(r1["unchanged"])
+            self.assertEqual(r1["terms_count"], 2)
+
+            # Second sync with identical file detects unchanged SHA-256
+            r2 = sync_remote_glossary(lib, remote_json)
+            self.assertTrue(r2["unchanged"])
+
+            # Verify loaded glossary immediately contains the synced terms!
+            g = lib.load_glossaries()
+            self.assertEqual(g.lookup("Magicule")[0]["zh_cn"], "魔素")
+
+    def test_dynamic_template_regex_matcher_and_fuzzy_tm(self):
+        """DynamicTemplateMatcher must transfer verified numeric-variable patterns accurately and suggest fuzzy matches."""
+        m = DynamicTemplateMatcher.from_pairs([
+            ("Deals 12 Fire Damage", "造成 12 点火焰伤害"),
+            ("Produces 250 FE/t (+10%)", "产生 250 FE/t（+10%）"),
+            ("Requires Level 5", "需要等级 5"),
+        ])
+        self.assertEqual(m.match_dynamic("k1", "Deals 35 Fire Damage"), "造成 35 点火焰伤害")
+        self.assertEqual(m.match_dynamic("k2", "Produces 1200 FE/t (+45%)"), "产生 1200 FE/t（+45%）")
+        self.assertEqual(m.match_dynamic("k3", "Requires Level 20"), "需要等级 20")
+        self.assertIsNone(m.match_dynamic("k4", "Completely Unrelated Text 99"))
+
+        sug = m.suggest_fuzzy("Deals 18 Fire Damage Bonus", min_score=0.5)
+        self.assertTrue(len(sug) >= 1)
+        self.assertEqual(sug[0]["zh_cn"], "造成 12 点火焰伤害")
+
+    def test_ci_build_pipeline_end_to_end(self):
+        """CLI `ci-build` must validate library, generate BOTH zh_cn & zh_tw packs with template match, and emit QA report."""
+        with tempfile.TemporaryDirectory() as td:
+            lib_dir = os.path.join(td, "lib")
+            os.makedirs(os.path.join(lib_dir, "glossaries"), exist_ok=True)
+            with open(os.path.join(LIB_ROOT, "glossaries", "zh_tw_taiwan_mc_overrides.json"), encoding="utf-8") as sf:
+                with open(os.path.join(lib_dir, "glossaries", "zh_tw_taiwan_mc_overrides.json"), "w", encoding="utf-8") as df:
+                    df.write(sf.read())
+            reg = VerifiedModRegistry(lib_dir)
+            t1 = os.path.join(td, "t1")
+            os.makedirs(t1)
+            with open(os.path.join(t1, "ci_mod.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.ci_mod.tier1": "下界合金核心（等级 1）"}, f, ensure_ascii=False)
+            reg.ingest_curated_dir(t1, target_tier="tier1_curated")
+
+            mods_dir = os.path.join(td, "modpack_mods")
+            os.makedirs(mods_dir)
+            with zipfile.ZipFile(os.path.join(mods_dir, "ci_mod.jar"), "w") as z:
+                z.writestr("assets/ci_mod/lang/en_us.json", json.dumps({
+                    "item.ci_mod.tier1": "Netherite Core (Level 1)",
+                    "item.ci_mod.tier5": "Netherite Core (Level 5)",
+                }))
+
+            out_dir = os.path.join(td, "ci_out")
+            rc = cli_main(["--library", lib_dir, "ci-build", mods_dir, "--out-dir", out_dir, "--mode", "tier1_only", "--template-match"])
+            self.assertEqual(rc, 0)
+            rep_p = os.path.join(out_dir, "ci_l10n_report.json")
+            self.assertTrue(os.path.isfile(rep_p))
+            with open(rep_p, encoding="utf-8") as f:
+                rep = json.load(f)
+            # Both keys covered (tier1 exact + tier5 via dynamic regex template match!) in BOTH zh_cn & zh_tw!
+            self.assertEqual(rep["outputs"]["zh_cn"]["lang_keys"], 2)
+            self.assertEqual(rep["outputs"]["zh_cn"]["template_matched_keys"], 1)
+            self.assertEqual(rep["outputs"]["zh_tw"]["lang_keys"], 2)
+            with zipfile.ZipFile(rep["outputs"]["zh_tw"]["zip"]) as z:
+                tw_d = json.loads(z.read("assets/ci_mod/lang/zh_tw.json").decode("utf-8"))
+                self.assertEqual(tw_d["item.ci_mod.tier5"], "獄髓核心（等級 5）")
 
 
 if __name__ == "__main__":

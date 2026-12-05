@@ -18,6 +18,7 @@ from .ftbquests import (
     export_ftb_ai_task_bundle,
     scan_ftb_quests,
 )
+from .glossary_sync import sync_remote_glossary
 from .hotfix import (
     build_hotfix_feed,
     check_hotfix_feed,
@@ -206,6 +207,14 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                 reg = VerifiedModRegistry()
                 return self._send_json(install_hotfix_from_feed(reg, entry, os.path.join(CACHE_DIR, "hotfix_downloads")))
 
+            if parsed.path == "/api/glossary/sync":
+                src = (payload.get("source") or "").strip()
+                alias = (payload.get("alias") or "").strip()
+                if not src:
+                    return self._send_json({"error": "请填写远端术语表 URL 或本地 JSON 路径"}, 400)
+                reg = VerifiedModRegistry()
+                return self._send_json(sync_remote_glossary(reg, src, alias=alias))
+
             if parsed.path == "/api/qa-lint":
                 inst = (payload.get("instance") or "").strip()
                 mode = payload.get("mode", "all_verified")
@@ -273,7 +282,8 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                     return self._send_json({"error": f"目录不存在: {inst}"}, 400)
                 scan = scan_target_folder(inst, recursive=recursive)
                 reg = VerifiedModRegistry()
-                res = reg.match_instance_strict(scan, mode=mode, target_locale=loc)
+                tmpl_match = bool(payload.get("template_match", False))
+                res = reg.match_instance_strict(scan, mode=mode, target_locale=loc, enable_template_match=tmpl_match)
                 res.pop("matched_lang", None)
                 res.pop("matched_books", None)
                 return self._send_json(res)
@@ -288,7 +298,8 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                     return self._send_json({"error": f"目录不存在: {inst}"}, 400)
                 scan = scan_target_folder(inst, recursive=recursive)
                 reg = VerifiedModRegistry()
-                res = reg.match_instance_strict(scan, mode=mode, target_locale=loc)
+                tmpl_match = bool(payload.get("template_match", False))
+                res = reg.match_instance_strict(scan, mode=mode, target_locale=loc, enable_template_match=tmpl_match)
                 safe_name = (scan.modpack_name or os.path.basename(inst) or "SelectedFolder").replace(" ", "_")
                 suffix = loc.upper()
                 out_zip = (

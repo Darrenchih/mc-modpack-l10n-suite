@@ -545,6 +545,7 @@
             <option value="user_only" data-i18n="modeUser">仅我的 AI 自定义库</option>
           </select>
           <label class="chk-label"><input id="recChk" type="checkbox" checked /><span data-i18n="lblRec">含子目录</span></label>
+          <label class="chk-label"><input id="tmplChk" type="checkbox" checked /><span data-i18n="lblTmpl">动态正则模板</span></label>
           <button id="btnMatch" class="btn btn-primary" onclick="runStrictScan()">
             <svg class="ic"><use href="#ic-search"/></svg>
             <span data-i18n="btnScan">扫描分析</span>
@@ -808,8 +809,10 @@
       </div>
 
       <div class="table-panel">
-        <div class="subtabs" style="padding:10px 14px">
-          <input id="termSearch" class="input" style="width:360px;max-width:100%" type="search" data-i18n-ph="termSearchPh" placeholder="搜索 D&D 5E / Minecraft 术语..." oninput="renderGlossary()" />
+        <div class="subtabs" style="padding:10px 14px;gap:8px;flex-wrap:wrap">
+          <input id="termSearch" class="input" style="width:280px;max-width:100%" type="search" data-i18n-ph="termSearchPh" placeholder="搜索 D&D 5E / Minecraft 术语..." oninput="renderGlossary()" />
+          <input id="glossarySyncUrl" class="input mono" style="flex:1;min-width:220px" type="text" data-i18n-ph="glossSyncPh" placeholder="云端术语表 URL 或本地 JSON 路径..." />
+          <button class="btn" onclick="syncGlossaryRemote()" data-i18n="btnSyncGloss">同步云端术语</button>
           <span class="count-chip num" id="cntTerms">0</span>
         </div>
         <div class="table-scroll">
@@ -877,7 +880,9 @@ const I18N = {
     modeAll: '全部已验证库 (Tier 1 + Tier 2 + AI)',
     modeT1: '严格白名单 (Tier 1 + AI 自定义)',
     modeUser: '仅我的 AI 自定义库',
-    lblRec: '含子目录',
+    lblRec: '含子目录', lblTmpl: '动态正则模板',
+    glossSyncPh: '云端术语表 URL 或本地 JSON 路径...', btnSyncGloss: '同步云端术语',
+    toastGlossSync: (slug, n, unch) => unch ? `术语表 ${slug} 已是最新（${n} 条）` : `已同步云端术语表 ${slug}（${n} 条术语）`,
     mBuiltin: '自带完整', mMatched: '可补充', mUnsup: '未收录', mKeysBooks: '补充词条 / 手册',
     btnPkgLocal: '生成资源包 (.zip)', btnPkgInstall: '打包并安装启用', btnExportAi: '导出 AI 任务包',
     btnQaLint: 'UI 溢出与术语体检', btnExtrasScan: '扫 KubeJS / 菜单',
@@ -964,7 +969,9 @@ const I18N = {
     modeAll: '全部已驗證庫 (Tier 1 + Tier 2 + AI)',
     modeT1: '嚴格白名單 (Tier 1 + AI 自訂)',
     modeUser: '僅我的 AI 自訂庫',
-    lblRec: '含子目錄',
+    lblRec: '含子目錄', lblTmpl: '動態正則範本',
+    glossSyncPh: '雲端術語表 URL 或本機 JSON 路徑...', btnSyncGloss: '同步雲端術語',
+    toastGlossSync: (slug, n, unch) => unch ? `術語表 ${slug} 已是最新（${n} 條）` : `已同步雲端術語表 ${slug}（${n} 條術語）`,
     mBuiltin: '內建完整', mMatched: '可補全', mUnsup: '未收錄', mKeysBooks: '補充詞條 / 手冊',
     btnPkgLocal: '產生資源包 (.zip)', btnPkgInstall: '打包並安裝啟用', btnExportAi: '匯出 AI 任務包',
     btnQaLint: 'UI 溢出與術語體檢', btnExtrasScan: '掃 KubeJS / 選單',
@@ -1226,9 +1233,10 @@ async function runStrictScan() {
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const mode = document.getElementById('modeSel').value;
   const recursive = document.getElementById('recChk').checked;
+  const template_match = document.getElementById('tmplChk').checked;
   document.getElementById('btnMatch').disabled = true;
   try {
-    const d = await api('/api/strict-scan', {instance: inst, mode, recursive, target_locale: targetLocale});
+    const d = await api('/api/strict-scan', {instance: inst, mode, recursive, target_locale: targetLocale, template_match});
     const b = d.already_localized_mods_count || 0;
     const m = d.supported_mods_count || 0;
     const u = d.unsupported_mods_count || 0;
@@ -1274,8 +1282,9 @@ async function runStrictPackage(install, outputInTarget) {
   if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const mode = document.getElementById('modeSel').value;
   const recursive = document.getElementById('recChk').checked;
+  const template_match = document.getElementById('tmplChk').checked;
   try {
-    const d = await api('/api/strict-package', {instance: inst, mode, recursive, install, output_in_target: !!outputInTarget, target_locale: targetLocale});
+    const d = await api('/api/strict-package', {instance: inst, mode, recursive, install, output_in_target: !!outputInTarget, target_locale: targetLocale, template_match});
     addLog(t('toastPkgDone', d.target_locale, d.output_zip, d.namespaces, d.lang_keys));
   } catch (e) { addLog(e.message, 'err'); }
 }
@@ -1579,6 +1588,15 @@ function renderGlossary() {
       <td style="color:var(--text-muted)">${esc(x.note || '')}</td>
     </tr>
   `).join('');
+}
+async function syncGlossaryRemote() {
+  const source = document.getElementById('glossarySyncUrl').value.trim();
+  if (!source) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/glossary/sync', {source});
+    addLog(t('toastGlossSync', d.slug, d.terms_count, d.unchanged));
+    await loadGlossary();
+  } catch (e) { addLog(e.message, 'err'); }
 }
 
 /* Keyboard Shortcut: Ctrl+S in Visual Editor */
