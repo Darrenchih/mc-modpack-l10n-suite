@@ -21,6 +21,14 @@
 
 ---
 
+## 工作台实机预览（v4.3.0）
+
+| 定向资料夹汉化驾驶舱（深青金石鎏金主题 + 环形仪表盘） | 可视化词条编辑器（MC 原生颜色码与 `%s` 实时预览） |
+| :---: | :---: |
+| ![工作台首页驾驶舱](./docs/screenshots/workbench-cockpit.png) | ![可视化词条编辑器与 MC Tooltip 实时预览](./docs/screenshots/workbench-cat-editor.png) |
+
+---
+
 ## 仓库结构
 
 ```text

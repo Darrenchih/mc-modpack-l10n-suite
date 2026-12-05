@@ -21,6 +21,14 @@
 
 ---
 
+## 工作台實機預覽（v4.3.0）
+
+| 定向資料夾漢化駕駛艙（深青金石鎏金主題 + 環形儀表板） | 視覺化詞條編輯器（MC 原生顏色碼與 `%s` 即時預覽） |
+| :---: | :---: |
+| ![工作台首頁駕駛艙](./docs/screenshots/workbench-cockpit.png) | ![視覺化詞條編輯器與 MC Tooltip 即時預覽](./docs/screenshots/workbench-cat-editor.png) |
+
+---
+
 ## 倉庫結構
 
 ```text
