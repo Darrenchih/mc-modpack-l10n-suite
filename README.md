@@ -1,9 +1,12 @@
-# MC Modpack Localization Suite v3.7.0（Minecraft 分离式简繁双语汉化套件）
+# MC Modpack Localization Suite v4.0.0（Minecraft 全生态简繁双语汉化套件）
 
 一套 **「翻译工具」与「独立翻译库」彻底解耦** 的 Minecraft 整合包简繁双语（`zh_cn` 简体中文 / `zh_tw` 繁體中文・台灣正體）汉化方案：
 - **双语精准独立判定 + 防覆盖保护**：`zh_cn` 模式自动跳过已自带完整 `zh_cn.json` 的模组；`zh_tw` 模式独立核对每个模组的 `lang/zh_tw.json`（不把自带简中误判为已有繁中），并结合 **台湾 Minecraft 官方术语表（獄髓、終界龍、界伏盒、生態域、地獄、設定等）+ OpenCC `s2twp`** 精准补全。
-- **社区热修补丁包协议（`.mcl10n-patch.zip`）**：支持一键将自定义精校词条导出为带 **SHA-256 完整性校验** 的社区补丁包，或安全导入他人分享的热修补丁（自动校验繁简纯度与增量合入，绝不污染底层原库）。
-- **工程级桌面风格 Web 工作台（v3.7.0）**：参考 Linear / Modrinth App / Crowdin 设计的左侧常驻导航栏 + 顶栏分段开关（`简体/繁體`、`zh_cn/zh_tw`、明暗双主题）+ 内置双栏 CAT 词条编辑器 + 社区热修补丁导出/导入栏。
+- **KubeJS / FancyMenu / Patchouli 深度扩展引擎（v4.0.0）**：消除模组 `lang/` 之外的汉化死角，支持扫描、AI 任务包导出、无损备份回写及 KubeJS 一键简转台湾正体。
+- **本地静态 UI 溢出与跨模组术语体检器（`qa-lint`）**：打包前毫秒级检测 GUI 按钮/标题宽度溢出、残缺 `§` 格式码以及跨模组同词异译冲突。
+- **社区热修补丁与云端订阅源（`.mcl10n-patch.zip` + `hotfix_feed.json`）**：支持一键导出/导入带双重 SHA-256 校验的社区补丁，并可通过 GitHub 订阅源一键检查并拉取增量更新。
+- **Windows 免 Python 单文件便携打包脚本（`build_exe.bat`）**：支持用 PyInstaller 构建单文件 `MCL10N-Workbench.exe`，普通玩家免装 Python 双击即用。
+- **工程级桌面风格 Web 工作台（v4.0.0）**：参考 Linear / Modrinth App / Crowdin 设计的左侧常驻导航栏 + 顶栏分段开关（`简体/繁體`、`zh_cn/zh_tw`、明暗双主题）+ 内置双栏 CAT 词条编辑器 + 静态 QA / 扩展扫描 / 热修订阅源集成。
 - **内置可视化词条编辑器（零 AI 精校）**：支持中英并排编辑、IP/动漫专名一键预览与批量替换、单条恢复默认，增量写入 `packs/user_custom/` 或 `packs/user_custom_zh_tw/`，绝不污染底库。
 - **通用 FTB Quests 任务书汉化引擎（1.16–1.21+）**：自动兼容 `lang_v21` 与旧版内联 SNBT，支持游戏内真实物品名对齐（JEI 一致性）、跨整合包句库记忆复用，以及一键将现有 `lang/zh_cn/` 转为台湾正体 `lang/zh_tw/`。
 - **AI 友好自主扩展协议**：一键导出待译任务包，让用户自己的 AI 按照精校术语表与 13 组不可机翻分流规则自由扩充独立翻译库。
@@ -36,7 +39,7 @@ mc-modpack-l10n-suite/
 
 ## 快速上手（Windows 图形化）
 
-1. 下载本仓库（或解压 `mc-modpack-l10n-suite-v3.7.0.zip`）。
+1. 下载本仓库（或解压 `mc-modpack-l10n-suite-v4.0.0.zip`）。
 2. 双击 `toolkit/run_toolkit.bat`，浏览器自动打开本地工作台 `http://127.0.0.1:8765/`。
 3. 在顶栏按需切换 **「🌐 界面语言」**（简体中文 / 繁體中文）与 **「🎯 汉化输出」**（`zh_cn` / `zh_tw`）。
 4. 选定任意目标文件夹（完整整合包或单独的 `mods/` 文件夹）→ **「扫描此资料夹」** → **「生成汉化包 (.zip)」** 或 **「打包并安装启用」**。

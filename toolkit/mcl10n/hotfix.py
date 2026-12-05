@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import urllib.request
 import zipfile
 from datetime import datetime
 from typing import Any
@@ -233,3 +234,134 @@ def import_hotfix_patch(
         "imported_tw_keys": imported_tw_keys,
         "rejected": rejected,
     }
+
+
+# --- Cloud Hotfix Subscription Feed (hotfix_feed.json) ---
+
+def build_hotfix_feed(
+    patches_dir: str,
+    *,
+    base_url: str = "",
+    out_feed_path: str | None = None,
+    channel_name: str = "MCL10N Community Hotfix Feed",
+) -> dict[str, Any]:
+    """Generate a lightweight `hotfix_feed.json` index from a directory of `.mcl10n-patch.zip` files."""
+    if not os.path.isdir(patches_dir):
+        raise FileNotFoundError(f"补丁目录不存在: {patches_dir}")
+
+    entries: list[dict[str, Any]] = []
+    base = base_url.rstrip("/")
+    for fn in sorted(os.listdir(patches_dir)):
+        if not fn.lower().endswith(".zip"):
+            continue
+        fp = os.path.join(patches_dir, fn)
+        try:
+            insp = inspect_hotfix_patch(fp)
+            if not insp["valid_integrity"]:
+                continue
+        except Exception:
+            continue
+        with open(fp, "rb") as f:
+            zip_sha = _sha256_bytes(f.read())
+        mf = insp["manifest"]
+        patch_id = fn[:-4].replace(".mcl10n-patch", "")
+        entries.append({
+            "id": patch_id,
+            "filename": fn,
+            "patch_name": mf.get("patch_name", patch_id),
+            "author": mf.get("author", ""),
+            "description": mf.get("description", ""),
+            "created_at": mf.get("created_at", ""),
+            "size_bytes": os.path.getsize(fp),
+            "zip_sha256": zip_sha,
+            "stats": mf.get("stats", {}),
+            "download_url": f"{base}/{fn}" if base else os.path.abspath(fp),
+        })
+
+    feed = {
+        "schema_version": "1.0.0",
+        "channel_name": channel_name,
+        "updated_at": datetime.now().isoformat(timespec="seconds"),
+        "patches": entries,
+    }
+    if out_feed_path:
+        os.makedirs(os.path.dirname(os.path.abspath(out_feed_path)), exist_ok=True)
+        with open(out_feed_path, "w", encoding="utf-8") as f:
+            json.dump(feed, f, ensure_ascii=False, indent=2)
+    return feed
+
+
+def _read_url_or_file(source: str, timeout: int = 25) -> bytes:
+    src = source.strip()
+    if src.lower().startswith(("http://", "https://")):
+        req = urllib.request.Request(src, headers={"User-Agent": "mc-modpack-l10n-toolkit/4.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read()
+    if src.lower().startswith("file:///"):
+        src = src[8:]
+    with open(src, "rb") as f:
+        return f.read()
+
+
+def check_hotfix_feed(feed_source: str, registry: VerifiedModRegistry) -> dict[str, Any]:
+    """Fetch a remote or local `hotfix_feed.json` and diff against installed patches in library.manifest.json."""
+    raw = _read_url_or_file(feed_source)
+    feed = json.loads(raw.decode("utf-8-sig"))
+    installed = registry.index.get("installed_patches", {})
+    patches_out: list[dict[str, Any]] = []
+    updates_available = 0
+
+    for item in feed.get("patches", []):
+        pid = str(item.get("id", ""))
+        sha = str(item.get("zip_sha256", ""))
+        inst_rec = installed.get(pid, {})
+        is_up_to_date = bool(inst_rec and inst_rec.get("zip_sha256") == sha)
+        if not is_up_to_date:
+            updates_available += 1
+        patches_out.append({
+            **item,
+            "installed": bool(inst_rec),
+            "up_to_date": is_up_to_date,
+        })
+
+    return {
+        "channel_name": feed.get("channel_name", ""),
+        "updated_at": feed.get("updated_at", ""),
+        "feed_source": feed_source,
+        "total_patches": len(patches_out),
+        "updates_available": updates_available,
+        "patches": patches_out,
+    }
+
+
+def install_hotfix_from_feed(
+    registry: VerifiedModRegistry,
+    feed_entry: dict[str, Any],
+    cache_dir: str,
+) -> dict[str, Any]:
+    """Download a patch zip from a feed entry, verify outer + inner SHA-256, import, and record version."""
+    dl_url = str(feed_entry.get("download_url", "")).strip()
+    expected_sha = str(feed_entry.get("zip_sha256", "")).strip().lower()
+    if not dl_url:
+        raise ValueError("订阅源条目缺少 download_url")
+
+    raw = _read_url_or_file(dl_url, timeout=45)
+    actual_sha = _sha256_bytes(raw).lower()
+    if expected_sha and actual_sha != expected_sha:
+        raise ValueError(f"云端热修补丁外层 SHA-256 校验失败: expected={expected_sha[:12]} actual={actual_sha[:12]}")
+
+    os.makedirs(cache_dir, exist_ok=True)
+    fn = os.path.basename(str(feed_entry.get("filename") or "hotfix.mcl10n-patch.zip"))
+    local_zip = os.path.join(cache_dir, fn)
+    with open(local_zip, "wb") as f:
+        f.write(raw)
+
+    imp = import_hotfix_patch(registry, local_zip, overwrite_existing=True)
+    pid = str(feed_entry.get("id") or fn[:-4])
+    registry.index.setdefault("installed_patches", {})[pid] = {
+        "patch_name": imp["patch_name"],
+        "zip_sha256": actual_sha,
+        "installed_at": datetime.now().isoformat(timespec="seconds"),
+    }
+    registry.save_index()
+    return {**imp, "patch_id": pid, "zip_sha256": actual_sha, "cached_zip": local_zip}

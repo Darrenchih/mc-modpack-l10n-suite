@@ -1,3 +1,3 @@
-"""Universal Minecraft Modpack Localization Toolkit (v3.7.0 — 100% Top 20 Key Coverage + Community Hotfix Patches)."""
+"""Universal Minecraft Modpack Localization Toolkit (v4.0.0 — Full Ecosystem Suite)."""
 
-__version__ = "3.7.0"
+__version__ = "4.0.0"

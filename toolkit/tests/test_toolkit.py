@@ -22,10 +22,24 @@ from mcl10n.ftbquests import (
     serialize_ftb_lang_snbt,
 )
 from mcl10n.glossary import Glossary
-from mcl10n.hotfix import export_hotfix_patch, import_hotfix_patch, inspect_hotfix_patch
+from mcl10n.hotfix import (
+    build_hotfix_feed,
+    check_hotfix_feed,
+    export_hotfix_patch,
+    import_hotfix_patch,
+    inspect_hotfix_patch,
+    install_hotfix_from_feed,
+)
 from mcl10n.packager import build_resource_pack
+from mcl10n.qa_linter import estimate_mc_pixel_width, run_modpack_qa_lint
 from mcl10n.registry import VerifiedModRegistry, has_traditional_chinese
 from mcl10n.scanner import ModpackScanResult, scan_target_folder
+from mcl10n.scripts_ext import (
+    apply_extras_translations,
+    convert_kubejs_cn_to_tw,
+    export_extras_ai_bundle,
+    scan_modpack_extras,
+)
 from mcl10n.snbt import apply_snbt_translations, extract_snbt_spans, validate_snbt_syntax
 from mcl10n.validator import validate_translation_pair
 from mcl10n.zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
@@ -494,6 +508,121 @@ class TestToolkitV3(unittest.TestCase):
             self.assertFalse(inspect_hotfix_patch(bad_zip)["valid_integrity"])
             with self.assertRaises(ValueError):
                 import_hotfix_patch(lib_b, bad_zip)
+
+    def test_cloud_hotfix_feed_build_check_and_install(self):
+        """Cloud hotfix_feed.json must index patches with SHA-256, detect updates, and mark up-to-date after install."""
+        with tempfile.TemporaryDirectory() as td:
+            lib_author = VerifiedModRegistry(os.path.join(td, "lib_a"))
+            lib_client = VerifiedModRegistry(os.path.join(td, "lib_c"))
+            lib_author.save_user_custom_edits("demo_ip", updates={"item.demo_ip.mana": "魔素"}, target_locale="zh_cn")
+
+            patches_dir = os.path.join(td, "patches")
+            os.makedirs(patches_dir)
+            p_zip = os.path.join(patches_dir, "demo_ip.mcl10n-patch.zip")
+            export_hotfix_patch(lib_author, p_zip, patch_name="Demo IP Patch", author="Admin")
+
+            feed_path = os.path.join(td, "hotfix_feed.json")
+            feed = build_hotfix_feed(patches_dir, out_feed_path=feed_path)
+            self.assertEqual(len(feed["patches"]), 1)
+
+            chk1 = check_hotfix_feed(feed_path, lib_client)
+            self.assertEqual(chk1["updates_available"], 1)
+
+            imp = install_hotfix_from_feed(lib_client, chk1["patches"][0], os.path.join(td, "cache"))
+            self.assertEqual(imp["imported_cn_keys"], 1)
+
+            chk2 = check_hotfix_feed(feed_path, lib_client)
+            self.assertEqual(chk2["updates_available"], 0)
+            self.assertTrue(chk2["patches"][0]["up_to_date"])
+
+    def test_kubejs_fancymenu_extras_scan_cn2tw_and_apply(self):
+        """KubeJS lang/scripts + FancyMenu engine must scan, convert zh_cn->zh_tw, and safely patch with backup."""
+        with tempfile.TemporaryDirectory() as td:
+            inst = os.path.join(td, "pack_extras")
+            kjs_lang = os.path.join(inst, "kubejs", "assets", "kubejs", "lang")
+            kjs_cli = os.path.join(inst, "kubejs", "client_scripts")
+            fm_dir = os.path.join(inst, "config", "fancymenu", "customization")
+            os.makedirs(kjs_lang)
+            os.makedirs(kjs_cli)
+            os.makedirs(fm_dir)
+
+            with open(os.path.join(kjs_lang, "en_us.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.kubejs.star": "ATM Star"}, f)
+            with open(os.path.join(kjs_lang, "zh_cn.json"), "w", encoding="utf-8") as f:
+                json.dump({"item.kubejs.star": "下界合金之星"}, f, ensure_ascii=False)
+            with open(os.path.join(kjs_cli, "tooltips.js"), "w", encoding="utf-8") as f:
+                f.write("ItemEvents.tooltip(e => { e.add('minecraft:stone', Text.of('Press Shift for details')); });\n")
+            with open(os.path.join(fm_dir, "title.txt"), "w", encoding="utf-8") as f:
+                f.write("type = button\n  label = Play Singleplayer\n  hoverlabel = Start your adventure\n")
+
+            sc_cn = scan_modpack_extras(inst, target_locale="zh_cn")
+            self.assertEqual(sc_cn["kubejs_lang"]["missing_keys"], 0)
+            self.assertEqual(sc_cn["kubejs_scripts"]["translatable_strings"], 1)
+            self.assertEqual(sc_cn["fancymenu"]["missing_entries"], 2)
+
+            # Convert KubeJS zh_cn -> zh_tw using Taiwan overrides
+            lib_dir = os.path.join(td, "lib")
+            os.makedirs(os.path.join(lib_dir, "glossaries"), exist_ok=True)
+            with open(os.path.join(LIB_ROOT, "glossaries", "zh_tw_taiwan_mc_overrides.json"), encoding="utf-8") as sf:
+                with open(os.path.join(lib_dir, "glossaries", "zh_tw_taiwan_mc_overrides.json"), "w", encoding="utf-8") as df:
+                    df.write(sf.read())
+            reg = VerifiedModRegistry(lib_dir)
+            conv = convert_kubejs_cn_to_tw(inst, reg)
+            self.assertEqual(conv["converted_keys"], 1)
+            with open(os.path.join(kjs_lang, "zh_tw.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f)["item.kubejs.star"], "獄髓之星")
+
+            # Export & apply FancyMenu translation safely
+            bundle = os.path.join(td, "extras_bundle")
+            exp = export_extras_ai_bundle(inst, bundle, reg, target_locale="zh_cn")
+            self.assertEqual(exp["fancymenu_missing_entries"], 2)
+            tr_fm = os.path.join(bundle, "translated_fancymenu")
+            os.makedirs(tr_fm)
+            with open(os.path.join(tr_fm, "title.json"), "w", encoding="utf-8") as f:
+                json.dump({
+                    "file": "config/fancymenu/customization/title.txt",
+                    "entries": {"L2": "单人游戏", "L3": "开始你的冒险"},
+                }, f, ensure_ascii=False)
+            ap = apply_extras_translations(inst, bundle, target_locale="zh_cn")
+            self.assertEqual(ap["fancymenu_patched_lines"], 2)
+            with open(os.path.join(fm_dir, "title.txt"), encoding="utf-8") as f:
+                txt = f.read()
+                self.assertIn("label = 单人游戏", txt)
+                self.assertIn("hoverlabel = 开始你的冒险", txt)
+
+    def test_qa_linter_overflow_and_cross_mod_conflicts(self):
+        """QA linter must detect GUI width overflow, dangling § codes, and cross-mod term conflicts."""
+        with tempfile.TemporaryDirectory() as td:
+            reg = VerifiedModRegistry(os.path.join(td, "lib"))
+            scan = ModpackScanResult(
+                instance_dir=td,
+                mod_en={
+                    "mod_a": {
+                        "item.mod_a.steel_dust": "Steel Dust",
+                        "key.mod_a.open": "Open",
+                    },
+                    "mod_b": {
+                        "item.mod_b.steel_dust": "Steel Dust",
+                        "item.mod_b.bad": "Dangling",
+                    },
+                },
+                mod_zh={
+                    "mod_a": {
+                        "item.mod_a.steel_dust": "钢粉",
+                        "key.mod_a.open": "这是一个超级无敌长到绝对会挤出游戏按钮边框的按键名称测试文本",
+                    },
+                    "mod_b": {
+                        "item.mod_b.steel_dust": "钢铁粉末",
+                        "item.mod_b.bad": "残缺格式§",
+                    },
+                },
+            )
+            rep = run_modpack_qa_lint(scan, reg, mode="all_verified", target_locale="zh_cn")
+            self.assertEqual(rep["overflow_count"], 1)
+            self.assertEqual(rep["format_count"], 1)
+            self.assertEqual(rep["conflict_count"], 1)
+            self.assertEqual(rep["conflict_samples"][0]["en"], "Steel Dust")
+            self.assertGreater(estimate_mc_pixel_width("超级长按钮"), 40)
 
 
 if __name__ == "__main__":

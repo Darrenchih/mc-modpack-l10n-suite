@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 import threading
 import webbrowser
 from http import HTTPStatus
@@ -17,13 +18,31 @@ from .ftbquests import (
     export_ftb_ai_task_bundle,
     scan_ftb_quests,
 )
-from .hotfix import export_hotfix_patch, import_hotfix_patch, inspect_hotfix_patch
+from .hotfix import (
+    build_hotfix_feed,
+    check_hotfix_feed,
+    export_hotfix_patch,
+    import_hotfix_patch,
+    inspect_hotfix_patch,
+    install_hotfix_from_feed,
+)
 from .packager import build_resource_pack, install_resource_pack_and_enable
+from .qa_linter import run_modpack_qa_lint
 from .registry import VerifiedModRegistry, normalize_locale, resolve_default_library_dir, save_toolkit_library_path
 from .scanner import scan_target_folder
+from .scripts_ext import (
+    apply_extras_translations,
+    convert_kubejs_cn_to_tw,
+    export_extras_ai_bundle,
+    scan_modpack_extras,
+)
 
-PKG_DIR = os.path.dirname(os.path.abspath(__file__))
-ROOT_DIR = os.path.dirname(PKG_DIR)
+if getattr(sys, "frozen", False):
+    PKG_DIR = os.path.join(getattr(sys, "_MEIPASS", os.path.dirname(sys.executable)), "mcl10n")
+    ROOT_DIR = os.path.dirname(os.path.abspath(sys.executable))
+else:
+    PKG_DIR = os.path.dirname(os.path.abspath(__file__))
+    ROOT_DIR = os.path.dirname(PKG_DIR)
 CACHE_DIR = os.path.join(ROOT_DIR, "cache")
 WORKBENCH_HTML_PATH = os.path.join(PKG_DIR, "workbench.html")
 
@@ -172,6 +191,67 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                     pz,
                     overwrite_existing=bool(payload.get("overwrite", True)),
                 ))
+
+            if parsed.path == "/api/patch/feed-check":
+                feed_url = (payload.get("feed_url") or "").strip()
+                if not feed_url:
+                    return self._send_json({"error": "请填写云端热修订阅源 URL 或本地 hotfix_feed.json 路径"}, 400)
+                reg = VerifiedModRegistry()
+                return self._send_json(check_hotfix_feed(feed_url, reg))
+
+            if parsed.path == "/api/patch/feed-install":
+                entry = payload.get("entry")
+                if not isinstance(entry, dict):
+                    return self._send_json({"error": "无效的补丁订阅条目"}, 400)
+                reg = VerifiedModRegistry()
+                return self._send_json(install_hotfix_from_feed(reg, entry, os.path.join(CACHE_DIR, "hotfix_downloads")))
+
+            if parsed.path == "/api/qa-lint":
+                inst = (payload.get("instance") or "").strip()
+                mode = payload.get("mode", "all_verified")
+                loc = normalize_locale(payload.get("target_locale", "zh_cn"))
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                scan = scan_target_folder(inst, recursive=True)
+                reg = VerifiedModRegistry()
+                return self._send_json(run_modpack_qa_lint(scan, reg, mode=mode, target_locale=loc))
+
+            if parsed.path == "/api/extras-scan":
+                inst = (payload.get("instance") or "").strip()
+                loc = normalize_locale(payload.get("target_locale", "zh_cn"))
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                res = scan_modpack_extras(inst, target_locale=loc)
+                # Keep JSON lightweight for web UI
+                res["kubejs_lang"].pop("missing_by_ns", None)
+                res["kubejs_scripts"].pop("by_file", None)
+                res["fancymenu"].pop("missing_by_file", None)
+                return self._send_json(res)
+
+            if parsed.path == "/api/extras-export-ai":
+                inst = (payload.get("instance") or "").strip()
+                loc = normalize_locale(payload.get("target_locale", "zh_cn"))
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                reg = VerifiedModRegistry()
+                safe = (os.path.basename(inst) or "Modpack").replace(" ", "_")
+                out_dir = os.path.join(ROOT_DIR, "workspace", "extras_ai_tasks", f"{safe}_{loc}")
+                return self._send_json(export_extras_ai_bundle(inst, out_dir, reg, target_locale=loc))
+
+            if parsed.path == "/api/extras-kubejs-cn2tw":
+                inst = (payload.get("instance") or "").strip()
+                if not os.path.isdir(inst):
+                    return self._send_json({"error": f"目录不存在: {inst}"}, 400)
+                reg = VerifiedModRegistry()
+                return self._send_json(convert_kubejs_cn_to_tw(inst, reg))
+
+            if parsed.path == "/api/extras-apply":
+                inst = (payload.get("instance") or "").strip()
+                bundle_dir = (payload.get("bundle_dir") or "").strip()
+                loc = normalize_locale(payload.get("target_locale", "zh_cn"))
+                if not os.path.isdir(inst) or not os.path.isdir(bundle_dir):
+                    return self._send_json({"error": "整合包目录或译文目录不存在"}, 400)
+                return self._send_json(apply_extras_translations(inst, bundle_dir, target_locale=loc))
 
             if parsed.path == "/api/use-library":
                 lib_dir = payload.get("library_dir", "").strip()

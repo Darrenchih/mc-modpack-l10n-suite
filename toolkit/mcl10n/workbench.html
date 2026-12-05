@@ -567,6 +567,14 @@
           </div>
         </div>
         <div class="action-cluster">
+          <button class="btn" onclick="runQaLint()">
+            <svg class="ic"><use href="#ic-list"/></svg>
+            <span data-i18n="btnQaLint">UI 溢出与术语体检</span>
+          </button>
+          <button class="btn" onclick="runExtrasScan()">
+            <svg class="ic"><use href="#ic-book"/></svg>
+            <span data-i18n="btnExtrasScan">扫 KubeJS / 菜单</span>
+          </button>
           <button class="btn" onclick="runStrictPackage(false, true)">
             <svg class="ic"><use href="#ic-package"/></svg>
             <span data-i18n="btnPkgLocal">生成资源包 (.zip)</span>
@@ -767,11 +775,12 @@
           <button class="btn" onclick="pickPatchFile()" data-i18n="btnBrowse">浏览</button>
           <button class="btn btn-primary" onclick="importHotfixPatch()" data-i18n="btnImportPatch">校验并导入补丁</button>
         </div>
+        <div class="cmd-bar" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border)">
+          <span style="font-size:12px;font-weight:600;color:var(--text-secondary)" data-i18n="lblFeed">云端热修订阅源 (hotfix_feed.json)</span>
+          <input id="feedUrl" class="input grow mono" type="text" data-i18n-ph="feedUrlPh" placeholder="粘贴 GitHub hotfix_feed.json URL 或本地路径..." />
+          <button class="btn" onclick="checkHotfixFeed()" data-i18n="btnCheckFeed">检查更新</button>
+        </div>
       </div>
-
-      <div class="table-panel">
-        <div class="subtabs" style="padding:10px 14px">
-          <input id="modSearch" class="input" style="width:340px;max-width:100%" type="search" data-i18n-ph="modSearchPh" placeholder="检索外部翻译库已支持的模组命名空间..." oninput="renderSupportedCatalog()" />
           <span style="font-size:12px;color:var(--text-muted)" class="num" id="catCountNote"></span>
         </div>
         <div class="table-scroll">
@@ -871,6 +880,11 @@ const I18N = {
     lblRec: '含子目录',
     mBuiltin: '自带完整', mMatched: '可补充', mUnsup: '未收录', mKeysBooks: '补充词条 / 手册',
     btnPkgLocal: '生成资源包 (.zip)', btnPkgInstall: '打包并安装启用', btnExportAi: '导出 AI 任务包',
+    btnQaLint: 'UI 溢出与术语体检', btnExtrasScan: '扫 KubeJS / 菜单',
+    lblFeed: '云端热修订阅源 (hotfix_feed.json)', feedUrlPh: '粘贴 GitHub hotfix_feed.json URL 或本地路径...', btnCheckFeed: '检查更新',
+    toastQa: (score, ov, fmt, cf) => `静态 QA 体检得分 ${score}/100：UI 溢出告警 ${ov} · 格式异常 ${fmt} · 跨模组术语冲突 ${cf}（明细见活动日志）`,
+    toastExtras: (kjs, js, fm, pa) => `扩展扫描：KubeJS 缺 ${kjs} 条 · JS 提示 ${js} 条 · FancyMenu 缺 ${fm} 条 · Patchouli 缺 ${pa} 页`,
+    toastFeed: (tot, upd) => `云端热修订阅源：共 ${tot} 个补丁，发现 ${upd} 个可用更新（详见活动日志）`,
     stMatched: '已验证可补充', stUnsup: '未收录模组（待 AI 扩展）',
     thNs: '命名空间', thTier: '来源层', thMod: '所属 Mod', thTot: '总词条', thApplied: '补充词条', thMiss: '缺失词条', thStatus: '状态',
     emptyScan: '选择目标资料夹并点击「扫描分析」开始检测。', emptyData: '暂无数据。',
@@ -953,6 +967,11 @@ const I18N = {
     lblRec: '含子目錄',
     mBuiltin: '內建完整', mMatched: '可補全', mUnsup: '未收錄', mKeysBooks: '補充詞條 / 手冊',
     btnPkgLocal: '產生資源包 (.zip)', btnPkgInstall: '打包並安裝啟用', btnExportAi: '匯出 AI 任務包',
+    btnQaLint: 'UI 溢出與術語體檢', btnExtrasScan: '掃 KubeJS / 選單',
+    lblFeed: '雲端熱修訂閱源 (hotfix_feed.json)', feedUrlPh: '貼上 GitHub hotfix_feed.json URL 或本機路徑...', btnCheckFeed: '檢查更新',
+    toastQa: (score, ov, fmt, cf) => `靜態 QA 體檢得分 ${score}/100：UI 溢出告警 ${ov} · 格式異常 ${fmt} · 跨模組術語衝突 ${cf}（明細見活動日誌）`,
+    toastExtras: (kjs, js, fm, pa) => `擴充掃描：KubeJS 缺 ${kjs} 條 · JS 提示 ${js} 條 · FancyMenu 缺 ${fm} 條 · Patchouli 缺 ${pa} 頁`,
+    toastFeed: (tot, upd) => `雲端熱修訂閱源：共 ${tot} 個補丁，發現 ${upd} 個可用更新（詳見活動日誌）`,
     stMatched: '已驗證可補全', stUnsup: '未收錄模組（待 AI 擴充）',
     thNs: '命名空間', thTier: '來源層', thMod: '所屬 Mod', thTot: '總詞條', thApplied: '補充詞條', thMiss: '缺失詞條', thStatus: '狀態',
     emptyScan: '選擇目標資料夾並點擊「掃描分析」開始偵測。', emptyData: '暫無資料。',
@@ -1269,6 +1288,41 @@ async function exportAiTask() {
   try {
     const d = await api('/api/export-ai-task', {instance: inst, mode, recursive, target_locale: targetLocale});
     addLog(t('toastExportAi', d.target_locale, d.mods_exported, d.total_missing_keys, d.out_dir));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function runQaLint() {
+  const inst = document.getElementById('instPath').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const mode = document.getElementById('modeSel').value;
+  try {
+    const d = await api('/api/qa-lint', {instance: inst, mode, target_locale: targetLocale});
+    addLog(t('toastQa', d.health_score, d.overflow_count, d.format_count, d.conflict_count), d.health_score < 85 ? 'warn' : 'ok');
+    if ((d.conflict_samples || []).length) {
+      addLog('Conflicts: ' + d.conflict_samples.slice(0, 6).map(c => `${c.en} => ${c.variants.map(v => v.zh).join(' / ')}`).join(' | '), 'warn', false);
+    }
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function runExtrasScan() {
+  const inst = document.getElementById('instPath').value.trim();
+  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/extras-scan', {instance: inst, target_locale: targetLocale});
+    addLog(t('toastExtras', d.kubejs_lang.missing_keys, d.kubejs_scripts.translatable_strings, d.fancymenu.missing_entries, d.patchouli.missing_pages));
+  } catch (e) { addLog(e.message, 'err'); }
+}
+async function checkHotfixFeed() {
+  const feed_url = document.getElementById('feedUrl').value.trim();
+  if (!feed_url) return addLog(t('errNeedFolder'), 'warn');
+  try {
+    const d = await api('/api/patch/feed-check', {feed_url});
+    addLog(t('toastFeed', d.total_patches, d.updates_available));
+    for (const p of (d.patches || [])) {
+      if (!p.up_to_date) {
+        const imp = await api('/api/patch/feed-install', {entry: p});
+        addLog(t('toastPatchImport', imp.patch_name, imp.imported_cn_keys, imp.imported_tw_keys, (imp.rejected || []).length));
+      }
+    }
+    await loadRegistry();
   } catch (e) { addLog(e.message, 'err'); }
 }
 

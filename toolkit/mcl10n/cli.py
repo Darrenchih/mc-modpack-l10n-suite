@@ -9,11 +9,25 @@ import os
 from . import __version__
 from .cfpa import ensure_cfpa_packs, load_cfpa_corpus, match_cfpa_for_namespace
 from .ftbquests import apply_ftb_translations, convert_ftb_cn_to_tw, export_ftb_ai_task_bundle, scan_ftb_quests
-from .hotfix import export_hotfix_patch, import_hotfix_patch, inspect_hotfix_patch
+from .hotfix import (
+    build_hotfix_feed,
+    check_hotfix_feed,
+    export_hotfix_patch,
+    import_hotfix_patch,
+    inspect_hotfix_patch,
+    install_hotfix_from_feed,
+)
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .popular_crawler import crawl_popular_mods
+from .qa_linter import run_modpack_qa_lint
 from .registry import VerifiedModRegistry, resolve_default_library_dir, save_toolkit_library_path
 from .scanner import build_summary_dict, scan_instance, scan_target_folder
+from .scripts_ext import (
+    apply_extras_translations,
+    convert_kubejs_cn_to_tw,
+    export_extras_ai_bundle,
+    scan_modpack_extras,
+)
 from .translator_client import translate_dict_in_batches
 from .validator import validate_lang_dict
 
@@ -332,6 +346,86 @@ def cmd_import_patch(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_extras_scan(args: argparse.Namespace) -> int:
+    """Scan KubeJS lang/scripts, FancyMenu customization, and Patchouli books for missing translations."""
+    res = scan_modpack_extras(args.target, target_locale=args.locale)
+    kl = res["kubejs_lang"]
+    ks = res["kubejs_scripts"]
+    fm = res["fancymenu"]
+    pa = res["patchouli"]
+    print(f"=== 整合包扩展文本扫描 (KubeJS / FancyMenu / Patchouli, locale={res['target_locale']}) ===")
+    print(f"KubeJS lang: 缺 {kl['missing_keys']}/{kl['total_keys']} 条（涉及 {kl['namespaces_missing']} 命名空间；已有 zh_cn 文件 {kl['has_zh_cn_files']} 个）")
+    print(f"KubeJS scripts: 扫描 {ks['files_scanned']} 个 JS，检出 {ks['translatable_strings']} 条英文提示文本（{ks['files_with_english']} 文件）")
+    print(f"FancyMenu: 扫描 {fm['files_scanned']} 个布局文件，检出 {fm['missing_entries']} 条未汉化按钮/标签（{fm['files_with_english']} 文件）")
+    print(f"Patchouli 手册: 总计 {pa['total_en_pages']} 页，缺失 {res['target_locale']} {pa['missing_pages']} 页（涉及 {len(pa['namespaces'])} 个模组）")
+    return 0
+
+
+def cmd_extras_export_ai(args: argparse.Namespace) -> int:
+    reg = VerifiedModRegistry(args.library)
+    res = export_extras_ai_bundle(args.target, args.out_dir, reg, target_locale=args.locale)
+    print(f"已导出 KubeJS + FancyMenu AI 任务包 ({res['target_locale']}): {res['out_dir']}")
+    print(f"  KubeJS lang 缺 {res['kubejs_missing_keys']} 条 | FancyMenu 缺 {res['fancymenu_missing_entries']} 条 | 提示词: {res['prompt_file']}")
+    return 0
+
+
+def cmd_extras_apply(args: argparse.Namespace) -> int:
+    res = apply_extras_translations(args.target, args.bundle_dir, target_locale=args.locale)
+    print(
+        f"扩展文本写入完成 ({res['target_locale']}): KubeJS +{res['kubejs_written_namespaces']} 命名空间/{res['kubejs_written_keys']} 条 | "
+        f"FancyMenu +{res['fancymenu_patched_files']} 文件/{res['fancymenu_patched_lines']} 行 | 拦截 {res['rejected_count']}"
+    )
+    if res["rollback_script"]:
+        print(f"一键回滚脚本: {res['rollback_script']}")
+    return 0
+
+
+def cmd_extras_kjs_cn2tw(args: argparse.Namespace) -> int:
+    reg = VerifiedModRegistry(args.library)
+    res = convert_kubejs_cn_to_tw(args.target, reg, overwrite_existing_tw=args.overwrite)
+    print(f"KubeJS 简中一键转台湾正体完成 ({res['tw_engine']}): {res['converted_namespaces']} 命名空间 / {res['converted_keys']} 条")
+    return 0
+
+
+def cmd_qa_lint(args: argparse.Namespace) -> int:
+    """Run local static UI overflow + formatting + cross-mod terminology consistency linter."""
+    scan = scan_target_folder(args.target, recursive=True)
+    reg = VerifiedModRegistry(args.library)
+    rep = run_modpack_qa_lint(scan, reg, mode=args.mode, target_locale=args.locale)
+    print(f"=== 整合包本地静态 QA 体检报告 ({rep['target_locale']}) ===")
+    print(f"健康分: {rep['health_score']}/100 | 检查词条: {rep['checked_keys']:,}")
+    print(f"UI 宽度溢出风险: {rep['overflow_count']} | 格式/颜色码告警: {rep['format_count']} | 跨模组术语冲突: {rep['conflict_count']}")
+    if rep["conflict_samples"]:
+        print("跨模组术语冲突 Top 8:")
+        for c in rep["conflict_samples"][:8]:
+            vtxt = " vs ".join(f"{v['zh']}({v['mod_count']}mod)" for v in c["variants"][:3])
+            print(f"  - {c['en']:30s} => {vtxt}")
+    if rep["overflow_samples"]:
+        print("UI 过长告警 Top 5:")
+        for o in rep["overflow_samples"][:5]:
+            print(f"  - [{o['namespace']}] {o['key']} ({o['est_px']}px > {o['limit_px']}px): {o['zh']}")
+    return 0
+
+
+def cmd_hotfix_feed_build(args: argparse.Namespace) -> int:
+    feed = build_hotfix_feed(args.patches_dir, base_url=args.base_url, out_feed_path=args.output)
+    print(f"已生成云端热修订阅源: {args.output}（收录 {len(feed['patches'])} 个 SHA-256 校验补丁）")
+    return 0
+
+
+def cmd_hotfix_feed_check(args: argparse.Namespace) -> int:
+    reg = VerifiedModRegistry(args.library)
+    res = check_hotfix_feed(args.feed_url, reg)
+    print(f"云端热修订阅源 ({res['channel_name']}): 共 {res['total_patches']} 个补丁，可更新 {res['updates_available']} 个")
+    for p in res["patches"]:
+        st = "最新" if p["up_to_date"] else "可更新"
+        print(f"  - [{st}] {p['id']} ({p['patch_name']}) sha256={p['zip_sha256'][:10]}")
+        if args.install_all and not p["up_to_date"]:
+            imp = install_hotfix_from_feed(reg, p, os.path.join(DEFAULT_CACHE, "hotfix_downloads"))
+            print(f"      -> 已自动校验并安装: zh_cn +{imp['imported_cn_keys']}, zh_tw +{imp['imported_tw_keys']}")
+    return 0
+
+
 def cmd_serve(args: argparse.Namespace) -> int:
     from .web_ui import run_server
     run_server(host=args.host, port=args.port, open_browser=not args.no_browser)
@@ -454,6 +548,45 @@ def build_parser() -> argparse.ArgumentParser:
     s_ip.add_argument("--inspect-only", action="store_true", help="仅预览和校验完整性，不写入本地库")
     s_ip.add_argument("--no-overwrite", action="store_true", help="不覆盖本地 user_custom 中已存在的同名键")
     s_ip.set_defaults(func=cmd_import_patch)
+
+    s_ex1 = sub.add_parser("extras-scan", help="【扩展】扫描 KubeJS / FancyMenu / Patchouli 未汉化内容")
+    s_ex1.add_argument("target", help="整合包根目录")
+    s_ex1.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn")
+    s_ex1.set_defaults(func=cmd_extras_scan)
+
+    s_ex2 = sub.add_parser("extras-export-ai", help="【扩展】导出 KubeJS + FancyMenu 待译 AI 任务包")
+    s_ex2.add_argument("target", help="整合包根目录")
+    s_ex2.add_argument("-o", "--out-dir", required=True)
+    s_ex2.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn")
+    s_ex2.set_defaults(func=cmd_extras_export_ai)
+
+    s_ex3 = sub.add_parser("extras-apply", help="【扩展】安全校验并回写 KubeJS + FancyMenu 译文（自动备份）")
+    s_ex3.add_argument("target", help="整合包根目录")
+    s_ex3.add_argument("bundle_dir", help="包含 translated_kubejs_lang / translated_fancymenu 的目录")
+    s_ex3.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn")
+    s_ex3.set_defaults(func=cmd_extras_apply)
+
+    s_ex4 = sub.add_parser("extras-kjs-cn2tw", help="【扩展】一键将 KubeJS 现有 zh_cn.json 精校转为台湾正体 zh_tw.json")
+    s_ex4.add_argument("target", help="整合包根目录")
+    s_ex4.add_argument("--overwrite", action="store_true")
+    s_ex4.set_defaults(func=cmd_extras_kjs_cn2tw)
+
+    s_qa = sub.add_parser("qa-lint", help="【质检】本地静态体检 UI 文本溢出、格式码异常与跨模组术语冲突")
+    s_qa.add_argument("target", help="整合包根目录或 mods 资料夹")
+    s_qa.add_argument("--mode", choices=["user_only", "tier1_only", "all_verified"], default="all_verified")
+    s_qa.add_argument("--locale", choices=["zh_cn", "zh_tw"], default="zh_cn")
+    s_qa.set_defaults(func=cmd_qa_lint)
+
+    s_fb = sub.add_parser("hotfix-feed-build", help="【云端热修】根据补丁目录生成可托管于 GitHub 的 hotfix_feed.json")
+    s_fb.add_argument("patches_dir", help="存放 .mcl10n-patch.zip 的目录")
+    s_fb.add_argument("--base-url", default="", help="GitHub Releases / Raw 基础下载 URL")
+    s_fb.add_argument("-o", "--output", required=True, help="输出 hotfix_feed.json 路径")
+    s_fb.set_defaults(func=cmd_hotfix_feed_build)
+
+    s_fc = sub.add_parser("hotfix-feed-check", help="【云端热修】检查订阅源更新，可选一键校验并安装全部更新")
+    s_fc.add_argument("feed_url", help="hotfix_feed.json 的 URL 或本地路径")
+    s_fc.add_argument("--install-all", action="store_true", help="自动下载、校验 SHA-256 并安装全部可用更新")
+    s_fc.set_defaults(func=cmd_hotfix_feed_check)
 
     s6 = sub.add_parser("serve", help=f"启动本地浏览器可视化汉化工作台 (v{__version__})")
     s6.add_argument("--host", default="127.0.0.1")

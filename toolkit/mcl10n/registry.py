@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import zipfile
 from datetime import datetime
 from typing import Any
@@ -20,7 +21,11 @@ def normalize_locale(target_locale: str | None) -> str:
     loc = (target_locale or "zh_cn").strip().lower().replace("-", "_")
     return "zh_tw" if loc in ("zh_tw", "tw", "zh_hant", "hant") else "zh_cn"
 
-TOOLKIT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+if getattr(sys, "frozen", False):
+    TOOLKIT_ROOT = os.path.dirname(os.path.abspath(sys.executable))
+else:
+    TOOLKIT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(TOOLKIT_ROOT, "toolkit.config.json")
 
 _CANDIDATE_TRAD = (
@@ -69,9 +74,13 @@ def resolve_default_library_dir(explicit: str | None = None) -> str:
                 return os.path.abspath(raw if os.path.isabs(raw) else os.path.join(TOOLKIT_ROOT, raw))
         except Exception:
             pass
-    sibling = os.path.abspath(os.path.join(TOOLKIT_ROOT, "..", "mc-l10n-library"))
-    if os.path.isdir(sibling):
-        return sibling
+    for cand in (
+        os.path.join(TOOLKIT_ROOT, "library"),
+        os.path.abspath(os.path.join(TOOLKIT_ROOT, "..", "library")),
+        os.path.abspath(os.path.join(TOOLKIT_ROOT, "..", "mc-l10n-library")),
+    ):
+        if os.path.isdir(cand):
+            return cand
     return os.path.join(TOOLKIT_ROOT, "registry")
 
 
