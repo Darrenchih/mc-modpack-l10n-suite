@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: mcl10n-private-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: "0.0.0.0"
+      - key: MCL10N_ONLINE
+        value: "1"
+      - key: MCL10N_PASSWORD
+        sync: false
+      - key: MAX_UPLOAD_MB
+        value: "512"
+      - key: UPLOAD_TTL_MIN
+        value: "60"
+      - key: LIBRARY_DIR
+        value: "/app/library"

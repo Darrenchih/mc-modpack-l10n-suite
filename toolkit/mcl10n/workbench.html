@@ -206,6 +206,29 @@
   .mono { font-family: var(--font-mono); }
   .hidden { display: none !important; }
   .theme-switching, .theme-switching * { transition: none !important; }
+  .online-only { display: none !important; }
+  [data-mode="online"] .local-only { display: none !important; }
+  [data-mode="online"] .online-only { display: revert !important; }
+  [data-mode="online"] .online-flex { display: flex !important; }
+  [data-mode="online"] .online-inline-flex { display: inline-flex !important; }
+  .upload-status {
+    flex: 1; min-width: 0; padding: 0 12px; height: 36px;
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13px; color: var(--text-secondary);
+    overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  }
+  .upload-status strong { color: var(--text); font-family: var(--font-mono); font-size: 12.5px; }
+  .upload-prog-wrap {
+    margin-top: 8px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-muted);
+  }
+  .upload-prog-bar {
+    flex: 1; height: 6px; border-radius: var(--r-pill);
+    background: var(--canvas); border: 1px solid var(--border); overflow: hidden;
+  }
+  .upload-prog-fill {
+    height: 100%; width: 0%; background: var(--accent);
+    transition: width 120ms linear;
+  }
 
   .skip-link {
     position: fixed; top: -48px; left: 16px; z-index: 2000;
@@ -589,7 +612,7 @@
   .kpi-cell.is-warn { border-left-color: var(--warn); }
   .kpi-cell.is-accent { border-left-color: var(--accent); }
   .kpi-label { font-size: 11.5px; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
-  .kpi-num { font-family: var(--font-mono); font-size: 20px; font-weight: 700; line-height: 1.15; color: var(--text); }
+  .kpi-num { font-family: var(--font-mono); font-size: 18px; font-weight: 700; line-height: 1.2; color: var(--text); white-space: nowrap; }
 
   .progress-track {
     height: 8px; border-radius: var(--r-pill); background: var(--canvas);
@@ -992,7 +1015,7 @@
           <span class="lib-dock-count num" id="dockModCount">...</span>
         </div>
         <div class="lib-dock-path" id="dockLibPath" title="">—</div>
-        <div class="lib-dock-actions">
+        <div class="lib-dock-actions local-only">
           <button type="button" class="btn btn-sm" id="btnOpenLibModal" onclick="openLibModal(this)">
             <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
             <span data-i18n="btnSwitchLib">切换库</span>
@@ -1002,6 +1025,7 @@
             <span data-i18n="btnRefreshShort">刷新 AI 库</span>
           </button>
         </div>
+        <div class="online-only" style="font-size:11.5px;color:var(--text-muted)" data-i18n="dockReadOnly">只读挂载 · 私有演示模式</div>
       </div>
     </div>
   </aside>
@@ -1014,6 +1038,7 @@
         <span class="topbar-sub" id="topSub" data-i18n="subApply">严格白名单校验 · 自动跳过自带完整目标语言模组</span>
       </div>
       <div class="topbar-right">
+        <span class="tag tag-accent online-only online-inline-flex" data-i18n="onlineBadge">私有演示</span>
         <button type="button" class="cmdk-trigger" id="btnCmdk" onclick="openCmdk(this)">
           <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-search"/></svg>
           <span class="cmdk-txt" data-i18n="cmdkHint">快速搜索模组 / 命令</span>
@@ -1039,6 +1064,7 @@
           <button type="button" class="theme-dot-btn" data-set-theme="light" onclick="setTheme('light')" data-i18n-title="themeLight" title="制图白昼" aria-label="制图白昼"><span class="swatch swatch-light"></span></button>
           <button type="button" class="theme-dot-btn" data-set-theme="emerald" onclick="setTheme('emerald')" data-i18n-title="themeEmerald" title="玄武祖母绿" aria-label="玄武祖母绿"><span class="swatch swatch-emerald"></span></button>
         </div>
+        <button type="button" class="btn btn-sm btn-ghost hidden" id="btnLogout" onclick="logoutSession()" data-i18n="btnLogout">退出登录</button>
       </div>
     </header>
 
@@ -1060,11 +1086,19 @@
         <!-- Unified Command Capsule -->
         <div class="panel panel-compact">
           <div class="cmd-bar">
-            <div class="path-capsule">
+            <div class="path-capsule local-only">
               <input id="instPath" type="text" data-i18n-ph="instPh" placeholder="粘贴或浏览整合包根目录 / 独立 mods 资料夹" />
               <button type="button" onclick="pickFolder()">
                 <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
                 <span data-i18n="btnBrowse">浏览</span>
+              </button>
+            </div>
+            <div class="path-capsule online-only online-flex" id="onlineUploadCapsule">
+              <input id="zipFileInput" type="file" accept=".zip" class="hidden" onchange="uploadModpackZip(this.files && this.files[0])" />
+              <div class="upload-status" id="uploadStatusTxt" data-i18n="uploadIdle">请上传整合包 .zip 文件（支持含 mods/ 的压缩包）</div>
+              <button type="button" id="btnPickZip" onclick="document.getElementById('zipFileInput').click()">
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-package"/></svg>
+                <span data-i18n="btnUploadZip">上传整合包 .zip</span>
               </button>
             </div>
             <select id="modeSel" class="select" aria-label="匹配白名单模式">
@@ -1078,6 +1112,10 @@
               <svg class="ic" aria-hidden="true"><use href="#ic-search"/></svg>
               <span data-i18n="btnScan">扫描分析</span>
             </button>
+          </div>
+          <div class="upload-prog-wrap hidden" id="uploadProgWrap">
+            <div class="upload-prog-bar"><div class="upload-prog-fill" id="uploadProgFill"></div></div>
+            <span class="mono num" id="uploadProgPct">0%</span>
           </div>
         </div>
 
@@ -1122,13 +1160,17 @@
 
           <div class="action-stack">
             <div class="action-row">
-              <button type="button" class="btn" onclick="runStrictPackage(false, true)">
+              <button type="button" class="btn" id="btnPkgLocal" onclick="runStrictPackage(false, true)">
                 <svg class="ic" aria-hidden="true"><use href="#ic-package"/></svg>
                 <span data-i18n="btnPkgLocal">生成资源包 (.zip)</span>
               </button>
-              <button type="button" class="btn btn-primary" onclick="runStrictPackage(true, false)">
+              <button type="button" class="btn btn-primary local-only" onclick="runStrictPackage(true, false)">
                 <svg class="ic" aria-hidden="true"><use href="#ic-download"/></svg>
                 <span data-i18n="btnPkgInstall">打包并安装启用</span>
+              </button>
+              <button type="button" class="btn btn-primary hidden" id="btnDownloadZip" onclick="triggerOnlineDownload()">
+                <svg class="ic" aria-hidden="true"><use href="#ic-download"/></svg>
+                <span data-i18n="btnDownloadZip">下载资源包 (.zip)</span>
               </button>
             </div>
             <div class="action-row">
@@ -1207,12 +1249,15 @@
       <section id="tab-ftb" class="viewport hidden" aria-label="通用 FTB 任务书">
         <div class="panel panel-compact">
           <div class="cmd-bar">
-            <div class="path-capsule">
+            <div class="path-capsule local-only">
               <input id="ftbInst" type="text" data-i18n-ph="ftbInstPh" placeholder="选择含 FTB Quests 的整合包根目录（如 ATM10）" />
               <button type="button" onclick="pickFtbFolder()">
                 <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
                 <span data-i18n="btnBrowse">浏览</span>
               </button>
+            </div>
+            <div class="path-capsule online-only online-flex">
+              <div class="upload-status" id="ftbUploadStatus" data-i18n="ftbOnlineHint">复用首页已上传的整合包 .zip（请先在首页上传）</div>
             </div>
             <input id="ftbChapterFilter" class="input" type="text" style="width:190px" data-i18n-ph="ftbChPh" placeholder="按章节名过滤..." />
             <button type="button" class="btn btn-primary" onclick="runFtbScan()">
@@ -1250,7 +1295,7 @@
 
           <div class="action-stack">
             <div class="action-row">
-              <button type="button" class="btn" onclick="runFtbCn2Tw()">
+              <button type="button" class="btn local-only" onclick="runFtbCn2Tw()">
                 <svg class="ic" aria-hidden="true"><use href="#ic-swap"/></svg>
                 <span data-i18n="btnFtbCn2Tw">现有简中转台湾正体</span>
               </button>
@@ -1262,7 +1307,7 @@
           </div>
         </div>
 
-        <div class="panel panel-compact">
+        <div class="panel panel-compact local-only">
           <div class="cmd-bar">
             <input id="ftbTrDir" class="input grow mono" type="text" data-i18n-ph="ftbTrPh" placeholder="AI 译完的 translated_ftb 目录（留空则仅应用跨包句库记忆）" />
             <button type="button" class="btn btn-primary" onclick="runFtbApply()">
@@ -1311,11 +1356,11 @@
                 <input id="edSearch" class="input grow" style="min-width:160px" type="search" data-i18n-ph="edSearchPh" placeholder="搜索键名、英文原词或中文译文..." onkeydown="if(event.key==='Enter')loadEditorPage(0)" />
                 <label class="chk-label"><input id="edOnlyCustom" type="checkbox" onchange="loadEditorPage(0)" /><span data-i18n="lblOnlyCustom">仅看自定义</span></label>
                 <label class="chk-label"><input id="edShowAllMcTip" type="checkbox" onchange="renderEditorRows()" /><span data-i18n="lblMcTipAll">MC 预览</span></label>
-                <button type="button" class="btn btn-sm" id="btnBatchToggle" aria-expanded="false" onclick="toggleBatchDrawer()">
+                <button type="button" class="btn btn-sm local-only" id="btnBatchToggle" aria-expanded="false" onclick="toggleBatchDrawer()">
                   <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-swap"/></svg>
                   <span data-i18n="btnBatchToggle">批量替换</span>
                 </button>
-                <button type="button" class="btn btn-sm" onclick="pickEdRefDir()">
+                <button type="button" class="btn btn-sm local-only" onclick="pickEdRefDir()">
                   <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-folder"/></svg>
                   <span data-i18n="btnLinkEn">关联 en_us</span>
                 </button>
@@ -1327,7 +1372,7 @@
                 <input id="edFind" class="input" style="width:170px" type="text" data-i18n-ph="edFindPh" placeholder="查找文本（如 魔力）" />
                 <input id="edRepl" class="input" style="width:170px" type="text" data-i18n-ph="edReplPh" placeholder="替换为（如 魔素）" />
                 <button type="button" class="btn btn-sm" onclick="runBatchReplace(true)" data-i18n="btnPreviewRepl">预览命中</button>
-                <button type="button" class="btn btn-sm btn-primary" onclick="runBatchReplace(false)" data-i18n="btnApplyRepl">确认替换并保存</button>
+                <button type="button" class="btn btn-sm btn-primary local-only" onclick="runBatchReplace(false)" data-i18n="btnApplyRepl">确认替换并保存</button>
                 <span class="mono" style="font-size:11.5px;color:var(--text-muted);margin-left:auto" id="edRefBadge"></span>
               </div>
             </div>
@@ -1336,7 +1381,7 @@
               <div class="cat-row cat-head">
                 <div data-i18n="thKey">键名 (Key)</div>
                 <div data-i18n="thEn">英文参考 (en_us)</div>
-                <div><span data-i18n="thEdVal">目标译文（含 MC 颜色码实时预览）</span> <kbd>Ctrl+S</kbd></div>
+                <div><span data-i18n="thEdVal">目标译文（含 MC 颜色码实时预览）</span> <kbd class="local-only">Ctrl+S</kbd></div>
                 <div style="text-align:right" data-i18n="thAct">来源 / 操作</div>
               </div>
               <div id="edBody"><div class="empty-state" data-i18n="emptyEd">从左侧列表点击任意模组，或按 Ctrl+K 搜索命名空间进入精校。</div></div>
@@ -1353,10 +1398,11 @@
                   <span data-i18n="btnNext">下一页</span>
                   <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-chevron-r"/></svg>
                 </button>
-                <button type="button" class="btn btn-primary" id="btnEdSave" onclick="saveEditorDirty()">
+                <button type="button" class="btn btn-primary local-only" id="btnEdSave" onclick="saveEditorDirty()">
                   <svg class="ic" aria-hidden="true"><use href="#ic-save"/></svg>
                   <span id="btnEdSaveTxt">保存修改 (0)</span>
                 </button>
+                <span class="tag online-only online-inline-flex" data-i18n="edReadOnlyBadge">线上只读预览（不写入共用库）</span>
               </div>
             </div>
           </div>
@@ -1375,7 +1421,7 @@
         </div>
 
         <!-- Compact Single-Strip Tabbed Operations Deck (Eliminates Bulky Form Wall) -->
-        <div class="ops-deck">
+        <div class="ops-deck local-only">
           <div class="ops-deck-head">
             <div class="subtab-list" role="tablist">
               <button type="button" role="tab" aria-selected="true" class="subtab active" data-ops="local" onclick="switchOpsTab('local')" data-i18n="opsTabLocal">本地导入与 CFPA</button>
@@ -1470,9 +1516,9 @@
         <div class="table-panel">
           <div class="subtabs" style="padding:10px 16px;gap:10px">
             <input id="termSearch" class="input" style="width:280px;max-width:100%" type="search" data-i18n-ph="termSearchPh" placeholder="搜索 D&D 5E / Minecraft 术语..." oninput="renderGlossary()" />
-            <div class="cmd-bar" style="flex:1;min-width:260px">
-              <input id="glossarySyncUrl" class="input grow mono" type="text" data-i18n-ph="glossSyncPh" placeholder="云端术语表 URL 或本地 JSON 路径..." />
-              <button type="button" class="btn btn-primary" onclick="syncGlossaryRemote()" data-i18n="btnSyncGloss">同步云端术语</button>
+            <div class="cmd-bar" style="flex:1;min-width:260px;justify-content:flex-end">
+              <input id="glossarySyncUrl" class="input grow mono local-only" type="text" data-i18n-ph="glossSyncPh" placeholder="云端术语表 URL 或本地 JSON 路径..." />
+              <button type="button" class="btn btn-primary local-only" onclick="syncGlossaryRemote()" data-i18n="btnSyncGloss">同步云端术语</button>
               <span class="count-chip num" id="cntTerms">0</span>
             </div>
           </div>
@@ -1564,7 +1610,15 @@ const I18N = {
     subEditor: '零 AI 实时精校 · 支持 MC 颜色码与占位符即时预览',
     subUpgrade: '检索已收录模组、导入本地译文、管理热修补丁或同步 CFPA 社区库',
     subGlossary: 'D&D 5E 与 Minecraft 官方术语及多义词分流规则',
-    dockLibTitle: '已挂载独立翻译库', btnSwitchLib: '切换库', btnRefreshShort: '刷新 AI 库',
+    dockLibTitle: '已挂载独立翻译库', dockReadOnly: '只读挂载 · 私有演示模式', btnSwitchLib: '切换库', btnRefreshShort: '刷新 AI 库',
+    onlineBadge: '私有演示', btnLogout: '退出登录',
+    uploadIdle: '请上传整合包 .zip 文件', btnUploadZip: '上传整合包 .zip',
+    step3Online: '生成并下载资源包',
+    btnDownloadZip: '下载资源包 (.zip)', ftbOnlineHint: '复用首页已上传的整合包 .zip（请先在首页上传）',
+    edReadOnlyBadge: '线上只读预览（不写入共用库）',
+    errNeedUpload: '请先点击「上传整合包 .zip」上传待处理压缩包',
+    toastUploaded: (fn, jars, min) => `上传并校验完成：${fn}（发现 ${jars} 个 .jar，临时隔离目录保留 ${min} 分钟）`,
+    toastDownloadStarted: (fn) => `开始下载 ${fn}（下载完成后服务器临时隔离目录将自动清理）`,
     uiLangShort: '界面', targetShort: '输出',
     cmdkHint: '快速搜索模组 / 命令', cmdkPh: '输入模组命名空间直达精校，或搜索功能视图...', cmdkFoot: '↑↓ 选择 · Enter 执行 / 打开模组精校',
     themeLapis: '深青金石鎏金（默认）', themeLight: '制图白昼', themeEmerald: '玄武祖母绿',
@@ -1668,7 +1722,15 @@ const I18N = {
     subEditor: '零 AI 即時精校 · 支援 MC 顏色碼與佔位符即時預覽',
     subUpgrade: '檢索已收錄模組、匯入本機譯文、管理熱修補丁或同步 CFPA 社群庫',
     subGlossary: 'D&D 5E 與 Minecraft 官方術語及多義詞分流規則',
-    dockLibTitle: '已掛載獨立翻譯庫', btnSwitchLib: '切換庫', btnRefreshShort: '重整 AI 庫',
+    dockLibTitle: '已掛載獨立翻譯庫', dockReadOnly: '唯讀掛載 · 私有演示模式', btnSwitchLib: '切換庫', btnRefreshShort: '重整 AI 庫',
+    onlineBadge: '私有演示', btnLogout: '登出',
+    uploadIdle: '請上傳整合包 .zip 檔案', btnUploadZip: '上傳整合包 .zip',
+    step3Online: '產生並下載資源包',
+    btnDownloadZip: '下載資源包 (.zip)', ftbOnlineHint: '復用首頁已上傳的整合包 .zip（請先於首頁上傳）',
+    edReadOnlyBadge: '線上唯讀預覽（不寫入共用庫）',
+    errNeedUpload: '請先點擊「上傳整合包 .zip」上傳待處理壓縮檔',
+    toastUploaded: (fn, jars, min) => `上傳並校驗完成：${fn}（偵測到 ${jars} 個 .jar，臨時隔離目錄保留 ${min} 分鐘）`,
+    toastDownloadStarted: (fn) => `開始下載 ${fn}（下載完成後伺服器臨時隔離目錄將自動清除）`,
     uiLangShort: '介面', targetShort: '輸出',
     cmdkHint: '快速搜尋模組 / 命令', cmdkPh: '輸入模組命名空間直達精校，或搜尋功能視圖...', cmdkFoot: '↑↓ 選擇 · Enter 執行 / 開啟模組精校',
     themeLapis: '深青金石鎏金（預設）', themeLight: '製圖白晝', themeEmerald: '玄武祖母綠',
@@ -1774,6 +1836,9 @@ const TAB_META = {
 let uiLang = localStorage.getItem('mcl10n_ui_lang') || 'zh_cn';
 let targetLocale = localStorage.getItem('mcl10n_target_locale') || 'zh_cn';
 let theme = localStorage.getItem('mcl10n_theme_v43') || 'lapis';
+let appConfig = {online_mode: false, auth_enabled: false, max_upload_mb: 512, upload_ttl_min: 60};
+let currentUpload = null;
+let lastDownload = null;
 let activeTab = 'apply';
 let consoleOpen = false;
 let hasScannedInstance = false;
@@ -1937,9 +2002,137 @@ function setTargetLocale(loc) {
 
 async function api(path, body) {
   const res = await fetch(path, body ? {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)} : {});
-  const data = await res.json();
-  if (!res.ok || data.error) throw new Error(data.error || res.statusText);
+  let data = {};
+  try { data = await res.json(); } catch (_) { data = {}; }
+  if (res.status === 401) {
+    addLog(data.error || '会话已失效，请重新登录', 'err');
+    setTimeout(() => window.location.reload(), 600);
+    throw new Error(data.error || '未登录 (401)');
+  }
+  if (!res.ok || data.error) throw new Error(data.error || `HTTP ${res.status} ${res.statusText}`);
   return data;
+}
+
+async function initAppConfig() {
+  try {
+    appConfig = await api('/api/config');
+    if (appConfig.online_mode) {
+      document.documentElement.setAttribute('data-mode', 'online');
+      const pkgBtn = document.getElementById('btnPkgLocal');
+      if (pkgBtn) pkgBtn.classList.add('btn-primary');
+      const s3 = document.querySelector('#stepPkg [data-i18n="step3"]');
+      if (s3) { s3.setAttribute('data-i18n', 'step3Online'); s3.textContent = t('step3Online'); }
+    } else {
+      document.documentElement.removeAttribute('data-mode');
+    }
+    const lo = document.getElementById('btnLogout');
+    if (lo) lo.classList.toggle('hidden', !appConfig.auth_enabled);
+  } catch (e) { addLog(e.message, 'err'); }
+}
+
+async function logoutSession() {
+  try { await api('/api/logout', {}); } catch (_) {}
+  window.location.reload();
+}
+
+function updateUploadBadges() {
+  const s1 = document.getElementById('uploadStatusTxt');
+  const s2 = document.getElementById('ftbUploadStatus');
+  if (currentUpload) {
+    const html = `<strong>${esc(currentUpload.filename)}</strong><span>· ${currentUpload.jar_count} jars</span>`;
+    if (s1) s1.innerHTML = html;
+    if (s2) s2.innerHTML = html;
+  } else {
+    if (s1) s1.textContent = t('uploadIdle');
+    if (s2) s2.textContent = t('ftbOnlineHint');
+  }
+}
+
+function uploadModpackZip(file) {
+  if (!file) return;
+  const inputEl = document.getElementById('zipFileInput');
+  const btn = document.getElementById('btnPickZip');
+  const wrap = document.getElementById('uploadProgWrap');
+  const fill = document.getElementById('uploadProgFill');
+  const pct = document.getElementById('uploadProgPct');
+  btn.disabled = true;
+  wrap.classList.remove('hidden');
+  fill.style.width = '0%';
+  pct.textContent = '0%';
+
+  const fd = new FormData();
+  fd.append('file', file);
+  const xhr = new XMLHttpRequest();
+  xhr.open('POST', '/api/upload', true);
+  xhr.upload.onprogress = (ev) => {
+    if (ev.lengthComputable) {
+      const p = Math.min(100, Math.round((ev.loaded / ev.total) * 100));
+      fill.style.width = p + '%';
+      pct.textContent = p + '%';
+    }
+  };
+  xhr.onload = () => {
+    btn.disabled = false;
+    inputEl.value = '';
+    wrap.classList.add('hidden');
+    let data = {};
+    try { data = JSON.parse(xhr.responseText || '{}'); } catch (_) { data = {}; }
+    if (xhr.status === 401) {
+      addLog(data.error || '未登录 (401)', 'err');
+      setTimeout(() => window.location.reload(), 600);
+      return;
+    }
+    if (xhr.status < 200 || xhr.status >= 300 || data.error) {
+      addLog(data.error || `HTTP ${xhr.status} ${xhr.statusText}`, 'err');
+      return;
+    }
+    currentUpload = data;
+    lastDownload = null;
+    document.getElementById('btnDownloadZip').classList.add('hidden');
+    updateUploadBadges();
+    addLog(t('toastUploaded', data.filename, data.jar_count, data.expires_in_min));
+  };
+  xhr.onerror = () => {
+    btn.disabled = false;
+    inputEl.value = '';
+    wrap.classList.add('hidden');
+    addLog('上传连接中断（可能超过大小上限或网络断开）', 'err');
+  };
+  xhr.send(fd);
+}
+
+function triggerOnlineDownload(overrideUrl, overrideName) {
+  const url = overrideUrl || (lastDownload && lastDownload.url);
+  const name = overrideName || (lastDownload && lastDownload.filename) || 'pack.zip';
+  if (!url) return;
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  addLog(t('toastDownloadStarted', name));
+  // Server deletes isolated dir upon download completion; clear client handle cleanly
+  currentUpload = null;
+  lastDownload = null;
+  document.getElementById('btnDownloadZip').classList.add('hidden');
+  updateUploadBadges();
+}
+
+function buildTargetPayload(extra = {}, localInputId = 'instPath') {
+  if (appConfig.online_mode) {
+    if (!currentUpload || !currentUpload.upload_token) {
+      addLog(t('errNeedUpload'), 'warn');
+      return null;
+    }
+    return {upload_token: currentUpload.upload_token, ...extra};
+  }
+  const inst = document.getElementById(localInputId).value.trim();
+  if (!inst) {
+    addLog(t('errNeedFolder'), 'warn');
+    return null;
+  }
+  return {instance: inst, ...extra};
 }
 
 function showTab(name) {
@@ -1962,10 +2155,12 @@ function showTab(name) {
 
 function jumpToEditor(ns) {
   showTab('editor');
-  const inst = document.getElementById('instPath').value.trim();
-  if (inst && !document.getElementById('edRefDir').value) {
-    document.getElementById('edRefDir').value = inst;
-    document.getElementById('edRefBadge').textContent = 'en_us: ' + inst;
+  if (!appConfig.online_mode) {
+    const inst = document.getElementById('instPath').value.trim();
+    if (inst && !document.getElementById('edRefDir').value) {
+      document.getElementById('edRefDir').value = inst;
+      document.getElementById('edRefBadge').textContent = 'en_us: ' + inst;
+    }
   }
   document.getElementById('edNs').value = ns;
   loadEditorPage(0);
@@ -2100,7 +2295,7 @@ function renderCmdkList() {
     {kind: 'view', icon: '#ic-layers', label: t('navUpgrade'), meta: 'View 4', run: () => showTab('upgrade')},
     {kind: 'view', icon: '#ic-list', label: t('navGlossary'), meta: 'View 5', run: () => showTab('glossary')},
     {kind: 'act', icon: '#ic-swap', label: 'zh_cn ↔ zh_tw', meta: targetLocale, run: () => setTargetLocale(targetLocale === 'zh_cn' ? 'zh_tw' : 'zh_cn')},
-    {kind: 'act', icon: '#ic-refresh', label: t('btnRefreshShort'), meta: 'Library', run: () => refreshCustom()}
+    ...(!appConfig.online_mode ? [{kind: 'act', icon: '#ic-refresh', label: t('btnRefreshShort'), meta: 'Library', run: () => refreshCustom()}] : [])
   ].filter(a => !q || a.label.toLowerCase().includes(q) || a.meta.toLowerCase().includes(q));
 
   const modHits = catalogList
@@ -2135,14 +2330,14 @@ function onCmdkKey(e) {
 /* View 1: Scanner, Diagnostics & Packager */
 async function pickFolder() { const d = await api('/api/pick-folder', {title: 'Target Folder'}); if (d.path) document.getElementById('instPath').value = d.path; }
 async function runStrictScan() {
-  const inst = document.getElementById('instPath').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const mode = document.getElementById('modeSel').value;
   const recursive = document.getElementById('recChk').checked;
   const template_match = document.getElementById('tmplChk').checked;
+  const body = buildTargetPayload({mode, recursive, target_locale: targetLocale, template_match});
+  if (!body) return;
   document.getElementById('btnMatch').disabled = true;
   try {
-    const d = await api('/api/strict-scan', {instance: inst, mode, recursive, target_locale: targetLocale, template_match});
+    const d = await api('/api/strict-scan', body);
     hasScannedInstance = true;
     const b = d.already_localized_mods_count || 0;
     const m = d.supported_mods_count || 0;
@@ -2206,35 +2401,41 @@ async function runStrictScan() {
 }
 
 async function runStrictPackage(install, outputInTarget) {
-  const inst = document.getElementById('instPath').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const mode = document.getElementById('modeSel').value;
   const recursive = document.getElementById('recChk').checked;
   const template_match = document.getElementById('tmplChk').checked;
+  const body = buildTargetPayload({mode, recursive, install: appConfig.online_mode ? false : install, output_in_target: !!outputInTarget, target_locale: targetLocale, template_match});
+  if (!body) return;
   try {
-    const d = await api('/api/strict-package', {instance: inst, mode, recursive, install, output_in_target: !!outputInTarget, target_locale: targetLocale, template_match});
+    const d = await api('/api/strict-package', body);
     setPipelineState('stepPkg', 'done');
+    if (appConfig.online_mode && d.download_url) {
+      lastDownload = {url: d.download_url, filename: d.filename || d.output_zip};
+      const dlBtn = document.getElementById('btnDownloadZip');
+      if (dlBtn) dlBtn.classList.remove('hidden');
+    }
     addLog(t('toastPkgDone', d.target_locale, d.output_zip, d.namespaces, d.lang_keys));
   } catch (e) { addLog(e.message, 'err'); }
 }
 
 async function exportAiTask() {
-  const inst = document.getElementById('instPath').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const mode = document.getElementById('modeSel').value;
   const recursive = document.getElementById('recChk').checked;
+  const body = buildTargetPayload({mode, recursive, target_locale: targetLocale});
+  if (!body) return;
   try {
-    const d = await api('/api/export-ai-task', {instance: inst, mode, recursive, target_locale: targetLocale});
+    const d = await api('/api/export-ai-task', body);
     addLog(t('toastExportAi', d.target_locale, d.mods_exported, d.total_missing_keys, d.out_dir));
+    if (appConfig.online_mode && d.download_url) triggerOnlineDownload(d.download_url, d.filename);
   } catch (e) { addLog(e.message, 'err'); }
 }
 
 async function runQaLint() {
-  const inst = document.getElementById('instPath').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const mode = document.getElementById('modeSel').value;
+  const body = buildTargetPayload({mode, target_locale: targetLocale});
+  if (!body) return;
   try {
-    const d = await api('/api/qa-lint', {instance: inst, mode, target_locale: targetLocale});
+    const d = await api('/api/qa-lint', body);
     setPipelineState('stepQa', 'done');
     setPipelineState('stepPkg', 'active');
     const lines = (d.conflict_samples || []).slice(0, 12).map(c => `${c.en}  =>  ${c.variants.map(v => `${v.zh} (${v.namespace})`).join(' | ')}`);
@@ -2254,10 +2455,10 @@ async function runQaLint() {
 }
 
 async function runExtrasScan() {
-  const inst = document.getElementById('instPath').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const body = buildTargetPayload({target_locale: targetLocale});
+  if (!body) return;
   try {
-    const d = await api('/api/extras-scan', {instance: inst, target_locale: targetLocale});
+    const d = await api('/api/extras-scan', body);
     setPipelineState('stepQa', 'done');
     const kjs = d.kubejs_lang.missing_keys || 0;
     const js = d.kubejs_scripts.translatable_strings || 0;
@@ -2273,7 +2474,7 @@ async function runExtrasScan() {
         <span class="kpi-label">${t('diagPatchouli')}: <strong class="mono" style="color:var(--text)">${pa}</strong></span>
       `,
       actionsHtml: `
-        <button type="button" class="btn btn-sm" onclick="runExtrasKubeCn2Tw()">${t('btnKubeCn2Tw')}</button>
+        ${appConfig.online_mode ? '' : `<button type="button" class="btn btn-sm" onclick="runExtrasKubeCn2Tw()">${t('btnKubeCn2Tw')}</button>`}
         <button type="button" class="btn btn-sm btn-primary" onclick="runExtrasExportAi()">${t('btnExtrasExportAi')}</button>
       `
     });
@@ -2281,11 +2482,12 @@ async function runExtrasScan() {
   } catch (e) { addLog(e.message, 'err'); }
 }
 async function runExtrasExportAi() {
-  const inst = document.getElementById('instPath').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const body = buildTargetPayload({target_locale: targetLocale});
+  if (!body) return;
   try {
-    const d = await api('/api/extras-export-ai', {instance: inst, target_locale: targetLocale});
+    const d = await api('/api/extras-export-ai', body);
     addLog(t('toastExtrasExport', d.out_dir, d.total_items_exported || 0));
+    if (appConfig.online_mode && d.download_url) triggerOnlineDownload(d.download_url, d.filename);
   } catch (e) { addLog(e.message, 'err'); }
 }
 async function runExtrasKubeCn2Tw() {
@@ -2315,10 +2517,10 @@ async function checkHotfixFeed() {
 /* View 2: FTB Quests */
 async function pickFtbFolder() { const d = await api('/api/pick-folder', {title: 'FTB Quests Instance'}); if (d.path) document.getElementById('ftbInst').value = d.path; }
 async function runFtbScan() {
-  const inst = document.getElementById('ftbInst').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
+  const body = buildTargetPayload({target_locale: targetLocale}, 'ftbInst');
+  if (!body) return;
   try {
-    const d = await api('/api/ftb-scan', {instance: inst, target_locale: targetLocale});
+    const d = await api('/api/ftb-scan', body);
     const tot = Math.max(1, d.entries_total || 0);
     const cov = Math.round(((d.already_zh + d.tm_reusable) / tot) * 100);
     document.getElementById('ftbRingVal').textContent = cov + '%';
@@ -2353,13 +2555,16 @@ async function runFtbCn2Tw() {
   } catch (e) { addLog(e.message, 'err'); }
 }
 async function runFtbExportAi() {
-  const inst = document.getElementById('ftbInst').value.trim();
-  if (!inst) return addLog(t('errNeedFolder'), 'warn');
   const chapter = document.getElementById('ftbChapterFilter').value.trim();
+  const body = buildTargetPayload({chapter, target_locale: targetLocale}, 'ftbInst');
+  if (!body) return;
   try {
-    const d = await api('/api/ftb-export-ai', {instance: inst, chapter, target_locale: targetLocale});
-    document.getElementById('ftbTrDir').value = d.out_dir + '\\translated_ftb';
+    const d = await api('/api/ftb-export-ai', body);
+    if (!appConfig.online_mode) {
+      document.getElementById('ftbTrDir').value = d.out_dir + '\\translated_ftb';
+    }
     addLog(t('toastFtbExport', d.target_locale, d.files_exported, d.keys_exported, d.grounding_items_matched));
+    if (appConfig.online_mode && d.download_url) triggerOnlineDownload(d.download_url, d.filename);
   } catch (e) { addLog(e.message, 'err'); }
 }
 async function runFtbApply() {
@@ -2424,17 +2629,18 @@ function renderEditorRows() {
   document.getElementById('edBody').innerHTML = edState.rows.map((r, i) => {
     const val = (r.key in edState.dirty) ? edState.dirty[r.key] : r.effective_zh;
     const needTip = showAllTip || hasMcSyntax(val);
+    const ro = appConfig.online_mode ? 'readonly' : '';
     return `
       <div class="cat-row ${(r.key in edState.dirty) ? 'dirty' : ''}" id="cat-row-${i}">
         <div class="cat-key">${esc(r.key)}</div>
         <div class="cat-en">${esc(r.en || '—')}</div>
         <div class="cat-edit-col">
-          <input class="cat-input" type="text" value="${esc(val)}" data-row="${i}" data-key="${esc(r.key)}" aria-label="${esc(r.key)}" oninput="onEdInput(this)" />
+          <input class="cat-input" type="text" value="${esc(val)}" data-row="${i}" data-key="${esc(r.key)}" aria-label="${esc(r.key)}" ${ro} oninput="onEdInput(this)" />
           <div id="mc-tip-${i}">${needTip ? renderMcTooltipHtml(val) : ''}</div>
         </div>
         <div style="display:flex;align-items:center;gap:6px;justify-content:flex-end;padding-top:3px">
           ${tierTag(r.source_tier)}
-          ${r.has_custom ? `<button type="button" class="btn btn-sm btn-ghost" title="${t('resetBtn')}" aria-label="${t('resetBtn')} ${esc(r.key)}" onclick="resetSingleKey('${esc(r.key)}')"><svg class="ic ic-sm" aria-hidden="true"><use href="#ic-undo"/></svg></button>` : ''}
+          ${(!appConfig.online_mode && r.has_custom) ? `<button type="button" class="btn btn-sm btn-ghost" title="${t('resetBtn')}" aria-label="${t('resetBtn')} ${esc(r.key)}" onclick="resetSingleKey('${esc(r.key)}')"><svg class="ic ic-sm" aria-hidden="true"><use href="#ic-undo"/></svg></button>` : ''}
         </div>
       </div>
     `;
@@ -2445,9 +2651,14 @@ async function loadEditorPage(offset) {
   if (!ns) return addLog(t('errNeedNs'), 'warn');
   const query = document.getElementById('edSearch').value.trim();
   const only_custom = document.getElementById('edOnlyCustom').checked;
-  const source_folder = document.getElementById('edRefDir').value.trim();
+  const reqBody = {namespace: ns, query, only_custom, offset, limit: edState.limit, target_locale: targetLocale};
+  if (appConfig.online_mode) {
+    if (currentUpload && currentUpload.upload_token) reqBody.upload_token = currentUpload.upload_token;
+  } else {
+    reqBody.source_folder = document.getElementById('edRefDir').value.trim();
+  }
   try {
-    const d = await api('/api/editor/load', {namespace: ns, query, only_custom, source_folder, offset, limit: edState.limit, target_locale: targetLocale});
+    const d = await api('/api/editor/load', reqBody);
     edState = {ns, offset: d.offset, limit: d.limit, totalFiltered: d.filtered_count, dirty: {}, rows: d.rows};
     updateSaveBtn();
     renderEditorModList();
@@ -2491,14 +2702,16 @@ async function resetSingleKey(key) {
   } catch (e) { addLog(e.message, 'err'); }
 }
 async function runBatchReplace(previewOnly) {
+  if (appConfig.online_mode && !previewOnly) return;
   const ns = document.getElementById('edNs').value.trim();
   const find_text = document.getElementById('edFind').value;
   const replace_text = document.getElementById('edRepl').value;
   if (!ns) return addLog(t('errNeedNs'), 'warn');
   if (!find_text) return addLog(t('errNeedFind'), 'warn');
-  const source_folder = document.getElementById('edRefDir').value.trim();
+  const reqBody = {namespace: ns, find_text, replace_text, preview_only: previewOnly, target_locale: targetLocale};
+  if (!appConfig.online_mode) reqBody.source_folder = document.getElementById('edRefDir').value.trim();
   try {
-    const d = await api('/api/editor/batch-replace', {namespace: ns, find_text, replace_text, preview_only: previewOnly, source_folder, target_locale: targetLocale});
+    const d = await api('/api/editor/batch-replace', reqBody);
     if (previewOnly) {
       const sampleText = (d.samples || []).slice(0, 6).map(s => `${s.key}: "${s.before}" -> "${s.after}"`).join('\n');
       addLog(t('toastBatchPrev', ns, d.matched_count) + (sampleText ? '\n' + sampleText : ''));
@@ -2618,7 +2831,7 @@ document.addEventListener('keydown', (e) => {
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's' && activeTab === 'editor') {
     e.preventDefault();
-    saveEditorDirty();
+    if (!appConfig.online_mode) saveEditorDirty();
     return;
   }
   if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
@@ -2632,7 +2845,7 @@ document.addEventListener('keydown', (e) => {
 
 setTheme(theme);
 applyUiLang();
-loadRegistry();
+initAppConfig().then(() => loadRegistry());
 </script>
 </body>
 </html>

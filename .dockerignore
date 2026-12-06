@@ -1,0 +1,13 @@
+.git/
+.github/
+docs/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+toolkit/cache/
+toolkit/workspace/
+*.jar
+.env
+.DS_Store
+Thumbs.db

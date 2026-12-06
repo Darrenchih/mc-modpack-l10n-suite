@@ -63,9 +63,9 @@ def resolve_default_library_dir(explicit: str | None = None) -> str:
     """Resolve the active external translation library path (decoupled from toolkit code)."""
     if explicit and explicit.strip():
         return os.path.abspath(explicit.strip())
-    env_p = os.environ.get("MCL10N_LIBRARY_DIR", "").strip()
+    env_p = (os.environ.get("LIBRARY_DIR", "") or os.environ.get("MCL10N_LIBRARY_DIR", "")).strip()
     if env_p:
-        return os.path.abspath(env_p)
+        return os.path.abspath(env_p if os.path.isabs(env_p) else os.path.join(TOOLKIT_ROOT, env_p))
     if os.path.isfile(CONFIG_PATH):
         try:
             with open(CONFIG_PATH, "r", encoding="utf-8") as f:

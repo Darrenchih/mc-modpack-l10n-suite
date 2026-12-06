@@ -487,8 +487,13 @@ def cmd_ci_build(args: argparse.Namespace) -> int:
 
 
 def cmd_serve(args: argparse.Namespace) -> int:
-    from .web_ui import run_server
-    run_server(host=args.host, port=args.port, open_browser=not args.no_browser)
+    from .web_ui import is_online_mode, run_server
+    online = is_online_mode()
+    host = args.host or os.environ.get("HOST", "").strip() or ("0.0.0.0" if online else "127.0.0.1")
+    port_raw = args.port if args.port is not None else os.environ.get("PORT", "").strip()
+    port = int(port_raw) if port_raw else 8765
+    open_browser = (not args.no_browser) and (not online)
+    run_server(host=host, port=port, open_browser=open_browser)
     return 0
 
 
@@ -662,8 +667,8 @@ def build_parser() -> argparse.ArgumentParser:
     s_ci.set_defaults(func=cmd_ci_build)
 
     s6 = sub.add_parser("serve", help=f"启动本地浏览器可视化汉化工作台 (v{__version__})")
-    s6.add_argument("--host", default="127.0.0.1")
-    s6.add_argument("--port", type=int, default=8765)
+    s6.add_argument("--host", default=None, help="监听地址（默认读取 HOST 环境变量；线上 0.0.0.0，本地 127.0.0.1）")
+    s6.add_argument("--port", type=int, default=None, help="监听端口（默认读取 PORT 环境变量，否则 8765）")
     s6.add_argument("--no-browser", action="store_true")
     s6.set_defaults(func=cmd_serve)
 
