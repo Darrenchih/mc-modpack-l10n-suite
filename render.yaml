@@ -10,10 +10,22 @@ services:
         value: "0.0.0.0"
       - key: MCL10N_ONLINE
         value: "1"
+      - key: MCL10N_MULTIUSER
+        value: "0"
       - key: MCL10N_PASSWORD
         sync: false
       - key: MAX_UPLOAD_MB
         value: "512"
+      - key: MAX_UNPACKED_MB
+        value: "1024"
+      - key: MAX_JARS_PER_UPLOAD
+        value: "500"
+      - key: MAX_SCANS_PER_HOUR
+        value: "10"
+      - key: MAX_CONCURRENT_SCANS
+        value: "2"
+      - key: SCAN_TIMEOUT_SEC
+        value: "120"
       - key: UPLOAD_TTL_MIN
         value: "60"
       - key: LIBRARY_DIR

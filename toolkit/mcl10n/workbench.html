@@ -229,6 +229,19 @@
     height: 100%; width: 0%; background: var(--accent);
     transition: width 120ms linear;
   }
+  .online-limits-bar {
+    margin-top: 9px; padding: 8px 11px; border-radius: var(--r-md);
+    background: var(--canvas); border: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px;
+    font-size: 11.5px; color: var(--text-muted); line-height: 1.45;
+  }
+  .online-limits-meta { font-family: var(--font-mono); color: var(--text-secondary); }
+  .online-legal-note { color: var(--text-muted); }
+  .user-pill {
+    font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary);
+    background: var(--canvas); border: 1px solid var(--border-strong);
+    padding: 3px 9px; border-radius: var(--r-pill);
+  }
 
   .skip-link {
     position: fixed; top: -48px; left: 16px; z-index: 2000;
@@ -903,7 +916,7 @@
     :root { --sidebar-w: 64px; }
     .brand { justify-content: center; padding: 0; }
     .brand-titles, .ver-tag, .nav-group-label, .nav-item span, .nav-badge,
-    .lib-dock-head, .lib-dock-path, .lib-dock-actions span, .cmdk-txt { display: none; }
+    .lib-dock-head, .lib-dock-path, .lib-dock-actions span, #dockReadOnlyTxt, .cmdk-txt { display: none; }
     .nav-scroll { padding: 10px 8px; }
     .nav-item { justify-content: center; padding: 0; min-height: 42px; }
     .lib-dock { padding: 8px; }
@@ -1025,7 +1038,7 @@
             <span data-i18n="btnRefreshShort">刷新 AI 库</span>
           </button>
         </div>
-        <div class="online-only" style="font-size:11.5px;color:var(--text-muted)" data-i18n="dockReadOnly">只读挂载 · 私有演示模式</div>
+        <div class="online-only" id="dockReadOnlyTxt" style="font-size:11.5px;color:var(--text-muted)" data-i18n="dockReadOnly">只读挂载 · 私有演示模式</div>
       </div>
     </div>
   </aside>
@@ -1038,7 +1051,8 @@
         <span class="topbar-sub" id="topSub" data-i18n="subApply">严格白名单校验 · 自动跳过自带完整目标语言模组</span>
       </div>
       <div class="topbar-right">
-        <span class="tag tag-accent online-only online-inline-flex" data-i18n="onlineBadge">私有演示</span>
+        <span class="tag tag-accent online-only online-inline-flex" id="onlineModeBadge" data-i18n="onlineBadge">私有演示</span>
+        <span class="user-pill hidden" id="userBadge"></span>
         <button type="button" class="cmdk-trigger" id="btnCmdk" onclick="openCmdk(this)">
           <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-search"/></svg>
           <span class="cmdk-txt" data-i18n="cmdkHint">快速搜索模组 / 命令</span>
@@ -1116,6 +1130,10 @@
           <div class="upload-prog-wrap hidden" id="uploadProgWrap">
             <div class="upload-prog-bar"><div class="upload-prog-fill" id="uploadProgFill"></div></div>
             <span class="mono num" id="uploadProgPct">0%</span>
+          </div>
+          <div class="online-limits-bar online-only online-flex" id="onlineLimitsBar">
+            <span class="online-limits-meta" id="onlineLimitsMeta"></span>
+            <span class="online-legal-note" id="onlineLegalNote" data-i18n="onlineLegalShort">非商业 · 无广告 · Tier 2 源自 CFPA (CC BY-NC-SA 4.0) · 上传整合包仅用于本次扫描打包，不公开/不训练/不转售</span>
           </div>
         </div>
 
@@ -1610,8 +1628,10 @@ const I18N = {
     subEditor: '零 AI 实时精校 · 支持 MC 颜色码与占位符即时预览',
     subUpgrade: '检索已收录模组、导入本地译文、管理热修补丁或同步 CFPA 社区库',
     subGlossary: 'D&D 5E 与 Minecraft 官方术语及多义词分流规则',
-    dockLibTitle: '已挂载独立翻译库', dockReadOnly: '只读挂载 · 私有演示模式', btnSwitchLib: '切换库', btnRefreshShort: '刷新 AI 库',
-    onlineBadge: '私有演示', btnLogout: '退出登录',
+    dockLibTitle: '已挂载独立翻译库', dockReadOnly: '只读挂载 · 私有演示模式', dockReadOnlyMulti: '只读挂载 · 公开多用户演示', btnSwitchLib: '切换库', btnRefreshShort: '刷新 AI 库',
+    onlineBadge: '私有演示', onlineBadgeMulti: '公开演示', btnLogout: '退出登录',
+    onlineLimitsFmt: (c) => `配额：单档 ≤ ${c.max_upload_mb} MB · 解压 ≤ ${c.max_unpacked_mb} MB · ≤ ${c.max_jars_per_upload} .jar · ${c.max_scans_per_hour} 次/时 · 单人 1 / 全站 ${c.max_concurrent_scans} 并发 · 超时 ${c.scan_timeout_sec}s · 保留 ${c.upload_ttl_min}m`,
+    onlineLegalShort: '非商业 · 无广告 · Tier 2 源自 CFPA (CC BY-NC-SA 4.0) · 上传整合包仅用于本次扫描打包，不公开/不训练/不转售',
     uploadIdle: '请上传整合包 .zip 文件', btnUploadZip: '上传整合包 .zip',
     step3Online: '生成并下载资源包',
     btnDownloadZip: '下载资源包 (.zip)', ftbOnlineHint: '复用首页已上传的整合包 .zip（请先在首页上传）',
@@ -1722,8 +1742,10 @@ const I18N = {
     subEditor: '零 AI 即時精校 · 支援 MC 顏色碼與佔位符即時預覽',
     subUpgrade: '檢索已收錄模組、匯入本機譯文、管理熱修補丁或同步 CFPA 社群庫',
     subGlossary: 'D&D 5E 與 Minecraft 官方術語及多義詞分流規則',
-    dockLibTitle: '已掛載獨立翻譯庫', dockReadOnly: '唯讀掛載 · 私有演示模式', btnSwitchLib: '切換庫', btnRefreshShort: '重整 AI 庫',
-    onlineBadge: '私有演示', btnLogout: '登出',
+    dockLibTitle: '已掛載獨立翻譯庫', dockReadOnly: '唯讀掛載 · 私有演示模式', dockReadOnlyMulti: '唯讀掛載 · 公開多用戶演示', btnSwitchLib: '切換庫', btnRefreshShort: '重整 AI 庫',
+    onlineBadge: '私有演示', onlineBadgeMulti: '公開演示', btnLogout: '登出',
+    onlineLimitsFmt: (c) => `配額：單檔 ≤ ${c.max_upload_mb} MB · 解壓 ≤ ${c.max_unpacked_mb} MB · ≤ ${c.max_jars_per_upload} .jar · ${c.max_scans_per_hour} 次/時 · 單人 1 / 全站 ${c.max_concurrent_scans} 併發 · 逾時 ${c.scan_timeout_sec}s · 保留 ${c.upload_ttl_min}m`,
+    onlineLegalShort: '非商業 · 無廣告 · Tier 2 源自 CFPA (CC BY-NC-SA 4.0) · 上傳整合包僅用於本次掃描打包，不公開/不訓練/不轉售',
     uploadIdle: '請上傳整合包 .zip 檔案', btnUploadZip: '上傳整合包 .zip',
     step3Online: '產生並下載資源包',
     btnDownloadZip: '下載資源包 (.zip)', ftbOnlineHint: '復用首頁已上傳的整合包 .zip（請先於首頁上傳）',
@@ -1836,7 +1858,7 @@ const TAB_META = {
 let uiLang = localStorage.getItem('mcl10n_ui_lang') || 'zh_cn';
 let targetLocale = localStorage.getItem('mcl10n_target_locale') || 'zh_cn';
 let theme = localStorage.getItem('mcl10n_theme_v43') || 'lapis';
-let appConfig = {online_mode: false, auth_enabled: false, max_upload_mb: 512, upload_ttl_min: 60};
+let appConfig = {online_mode: false, multiuser_mode: false, auth_enabled: false, username: '', max_upload_mb: 512, max_unpacked_mb: 1024, max_jars_per_upload: 500, max_scans_per_hour: 10, max_concurrent_scans: 2, scan_timeout_sec: 120, upload_ttl_min: 60};
 let currentUpload = null;
 let lastDownload = null;
 let activeTab = 'apply';
@@ -1982,6 +2004,7 @@ function applyUiLang() {
   document.getElementById('topSub').textContent = t(sk);
   document.getElementById('consoleToggleTxt').textContent = consoleOpen ? t('consoleCollapse') : t('consoleExpand');
   updateSaveBtn();
+  renderOnlineMeta();
   if (lastRegistrySummary) renderRegistrySummary(lastRegistrySummary);
 }
 
@@ -2013,6 +2036,24 @@ async function api(path, body) {
   return data;
 }
 
+function renderOnlineMeta() {
+  const badge = document.getElementById('onlineModeBadge');
+  const dockTxt = document.getElementById('dockReadOnlyTxt');
+  const limEl = document.getElementById('onlineLimitsMeta');
+  const userEl = document.getElementById('userBadge');
+  if (badge) badge.textContent = appConfig.multiuser_mode ? t('onlineBadgeMulti') : t('onlineBadge');
+  if (dockTxt) dockTxt.textContent = appConfig.multiuser_mode ? t('dockReadOnlyMulti') : t('dockReadOnly');
+  if (limEl && appConfig.online_mode) limEl.textContent = t('onlineLimitsFmt', appConfig);
+  if (userEl) {
+    if (appConfig.multiuser_mode && appConfig.username) {
+      userEl.textContent = '@' + appConfig.username;
+      userEl.classList.remove('hidden');
+    } else {
+      userEl.classList.add('hidden');
+    }
+  }
+}
+
 async function initAppConfig() {
   try {
     appConfig = await api('/api/config');
@@ -2027,6 +2068,7 @@ async function initAppConfig() {
     }
     const lo = document.getElementById('btnLogout');
     if (lo) lo.classList.toggle('hidden', !appConfig.auth_enabled);
+    renderOnlineMeta();
   } catch (e) { addLog(e.message, 'err'); }
 }
 
