@@ -49,10 +49,11 @@ def _make_sample_modpack_zip() -> bytes:
 
 
 class _Client:
-    def __init__(self, base_url: str, xff: str = "") -> None:
+    def __init__(self, base_url: str, client_ip: str = "", extra_headers: dict | None = None) -> None:
         self.base_url = base_url
         self.cookie = ""
-        self.xff = xff
+        self.client_ip = client_ip
+        self.extra_headers = extra_headers or {}
 
     def request(
         self,
@@ -75,8 +76,10 @@ class _Client:
                 headers["Content-Type"] = content_type
         if self.cookie:
             headers["Cookie"] = self.cookie
-        if self.xff:
-            headers["X-Forwarded-For"] = self.xff
+        if self.client_ip:
+            # Simulate Cloudflare/Render edge writing the real client IP.
+            headers["CF-Connecting-IP"] = self.client_ip
+        headers.update(self.extra_headers)
         req = urllib.request.Request(self.base_url + path, data=data, headers=headers, method=method)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -154,7 +157,7 @@ class TestMultiUserPublicEdition(unittest.TestCase):
         self._td.cleanup()
 
     def test_register_login_scrypt_hash_legal_notice_and_admin(self) -> None:
-        c = _Client(self.base, xff="198.51.100.1")
+        c = _Client(self.base, client_ip="198.51.100.1")
 
         # Unauthenticated / returns 401 with register tab + legal/ephemeral disclosures
         st_root, _, raw_root = c.request("GET", "/")
@@ -197,7 +200,7 @@ class TestMultiUserPublicEdition(unittest.TestCase):
             conn.close()
 
         # Duplicate username rejected
-        c_dup = _Client(self.base, xff="198.51.100.2")
+        c_dup = _Client(self.base, client_ip="198.51.100.2")
         st_dup, _, _ = c_dup.request("POST", "/api/register", json_body={"username": "ALICE_01", "password": "AnotherPassword1!"})
         self.assertEqual(st_dup, 400)
 
@@ -222,7 +225,7 @@ class TestMultiUserPublicEdition(unittest.TestCase):
         self.assertEqual(st_ok, 200)
 
         # Admin login via MCL10N_PASSWORD works with username="admin"
-        c_adm = _Client(self.base, xff="198.51.100.3")
+        c_adm = _Client(self.base, client_ip="198.51.100.3")
         st_adm_bad, _, _ = c_adm.request("POST", "/api/login", json_body={"username": "admin", "password": "wrong"})
         self.assertEqual(st_adm_bad, 401)
         st_adm_ok, _, raw_adm = c_adm.request("POST", "/api/login", json_body={"username": "admin", "password": "admin-master-pass"})
@@ -230,8 +233,8 @@ class TestMultiUserPublicEdition(unittest.TestCase):
         self.assertEqual(json.loads(raw_adm)["role"], "admin")
 
     def test_cross_user_isolation_and_opaque_temp_dir(self) -> None:
-        ca = _Client(self.base, xff="198.51.100.10")
-        cb = _Client(self.base, xff="198.51.100.11")
+        ca = _Client(self.base, client_ip="198.51.100.10")
+        cb = _Client(self.base, client_ip="198.51.100.11")
         self.assertEqual(ca.request("POST", "/api/register", json_body={"username": "alice_secret_name", "password": "PasswordA123!"})[0], 201)
         self.assertEqual(cb.request("POST", "/api/register", json_body={"username": "bob_attacker", "password": "PasswordB123!"})[0], 201)
 
@@ -277,16 +280,30 @@ class TestMultiUserPublicEdition(unittest.TestCase):
     def test_rate_limits_registration_and_uploads(self) -> None:
         # 5 registrations per IP/hour -> 6th returns 429
         for i in range(5):
-            c = _Client(self.base, xff="203.0.113.55")
+            c = _Client(self.base, client_ip="203.0.113.55")
             st, _, _ = c.request("POST", "/api/register", json_body={"username": f"ipuser_{i}", "password": "Password123!"})
             self.assertEqual(st, 201)
-        c6 = _Client(self.base, xff="203.0.113.55")
+        c6 = _Client(self.base, client_ip="203.0.113.55")
         st6, hdrs6, _ = c6.request("POST", "/api/register", json_body={"username": "ipuser_6", "password": "Password123!"})
         self.assertEqual(st6, 429)
         self.assertIn("Retry-After", hdrs6)
 
+        # Forged X-Forwarded-For must not reset the bucket: Render appends
+        # to the client-supplied value, so it is never trusted.
+        for forged in ("198.51.100.200", "198.51.100.201", "203.0.113.1, 198.51.100.202"):
+            c_forged = _Client(
+                self.base,
+                client_ip="203.0.113.55",
+                extra_headers={"X-Forwarded-For": forged},
+            )
+            st_f, _, _ = c_forged.request(
+                "POST", "/api/register",
+                json_body={"username": "ipuser_forged", "password": "Password123!"},
+            )
+            self.assertEqual(st_f, 429)
+
         # Different IP still allowed
-        c_other = _Client(self.base, xff="203.0.113.99")
+        c_other = _Client(self.base, client_ip="203.0.113.99")
         st_o, _, _ = c_other.request("POST", "/api/register", json_body={"username": "other_ip_u", "password": "Password123!"})
         self.assertEqual(st_o, 201)
 
@@ -305,7 +322,7 @@ class TestMultiUserPublicEdition(unittest.TestCase):
         tokens = []
         ctype, body = _build_multipart("file", "c.zip", _make_sample_modpack_zip())
         for i in range(3):
-            c = _Client(self.base, xff=f"198.51.100.{20 + i}")
+            c = _Client(self.base, client_ip=f"198.51.100.{20 + i}")
             self.assertEqual(c.request("POST", "/api/register", json_body={"username": f"conc_u{i}", "password": "Password123!"})[0], 201)
             st, _, raw = c.request("POST", "/api/upload", raw_body=body, content_type=ctype)
             self.assertEqual(st, 200)
@@ -369,7 +386,7 @@ class TestMultiUserPublicEdition(unittest.TestCase):
         self.assertEqual(st_u2, 200)
 
     def test_scan_timeout_504_and_cleanup(self) -> None:
-        c = _Client(self.base, xff="198.51.100.40")
+        c = _Client(self.base, client_ip="198.51.100.40")
         self.assertEqual(c.request("POST", "/api/register", json_body={"username": "timeout_u", "password": "Password123!"})[0], 201)
         ctype, body = _build_multipart("file", "t.zip", _make_sample_modpack_zip())
         st_up, _, raw_up = c.request("POST", "/api/upload", raw_body=body, content_type=ctype)
@@ -402,7 +419,7 @@ class TestMultiUserPublicEdition(unittest.TestCase):
         self.assertFalse(os.path.exists(iso_dir))
 
     def test_zip_bomb_unpacked_cap_jar_cap_and_zip_slip(self) -> None:
-        c = _Client(self.base, xff="198.51.100.50")
+        c = _Client(self.base, client_ip="198.51.100.50")
         self.assertEqual(c.request("POST", "/api/register", json_body={"username": "sec_tester", "password": "Password123!"})[0], 201)
 
         # 1. Zip Bomb (15 MB zeros compressed with DEFLATE -> ~15 KB, ratio ~1000:1)
