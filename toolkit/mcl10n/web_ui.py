@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hmac
 import html as html_lib
+import ipaddress
 import json
 import os
 import re
@@ -968,12 +969,31 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
         return
 
     def _client_ip(self) -> str:
-        xff = self.headers.get("X-Forwarded-For", "").strip()
-        if xff:
-            first = xff.split(",", 1)[0].strip()
-            if first:
-                return first
-        return self.client_address[0] if self.client_address else "unknown"
+        peer = self.client_address[0] if self.client_address else "unknown"
+        # Never trust X-Forwarded-For: Render's edge appends to whatever the
+        # client sent instead of clearing it, so its leftmost value is
+        # client-forgeable and would bypass per-IP rate limits.
+        # In online mode the service sits behind Cloudflare (Render's edge),
+        # which overwrites CF-Connecting-IP / True-Client-IP with the real
+        # client address and rejects client-supplied CF-Connecting-IP.
+        # Only honour those headers when the direct peer is a private or
+        # loopback proxy address, so a directly exposed instance cannot be
+        # spoofed by a public client sending the headers itself.
+        if is_online_mode():
+            try:
+                peer_ip = ipaddress.ip_address(peer)
+            except ValueError:
+                peer_ip = None
+            if peer_ip is not None and (peer_ip.is_private or peer_ip.is_loopback):
+                for header in ("CF-Connecting-IP", "True-Client-IP"):
+                    value = self.headers.get(header, "").strip()
+                    if not value:
+                        continue
+                    try:
+                        return str(ipaddress.ip_address(value))
+                    except ValueError:
+                        continue
+        return peer
 
     def _build_session_cookie(self, token: str) -> str:
         cookie = f"{SESSION_COOKIE_NAME}={token}; HttpOnly; SameSite=Lax; Path=/"
