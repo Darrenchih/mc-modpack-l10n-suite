@@ -124,6 +124,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "客滿"
   },
+  "00e955efb732c84b": {
+    "en": "Optional gear line, but it pairs real nice with the sentient weapons.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "可選裝備路線，但與感知武器搭配效果極佳。"
+  },
   "00f908a036ae0a55": {
     "en": "&fTier 2&r is the stone pickaxe level. It's almost only for mining Iron items.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -138,6 +143,11 @@
     "en": "Then Right Click the Top Right Block with an &6Engineer's Hammer&r to make it!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "然後用&6工程師錘&r右鍵點選右上角的方塊來形成它！"
+  },
+  "010d935b04d7d977": {
+    "en": "&5Seekers",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5搜尋者"
   },
   "010efc8336073f99": {
     "en": "&aSimulating Deaths",
@@ -379,6 +389,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "你通常會想批次生產這些，方法是透過將&e地獄石英&f、&e&o充能&r&e賽特斯石英&r和&e紅石&f一起放入水中，製作一個&b福魯伊克斯水晶&f。這將給你一個&e福魯伊克斯水晶&r，你可以在刻印器中將其轉化為粉末。"
   },
+  "0278001fa28c62fa": {
+    "en": "Loose Spiritus clutters everything though, so it wants a gem.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "不過散落的靈魄會塞滿物品欄，所以你最好備一顆寶石。"
+  },
   "027a51f4bae420f8": {
     "en": "Deorum Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -468,6 +483,11 @@
     "en": "The &cOne Way Track Kit&r is quite simple. &7Carts&r can only go where the arrow is facing.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "單向軌道套件非常簡單。&7礦車&r 只能沿著箭頭所指的方向行駛。"
+  },
+  "02e8a8beb1362644": {
+    "en": "So we cycle it: bless, offer, rest. Optional.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "因此我們如此循環：祝福、獻祭、休整。可選。"
   },
   "02f13cae42076142": {
     "en": "Another that needs the Ruined Book to Craft. You can find the Ruined Books in &9Ancient City&r Chests. \\n\\nYou'll also need Dragon Skin which drops from the &dEnder Dragon&r! \\n\\nIt will have 12 &3Spell&r Slots and give a boost to &dEnder Spells&r!",
@@ -584,6 +604,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&8銅鶚羽匕"
   },
+  "03e7f177da8421c5": {
+    "en": "The &dData &5Center",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d資料&5中心"
+  },
   "03f40d8743bcb591": {
     "en": "EvilCraft",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -643,6 +668,11 @@
     "en": "Yes, &5&lMekanism&r is that big! \\n\\nIf you want your &2&lReactors&r and Invincible Armor, then you are in the right spot! \\n\\nFirst, we'll need a &2&lFission Reactor&r and that needs &2Fissile Fuel&r. To make &2Fissile Fuel&r we'll need some &cSulfuric Trioxide&r. \\n\\nStart by putting &eSulfur&r into a &c&lChemical &eOxidizier&r to make &eSulfur Dioxide&r. \\n\\nThen, make some &bOxygen&r by processing &9Water&r through an &9&lElectrolytic Separator&r. \\n\\nNow we can &cTube&r that &bOxygen&r and &eSulfur Dioxide&r into a &c&lChemical Infuser&r to make our &cSulfur Trioxide&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "是的，&5&l通用機械&r就是如此龐大！\\n\\n如果你想要你的&2&l反應堆&r和無敵盔甲，那麼你來對地方了！\\n\\n首先，我們需要一個&2&l裂變反應堆&r，而這需要&2裂變燃料&r。要製造&2裂變燃料&r，我們需要一些&c三氧化硫&r。\\n\\n首先將&e硫&r放入&c&l化學氧化機&r中製成&e二氧化硫&r。\\n\\n然後，透過&9&l電解分離器&r處理&9水&r來製造一些&b氧氣&r。\\n\\n現在我們可以透過&c管道&r將&b氧氣&r和&e二氧化硫&r輸入&c&l化學灌注器&r來製造我們的&c三氧化硫&r。"
+  },
+  "0455addcad8bbab6": {
+    "en": "&5Petal &bScythe",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5花瓣&b鐮刀"
   },
   "046e19310aa1b46e": {
     "en": "Tier 3 Ore Processing",
@@ -999,6 +1029,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "石油蜜蜂"
   },
+  "065dd7f8dbe9c15b": {
+    "en": "'COMIC #42: shearching 4 bobby [Fischer]'",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "《漫畫 #42：尋找鮑比·費雪》"
+  },
   "06621ab9016afd01": {
     "en": "Mix netherite and platinum",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -1189,6 +1224,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&8銅鶚羽箭"
   },
+  "0792462f5fe072c9": {
+    "en": "Two drops, one wish",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "兩滴藥劑，一個願望"
+  },
   "0796d4774e99bdf5": {
     "en": "Like most Modded machines, Iron Furnaces has Configurations. Configs can be found by clicking the Top Left. There will be the Inputs, Outputs, and Redstone activation. The Redstone activation changes when the Furnace will smelt. The top buttons determine if it auto Inputs or Outputs, which means it will automatically move to and from connected Inventories. The boxes are each side of the Furnace and determine whether it Inputs, Outputs, does both, Inputs Fuel, or does nothing. This matters for Items being Piped in or out. The Furnace Settings Linker will copy all of these settings to other Furnaces!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -1308,6 +1348,11 @@
     "en": "&e&lSawmill",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&e&l鋸木廠"
+  },
+  "0856dd8c16c5ab86": {
+    "en": "From here the altar stops being a workbench and becomes a factory floor.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "從這一刻起，祭壇不再是小作坊，而是真正的工業產線。"
   },
   "08636dc96ac51663": {
     "en": "&9&lSqueezer",
@@ -1554,6 +1599,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&e智慧溜槽&r是一個帶有篩選選項的&e溜槽&r。"
   },
+  "09e9e68cced06d11": {
+    "en": "The Dead That Serve",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "效勞的亡靈"
+  },
   "09eec070d3d1fefe": {
     "en": "Stripping",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -1678,6 +1728,11 @@
     "en": "Fluid Drawers",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "流體抽屜"
+  },
+  "0a9ce0bab45add47": {
+    "en": "&5Chain of &9Souls",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5靈魂&9鎖鏈"
   },
   "0ab8e4fff787c0da": {
     "en": "The Gazebuzz Cluster is a cluster of dozens and dozens of hanging, disconnected rooms. \\n\\nI couldn't list off everything in the rooms or I'd be typing all day! But I can summarize: there's rooms with &6Honey&r, Leaves, Loot, and even fun traps! \\n\\nYou should probably be careful with those then, especially with &6Honey&r and Paintings...",
@@ -2014,6 +2069,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "覺醒合成"
   },
+  "0c8c98c067beb4ea": {
+    "en": "Takes in &cEnergy&r, gives out &dRotational Power&r.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "輸入&c電能&r，輸出&d旋轉應力&r。"
+  },
   "0c92676ef643c799": {
     "en": "&9Pipez: &aEnergy Pipes",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -2089,6 +2149,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "孵化一隻&c&l火龍&r非常簡單。\\n\\n把&c龍蛋&r放在&c火&r上！\\n\\n最簡單的方法是將&c龍蛋&r放在&c地獄石&r上，然後用打火石和鐵點燃&c火&r。\\n\\n6分鐘後，&c龍蛋&r會孵化，你的&c&l小火龍&r會生成並馴服於你！\\n\\n不，&c&l幼龍&r不會受到&c火焰&r傷害，它是一隻&c&l火龍&r！"
   },
+  "0d30f6c400252f85": {
+    "en": "Worth carrying one while we learn the system.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "熟悉這套體系期間非常值得隨身攜帶一枚。"
+  },
   "0d3883eefa47efa1": {
     "en": "The &dMeka-Tool&r already does more Damage than an &6AllTheModium Sword&r, but why not a little more! \\n\\nI can't tell how much more each &7Unit&r gives, but it definitely increases the more you have added. \\n\\nJust like Sharpness!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -2098,6 +2163,11 @@
     "en": "Basic Tools!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "基礎工具！"
+  },
+  "0d48cdca6006f637": {
+    "en": "A Gate",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "一道大門"
   },
   "0d5bf263c4e3857a": {
     "en": "&aRemote Access",
@@ -2384,6 +2454,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b冰弓"
   },
+  "0ee5768e5abc60f2": {
+    "en": "Garden fuel",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "花園燃料"
+  },
   "0eead69c7f222903": {
     "en": "The best way to automate the &aFluid XP&r and &4Blood&r in order to fuel our &c&lAutomatic Forge&r we'll need a Spawner! \\n\\nWe'll need a Spawner that gives the best bang for our buck, I recommend using Piglin Brutes as they give a ton of &aXP&r and have a lot of &4Health&r. But whatever you use is up to you! \\n\\nAlso don't forget to give them No AI with a &dChorus Fruit&r so they don't escape. \\n\\nFeel free to use Fans or Entity Conveyors to move the Mobs who get spawned.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -2649,6 +2724,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "不能吃……相信我"
   },
+  "1044d2c2cf39d132": {
+    "en": "The cost of entry climbs with the payoff.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "門檻與回報同步攀升。"
+  },
   "1052a5d819c82938": {
     "en": "The &#65C2A6Unpacker&r has a lot of uses from being able to unpack &#53E67BBlock into Ingots&r and more to &#53E67Brecycling parts&r of machines.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -2799,6 +2879,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b遠古詭異森林&r是&b&l異界&r中的另一片森林。\\n\\n它擁有&b詭異菌巖&r地表，下方則是&c地獄石&r。\\n\\n這裡沒有&b詭異樹&r/蘑菇之類的東西，取而代之的是&b靈魂樹&r！"
   },
+  "115e7ceb61abd1f1": {
+    "en": "Here's some additional AE2 guides beyond the official AE2 guide, and the in game one.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "這裡彙整了官方 AE2 指南與遊戲內手冊之外的進階教學。"
+  },
   "1167733dc0ef71f8": {
     "en": "Making it worth",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -2889,6 +2974,11 @@
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&6熱泉石"
   },
+  "119903fdbe17d171": {
+    "en": "&bShimmersteel Tools",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b微光鋼工具"
+  },
   "119ba81518f30e0a": {
     "en": "LPG",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -2908,6 +2998,11 @@
     "en": "x24 Storage Upgrade",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "x24 儲存升級"
+  },
+  "11af21d9ca05a9fd": {
+    "en": "This should be the last gate in this chapter",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "這應該是本章最後一道大門"
   },
   "11b5b9439174be07": {
     "en": "Lubricant",
@@ -3159,6 +3254,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&4&l先驅者&r"
   },
+  "13519e81e76c7a29": {
+    "en": "Evoker Fort",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "喚魔者要塞"
+  },
   "13545abc6d8bafca": {
     "en": "Direct upgrade from &cNetherite Armor&r, because of this it will keep the &5Enchants&r. \\n\\nThe full &6AllTheModium&r set has 24 Armor Points, 20 Armor Toughness, and 50% Knockback Resistance. \\n\\nWhat you think that's all they give? \\n\\n&6Helmets&r: &9Water Breathings&r, Immunity to &3&lWarden&r &0Darkness Effect&r, and no &7Elytra&r Damage. \\n&6Chestplate&r: 50% &dMagic Damage Resistance&r and &cFire Resistance&r. \\n&6Leggings&r: &9Depth Strider&r and Immunity to &0Wither&r. \\n&6Boots&r: Resist Fall Damage, let you walk on &bPowdered Snow&r and &cLava&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -3209,6 +3309,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6黃銅錠"
   },
+  "139db9fae4c7cf10": {
+    "en": "&l&cChisel Reborn",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&l&c鑿子重生"
+  },
   "13bca8a36d1e5328": {
     "en": "The &9Clawdian&r is the miniboss of &9Acropolis&r. \\n\\nThey are huge lobsters who hold an even bigger Axe! \\n\\nThey have 2250 &4Hearts&r and 12 Armor Points. \\n\\nThey like to use their Axe and Feet to Attack you. From swinging their Axe at you to do moderate Damage. To smashing the ground with an Axe to unleash a Shockwave. To stomping on the ground to unleash an even bigger Shockwave and &9Waves&r at you! \\n\\nIf you get too far they'll charge after you, Breaking Blocks in their way! \\n\\nIf you can Kill one, they'll Drop their &9Claw&r! Kinda graphic but thankfully it's just fantasy violence!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -3218,6 +3323,11 @@
     "en": "Trial Chambers",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "試煉密室"
+  },
+  "13c7966ccbf0a52f": {
+    "en": "Shimmersteel Tools",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "微光鋼工具"
   },
   "13cd413b39c34fb4": {
     "en": "Visit a Shimmer River",
@@ -3323,6 +3433,11 @@
     "en": "One of the 3 most important Infused Items is the &cInfused Alloy&r. \\n\\nTo make it we'll need to Infuse a &6Copper Ingot&r with 10mB of &4Redstone&r. \\n\\nHow do we get 10mB of &4Redstone&r you ask? By placing a &4Redstone Item&r into the &eYellow Square&r of the &9&lMetallurgic Infuser&r! \\n\\nWe'll lose the &4Redstone Item&r and different &4Items&r give different amounts. &4Redstone Dust&r gives 10mB, &4Enriched Redstone&r gives 80mB, and a &4Block of Redstone&r gives 90mB.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "3個最重要的灌注物品之一是&c灌注合金&r。\\n\\n要製作它，我們需要將一個&6銅錠&r與10mB的&4紅石&r進行灌注。\\n\\n你問我們如何獲得10mB的&4紅石&r？透過將一個&4紅石物品&r放入&9&l冶金灌注機&r的&e黃色方塊&r中！\\n\\n我們會失去&4紅石物品&r，並且不同的&4物品&r給出不同的量。&4紅石粉&r給出10mB，&4富集紅石&r給出80mB，而&4紅石塊&r給出90mB。"
+  },
+  "1450a9a94009c18c": {
+    "en": "Same rooms, new horror",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "舊房間，新驚悚"
   },
   "145fc70cbae32066": {
     "en": "Cooking for Blockheads",
@@ -3634,6 +3749,11 @@
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "機器框架"
   },
+  "1658d7e5bfb4d3af": {
+    "en": "&3Ender Blooms",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3終界之花"
+  },
   "1659f6d0933d99e8": {
     "en": "&eValkyrie Tools",
     "source": "Top50_Batch6_ATM10_FTB_ZH_TW",
@@ -3658,6 +3778,11 @@
     "en": "&6Thermal Springstone Helmet",
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&6熱泉石頭盔"
+  },
+  "167f01d78c69af13": {
+    "en": "&5&lArs Creo",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5&l新生魔藝：機械動力連動"
   },
   "167f817823a80216": {
     "en": "&9Tangled&r are enemies that spawn within the &9Cursed Garden&r. \\n\\nThey have 10 &4Hearts&r and will attack by smacking you. If you get hit, you'll get a small amount of Poison. \\n\\nOn death they will drop Vines and Bones but also will spawn a Tangled Skull! \\n\\nTangled Skulls act similar to Vexes, they will fly around through blocks and hit you. They only have 5 &4Hearts&r and on death will give you them as an Item.",
@@ -3688,6 +3813,11 @@
     "en": "The 1st &lWorld Tier&r is &l&9Haven&r! It being the first makes it the easiest to explore with and easiest to obtain. \\n\\nTo get it you just need to hold an &eAffixed Item&r in your Hand! It will automatically be set when unlocked. \\n\\nThe &lWorld Tier: &9Haven&r has highest chances for &8Common&r &aGear&r &fand &aGems&r. It can also have &aUncommon&r and very rarely, &9Rare&r.\\n\\nYour &aMax Eterna&r is also set to &a30&r on this &lWorld Tier&r.\\n\\nThis is also the only &lWorld Tier&r where &4Invaders&r cannot spawn naturally.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "第一個&l世界層級&r是&l&9居所&r！作為第一個層級，它是最容易探索和獲得的。\\n\\n要獲得它，你只需手持一件&e詞綴物品&r！解鎖時會自動設定。\\n\\n&l世界層級：&9居所&r有最高的機率獲得&8常見&r&a裝備&r和&a寶石&r。它也可能有&a卓越&r和極罕見的&9稀有&r。"
+  },
+  "169ce97db9a5c3ae": {
+    "en": "Max Eterna to 60",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "將最大永恆值提升至 60"
   },
   "16aa69d9298e8b6c": {
     "en": "&b&lEndurance",
@@ -4184,6 +4314,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "不過，它不會接受來自樣板供應器的合成請求。"
   },
+  "19fade50b79ed2e9": {
+    "en": "&cStarfire",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c星火"
+  },
   "19fd11d747738774": {
     "en": "Same as steam as one",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -4338,6 +4473,11 @@
     "en": "&2Nature&r Upgrade Orb",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&2自然&r升級法球"
+  },
+  "1b0f6c98ce1ad37b": {
+    "en": "Echo of Tyros",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "提洛斯的迴響"
   },
   "1b1167739f34dbe7": {
     "en": "Ancient Trees",
@@ -4984,6 +5124,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "這些蜜蜂不接受蜂蜜小食，而是使用龍息。"
   },
+  "1f1d0e0d63c91f34": {
+    "en": "&cAccumulator",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c蓄電池"
+  },
   "1f235f35b7d91f39": {
     "en": "Blazing Crystal Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -5013,6 +5158,11 @@
     "en": "The quintessential &9Macaw&r Mod, &9&lMacaw's Furniture&r! \\n\\nIt adds everything you need! Chairs, Tables, Bookshelves, and even Drawers!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "典範般的&9Macaw&r模組，&9&lMacaw的傢俱&r！\\n\\n它新增了你需要的一切！椅子、桌子、書架，甚至還有抽屜！"
+  },
+  "1f579ede7718b0f9": {
+    "en": "Killing Vengeance Spirits",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "擊殺復仇之靈"
   },
   "1f57ba453134baf8": {
     "en": "&4&lCataclysm&r is an adventure Mod that is all about adding new Bosses! And everything from and around them! \\n\\nYou'll find the Structures all around the &2&lOverworld&r, &4&lThe Nether&r, and &5&lThe End&r. \\n\\nWithin will be new Mobs, Minibosses, and very difficult Bosses. You can kill them all to get new Weapons, Armor, and Items!",
@@ -5074,6 +5224,11 @@
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&6熱泉石斧"
   },
+  "1f8d113320f6eb6c": {
+    "en": "We're infusing ANYTHING at this rate",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "照這勢頭萬物皆可灌注"
+  },
   "1f96f70cd6f0c8b9": {
     "en": "- Accelerated Crop Growth I",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -5103,6 +5258,11 @@
     "en": "Alternatively, you could use something like the &aEternal Stella&r from the Forbidden Arcanus mod to permenantly preserve your Chalks!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "或者，你也可以使用諸如來自禁忌魔法的&a永恆星蘊&r之類的物品來永久儲存你的粉筆！"
+  },
+  "1fc7cf3d33b25dde": {
+    "en": "&cBron&9tes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c布朗&9特斯"
   },
   "1fcb6bb314899872": {
     "en": "To start collecting blood, we need to craft the &cBlood Extractor&r.\\n\\nAs long as you have this in your inventory, killing mobs will collect blood into the extractor. &cBlood&r is an important resource in EvilCraft.\\n\\nNeed to increase the storage of the Extractor? Simply make another, and then combine them in a crafting grid! You can also use Dark Tanks to increase the Extractor's storage.\\n\\nThese can also be used to extract blood from &cBlood Stains&r you find (or create) on the ground.\\n\\nLastly, with enough blood stored, you can sneak-right click on the ground to place a bucket of blood down.",
@@ -5419,6 +5579,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b熔岩競技場&r是位於&4地獄&r的一個巨大的鬥獸場式競技場。\\n你會到達和平但炎熱的一樓，在二樓你會找到&b熾燃遺魂&r，你需要殺死它們來獲取&b熾燃餘燼&r。\\n\\n然後可以在三樓的祭壇上使用這些餘燼來召喚&b&l伊格尼斯&r！\\n\\n哦對了，如果你在尋找戰利品，記得檢視三樓上方！"
   },
+  "21ca215f7d4b42cd": {
+    "en": "&eMarimold",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&e海藻黴菌"
+  },
   "21e41d93c156a773": {
     "en": "&6Allthemodium &5Alloy &3Axe",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -5689,10 +5854,20 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "混沌弓"
   },
+  "23607d72b7d8e10c": {
+    "en": "New Accessories",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "全新飾品"
+  },
   "236fc3022e075a90": {
     "en": "By tonight he'll be sleeping with the Fishes. \\n\\nThe &cAngler Hat&r helps you Lure Fish in and makes your chances at getting a Rare Drop higher!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "到今晚，他就要去和魚兒一起睡了。\\n\\n&c釣魚佬帽&r能幫你吸引魚兒，並提高你獲得稀有物品的機率！"
+  },
+  "2382e8ba7af4a414": {
+    "en": "&5Shimmerweave Armor",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5微光織紋盔甲"
   },
   "2383fe372b5ff29b": {
     "en": "Keeps the player's inventory stacked up from items inside the Backpack.",
@@ -5758,6 +5933,11 @@
     "en": "Muffling &8Upgrade",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "降噪&8升級"
+  },
+  "241c0935c0759fbc": {
+    "en": "The birds and the... birds?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "鳥兒與……還是鳥兒？"
   },
   "242a689bdb41f1f1": {
     "en": "&6&lOritech&r is a Tech Mod (go figure!) known for lots of &lMultiblock Machines&r, Dangerous Blocks, and Colorful Titled Blocks! \\n\\nYou'll need a bunch of Machines, many different Alloys and Materials, and lots of time. \\n\\nYou'll need a &6Magnetic Coil&r to start, and good luck!",
@@ -5964,6 +6144,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "混沌電容"
   },
+  "255418daefe60327": {
+    "en": "Pattern makes the ritual",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "陣型成儀式"
+  },
   "256e380ac5221c69": {
     "en": "&a&lChemical Washer",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -6044,6 +6229,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "3 級符文需要 10 級經驗才能製作。\\n\\n它們還需要一個&6大法師法術書&r。"
   },
+  "25aa0e29c79d205a": {
+    "en": "Buckets full of &cD&ey&ae&bs",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "裝滿&c染&e料&a的&b桶"
+  },
   "25aaa39f45c067f1": {
     "en": "One of the less important ones",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -6093,6 +6283,11 @@
     "en": "Right clicking a functional Flux Network block will give you this UI.\\n\\nEach Plug or Point can be named, have a custom priority level, and have a custom power transfer limit. This allows complete control over all parts of your system.\\n\\n&aBypass Limit&r ignores the limit set.\\n\\nThere are several other tabs to check out, mostly for statistics on your network!\\n",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "右鍵點選一個功能性通量網路方塊將給你這個介面。\\n\\n每個輸入點或接入點都可以命名，設定自訂優先順序，以及自訂功率傳輸限制。這允許完全控制你係統的所有部分。\\n\\n&a繞過限制&r 忽略設定的限制。\\n\\n還有幾個其他分頁可以檢視，主要是關於你網路的統計資訊！\\n"
+  },
+  "25e085c0e066d8f6": {
+    "en": "Master Vitaemancer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "生命術大師"
   },
   "25e2178b6bb0b6d2": {
     "en": "To upgrade your Quantum Armor, open the Quantum Armor Configuration Menu by pressing its respective keybind (N by default).",
@@ -6148,6 +6343,11 @@
     "en": "Dimensional Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "維度蜜蜂"
+  },
+  "2617deef08b34e04": {
+    "en": "Pyromancer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "炎術士"
   },
   "2619c6e09165b4a9": {
     "en": "&6Engineer's Goggles",
@@ -6584,6 +6784,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "在製作 ATM7 的許多工線時，流浪商人認為在任務介面中不斷推搡我是一件很有趣的事情。\\n\\n\"把他們都幹掉。全部。\"\\n\\n- AlfredGG \\n\\n\"我支援這個！\" \\n\\n- Toshiba"
   },
+  "28f855b3723d4a1b": {
+    "en": "The third ring opens the higher rune tiers and every recipe hiding behind them.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "第三環將解鎖更高階符文及其背後隱藏的全部配方。"
+  },
   "28fdd9fb3e8be31c": {
     "en": "The &6Honey Compass&r is a very useful tool added by &6&lBumblezone&r. \\n\\nYou can craft one or trade for it. \\n\\nYou can Shift Right Click a &eBeehive&r to track that &eHive&r (including &lProductive Beehives&r) or Right Click the Air to locate a Cell Maze.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -6718,6 +6923,11 @@
     "en": "These can be found in chests inside Bastions.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "這些可以在堡壘遺蹟中找到的箱子中獲得。"
+  },
+  "29a9cd611b007be7": {
+    "en": "&cAlternator",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c交流發電機"
   },
   "29b11f0aa040d699": {
     "en": "Centrifuge 6 Iron Bee Spawn Eggs for 1 Manganese Bee Spawn Egg",
@@ -6854,6 +7064,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "丘位元蜜蜂"
   },
+  "2a4bd6d15a1307d8": {
+    "en": "Laying the Veins",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "鋪設靈脈"
+  },
   "2a4fc0e7db3f99bb": {
     "en": "The &9Eye of Storm&r will take you to the &9Acropolis&r to fight &9&lScylla&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -6983,6 +7198,11 @@
     "en": "'They're magically delicious!' \\n\\nThe &aSuperstitious Hat&r grants you an extra level of Looting to Mobs you kill! \\n\\nIt does stack with Enchants!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "'它們神奇又美味！'\\n\\n&a迷信之帽&r讓你擊殺生物時獲得額外搶奪等級！\\n\\n可與附魔疊加！"
+  },
+  "2aeeea16abdbaf19": {
+    "en": "Almost every mid-game machine drinks from the local Aura, not from our pack.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "幾乎所有中期機器都直接抽取當地靈氣，而非消耗背包裡的儲備。"
   },
   "2aef5ba0c653821c": {
     "en": "New types of Glass that can be used with your Trains! Or bases, \\n\\nI can't make you use it for anything specific.",
@@ -7148,6 +7368,11 @@
     "en": "256M Portable Item Cell",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "256M便攜物品單元"
+  },
+  "2badf12b27bf6352": {
+    "en": "&6&oSuper Blaze Composer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&6&o超級烈焰合成師"
   },
   "2bb3ba5594261efa": {
     "en": "Totally not just for Netherite",
@@ -7704,6 +7929,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&2&l神秘農業&r方塊"
   },
+  "2f4a2ab118debd76": {
+    "en": "The seven-figure soul",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "百萬級靈魂"
+  },
   "2f4bb8ffcc493a83": {
     "en": "Creative Module",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -7934,6 +8164,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&9採集等級 1"
   },
+  "308ddaf96c138125": {
+    "en": "Tier IV runes bend the numbers hard: Speed IV, Capacity IV, sacrifice multipliers.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "四階符文帶來質變：速度 IV、容量 IV 與獻祭倍率加成。"
+  },
   "30959dd91ccd96ef": {
     "en": "&f&lStoring Power",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -7973,6 +8208,11 @@
     "en": "The &3Tube Junction&r gives you more control over the transportation of your pressure by allowing you to move your Pressure Tubes in more directions.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&3管道跨接點&r透過允許你在更多方向上移動壓力管道，讓你對壓力傳輸有更多控制。"
+  },
+  "30ccf051a54a3454": {
+    "en": "Pyromancer Tower",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "炎術士高塔"
   },
   "30ce76d9ef973a1c": {
     "en": "Feed a Rose Quartz Block to a Diamond Bee",
@@ -8018,6 +8258,11 @@
     "en": "Pacifist Run",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "和平速通"
+  },
+  "31307946e159c25f": {
+    "en": "64 little souls",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "64 縷微魂"
   },
   "3130f8bc6a29cab5": {
     "en": "- Eclipse Ember",
@@ -8209,6 +8454,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "將 &c硬化血液碎片&r 與 &9暗黑充能寶石&r 結合將製作出血能注入核心。\\n\\n&9血能注入核心&r 是 EvilCraft 中幾種機器的主要合成材料。"
   },
+  "324c910e36c9374b": {
+    "en": "Defeat all Cataclysm bosses",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "擊敗全部災變模組頭目"
+  },
   "324f871ce798abb2": {
     "en": "Nickel Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -8223,6 +8473,11 @@
     "en": "&dBrooms&r can be made using Broom Parts. Every Broom is made up of 3 parts: a Rod, a Cap, and a Brush.\\n\\nEach part can be crafted by combing the bare part with certain items to give them specific modifiers. As there are too many modifiers to type out, make sure to check the guide book for more info!\\n\\nTo craft your Broom, simply place each part into the crafting table. The Broom will require Blood to function properly.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&dBrooms&r 可以使用掃帚部件製作。每個掃帚由 3 個部件組成：一個杆、一個帽和一個刷。\\n\\n每個部件可以透過將裸部件與特定物品結合來賦予特定的修飾符。由於修飾符太多無法一一列出，請確保查閱指南書以獲取更多資訊！\\n\\n要製作你的掃帚，只需將每個部件放入合成表中。掃帚需要血液才能正常工作。"
+  },
+  "32688823d595fdb9": {
+    "en": "Speed IV, Capacity IV",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "速度 IV、容量 IV"
   },
   "326fd1908ee710f1": {
     "en": "&b&lIgnis&r",
@@ -8649,10 +8904,20 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "一旦你殺死了&c&l火龍&r，它會作為屍體一動不動地躺在地上。\\n\\n空手右鍵點選以剝取它的&c鱗片&r。然後，它會移除其&c肉&f和&c心臟&r。\\n\\n或者你可以使用空瓶，這樣就不會獲得&c鱗片&f、&c肉&f和&c心臟&r，而是將每個瓶子裝滿&c火龍血&r。\\n\\n當所有部分都被移除後，它會變成龍的&7骨架&r。就像野外的那些一樣，空手右鍵點選以取下&7骨頭&f，之後是&7頭骨&r。"
   },
+  "345e63d062a72aa2": {
+    "en": "&7Mechanical Grindstones",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&7動力砂輪"
+  },
   "347363e90243adf6": {
     "en": "&9Warden Armor&r is direct upgrade to &cNetherite&r. Just use a &9Warden Upgrade Template&r, a &9Reinforced Echo Shard&r, and a piece of &cNetherite Armor&r to make it. \\n\\nEach piece has 1 more Armor Point and 1 more Armor Protection compared to its &cNetherite&r counterpart. \\n\\nNo more Knockback Resistance though. \\n\\nThey atleast look much cooler than &cNetherite&r though! The &9Helmet&r has giant horns like the &9&lWarden&r and the &9Chestplate&r has a heart spot.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&9伏守者護甲&r 是 &c獄髓&r 的直接升級。只需使用一個 &9伏守者升級模板&r，一個 &9強化迴響碎片&r，和一件 &c獄髓護甲&r 來製作它。\\n\\n每件護甲比其 &c獄髓&r 對應物多 1 個護甲點和 1 個護甲保護。\\n\\n但不再有擊退抗性。\\n\\n它們至少看起來比 &c獄髓&r 更酷。&9頭盔&r 有像 &9&l伏守者&r 一樣的巨大角，&9胸甲&r 有心臟斑點。"
+  },
+  "34737e5a31e11218": {
+    "en": "Max Eterna to 75",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "將最大永恆值提升至 75"
   },
   "3474d4f18f6535fd": {
     "en": "&b64k Storage Part",
@@ -8729,6 +8994,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "不要與時間晶體混淆"
   },
+  "34f8e03ad3e53f52": {
+    "en": "Train Doors",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "列車門"
+  },
   "3516fe808d988301": {
     "en": "Only use 1 Lapis for an Upgrade instead of 4.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -8804,10 +9074,20 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "當然還有儀式，這次是&2伊哈根的奴役術&r。（順便說一句，為了獻祭一匹馬，你需要在進行儀式時附近有馬）\\n\\n完成後，你將獲得一個&2龍使魔&r的刷怪蛋。這些可以用於合成以獲得&6&lATM星&r，或者你可以召喚&2使魔&r。\\n\\n這個使魔會跟隨你，並且可以透過Shift右鍵點選它來撫摸。"
   },
+  "358e7010224c7097": {
+    "en": "&2Glow Leeks",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&2螢光韭蔥"
+  },
   "359137249681d9fa": {
     "en": "&lIron's Spells 'N Spellbooks",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&lIron的法術與魔法書"
+  },
+  "359b474fff913932": {
+    "en": "&dFluid Dragon's Breath",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d液態龍之吐息"
   },
   "35a9109db5ec3742": {
     "en": "&5Unobtainium Armor&r but with buffs to &d&lArs Nouveau&r Spells!",
@@ -8943,6 +9223,11 @@
     "en": "&aOverworld",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
     "zh_tw": "&a主世界"
+  },
+  "365a966f413d9824": {
+    "en": "&2Velvetumoss &fand &4Red &fversion",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&2天鵝絨苔&f及其&4紅色&f變種"
   },
   "365e9b15508389c2": {
     "en": "&aHydra Cave",
@@ -9199,6 +9484,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&#949494鍛壓臺"
   },
+  "37d884ff4d07aa52": {
+    "en": "Tier III: Deeper Runes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "三階祭壇：深層符文"
+  },
   "37de904efa946a19": {
     "en": "Fluid Loader",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -9424,6 +9714,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "模組聯動？"
   },
+  "398f3bbdddb0cd92": {
+    "en": "&aEnchanting Templates",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a附魔模板"
+  },
   "39ae39c6720808fc": {
     "en": "&dNetherite Backpack",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -9473,6 +9768,11 @@
     "en": "We don't have all the time in the World, let's &eSpeed&r it up a bit! \\n\\nThe &2&lReactors&r won't wait forever!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "我們沒有世界上所有的時間，讓我們&e加速&r一點！\\n\\n&2&l反應堆&r不會永遠等待！"
+  },
+  "3a0ba0708e4e89cf": {
+    "en": "&l&6Allthemodium",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&l&6全模組金屬"
   },
   "3a24413eb76a6d25": {
     "en": "Interacting with the Reactor",
@@ -9749,6 +10049,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "要製作所有這些ExtendedAE裝置，工作檯的錘子和鉗子已經不夠用了。"
   },
+  "3b77cce083c8b25a": {
+    "en": "I can't tell you what Nature's Healing is.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "我也說不清「自然療癒」到底是什麼。"
+  },
   "3b78cc6398e56338": {
     "en": "&2Prudentium Apple",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -9928,6 +10233,11 @@
     "en": "&aRadioactivity",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&a放射性"
+  },
+  "3cb3aecc765b1352": {
+    "en": "Mystical Agriculture Pickaxes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "神秘農業鎬"
   },
   "3cdf9fa4ccfa0f51": {
     "en": "&cGloomslate",
@@ -10384,6 +10694,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b&l符文坩堝"
   },
+  "3f2f8f330857e023": {
+    "en": "&eOrbflora",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&e球螢光花"
+  },
   "3f3fbfcaa1e6d270": {
     "en": "Titanium Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -10533,6 +10848,11 @@
     "en": "Ever thought that Formation Planes acting like a Storage Bus was way too unintuitive for automation? Look no further than the Active Formation Plane. It works like an ME Export Bus but it treats the world as its medium. You don't need a subnet for this one.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "是否曾覺得成型面板像儲存匯流排一樣用於自動化太不直觀？看看主動成型面板吧。它的工作原理類似於ME輸出匯流排，但將世界作為其媒介。你不需要為它建立子網路。"
+  },
+  "3ffb3a0c347a842b": {
+    "en": "&bShimmersteel",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b微光鋼"
   },
   "3ffe1db1b1ca4d38": {
     "en": "&5&lMekanism&r is a tech mod that will change the way you play &2&lMinecraft&r. \\n\\nThe mod focuses on breaking down materials to their chemical makeup, and getting the best out of every material you come across.\\n\\nThis mod features Hydrogen-Powered &cJetpacks&r, a mini-robotic friend, &2&lReactors&r, a &7&lDigital Miner&r to automate mining, and much, much more. \\n\\nTrust me, you'll see why it is used in almost every &6&lATM Modpack&r!",
@@ -11049,6 +11369,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6青銅錠"
   },
+  "43447085abb6e4a9": {
+    "en": "&dAurora Shards",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d極光碎片"
+  },
   "43507497e23b4d4c": {
     "en": "You'll also need at least 4 pieces of Soul Sand, and probably some pretty good armor.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -11149,6 +11474,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "水培床使用能量和&9水&r來培育種植在上面的作物和樹苗，幾乎支援你能想到的任何作物。你還可以額外提供&b以太氣體&r，讓機器自動收割作物，並將產物放入內部緩衝區。它還能收集作物資料，製作水培模擬處理器，供模擬水培床使用。\n\n樹苗生長時仍然需要足夠空間。"
   },
+  "43cc294a3769d7de": {
+    "en": "&aFlowglaze Template",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a流釉模板"
+  },
   "43d1a835e9ce78ca": {
     "en": "Enter The Otherside",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
@@ -11203,6 +11533,11 @@
     "en": "Tier: &a1",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "等級：&a1"
+  },
+  "445c0ff37aa80ba4": {
+    "en": "Without the Enchanting Table of the Raven",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "無須渡鴉附魔檯"
   },
   "4464de2a59465312": {
     "en": "Note: To get a Player Aerial Pearl, use an Aerial Pearl on a Zombie or Husk.",
@@ -11383,6 +11718,11 @@
     "en": "Fluid Movement",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "流體移動"
+  },
+  "4570cb68aa20096b": {
+    "en": "Shimmerweave Armor",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "微光織紋盔甲"
   },
   "4574284bd23097d5": {
     "en": "End City Chests",
@@ -11668,6 +12008,11 @@
     "en": "These can move more Energy and have more links. The highest level Energy Crystals go.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "這些可以傳輸更多能量並擁有更多連線。最進階別的能量水晶。"
+  },
+  "470d14652fe85252": {
+    "en": "A Headlight",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "一盞車頭燈"
   },
   "470e89354bef3017": {
     "en": "What's Next?",
@@ -11989,6 +12334,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&9離心機&r用於將蜜蜂的蜜脾加工成有用的物品和蜂蜜！雖然一開始你肯定可以使用普通的&9離心機&r，但之後儘快獲得&6動力離心機&r是必須的。這是一種依靠電力執行的更快離心機！\\n\\n如果你在尋找處理蜜脾的最佳方式，&c熱能離心機&r甚至更快，並且處理&a蜜脾塊&r而不是單個蜜脾！\\n\\n使用速度升級可以加速所有這些機器的處理速度。"
   },
+  "48ac0661339a4ef3": {
+    "en": "Him again?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "怎麼又是他？"
+  },
   "48b0886300698ebd": {
     "en": "&4Hellshelves",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -11998,6 +12348,11 @@
     "en": "Mixing &#E6ED98Light Fuel&r with Steam will yield you &#DBE37FSteam Cracked Light Fuel&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "將 &#E6ED98輕燃油&r 與蒸汽混合，將得到 &#DBE37F蒸汽裂解輕燃油&r。"
+  },
+  "48c6c61d3adbf600": {
+    "en": "Kill one to log it in the ledger. The deeper rooms hide the rarer species.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "擊殺一隻以記錄在名錄中。更深的房間藏著更稀有的種類。"
   },
   "48c8f8d3dd9f58bc": {
     "en": "&7Holystone&r Tools",
@@ -12189,6 +12544,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "法杖、魔杖與手杖"
   },
+  "4a31372dc01c9df5": {
+    "en": "Advanced Modifications",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "進階改造"
+  },
   "4a34dcc6a0c4da64": {
     "en": "&6Plastic Drinking Hat",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12294,6 +12654,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "騎士金屬工具"
   },
+  "4b186a867037955c": {
+    "en": "Decorating &5Trains",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "裝飾&5列車"
+  },
   "4b18d886f07b9358": {
     "en": "Great Knockback Resistance",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12369,6 +12734,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "想讓你的裝置看起來更酷嗎？"
   },
+  "4b8366829194ceba": {
+    "en": "&7Energy &bBoomerang",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&7能量&b迴力鏢"
+  },
   "4b879e04717623ac": {
     "en": "You are advised to use 1 machine for 1 recipe producing components passively. This is how the mod is supposed to be played. Upgrades will make the system better. This will be covered in the future.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12378,6 +12748,11 @@
     "en": "One of the biggest structures in &6&lBumblezone&r which of course means most loot!\\n\\nThere's a ton of different rooms connected in some sort of puzzle design.\\n\\nIf you haven't used the Essence of Bees yet or have Protection of the Hive Effect on, you will get Wrath of the Hive while in the Cell Maze. So feed some Bees!\\n\\nAlso the &5Throne Pillar Compass&r will always spawn in this structure.\\n",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6&l蜜蜂領域&r中最大的結構之一，當然意味著最多的戰利品！\\n\\n有大量不同房間以某種謎題設計連線在一起。\\n\\n如果你還沒有使用過蜜蜂精華或者沒有蜂巢護佑效果，在巢室迷宮中你會獲得蜂群之怒效果。所以喂一些蜜蜂吧！\\n\\n另外&5王座柱指南針&r總是生成在這個結構中。\\n"
+  },
+  "4b91b71b245c5f98": {
+    "en": "A pretty simple Block, just attach it to &bFluid Tanks&r to either Empty or Fill Buckets.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "非常簡單的方塊，只需貼在&b流體儲槽&r旁即可自動裝桶或倒空桶。"
   },
   "4b91bc71a89d0884": {
     "en": "Teak + Acacia",
@@ -12584,6 +12959,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&a神秘農業&r是一個資源生成模組，允許你使用&a種子&r種植大量原版和模組資源。"
   },
+  "4cbfda5f3fa8995e": {
+    "en": "The second wallet",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "第二個錢包"
+  },
   "4cc1d6e9f8574bb5": {
     "en": "Coal",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12653,6 +13033,16 @@
     "en": "The best Sword plus the fastest Pickaxe plus the Shovel?!?! What more could you want!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "最好的劍加上最快的鎬加上鏟子？？？？你還想要什麼！"
+  },
+  "4d5846d1ad8414e4": {
+    "en": "&eDesert Site",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&e沙漠遺址"
+  },
+  "4d5da3050d19d45a": {
+    "en": "&l&ePipez",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&l&e通用管道（Pipez）"
   },
   "4d65b650c5559d45": {
     "en": "&9Mekanism: &aRenewable Energy",
@@ -12764,6 +13154,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "時間水晶是 JDT 新增的新材料。它們生長在時間水晶母巖上，而時間水晶母巖可透過對紫水晶母巖或時間水晶塊進行凝膠蔓延獲得。\\n\\n不過，時間水晶母巖必須從 &9主世界&r、&6地獄&r 和 &a終界&r 收集時間，才能生長出時間水晶簇。你不能破壞時間水晶母巖，也不能對其使用精準採集。你必須使用替換器、紙箱或剪下貼上小幫手來移動它們。\\n\\n過一段時間後，時間水晶母巖會 &2耗盡能量&r，因此必須再次前往 &9主世界&r、&6地獄&r 和 &a終界&r。"
   },
+  "4e3bb2f70efe75ce": {
+    "en": "Ladders and Steps",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "梯子與踏板"
+  },
   "4e450615ae29ca6a": {
     "en": "&bSludge",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12854,6 +13249,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "記憶體卡的第二種功能是將&eP2P通道&f連線在一起。這樣做時，被連線的P2P通道將被分配一個唯一的ID，該ID儲存在記憶體卡上，以便進一步連線。"
   },
+  "4ead8c7f697e3664": {
+    "en": "&dScarlet Trees",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d猩紅木"
+  },
   "4ec661ec863cc31e": {
     "en": "&9Imperium Farmland",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12909,6 +13309,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b分液池&r 是我們用來提取 &7液態金屬&r 的工具。是的，不幸的是它們太熱了，我們無法用手或桶來提取。\\n\\n將 &c&l熔鑄爐&r &7閥門&r 連線到 &b分液池&r 上，這樣在右鍵點選閥門時就可以排出 &7液態金屬&r。\\n\\n在檢視 &b分液池&r 時，你也可以在 &c&l熔鑄爐&r 中檢視液態金屬的量！"
   },
+  "4f02e9c6ae8f544d": {
+    "en": "Tier IV: The Fourth Ring",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "四階祭壇：第四環"
+  },
   "4f1201eafa6b3919": {
     "en": "Lures in a Magmatic Bee when placed in the Nether",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -12958,6 +13363,11 @@
     "en": "Prosperity Shards are a core crafting ingrediant in the mod. To find some Prosperity Ore, go mining.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "活化水晶碎片是模組中的核心合成材料。要找到一些活化水晶礦石，請去採礦。"
+  },
+  "4f8d8baac21143fb": {
+    "en": "&5&oSuper Blaze Enchanter",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5&o超級烈焰附魔師"
   },
   "4f93f700128a5501": {
     "en": "Mekanism Reactors: Rewards",
@@ -13084,6 +13494,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&l&7奇異果"
   },
+  "5057749483b9b086": {
+    "en": "Start small: one producer, one consumer. Optional.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "從小做起：一個產出端配一個消耗端。可選。"
+  },
   "506022309c7cbe11": {
     "en": "The Time Wand can be used to accelerate blocks, similarly to the Time in a Bottle, up to x128 speed. Unlike TIAB, it uses FE and Time Fluid rather than stored time as fuel, making it considerably easier to refill.\\n\\nIt is blacklisted for fake players, though. We don't want you automating THIS.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -13164,6 +13579,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&4雨傘&r"
   },
+  "50c7b34b839eb6ec": {
+    "en": "Hands-free way to keep the rituals fed. Optional.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "全自動維持儀式供能的方案。可選。"
+  },
   "50d14bcd5f7ba9cc": {
     "en": "Why do we need Machines if we can just Mine it?",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -13174,6 +13594,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&4凋零怪頭顱卷軸"
   },
+  "50f2c06b50d886cf": {
+    "en": "&e&lAscent&r to 60",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&e&l登階&r至 60"
+  },
   "50f2ebb8c3126454": {
     "en": "&2Skyroot&r Boat and Bucket",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
@@ -13183,6 +13608,11 @@
     "en": "Where'd you go?\\n\\nOh you're just half your previous size. Small enough to fit beneath a 1 Block gap.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "你去哪了？\\n\\n哦，你只是變成了之前一半的大小。小到足以穿過一個方塊的間隙。"
+  },
+  "50fe0bd3be056c14": {
+    "en": "&cCapacitors&r are &c&lCreate Craft and Additions&r versions of Batteries.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c電容器&r相當於&c&l機械動力：工藝與附加&r中的電池。"
   },
   "510408e99ebb7e77": {
     "en": "The &7Furnator&r will burn items like coal and wood to produce FE.",
@@ -13508,6 +13938,11 @@
     "en": "The &#EDD653&nCompressor&r is used to make &#53EDAAPlates&r, &#53EDAACurved Plates&r and &#53EDAARings&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&a&n壓縮機&r用於製作&a板&r、&a彎曲板&r和&a環&r。"
+  },
+  "531e485150f6a313": {
+    "en": "Create Doors",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "機械動力門"
   },
   "5320c90720da15e9": {
     "en": "Okay this ones fun! You like throwing &eItems&r? Like, I mean to really throw them! \\n\\nThen, the &eWeighted Ejector&r is for you! \\n\\nFirst, you need to Shift Right Click a Block with the &eWeighted Ejector&r to set it as the target. The target has to be in line with where the &eEjector&r is aimed in order to hit it. \\n\\nOnce it has a target and is placed down, it can be fed &dRotational Power&r to charge it! Then, when an &eItem&r is placed on the &eWeighted Ejector&r, it will throw it! \\nYou can hold on some of the Sides to change the Stack Size needed to throw &eItems&r.",
@@ -13914,6 +14349,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6阿布拉的無羈指令召喚"
   },
+  "55411681286e537b": {
+    "en": "&bShimmersteel Weapons",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b微光鋼武器"
+  },
   "5552482458948ce6": {
     "en": "Regions Unexplored Logs",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -13923,6 +14363,11 @@
     "en": "Hope you got Rubber Gloves to Build this 3x3x3 Multiblock! You don't? Oh well! \\n\\nFirst, place down a cross of &5Lightning DragonForge Bricks&r with &7Dragon Bone Blocks&r next to them.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "希望你戴了橡膠手套來建造這個3x3x3的多方塊結構！你沒有？哦，好吧！\\n\\n首先，放置一個&5龍霆鍛爐磚&r的十字形，旁邊放上&7龍骨塊&r。"
+  },
+  "5561aa022b323120": {
+    "en": "(QIO)",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "（QIO 量子儲存）"
   },
   "556e547feccd5491": {
     "en": "Mini Dinos!",
@@ -14159,6 +14604,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "無飛行慣性"
   },
+  "56c908e0422cfe1d": {
+    "en": "&2Rookfish",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&2石斑魚"
+  },
   "56d46a6e681affde": {
     "en": "Like normal Mangrove but these aren't ugly.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -14338,6 +14788,11 @@
     "en": "&dAncient Saplings&r are created using the &aRitual of the Forest&r. When they are grown, the trees attempt to maintain normal levels of aura (not too high or too low).\\n\\nIf the aura drops, the leaves will start to decay and reverse the process.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&d遠古樹苗&r使用&a森林儀式&r創造。當它們長成樹木時，會試圖維持正常的靈氣水平（不過高或過低）。\\n\\n如果靈氣下降，樹葉將開始腐爛並逆轉該過程。"
+  },
+  "5819f3a1f905885b": {
+    "en": "Factory floor unlocked",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "解鎖工業產線"
   },
   "581c1f52fcef314d": {
     "en": "Silver Furnace",
@@ -14559,6 +15014,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "什麼&9水&r？\\n\\n裝備&3下沉護符&r後，你在&9水&r中移動如同在空氣中一樣！不過還是不能在水下呼吸……"
   },
+  "59475fbd9eb372c3": {
+    "en": "The Sentient Shell",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "感知護甲"
+  },
   "59493656e00cb455": {
     "en": "- Mob X-Ray",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -14748,6 +15208,16 @@
     "en": "Decor Mods!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "裝飾模組！"
+  },
+  "5a06932ae24b62bc": {
+    "en": "&b&lAu&aro&dral",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b&l極&a光&d維度"
+  },
+  "5a081c6f604381d5": {
+    "en": "A &6Petty Spiritus Gem&r holds 64 Spiritus and eats loose motes dropped nearby.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&6微末靈魄寶石&r可儲存 64 點靈魄並吸收附近散落的靈塵。"
   },
   "5a14d6d628e2d021": {
     "en": "Strong Sword",
@@ -14949,6 +15419,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&3柴油&r可用於製造更多煤油或製造潤滑劑。"
   },
+  "5b6b5281f86a114d": {
+    "en": "Would you kindly?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "勞駕幫個忙？"
+  },
   "5b6bf723d2913e76": {
     "en": "&8Steel Ingot",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -14993,6 +15468,11 @@
     "en": "&3Amphithere Arrows",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&3翼蚺箭"
+  },
+  "5b82f22ca9c160da": {
+    "en": "Takes in &dRotational Power&r, gives out &cEnergy&r.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "輸入&d旋轉應力&r，輸出&c電能&r。"
   },
   "5b87b8963f6736b2": {
     "en": "Yellow Meranti + Rose Gum",
@@ -15253,6 +15733,11 @@
     "en": "Redstone Activation gives your spawner an on/off switch. Without Redstone Power it will not spawn.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "紅石啟用會為你的刷怪籠提供一個開關。沒有紅石訊號時，它將不會生成生物。"
+  },
+  "5d2a941388ed0027": {
+    "en": "Pilpoh's Time Crystal Automation Tutorial",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "Pilpoh 的時間水晶自動化教學"
   },
   "5d2b251bf8c670fa": {
     "en": "&eDeath Worm&r Surfing!",
@@ -15589,6 +16074,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&2物品卡"
   },
+  "5f51514430e09ac2": {
+    "en": "&5Creteors",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5隕石苦力怕"
+  },
   "5f517a4d08f82d26": {
     "en": "&2Lucky Scarf&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -15678,6 +16168,11 @@
     "en": "More than a crafter",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "不只是個合成臺"
+  },
+  "5fc3e6775668baa4": {
+    "en": "Breaching the Veil",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "撕裂帷幕"
   },
   "5fd5a8eea6e89165": {
     "en": "&6Honey Slime&r Ranch",
@@ -15859,6 +16354,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "64x 發電機"
   },
+  "6126d62d46d90aa2": {
+    "en": "Bigger bottles",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "更大的容器"
+  },
   "61304b8beae82759": {
     "en": "Rubber and Circuit Board",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -15923,6 +16423,11 @@
     "en": "Essence Watering cans have the ability of auto-watering. Just shift-right-click the Watering Can in the air to toggle auto-watering on or off. It will look like the Watering Can is enchanted when it's turned on.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "精華灑水壺具有自動澆水功能。只需在空氣中Shift+右鍵點選灑水壺即可切換自動澆水開關。開啟時灑水壺會看起來像附魔了一樣。"
+  },
+  "619a5c374643f9f6": {
+    "en": "A thousand in the tank",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "儲槽破千"
   },
   "61b1c47dd1dbcbc1": {
     "en": "Using &aStrigeor's Higher Binding&r, you can create Gray Paste. Smear this on a piece of Impure White Chalk to create Gray Chalk.",
@@ -16124,6 +16629,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "蜜蜂領域：獎勵"
   },
+  "62fc9f139cbab65d": {
+    "en": "&bCrescent &5Spear",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b新月&5長矛"
+  },
   "63002def7e04b636": {
     "en": "A smart Sign which can store and display arbitrary amounts of text, scaled so the text always fits.\\n\\nRight-click with any Dye to recolor the tile, you can color the border and the background independentrly.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -16208,6 +16718,11 @@
     "en": "&aFlowglaze Hoe",
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&a流璃鋤"
+  },
+  "637d371e938b565b": {
+    "en": "&7&oSuper Blaze Forger",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&7&o超級烈焰鍛造師"
   },
   "637e037451841133": {
     "en": "&6Negative Enchantments Removal",
@@ -16739,6 +17254,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "我渴望礦井"
   },
+  "66400c99d80dbe9f": {
+    "en": "The dungeon rebuilds itself into a new jigsaw every trip. Same rooms, new map.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "每次進入地牢都會重新拼接成全新迷宮——房間相同，路線常新。"
+  },
   "664481c6bc9c8731": {
     "en": "The &eSpeed Upgrade&r does exactly what it says it does. It increases the speed at which the interface/block works. Need an importer to pull faster? Want your crafters to work faster? This is the upgrade!\\n\\nThe &eStack Upgrade&r increases the speed of transfer to a stack of items, rather than just one. Combine with Speed Upgrades for more efficient networks!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -16774,6 +17294,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "無線充能"
   },
+  "66664897c196c4a5": {
+    "en": "Plumbing, but spooky",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "陰間管道工程"
+  },
   "666a5e1c834307f1": {
     "en": "Wild Armor Trim",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -16793,6 +17318,11 @@
     "en": "Magic Mod Iron Pickaxes",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "魔法模組鐵鎬"
+  },
+  "668dfdf844aacfc4": {
+    "en": "The gossip sigil",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "情報印記"
   },
   "669316d454462c6e": {
     "en": "To create Source Gems, we'll need to put either Lapis or Amethyst Shards into the Imbuement Chamber. Over time, these will convert to Source Gems!",
@@ -16899,6 +17429,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "移魂之眼由受困靈魂和夜幕蛛眼合成。\\n\\n它的功能類似於《湯姆·克蘭西：細胞分裂》中的粘性攝像頭。你可以右鍵點選發射觀察器，稍後你將能夠透過它觀察。你甚至可以用它看到自己！\\n\\n它無法提前結束，所以使用時請小心。它還具有耐久度和冷卻時間。"
   },
+  "6737bb813bd10509": {
+    "en": "Awakened Supremium Machine Upgrade",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "覺醒終極精華機器升級"
+  },
   "673ce20d41960d63": {
     "en": "&eValkyrie Tools&r are like normal Tools just with double the Reach!",
     "source": "Top50_Batch6_ATM10_FTB_ZH_TW",
@@ -16953,6 +17488,11 @@
     "en": "Advanced Beehives",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "進階蜂箱"
+  },
+  "6790e7789562f6fb": {
+    "en": "&zGate Pearl - Endless Gateway of Apothic Invaders",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&z傳送門珍珠 - 神化入侵者無盡之門"
   },
   "6791be12113daeb1": {
     "en": "The first special crafted Divination Rod is the Abundant Material Rod! \\n\\nWhen you craft the Rod with an &eAlchemical Sulfur&r of an Item, the Rod will be attuned to that Item. \\n\\nYou can see the list for Abundant Materials in the Tags, it's too big for me to read off in Quests.",
@@ -17359,6 +17899,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "殺死5只根蟲"
   },
+  "69a4a7dfc34f04e1": {
+    "en": "Chain them from a saturated chunk to your worksite. Optional.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "將它們從靈氣充盈的區塊一路串聯到你的工坊。可選。"
+  },
   "69a646525e468d7b": {
     "en": "An ME Network may only contain one multiblock controller at any given time. Attempting to connect more than one controller on separate parts of the network will cause a conflict, shutting down the whole network.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -17524,6 +18069,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "水銀"
   },
+  "6a77769615b0b62c": {
+    "en": "Craft the master stone plus a spread of each element.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "合成主儀式石並準備各元素儀式石。"
+  },
   "6a85ebc4fa2a5946": {
     "en": "Before you start scaling up to that level, make sure you’ve got some &arobust resource generation&r in place.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -17668,6 +18218,11 @@
     "en": "&2Sylvan Gear",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&2森林裝備"
+  },
+  "6b4737de087dfd9e": {
+    "en": "&7Deepsilver",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&7深銀"
   },
   "6b4d171bb30e18b7": {
     "en": "&dWarm Shore",
@@ -17823,6 +18378,11 @@
     "en": "Visit The Nether",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "前往地獄"
+  },
+  "6c543ac83a82ab9a": {
+    "en": "This is the orb the rituals were priced around.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "所有高階儀式的消耗都是圍繞這顆寶珠設計的。"
   },
   "6c58a3ff2864215d": {
     "en": "The &4Scarecrow Outfit&r is slightly better than the &9Wandering Magician&r, with 3 times the Mana and more Armor Points. \\n\\nThis one will need more Items to Craft though. \\n\\nIt now needs &5Arcane Cloth&r instead of &5Essence&r, as well as &eHay Bales&r and &6Pumpkins&r.",
@@ -18019,6 +18579,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6神話&r是我們能獲得的最頂級物品之一！\\n\\n&6神話&r僅在&l世界層級：&6高峰&r和&l世界層級：&4頂點&r中發現，在&l世界層級：&4頂點&r中最常見。\\n\\n&6神鑄珍珠&r是透過在&c&l回收臺&r中使用&6神話&r&e物品&r製成的。"
   },
+  "6d50f73cb5b80e3e": {
+    "en": "Exploration Mod Diamond Pickaxes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "探索模組鑽石鎬"
+  },
   "6d516957dc4cf2d3": {
     "en": "&3Snorkel",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -18083,6 +18648,11 @@
     "en": "&6Thermodynamic Conductors",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6熱導線纜"
+  },
+  "6db58670aeedff12": {
+    "en": "Auroral Snowlettes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "極光雪精靈"
   },
   "6db676f7bd77c3d5": {
     "en": "Tier 1 Grader Catalyst",
@@ -18429,6 +18999,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "進階機器具有與簡易變體相同的功能，但增加了可設定的工作區域、更多篩選槽和需要能量。"
   },
+  "6f60d69d841d4bbe": {
+    "en": "Cryomancer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "冰術士"
+  },
   "6f678998151cff3c": {
     "en": "Wrenches",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -18754,6 +19329,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "使箭矢主動追蹤目標。"
   },
+  "7150c17961c4dbc4": {
+    "en": "&bShimmer Smithing Templates",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b微光鍛造模板"
+  },
   "715200fea9dcc240": {
     "en": "&eBring out your Dead",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -18773,6 +19353,11 @@
     "en": "&7Dictionary",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&7辭典"
+  },
+  "716fb6bb6802f18d": {
+    "en": "Our first sigil, the &6Divination Sigil&r, comes out of an array recipe.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "我們的第一枚印記——&6占卜印記&r，需要透過煉金法陣合成。"
   },
   "7173a5e2032a93ab": {
     "en": "Wyvern Shield Recovery Module",
@@ -19174,6 +19759,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "3級星光充能儀催化劑"
   },
+  "73f4affa1e49548a": {
+    "en": "Ritual keys, basically",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "本質上是儀式鑰匙"
+  },
   "73f4c9343a55b318": {
     "en": "&7Shearing Unit",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -19399,6 +19989,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "狂風人？"
   },
+  "75083674e7af171c": {
+    "en": "Smells like victory",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "聞起來像勝利的味道"
+  },
   "752642bda983ee4b": {
     "en": "&4Catacombs",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -19433,6 +20028,11 @@
     "en": "Kill a Shriek Worm",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
     "zh_tw": "擊殺一隻尖嘯蠕蟲"
+  },
+  "7563e533907cd911": {
+    "en": "These act like normal Buckets and Boats. \\n\\nJust from &l&eThe Aether&r!",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "它們的功能與普通鐵桶和木船相同。\\n\\n只是產自&l&e天境&r！"
   },
   "756f3a699f0ead6f": {
     "en": "Saplings",
@@ -19734,6 +20334,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "榧樹藤被發現垂掛在榧樹上。\\n\\n它們垂掛著是因為它們無法以其他方式放置……\\n\\n它們底部的球莖會發出光亮！"
   },
+  "772c74fa118b7388": {
+    "en": "The &eValkyrie Lance&r is a Melee Weapon with huge Reach! \\n\\n10 Blocks!",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&e女武神長槍&r是一把擁有超遠攻擊距離的近戰武器！\\n\\n長達 10 格！"
+  },
   "772cd1bcba531d32": {
     "en": "- Sky Sweeper",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -19843,6 +20448,11 @@
     "en": "Lead Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "鉛蜜蜂"
+  },
+  "77ca9dc4aeb8a63d": {
+    "en": "The Magician's Orb",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "法師寶珠"
   },
   "77d4f7c0b3295a7c": {
     "en": "&cRedstone&r",
@@ -20419,6 +21029,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "製造渦輪機"
   },
+  "7b4585f826bfd444": {
+    "en": "&4Amaramber Helmet",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&4血琥珀頭盔"
+  },
   "7b4a9f25eafd33e7": {
     "en": "&5Sunken City&r: Home of &5&lThe Leviathan&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -20548,6 +21163,11 @@
     "en": "Showing Off Bees",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "炫耀蜜蜂"
+  },
+  "7bfde3302acfbc20": {
+    "en": "&dGarmonbozia",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d痛苦之實"
   },
   "7c02a877e6be8866": {
     "en": "Moonlight Magic Crepe Myrtle Sapling",
@@ -20713,6 +21333,11 @@
     "en": "Step 4: Powering it",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "步驟4：供電"
+  },
+  "7d1092617ff48ba5": {
+    "en": "Quoth the Raven \"Nevermore\"",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "渡鴉低語「永不復焉」"
   },
   "7d12d536a7fd9903": {
     "en": "&aRooted Boots",
@@ -21089,6 +21714,16 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "難得素盔甲"
   },
+  "7f152cafb6ce6eac": {
+    "en": "Moving the Aura",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "導引靈氣"
+  },
+  "7f15406df381a11d": {
+    "en": "Lay path rings and tranquility blocks around it; the garden planner site does the math.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "在周圍鋪設道路環與寧靜方塊，具體配比可參考花園規劃器計算。"
+  },
   "7f15f8011362d917": {
     "en": "Icy Sea",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -21389,6 +22024,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "100%太快了！儘量別死！"
   },
+  "809fb063e5426695": {
+    "en": "Assembler Matrix Wall or Glass",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "組裝矩陣外殼或玻璃"
+  },
   "809fd2420cabe348": {
     "en": "Once you've got at least 200 &4Mahou&r you might want to make a Boundary of Life Drain. \\n\\nFor every Mob that dies in that boundary, you get 10 &4Mahou&r back, but this is a SLOW process.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -21619,6 +22259,16 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&a尋找&d終界"
   },
+  "820fb06299f54b76": {
+    "en": "ExtendedAE",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "AE2 擴充（ExtendedAE）"
+  },
+  "8235c6ca9255d04b": {
+    "en": "&aThioquartz",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a硫石英"
+  },
   "823af2cea707c6c4": {
     "en": "In bigger &2&lReactors&r we'll need a more advanced fail safe. \\nFor this one, our &2&lReactor&r will need to be atleast 5 Blocks wide. That gives 3 Block width for our 2 &2FRLA&r. \\n\\nPlace 1 of our &2FRLA&r in the &2&lReactor&r and set it to either High Temperature or Damage Critical. Then, place the second one atleast 1 Block away while on the same Y Level. The second will need to be set to Activation. \\n\\nNow, let's do some &4Redstone&r! \\n\\nPlace a &4Redstone Repeater&r facing out from the first &2FRLA&r. Then, where the &4Repeater&r is facing, place a Block that can transmit &4Redstone&r. \\n\\nOn that Block, place a &4Redstone Torch&r in the direction that the second &2FRLA&r is. \\n\\nAfter that, place &4Redstone Dust&r next to the &4Torch&r, while on the same X/Z Level of the second &2FRLA&r. And lastly, place a second &4Redstone Repeater&r going from the &4Redstone Dust&r and into the second &2FRLA&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -21768,6 +22418,11 @@
     "en": "Craft an &5Alchemist Table",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
     "zh_tw": "合成一張&5煉金台"
+  },
+  "8327caafb987fe7d": {
+    "en": "The oil doubles as a reagent for the better flasks.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "這種油同時也是進階藥水瓶的催化劑。"
   },
   "832962e80986a769": {
     "en": "Even the smallest treasures can change fate!",
@@ -22044,6 +22699,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "如果你知道&l&6高效蜜蜂&r，你應該知道LobsterJonn。他製作了&l&6高效蜜蜂&r和&l發電機大全&r（以及許多其他模組）。&6蜂蜜生成器&r是連線這兩個模組的好方法！&6蜂蜜生成器&r使用&6液態蜂蜜&r來製造能量。"
   },
+  "84b01a27a2b01a64": {
+    "en": "&bSuper Enchanting Templates",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b超級附魔模板"
+  },
   "84b7e17737b1b022": {
     "en": "Sheepuff",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
@@ -22149,10 +22809,20 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&5迴響森林&r 是一個小小的平原，但它也擁有 &5迴響樹&r！\\n\\n&5迴響樹&r 的行為像普通的樹，你可以挖掘它們的 &a木頭&r 用於製作，它們的 &5樹葉&r 會掉落樹苗。你還可以在樹葉中找到幽匿微光體。\\n\\n在周圍你會找到 &5迴響土&r 覆蓋著地表。不幸的是，它們不能製成農田或泥土，它們只是方塊。"
   },
+  "85872a1914c7b1a6": {
+    "en": "The Weak crystal is cheap and early. The stronger ones are realm work. Optional.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "弱啟用水晶造價低廉適合前期，高階水晶則需深入異界。可選。"
+  },
   "858bb183013de75f": {
     "en": "&9Swamp Silver Armor",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&9沼澤銀盔甲"
+  },
+  "85a8e5ddd9687be3": {
+    "en": "&3&lJust Dire Things",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3&l實用奇物（Just Dire Things）"
   },
   "85b90eb07acbc695": {
     "en": "&9Scarf of Invisibility&r",
@@ -22188,6 +22858,11 @@
     "en": "&2&lMinecraft&r Bees are adorable but the limited things Honey gives us isn't enough to justify the work to get it. \\n\\nWell unless you can get just about anything from the Bees, then that'd be different!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&2&lMinecraft&r的蜜蜂很可愛，但蜂蜜提供的有限資源不足以證明獲取它們的勞動是值得的。\\n\\n除非你可以從蜜蜂那裡幾乎得到任何東西，那情況就不同了！"
+  },
+  "85d94da220471bb0": {
+    "en": "&aFluid Experience",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a液態經驗"
   },
   "85e42e4da04bc17f": {
     "en": "&d&lPulsating &8Black Hole",
@@ -22378,6 +23053,11 @@
     "en": "You'll want to start growing &aInferium&r as soon as you can!\\n\\nWhile not required for growing these seeds, you can also create &eEssence Farmland&r that will increase the growth speed of the seeds (especially Inferium Seeds). However, certain seeds will require certain farmlands to be planted on.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "你應該儘快開始種植&a下級精華&r！\\n\\n雖然不是種植這些種子所必需的，但你也可以製作&e精華耕地&r來提高種子的生長速度（尤其是下級精華種子）。然而，某些種子需要特定的耕地才能種植。"
+  },
+  "86f148bdb345308e": {
+    "en": "Keys are loot, not recipes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "鑰匙靠掉落而非合成"
   },
   "86f7459b207452c7": {
     "en": "Secure!",
@@ -22779,6 +23459,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "有螢幕的一面不能連線到ME網路。"
   },
+  "896ae426e8b6c0e1": {
+    "en": "Necromancer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "死靈法師"
+  },
   "8972c93d7ca8556a": {
     "en": "Even Glazed versions!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -23014,6 +23699,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6強化軌道"
   },
+  "8ad08c8cd749832b": {
+    "en": "No Generative AI was used to make this quest",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "本任務編寫未使用任何生成式 AI"
+  },
   "8ae1e4597637c09c": {
     "en": "Don't go off the Grid",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -23209,6 +23899,16 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&a&l次元扭曲"
   },
+  "8c2318c267093257": {
+    "en": "River life",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "河流生靈"
+  },
+  "8c31e5f9891b9f76": {
+    "en": "Rotational Power <- Energy",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "旋轉應力 ← 電能"
+  },
   "8c339e41386f16a3": {
     "en": "Ultimate crafting machine",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -23364,6 +24064,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&2裂變反應堆邏輯介面卡&r（我將其簡稱為&2FRLA&r）用於透過&4紅石&r監控和設定&2&l裂變反應堆&r。\\n\\n首先，像放置&2埠&r一樣，將&2FRLA&r放置在&2&l裂變反應堆&r的任意一面牆上。\\n\\n然後，我們可以右鍵點選&2FRLA&r進行設定。\\n\\n停用：不與&4紅石&r互動。\\n\\n啟用：當接收到&4紅石訊號&r時啟動&2&l反應堆&r，訊號消失時關閉。\\n\\n高溫：當&6溫度&r達到危險水平時發出&4紅石訊號&r。\\n\\n廢料臨界水平：當&8核廢料&r過多時發出&4訊號&r。\\n\\n損壞臨界：與其他模式類似，當&2&l反應堆&r即將爆炸時發出&4訊號&r！\\n\\n燃料不足：當&2裂變燃料&r即將耗盡時發出&4訊號&r。"
   },
+  "8d389ec6420954ed": {
+    "en": "Crystals from Nothing",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "無中生晶"
+  },
   "8d3ac9af61508df4": {
     "en": "The &a&lRefinery&r will take 2 &bFluids&r and combine and refine them into 1 better &bFluid&r! \\n\\nThe 2 &bFluids&r can be &9Input&r from the Ports and the Left and Right sides. The Fluid Output will come out the Front Port. \\n\\nYou can use &bBuckets&r to deposit &bFluids&r into the Tanks as well! Don't forget to Right Click the &a&lRefinery&r to open its GUI. There we will need to place in a Catalyst, in order to start the Machine. \\nAlong with a Catalyst, it'll need &cEnergy&r which can be added via the Port in the Back!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -23494,6 +24199,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&7悖論機器"
   },
+  "8e498d382e121639": {
+    "en": "Spider Den",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "蜘蛛巢穴"
+  },
   "8e49ca729cb1b335": {
     "en": "The &dDraconic Shelf&r is the last Shelf we'll need for perfect set up. \\n\\nIt might only give &aEterna&r but it has the max &aEterna&r of &a100&r. \\n\\nTo Craft it we'll need 5 &3Ender Pearls&r and a &dDragon Head&r. That is what makes it &dDraconic&r! \\n\\nTo get them you can either use &a&lMA&r or find them on &dEnd Ships&r. &dEnd Ships&r are Structures in &d&lThe End&r, on the bow (front) is the &dDragon Head&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -23534,6 +24244,16 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "遠古城市"
   },
+  "8ea1616d6f843730": {
+    "en": "The &6Magus Orb&r: &l1,000,000 EV&r of Anima. The seven figure bank.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&6大法師寶珠&r：可容納 &l1,000,000 EV&r 靈能，名副其實的百萬級金庫。"
+  },
+  "8ea979d09865e655": {
+    "en": "&aMekaSuit",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a通用機械動力裝甲"
+  },
   "8eb2962780e40f7a": {
     "en": "Even more power input",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -23573,6 +24293,11 @@
     "en": "&bCreature Salt",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b生物鹽"
+  },
+  "8ed5879eac5c8d6b": {
+    "en": "&5Hearthwood Logs",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5爐心木原木"
   },
   "8eda29a77d7bca85": {
     "en": "I guess the &3Draugrs&r really wanted to keep the &3Cursed Tombstone&r safe because they Locked it! \\n\\nThe &3Door of Seal&r, yeah a really creative name, blocks us from getting to it. We'll need a &3Strange Key&r to open it. \\n\\nAgain, they really want it locked up because they gave the &3Strange Key&r to the &3Aptrgangr&r. Only the toughest guys in the &3Frosted Prison&r who are still alive!",
@@ -23913,6 +24638,11 @@
     "en": "Steel Bee",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "鋼蜜蜂"
+  },
+  "911a0d99a56b9e8f": {
+    "en": "A Chimney!",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "一根煙囪！"
   },
   "911c5d207b7e1baa": {
     "en": "&3Vibranium Shield",
@@ -24309,6 +25039,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "影響蜜蜂可以工作的時間段。共有 3 個等級：&a晝行性&r、&d夜行性&r、&c晝夜雙行性&r。&a晝行性&r蜜蜂只能在白天工作，&d夜行性&r蜜蜂只能在夜間工作，&c晝夜雙行性&r蜜蜂可以在一天中的任何時間工作。&c晝夜雙行性&r是我們的目標。BeeBee 天生具有&c晝夜雙行性&r特性。如&a&l產量&r任務中所述，這種蜜蜂可在彼界中找到，是一種特別緻命的蜜蜂。\\n\\n如果你不想對付那種致命的蜜蜂，還有另一個選擇。我們需要在夜間將一些蜜蜂拴在柵欄上使其成為&d夜行性&r，然後在白天將這些蜜蜂留在柵欄上使其成為&c晝夜雙行性&r。我們可以用幽靈蜜蜂跳過其中一步，因為它天生具有&d夜行性&r特性。"
   },
+  "937bf2ce37fa2fbb": {
+    "en": "&d&lCamol",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d&l偽裝方塊（Camol）"
+  },
   "93840fb6d5914d95": {
     "en": "Wyvern Flight Module",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -24569,6 +25304,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "冰桶挑戰！"
   },
+  "95126639382e0249": {
+    "en": "&9Malarite",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&9黑曜石髓"
+  },
   "95167607f0845577": {
     "en": "Upgraded version of &2Prudentium&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -24583,6 +25323,11 @@
     "en": "&eAdvanced Pickup Upgrade",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&e進階拾取升級"
+  },
+  "9520cadb17ae4171": {
+    "en": "&cTorreya Trees",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c榧木"
   },
   "95224de97ecdcb2f": {
     "en": "The Volcanic Sourcelink generates Source by consuming burnable items. Archwood logs will generate bonus Source. \\n\\nAs it burns items, it will convert nearby stone into lava. \\n\\nThis also generates Lava Lilys.",
@@ -24749,6 +25494,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "不需要鐵砧"
   },
+  "9655ad6a3dbfe6a7": {
+    "en": "Rotational Power -> Energy",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "旋轉應力 → 電能"
+  },
   "9659a4d3e532dc77": {
     "en": "Iron + Blue Banded",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -24849,6 +25599,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "這個就別抱怨了。\\n\\n有幾十種獲取鐵的方法，即使是正常的流程發展也需要它。\\n\\n你會得到鐵，你會把它做成方塊，你會讓它變得漂亮！"
   },
+  "96e0503845760fc3": {
+    "en": "&2Jinglestem Trees&f?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&2鈴莖木&f？"
+  },
   "96e2dba4717589ff": {
     "en": "Oak + Birch",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -24863,6 +25618,11 @@
     "en": "&6Thermal Springstone Pickaxe",
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&6熱泉石鎬"
+  },
+  "96fee7ec3d1490c0": {
+    "en": "They cost Anima while they stand. Optional.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "它們存在期間會持續消耗靈能。可選。"
   },
   "96fff4a7463d499f": {
     "en": "&bGlacite Pickaxe",
@@ -25159,6 +25919,11 @@
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&5星河斗篷"
   },
+  "98cfc0ed1ee2d3f5": {
+    "en": "&6&lCreate Enchantment Industry",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&6&l機械動力：附魔工業"
+  },
   "98d1dc9aceef1a33": {
     "en": "&7Sigil of Unnaming&r does as the name suggests, when you have an &eAffixed Item&r with an awkwardly long name, you can combine it with the &7Sigil&r in a &8&lSmithing Table&r to get rid of most of the name. \\n\\n(Only the Material and Item Type as with the Rarity color will stay).",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -25173,6 +25938,11 @@
     "en": "&#EBA844Kanthal Dust&r must be smelted in an &#816DF7Electric Blast Furnace&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&#EBA844鐵鉻鋁合金粉&r 必須在 &#816DF7電力高爐&r 中熔鍊。"
+  },
+  "98e5b5ab4758713e": {
+    "en": "&3Abandoned Temple",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3廢棄神廟"
   },
   "98f261e0aeeb32c1": {
     "en": "Is that even possible?\\n\\nIf you wish to automate this process you can use &eProductive Bees&r or &aMystical Agriculture&r. Or I guess you could automate it, with...explosions.",
@@ -25408,6 +26178,16 @@
     "en": "Molten Signalum over Copper/Silver Bee Spawn Egg",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "將熔融信素倒在銅/銀蜜蜂刷怪蛋上"
+  },
+  "9a3a0b1abd5c79f2": {
+    "en": "The Scribe's Tool",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "抄錄師工具"
+  },
+  "9a3d609f6a7bb1c1": {
+    "en": "The Starbuncle Wheel",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "星寶石獸跑輪"
   },
   "9a48d74dcb3f829a": {
     "en": "In this example, we will be making a 7x7x7 Assembler Matrix, focused mainly on balance between craft and pattern cores.",
@@ -25694,6 +26474,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&d覺醒&r"
   },
+  "9be556e9f95a297c": {
+    "en": "&eOccupied Village",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&e淪陷村莊"
+  },
   "9be78ee948211d84": {
     "en": "Exporting Items!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -25743,6 +26528,11 @@
     "en": "256k Storage Component",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "256k儲存元件"
+  },
+  "9c0f43f887eadc7f": {
+    "en": "Refining the Tau",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "精煉血果"
   },
   "9c135729ecd0bd59": {
     "en": "Heavy Water in a &#45BF56Reactor&r produces &#EB5266Tritium&r and &#C09EDEHeavy Water Steam&r.",
@@ -26219,6 +27009,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "白柳木 + 櫻桃"
   },
+  "9f99c40e4382e0c9": {
+    "en": "Mountain Tower",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "高山法師塔"
+  },
   "9f9d1c899576edee": {
     "en": "Getting tired of your budding Certus Quartz and Entroized Fluix decaying? We can fix it! With this Crystal Fixer, you can fix Budding Certus Crystals with Charged Certus Quartz, and Entroized Fluix with Ender Dust.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -26329,6 +27124,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&d壁壘護手"
   },
+  "a047eb2f06db409e": {
+    "en": "The Sanguine Ward",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "猩紅結界"
+  },
   "a0485721e939c50f": {
     "en": "&5Crystalline Flower",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -26348,6 +27148,11 @@
     "en": "Buffs:\\n\\n - Absorption II (3:00)",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "增益效果：\\n\\n - 傷害吸收 II (3:00)"
+  },
+  "a064697da4c9269c": {
+    "en": "Up the Ladder",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "步步高升"
   },
   "a0786205e1fce3dd": {
     "en": "Welcome to &6Productive Bees&r!\\n\\nTo get started with the mod, you'll first need to find some Honeycombs and Honey Bottles! Find yourself a Beehive, and let the bees do their work for a little. Shearing it when it is full will give you honeycombs, and glass bottles will give you Honey Bottles!\\n\\n&9Important Note&r: With the bee quests requiring combs, the recipes will not be shown. Make sure to look them up in JEI if you need them!",
@@ -26533,6 +27338,11 @@
     "en": "&616384B Fluid Storage Part",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&616384B 流體儲存元件"
+  },
+  "a19783430b442400": {
+    "en": "The &5Nature Staff&r works with Tamed &9Moas&r. \\n\\nWant them to Sit? Use the &5Staff&r.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5自然法杖&r可用於已馴服的&9恐鳥&r。\\n\\n想讓牠們坐下？使用&5法杖&r即可。"
   },
   "a19984c47f2ad5a4": {
     "en": "The first layer is the most complicated with it hosting all of the &cMachine Casings&r. The various &cMachine Casings&r will be within the middle while the &9Darkstone Stairs &fand &9Blocks&r and &6Gilded Chiseled Polished Darkstone&r surrounds them.",
@@ -26839,6 +27649,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "煤炭發電機"
   },
+  "a3772b0475aca2f9": {
+    "en": "&5Aethersent",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5天賜星鐵"
+  },
   "a37812d1ce2b893c": {
     "en": "Polymorphic Fluid is the base of all Fluids / Fuels in JDT. Polymorphic Fluid is crafted by dropping Polymorphic Catalyst into water.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -26899,6 +27714,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "魔法肥料的作用類似於骨粉，但效果更好。它可以瞬間使任何使用它的作物生長到完全成熟。"
   },
+  "a3bbac3cd91e0307": {
+    "en": "&3Aurora Deer Antlers",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3極光鹿角"
+  },
   "a3c462af8994e255": {
     "en": "You can combine a Netherite Upgrade Template, a Netherite Helmet, and a &cMonstrous Horn&r to make the &cMonstrous Helm&r. \\n\\nIt has the same stats but when you're at half health it'll Knockback everything close to you and increase defense stats.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -26933,6 +27753,11 @@
     "en": "Kill 5 Necromancers",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "殺死5個死靈法師"
+  },
+  "a408e17dbc25c16c": {
+    "en": "Mobs from out of space? Aliens?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "來自外太空的生物？外星人？"
   },
   "a41016720ea49145": {
     "en": "&9&lSimple Reforging Table",
@@ -27008,6 +27833,11 @@
     "en": "&cSphere of Self-Sacrifice&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&c自我犧牲之球&r"
+  },
+  "a490a241f23f341e": {
+    "en": "Magma and Geysers",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "岩漿與間歇泉"
   },
   "a492d4a78cf686db": {
     "en": "Where's Jack?",
@@ -27148,6 +27978,11 @@
     "en": "&eBrass Tunnels&r work like &eAndesite Tunnels&r just with so many more configurations! \\n\\nFirst, we now get Filters! These are per side: if you Filter the Input side, only that Filter &eItem&r will be allowed to move throught the &eTunnel&r. If you Filter the Output sides, then only those &eItems&r will come out of its side. \\n\\nNow we can also line &eBrass Tunnels&r together. This will allow them to take all the same Inputs but Filter them out to certain &eBelts&r! \\n\\nAt the top of the &eTunnel&r we'll find the option to change its Distribution Modes. I won't explain them in too much detail, our Quests have limited space, instead I'll summarize! \\n\\nSplit: will split the &eItem&r stacks evenly per how many &eBelts&r it will go to. Forced Split: will make sure every &eBelt&r will get an even amount, while normal Split might skip some. Round Robin: will alternate individually between each &eBelt&r. Forced Round Robin: won't skip some &eItems&r and instead will wait, everyone gets a turn! Prefer Nearest: will send the &eItems&r to the closest Output. Randomize: it sends the &eItems&r randomly to different Outputs. Synchronize Inputs: will only Output when every &eBrass Tunnel&r has an &eItem&r waiting to Input.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&e黃銅隧道&r的工作方式類似於&e安山隧道&r，只是設定選項多得多！\\n\\n首先，我們現在有了篩選器！這些是按面的：如果你篩選輸入面，只有該篩選&e物品&r被允許透過&e隧道&r。如果你篩選輸出面，那麼只有那些&e物品&r會從它的側面出來。\\n\\n現在我們還可以將&e黃銅隧道&r排列在一起。這將允許它們接收所有相同的輸入，但將它們篩選到特定的&e傳送帶&r！\\n\\n在&e隧道&r的頂部，我們會找到更改其分配模式的選項。我不會解釋得太詳細，我們的任務空間有限，我會總結一下！\\n\\n分流：會根據&e物品&r將要去多少條&e傳送帶&r來平均分配&e物品&r堆疊。強制分流：確保每條&e傳送帶&r獲得相等的數量，而普通分流可能會跳過一些。輪詢排程：會在每條&e傳送帶&r之間交替進行。強制輪詢排程：不會跳過某些&e物品&r，而是會等待，每個人都會輪到！最近優先：將&e物品&r傳送到最近的輸出。隨機：將&e物品&r隨機傳送到不同的輸出。同步輸入：只有當每個&e黃銅隧道&r都有一個&e物品&r等待輸入時才會輸出。"
+  },
+  "a529fc1146a97cc7": {
+    "en": "Shimmersteel Weapons",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "微光鋼武器"
   },
   "a53230314543c657": {
     "en": "Thankfully the &9&lTurbine&r is much easier to use than Build! \\n\\n&cTube&r in some Steam through the &9Port&r and it should start spinning. The amount of Steam it can hold is determined by the size of the entire &9&lTurbine&r Build. \\n\\nThen the &9Rotors &fand &9Blades&r will start spinning because of the Steam rising through the &9&lTurbine&r. This will move the &9Rotational Complex&r which moves the &aElectromagnetic Coils&r making &aEnergy&r! \\n\\nThe &aEnergy&r can be &aCabled&r out of our 2nd &9Port&r. The amount of &aEnergy&r is determined on how fast the &9Rotors &fand &9Blades&r are moving. Which itself is determined on how much Steam is Input into the &9&lTurbine&r. \\n\\nIf we use &9Saturating Condensers&r we'll get a little &9Water&r back from our Steam. We can take this &9Water&r out from the &9Vents&r and back into our &2&lFission Reactor&r! \\n\\nWe do have a setting within our &9&lTurbine&r GUI which is similar to those within the &9&lElectrolytic Separator&r. We can choose to Dump Excess Steam, to constantly have it working at fastest &aEnergy&r production. We can Dump Steam, incase you want to get rid of it I guess... or Idle which is default! If you use one that isn't Idle, it won't recycle &9Water&r from Steam.",
@@ -27344,6 +28179,16 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "使用祭祀臺製作"
   },
+  "a64374495421a6ca": {
+    "en": "Buckets full of Dye",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "裝滿染料的桶"
+  },
+  "a64d516909e8100b": {
+    "en": "Blaze Burner Upgrade",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "烈焰使者燃燒室升級"
+  },
   "a66294369f6b9b90": {
     "en": "Forge Armor Trim",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -27383,6 +28228,11 @@
     "en": "Inferium Watering Can",
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "下級精華灑水壺"
+  },
+  "a68781f1b8c42388": {
+    "en": "Crystals of Activation",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "啟用水晶"
   },
   "a68974f3095e5bee": {
     "en": "Too hot for the ATF",
@@ -27569,6 +28419,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&l階段4-5 &c火龍"
   },
+  "a7973be8594c694c": {
+    "en": "Gustav Fabergé would be proud",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "法貝熱也會為此驕傲"
+  },
   "a7b69c9ebe50d77a": {
     "en": "Is it a Bird? Is it a Plane? No, it's an unbound &9Marid&r!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -27609,6 +28464,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&c自由助跑器&r與其他護甲不同，這些將使用&a能量&r而不是&c化學品燃料&r。\\n\\n當通電並綁在你的腳上時，你可以按(B)它們將開始工作，你可以再次按它來切換模式。\\n\\n&2常規&r：&c自由助跑器&r將保護你免受摔落傷害併為你自動跳躍越過方塊。\\n\\n&6安全&r：將防止摔落傷害但不會自動跳躍。（首選方法）。\\n\\n&4停用&r：自由助跑器不會保護或自動跳躍，只是看起來很時尚！\\n\\n你也可以升級&c自由助跑器&r以賦予它們護甲保護，就像&c噴氣揹包&r一樣。"
   },
+  "a7decbaa94a13bd3": {
+    "en": "Runic Star Altar does not work without upgrades",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "符文星辰祭壇必須安裝升級後才能運作"
+  },
   "a7e68e4849167e24": {
     "en": "1. You'll most likely just loot &dEnd Cities&r for it. \\n\\n2. To automate it you'll need to get all the items. \\n\\nBonemeal, &7Gunpowder&r, &4Redstone&r, &cBlaze Powder&r, and Phantom Membrane can all be automated with &b&lHNN&r or &2&lMA&r. \\n\\n&bArcane Crystals&r will need either &6&lBees&r or &2&lMA&r for it then smelt it into &bDust&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -27628,6 +28488,11 @@
     "en": "Tier 4 Pocket Storage has 64 Slots for Items and each hold 1,048,575 Items. That's 67,108,800 Items total. Move over Backpacks you've been replaced! \\n\\nIt only costs a few Nether Stars which in Modded honestly isn't expensive for what you get!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "4級便攜儲存有64個物品槽，每個槽可以容納1,048,575個物品。總共是67,108,800個物品。揹包們，你們已經被取代了！\\n\\n它只花費幾個地獄之星，在模組中，這實際上不是昂貴的！"
+  },
+  "a81be7a6836212db": {
+    "en": "&9Banyin Trees",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&9斑榕木"
   },
   "a8250db2af798e16": {
     "en": "Ore Processing: Step 1",
@@ -27984,6 +28849,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "使用冶煉廠，將&#F2EB2E熔融ATM&r倒在&#944A12遠古蜜蜂刷怪蛋&r上。"
   },
+  "aa1f42a72db166d3": {
+    "en": "Six figures",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "六位數容量"
+  },
   "aa464d153b874dc1": {
     "en": "By combining 500mB of Unrefined Liquid Souls with a singular Soul, we can create 500mB of Liquid Souls! \\n\\nThis will need twice the amount of &dLiquefied Source&r that the &bLiquid Aureal&r needs, at 2000 &dLiquefied Source&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -28153,6 +29023,11 @@
     "en": "&9Reinforced Echo Shard&r is a Crafted Item that requires a few Items. \\n\\nFirst, and easiest to obtain are &7Phantom Membrane&r! &7Phantoms&r will spawn after the Player hasn't slept in a few days. The more restless nights, the more &7Phantoms&r! \\n\\nSecond, is the &9Echo Shard&r. These can be found in quite a few ways but easiest is Looting in &6Ancient Cities&r. \\n\\nThe last is the &9Warden Carapaces&r. These are Drops from the &9&lWarden&r on death. Don't worry he usually drops more than one!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&9強化迴響碎片&r 是一個需要幾個物品製作的物品。\\n\\n首先，最容易獲得的是 &7夜魅膜&r！&7夜魅&r 會在玩家幾天沒有睡覺後生成。越不安的夜晚，&7夜魅&r 越多！\\n\\n第二是 &9迴響碎片&r。這些可以透過多種方式找到，但最容易的是在 &6遠古城市&r 中掠奪。\\n\\n最後是 &9伏守者甲殼&r。這些是 &9&l伏守者&r 死亡時的掉落物。別擔心，他通常會掉落不止一個！"
+  },
+  "ab5346444c2d03c8": {
+    "en": "&9Aurora Lanterns",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&9極光燈籠"
   },
   "ab542e3c677c8df7": {
     "en": "&3Sculk Jaws&r are Blocks we can find within the &9Deeplands&r. \\n\\nWhen you accidentally walk over them they'll bite you, this drags you down and deals Damage when you are stuck in them. \\n\\nYou can take them by using Silk Touch.",
@@ -28389,6 +29264,16 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "銅箱可以製作，但不是製作鐵箱所必需的，如果你想節省一些鐵的話，可以使用它。"
   },
+  "acea192955f93adc": {
+    "en": "&3Channeling&r through a &6Fan",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "藉由&6鼓風機&r進行&3喚雷加工"
+  },
+  "acf81ebc988da116": {
+    "en": "&4&lRechiseled&r",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&4&l精鑿&r"
+  },
   "ad02405bc4eacacd": {
     "en": "&9Lapis Lazuli Armor",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -28548,6 +29433,11 @@
     "en": "Cataclysm",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "災變"
+  },
+  "ae094ddd407ce52b": {
+    "en": "&bFrozen Tubes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b冰封管塊"
   },
   "ae0fcfe844b5ef52": {
     "en": "Automatically smokes items dropped by kills.",
@@ -28884,6 +29774,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "線纜到這裡，線纜到那裡"
   },
+  "b004efc5d10cc28c": {
+    "en": "Additional Guides",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "進階指南"
+  },
   "b010646168fda8f7": {
     "en": "Getting Wood",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
@@ -29154,6 +30049,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "重塑是將一個&e鍊金硫&r轉換為另一個，或使用&3鍊金硝&r來轉換為更多！\\n\\n第一步是源基座，這是你放置想要轉換的&e硫&r的地方。"
   },
+  "b1a8bdef1f9b0a5b": {
+    "en": "&cCapacitor",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c電容器"
+  },
   "b1a8d914ec6aa4fd": {
     "en": "Mystical Agriculture Blocks",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -29219,6 +30119,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&3終端"
   },
+  "b2236e778c5e08c9": {
+    "en": "&2Amethyst Nest",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&2紫水晶巢穴"
+  },
   "b227a58e288c9048": {
     "en": "&9RFTools Power: &cPowercells",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -29233,6 +30138,11 @@
     "en": "&3Ampitheres",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&3翼蚺"
+  },
+  "b242116c8fb14526": {
+    "en": "&d&lInfusing&r Spawner Runes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d&l灌注&r生怪磚符文"
   },
   "b24b53463675551b": {
     "en": "Pressure from the Sun",
@@ -29464,6 +30374,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "要進入星光維度，您需要在主世界找到傳送門遺蹟。\\n\\n在那裡您會遇到一位守門人，右鍵單擊開始對話並向他們發起決鬥挑戰！小心，他們非常強大。\\n\\n一旦您贏得決鬥，您將獲得一些物品，先知球體是其中之一。用球體右鍵單擊傳送門以啟用它！然後，走進去即可到達……"
   },
+  "b3f1257b909ec088": {
+    "en": "Eyes of the Array",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "法陣之眼"
+  },
   "b3f21bcf35494330": {
     "en": "&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time).",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -29554,6 +30469,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "現在我們可以新增我們的 Utrem 罐！當罐子沒有裝滿時，&5祭壇方塊&r 似乎很不高興..."
   },
+  "b496138ace7110fc": {
+    "en": "&7Mechanical &3Crossbow",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&7機械&3弩"
+  },
   "b496b57b8fcd0935": {
     "en": "&eAlchemical Sulfurs",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -29613,6 +30533,11 @@
     "en": "Increases area mined at once. When installed on higher tier tools the maximum area mined is increased. Mined area can be configured in the menu.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "增加一次性挖掘的區域。當安裝在更進階別的工具上時，最大挖掘區域會增加。挖掘區域可以在選單中設定。"
+  },
+  "b51449d1fde47d88": {
+    "en": "For more accuracy",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "為了更高精準度"
   },
   "b51a2215d479c43a": {
     "en": "Trail Ruins",
@@ -29974,6 +30899,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&5珊瑚巨像&r"
   },
+  "b707e585ee218592": {
+    "en": "&cStarfire Template",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c星火模板"
+  },
   "b72b0fc5c84ab46e": {
     "en": "&bSeashelves",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -30279,6 +31209,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "處理器"
   },
+  "b8fc44fd54357549": {
+    "en": "Armor with opinions",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "有主見的盔甲"
+  },
   "b90294b185f2f613": {
     "en": "&lChalks&r:",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -30549,6 +31484,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&c&l能量&r 是關於能量！生成能量如 FE 以用於其他模組的機器，如 &5&l通用機械&r 或 &l工業先鋒&r！\\n\\n有不同的等級你需要製作到，並且當然我們需要最後一個等級來製作 &6&lATM 星&r！"
   },
+  "ba6a19a1e60958e5": {
+    "en": "&bGlacite",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b冰川晶石"
+  },
   "ba6b814ec0d419ac": {
     "en": "Just like upgrading other tools in PneumaticCraft, to upgrade &3Pneumatic Armor&r you will need a Charging Station with pressure.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -30618,6 +31558,11 @@
     "en": "Farming for &4Blood&r and &aExperience&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "獲取&4血液&r和&a經驗&r的農場"
+  },
+  "bab31d5546d153b7": {
+    "en": "Hands-free soul charging",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "全自動靈魂充能"
   },
   "bab338ca7166a0d6": {
     "en": "Fabricator is the Auto-Crafter. It will take items from the inventory below and make a set recipe.\\n\\nYou can lock recipes with CTRL Click. It will need to pipe out the created items though.",
@@ -30719,6 +31664,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "自動合成器"
   },
+  "bb44f24956f10c77": {
+    "en": "&5Wand of &7Teleportation",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&5傳送&7法杖"
+  },
   "bb4ae95cc35979c7": {
     "en": "Claiming Chunks",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -30738,6 +31688,11 @@
     "en": "&bPlant Salt",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b植物鹽"
+  },
+  "bb643d03dc041a98": {
+    "en": "Obsidians",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "黑曜石系列"
   },
   "bb6ff8d85d392876": {
     "en": "&cEvilCraft&r is a magic mod based on somewhat evil things. Collect the blood of your enemies and harness the power of an ancient source of evil!\\n\\nEverything in this mod can be found in the guidebook, the &aOrigins of Darkness&r.\\n\\nTo get started, find yourself some &9Dark Gems&r.",
@@ -31059,6 +32014,11 @@
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&8枯死月輝原木"
   },
+  "bdabf68db5826adb": {
+    "en": "The Petty Gem",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "微末寶石"
+  },
   "bdb67ac7ca1a99de": {
     "en": "These &7Units&r will make your Feet and pretty much entire Legs, longer and stronger! \\n\\nYou can Sprint Jump higher and walk up higher steps. \\n\\nYou can Jump and step higher with more &7Units&r Installed and you can change the Configs of the &7Unit&r to go even higher!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -31073,6 +32033,11 @@
     "en": "Right Click the Cauldron between the &eLight Engineering Block&r and &4Redstone Engineering Block&r with a &6Hammer&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "用&6錘子&r右鍵點選位於&e輕型工程塊&r和&4紅石工程塊&r之間的煉藥鍋。"
+  },
+  "bdd24035605efea7": {
+    "en": "Train Shaped?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "火車造型？"
   },
   "bdd8901dc1dcbb8f": {
     "en": "&b&lApplied Energistics&r isn't a Storage Mod, it is &lTHE&r Storage Mod. \\n\\nI personally don't know much about the Mod but the Quest page should help you learn it!",
@@ -31118,6 +32083,11 @@
     "en": "When placed in a swamp biome, the Slimy Nest will lure in Slimy Bees.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "當放置在沼澤生態域時，黏液蜂巢會吸引黏液蜜蜂。"
+  },
+  "be302c1458c162dc": {
+    "en": "Ahh, &4&lPinnacle&r, at last",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "啊，終於登臨&4&l絕頂&r"
   },
   "be32c712f86b69da": {
     "en": "Quantum Ingredients",
@@ -31178,6 +32148,11 @@
     "en": "Turns Water into Ice.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "將水轉化為冰。"
+  },
+  "bea30fc0bf31bc27": {
+    "en": "&3Abandoned Village",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3廢棄村莊"
   },
   "bea6a3ba2753c1ac": {
     "en": "The Spawn Range is the area of where mobs can spawn. The bigger the area, the more room for them to spawn in. The smaller the area the cheaper the factory.",
@@ -31414,6 +32389,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "將傳送墊放置在&l&c地獄&r中，以前往&b&l異界&r。"
   },
+  "c02c47117344efed": {
+    "en": "&bAuroral Infusion",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b極光灌注"
+  },
   "c02f04f21e6f3dc0": {
     "en": "Kill The Wilden Chimera",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -31493,6 +32473,11 @@
     "en": "The &l&9Lunar Monstrosity&r has 200 &4Hearts&r and will only take 1 damage from each hit unless you use Fire. \\n\\nIt has a few attacks including Ground Spikes, Projectiles, and Exploding Tangled Heads! \\n\\nWhen you kill it, it will drop Arrows, Ingots, Tangled Skulls, &9Tenacious Petals&r, &5Tenacious Vines&r, &9Soul Dew&r, and a chance at a rare Weapon!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "月藤巨物擁有200顆心的生命值，除非您使用火焰，否則每次攻擊只會對其造成1點傷害。\\n\\n它擁有幾種攻擊方式，包括地刺、拋射物和爆炸怨顱！\\n\\n擊殺它後，會掉落箭矢、錠、怨顱、堅韌花瓣、受困靈魂，並有機會掉落稀有武器！"
+  },
+  "c0c1e0ae307522b6": {
+    "en": "Employee of the month: the dead",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "本月最佳員工：亡靈"
   },
   "c0d55f0a20554141": {
     "en": "Spawner Runes are the base material for modifying Spawners.",
@@ -31679,6 +32664,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "龍族自動餵食模組"
   },
+  "c1c50b49df66b0c9": {
+    "en": "The chests pay out enchanted gear, anointments, Spiritus and our first Tau crops.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "寶箱中可開出附魔裝備、膏油、靈魄以及我們最早的血果作物。"
+  },
   "c1d0b60498cd0775": {
     "en": "Glowstone + Osmium",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -31779,6 +32769,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&a卓越&r墨水"
   },
+  "c268abb087d06b7f": {
+    "en": "&l&dSource Condensation",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&l&d魔源凝結"
+  },
   "c26ffc33fbab902e": {
     "en": "Optionally, you can place a Transfer Label between the &5Advanced Provider&r and the &cBrewer&r.\\n\\nIf you're still confused by this setup, or would rather watch a video, check out the video I have linked here, from ChosenArchitect:",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -31818,6 +32813,11 @@
     "en": "Defeat the &f&lAlpha Yeti",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
     "zh_tw": "擊敗&f&l雪怪首領"
+  },
+  "c2aef2a7ac225041": {
+    "en": "Chalk of power",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "蘊魔粉筆"
   },
   "c2b1db74dcfe3d33": {
     "en": "&6Hazmat Suit",
@@ -32069,6 +33069,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "鉑蜜蜂"
   },
+  "c47a35e41f1f16a6": {
+    "en": "Blowing up Spawners",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "炸毀生怪磚"
+  },
   "c480e704c332dc8a": {
     "en": "The Creature Catcher allows for the transport of mobs. Mobs can be blacklisted via an entitiy tag.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -32243,6 +33248,11 @@
     "en": "Feet",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "靴子"
+  },
+  "c5b159703560a792": {
+    "en": "Affix Templates",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "詞綴模板"
   },
   "c5b843d6e9957504": {
     "en": "&bDiamond Furnace",
@@ -32494,6 +33504,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "輕木 + 銀青檸"
   },
+  "c73ea6daac845dd1": {
+    "en": "&6Allthemodium&r",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&6全模組金屬&r"
+  },
   "c741c0b7abd2353a": {
     "en": "Adds a filter that allows you to tell the Backpack which items it should keep stocked. Shift right-clicking an inventory will refill it.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -32573,6 +33588,11 @@
     "en": "&bBlue Ice&r- 200 K \\n&bPacked Ice&r- 240 K \\n&bIce&r- 260 K \\nSnow- 273 K \\n&9Water&r- 300",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b藍冰&r- 200 K \\n&b浮冰&r- 240 K \\n&b冰&r- 260 K \\n雪- 273 K \\n&9水&r- 300"
+  },
+  "c7b311759c3e9654": {
+    "en": "Coral Blocks",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "珊瑚方塊"
   },
   "c7b9abf8a796de4f": {
     "en": "&cReappearing Blocks&r are like really cool doors. Once right-clicked, they'll disappear for a short time.\\n\\n&cVanishing Blocks&r will disappear when right-clicked, but they don't come back.",
@@ -33064,6 +34084,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "一個非常簡單的結構，一些&6蜜&8蜂&6和其他東西被凍成了冰棒。"
   },
+  "ca6195eb7ff91582": {
+    "en": "&4Amaramber",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&4血琥珀"
+  },
   "ca631339922d2033": {
     "en": "&5Chorus Belt&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -33384,6 +34409,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b單元工作檯&f允許單元被“分割槽”以儲存特定物品，即設定一個白名單篩選器。它還允許單元透過某些升級卡（如反向卡）進行升級，將上述白名單設定為黑名單。\\n\\n單元還可以透過工作檯設定更高的或更低的“優先順序”，即允許單元優先接收某些物品直到滿，或等待其他更高優先順序的單元先填滿。"
   },
+  "cc608a51ccf8eeaa": {
+    "en": "Energy with Contraptions",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "用動態結構發電"
+  },
   "cc6b3e374accf412": {
     "en": "Soul Lava is a part of &6&lAllthemodium&r. It can be found in &b&lThe Other&r very rarely underground, or common in Piglin Villages!\\n\\nWe'll need to take a Bucket of &9Soul Lava&r and pour it over a Ghostly Bee egg to make a &9Soul Lava Bee egg&r.\\n",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -33683,6 +34713,11 @@
     "en": "Logistics with &cMercury&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "使用&c水銀&r的物流"
+  },
+  "cdad68f676399dfd": {
+    "en": "Greater and Grand gems compress whole reservoirs into a single inventory slot.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "大型與宏偉寶石能將整座靈庫壓縮進單一物品欄欄位。"
   },
   "cdae30cc588efb10": {
     "en": "No, the &9&lWarden&r doesn't use Swords and Axes. But we can! \\n\\nBoth the &9Warden Sword &fand &9Axe&r are upgrades of their &cNetherite versions&r with a &9Reinforced Echo Shard &fand &9Warden Upgrade Template&r. \\n\\nThey each have 1 &4Heart&r of Damage more and even more Durability! \\n\\nYes, the Axe can still efficiently chop down Trees.",
@@ -34139,6 +35174,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&n&a喚魔：&r\\n召喚精魂或神明。\\n\\n&a&l喚魔&r關乎&a喚魔者&r之所為，主要是召喚。無論是&a獠牙&r還是&a惱鬼&r，只要是召喚物，很可能就屬&a喚魔&r。\\n\\n&a&l喚魔&r的核心材料是&a綠寶石&r。你可製作符文或從&a&l高位喚魔者&r處獲取。\\n\\n&a喚魔卷軸&r為&f白色&r，帶有&0黑色&r文字。"
   },
+  "d096e795a6354842": {
+    "en": "JOIN US!",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "加入我們！"
+  },
   "d0b07eb2377c4307": {
     "en": "The following part of the questline outlines which bees you'll need to move forward.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -34324,6 +35364,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "使用充能站製作"
   },
+  "d1bd109a54fd9b09": {
+    "en": "&dCrystal &bCrossbow",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d水晶&b弩"
+  },
   "d1c2adb95a3574e6": {
     "en": "&6Junction Tracks",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -34503,6 +35548,11 @@
     "en": "Make sure to check out which biome you need to be in to lure in the right Bees!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "確保檢視需要在哪個生態域中才能吸引正確的蜜蜂！"
+  },
+  "d2ab4b9b97904be7": {
+    "en": "&d&lCreate: Dragon's Plus",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&d&l機械動力：龍之拓展"
   },
   "d2aee403b165f06f": {
     "en": "The &cCharm of Life I&r is a single-use item that will prevent death. Instead of dying, the charm will be consumed and you'll be given health regen for a short period of time.\\n\\nThese can be found in loot chests.",
@@ -34734,6 +35784,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&f10 &c攻擊傷害"
   },
+  "d3e13acc8a6f3504": {
+    "en": "The Master's Orb",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "大師寶珠"
+  },
   "d3e41b70be863295": {
     "en": "If you want the ATM bees, it takes a lot of capturing and breeding and feeding.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -34893,6 +35948,11 @@
     "en": "Applying &aGems&r (and others)",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "應用&a寶石&r（及其他）"
+  },
+  "d4e06aed1b09e904": {
+    "en": "Strike the ground with it and watch the lines light up.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "用它輕點地面，看符文線條亮起。"
   },
   "d50c05ed4061488d": {
     "en": "Lumber + Sweat",
@@ -35059,6 +36119,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&d漩渦護手"
   },
+  "d62cb1dc598c0a9d": {
+    "en": "It's a &9Snail&r. \\n\\nIt will Drop its Shell and Meat.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "這是一隻&9蝸牛&r。\\n\\n擊敗後會掉落蝸牛殼與蝸牛肉。"
+  },
   "d6348739f4c66b54": {
     "en": "&cUtheric&r Tools",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -35154,6 +36219,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6&l熱電鍋爐&r的構建方式與&2&l裂變反應堆&r類似，外殼僅由外殼方塊、玻璃和埠組成，而內部則是所有重要的部分！\\n\\n&6&l鍋爐&r的邊緣需要是&6鍋爐外殼&r。屋頂和地板可以完全由&6外殼方塊&r製成，或者中間可以用玻璃！\\n\\n牆壁類似，只是現在包括&6鍋爐埠&r。\\n\\n內部是我們的&9分壓元件&r和&6過熱元件&r。\\n\\n可以在天花板和&9分壓元件&r之間留出空間，為蒸汽提供更多空間。\\n\\n我們還可以在&9分壓元件&r下方和&6過熱元件&r上方提供更多空間，為&9水&r提供更多空間。"
   },
+  "d6d910bf2fbf9d94": {
+    "en": "&lThe Ominous Dead King",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&l不祥亡靈之王"
+  },
   "d6d9c7e0211d777a": {
     "en": "&3&lGlassential&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -35178,6 +36248,11 @@
     "en": "&6&lApotheosis Adventure",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6&l神化冒險"
+  },
+  "d6f9234cb64e3012": {
+    "en": "Tier II does the cutting",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "二階祭壇起步"
   },
   "d6feeb15ce8a02c7": {
     "en": "&bEye of Flame&r",
@@ -35224,6 +36299,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&5&l重鑄臺&r能做&9&l簡易&r重鑄臺所做的一切，但更好！\\n\\n它可以為我們提供&5史詩&r和&6神話&r&e詞綴&r，以及我們之前的詞綴！"
   },
+  "d73aa909178a000d": {
+    "en": "&c&lCreate Crafts and Additions",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c&l機械動力：工藝與附加"
+  },
   "d74355a8aa0c83e8": {
     "en": "{ \"text\": \"INDUSTRIAL FOREGOING QUESTLINE\", \"color\": \"#55FF55\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"193F91842D2ED7D9\" } }",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
@@ -35248,6 +36328,11 @@
     "en": "Some paths are not meant to be walked...",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "有些道路，註定不是用來走的……"
+  },
+  "d776efa328cef99c": {
+    "en": "&bStarlight &dCrystals",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&b星輝&d水晶"
   },
   "d77ce54a504cc7e4": {
     "en": "- Decoy",
@@ -35553,6 +36638,11 @@
     "en": "Max: 1",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "最大：1"
+  },
+  "d973c08e8a048db0": {
+    "en": "&aAurora Blooms",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a極光花朵"
   },
   "d977c22492884630": {
     "en": "Our beloved Garden Cloche! It is an automatic Farm, and with this Quest is simple to use! \\n\\nTo start it will need &cEnergy &6Input&r from either the Left, Right, or Top! \\n\\nIt will then need &9Water&r from Back Port, (try using a &9Sink&r). \\n\\nNext, we'll need to Input our Seeds, Farmland, and optional Fertilizer by the &eItem &6Input&r at the Bottom! \\n\\nIt will need the correct Farmland for the Seeds, you can check this all by Right Clicking the Cloche to see its GUI BTW! \\n\\nOnce it has all that, it will quickly grow and harvest your Crops and &6Output&r them on the Front of the Dome. \\n\\nLast notes: it will keep the original Seed and Farmland and won't use them up, Dirt will be made into Farmland, and the Fertilizers are Sulfur, Slag, Nitrate, and Industrial Fertilizer.",
@@ -35944,6 +37034,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "漿血蘑菇可以在它們的沼澤中找到。\\n\\n它們形似深色橡樹，大部分為白色，只有部分方塊上有血斑！"
   },
+  "dc287ea6a1c4a072": {
+    "en": "That's our door to the &6Antechamber&r, the tutorial pocket of the Demon Realm.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "這就是通往&6前廳&r——惡魔界入門區域的大門。"
+  },
   "dc332aa7f2332176": {
     "en": "&dPink Chalk",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -36193,6 +37288,11 @@
     "en": "Infinite &9Echo Shards&r?",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "無限&9迴響碎片&r？"
+  },
+  "dde308f39ace77d8": {
+    "en": "Automatic &dInfusion",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "自動&d灌注"
   },
   "dde59f7fccd9e638": {
     "en": "&7Iron Bubble",
@@ -36539,6 +37639,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&5醒覺粉&r"
   },
+  "dffe1741d880d46a": {
+    "en": "Wire Spools",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "線軸"
+  },
   "dffe4f9a2c5386a9": {
     "en": "&eRegalium&r is the Emerald equivalent in &2&lUndergarden&r. \\n\\nIt can't be made into Armor or Tools but it can be used to trade with &2Stoneborns&r for other Items.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -36623,6 +37728,11 @@
     "en": "Industrially squeeze some Coal Bee Spawn Eggs",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "在工業壓榨機中擠壓一些煤炭蜜蜂刷怪蛋"
+  },
+  "e06a2dec3688bb69": {
+    "en": "Another Gate",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "又一道大門"
   },
   "e06afee8c5950121": {
     "en": "Tired of lugging around Chalks, Candles, Skulls, and Crystals? Just make a Ritual Satchel!",
@@ -37039,6 +38149,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "在 &2黑暗森林&r 中，你會發現 &8黑暗高塔&r。\\n\\n要進入，尋找塔基處會重新出現的方塊。穿過迷宮一直到達頂層，與 &c暮初地獄幽靈&r 戰鬥。\\n\\n建議使用遠端武器擊殺 &c暮初地獄幽靈&r。在Boss層有4個地獄幽靈陷阱，可以用來對 &c暮初地獄幽靈&r 造成傷害。\\n\\n這些陷阱需要透過擊殺 &c小地獄幽靈&r 來充能，然後用紅石啟用。你不必使用它們，但它們可能會很有用。"
   },
+  "e323392bc6036b5c": {
+    "en": "Ore Processing: Step 2",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "礦物處理：第二步"
+  },
   "e3272578dd2f2824": {
     "en": "The most efficient one",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -37218,6 +38333,11 @@
     "en": "Undead Trees",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "亡靈樹"
+  },
+  "e4517d7fe5bcb365": {
+    "en": "The Orb Link",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "寶珠連結"
   },
   "e45280ecdc7447a3": {
     "en": "This works just like the kitchen counter, except in the air.\\n\\nAnd you can't put things on top of it.",
@@ -37449,6 +38569,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "介面"
   },
+  "e5b4ae591ffa92b9": {
+    "en": "To reach the &6&lSummit",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "直抵&6&l巔峰"
+  },
   "e5be94eb52a4f77c": {
     "en": "Load up your Minigun with this &3Minigun Ammo&r to use it.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -37458,6 +38583,11 @@
     "en": "&cTertium Armor&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&c中級精華盔甲&r"
+  },
+  "e5deb41a18ea693a": {
+    "en": "Citadel",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "緋紅堡壘"
   },
   "e5def7121eae3050": {
     "en": "&eMagic Map",
@@ -37493,6 +38623,11 @@
     "en": "&6Thermal Springstone Sword",
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&6熱泉石劍"
+  },
+  "e60e3e0ed2d6f535": {
+    "en": "&6Apotheothic Essence",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&6神化精華"
   },
   "e618095d16739aab": {
     "en": "Slimy Bee",
@@ -37583,6 +38718,11 @@
     "en": "&8Fluid Void",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&8流體虛空"
+  },
+  "e6cbd23012d65883": {
+    "en": "The Aura Between Worlds",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "界間靈氣"
   },
   "e6cc6a3658debb32": {
     "en": "Balsa + Cocobolo",
@@ -37699,10 +38839,20 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "範圍：&c54&r格"
   },
+  "e76c822b3161d5d1": {
+    "en": "&aFlowglaze",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&a流釉"
+  },
   "e76d28b61b37a38c": {
     "en": "&f69 &cAttack Damage",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&f69 &c攻擊傷害"
+  },
+  "e7752ef7261b69c0": {
+    "en": "&3Lunar Trees",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3月輝木"
   },
   "e7798373a26ea234": {
     "en": "Removing &dEnchantments&r and &dCurses",
@@ -37863,6 +39013,11 @@
     "en": "Like regular Raw Beef, you can cook the &cEverlasting Beef&r to get &4Eternal Steak&r!\\n\\nWorks just like &cEverlasting Beef&r but more Food Points and Saturation.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "像普通的生牛肉一樣，你可以烹飪&c持久牛肉&r來獲得&4永恆牛排&r！\\n\\n效果和&c持久牛肉&r一樣，但能恢復更多的飢餓值和飽和度。"
+  },
+  "e83934cdabf6256d": {
+    "en": "The pinnacle is a lifestyle",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "巔峰是一種生活方式"
   },
   "e83e53f3921b81c2": {
     "en": "Just like the Reactor, the frame must be built out of &dCasings&r, but the walls can be &9Turbine Glass&r instead!",
@@ -38118,6 +39273,11 @@
     "en": "To start a war we need to first declare it! \\n\\nJust kidding, we just go straight to shooting! No diplomatic crap around here! \\n\\nTo start, shoot a Pillager with a &d&lRevolver&r. \\n\\nThis will start the spawning of new and harder Pillagers!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "要發動戰爭，我們首先需要宣戰！\\n\\n開個玩笑，我們直接開槍！這裡沒有外交廢話！\\n\\n首先，用&d&l左輪手槍&r射擊一個掠奪者。\\n\\n這將開始生成新的、更強大的掠奪者！"
+  },
+  "e9d0566c6141c892": {
+    "en": "Max Eterna to 100",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "將最大永恆值提升至 100"
   },
   "e9d9de32cc183ad7": {
     "en": "&eQuantum &bArmor&r (&l&7MI&r)",
@@ -38729,6 +39889,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "虛空容器會將任何庫存變成垃圾桶。把它放在庫存上方，物品就沒了！"
   },
+  "ed0c02c942eaab52": {
+    "en": "Local air, haunted",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "鬧鬼的空氣"
+  },
   "ed14110fccb312d0": {
     "en": "Drawers",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -38844,6 +40009,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "艾瑟金屬儀式碗"
   },
+  "edb68549aca10295": {
+    "en": "The Spirit Accumulator",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "靈魄蓄能器"
+  },
   "edb78ef60ac41560": {
     "en": "Very useful stuff",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -38919,6 +40089,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "不要在貓附近使用"
   },
+  "ee61e2fa331e683d": {
+    "en": "&c&lLaser IO",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c&l雷射傳輸（LaserIO）"
+  },
   "ee800debb9d953b5": {
     "en": "It's not just &7Bookshelves&r that can be &d&lInfused!&r",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -38928,6 +40103,11 @@
     "en": "Craft &3Warden Leggings",
     "source": "Batch10B_Curated_Bilingual_ZH_TW",
     "zh_tw": "合成&3伏守者護腿"
+  },
+  "ee9bdaca6b7afc84": {
+    "en": "The &2&lFrontier&r Calls",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&2&l疆界&r在召喚"
   },
   "ee9e9b05449ca0d3": {
     "en": "&d&lArs Elemental&r &2Earth Armor&r!",
@@ -39019,6 +40199,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "透過重新安裝螫針來拯救12只&6蜜&8蜂&6。\\n\\n當&6蜜&8蜂&6攻擊生物或甚至你時，它們會失去螫針，這會給予它們致命的中毒效果。\\n\\n如果你用螫針右鍵點選它們，可以重新安裝並拯救它們！"
   },
+  "ef2c74d5770970e6": {
+    "en": "&cWire Spools",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&c線軸"
+  },
   "ef40ad0309b50cb4": {
     "en": "&cQuanta",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -39088,6 +40273,11 @@
     "en": "&9Gearing Up",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&9整裝待發"
+  },
+  "ef96d3dc7c6555a2": {
+    "en": "Keep harvesting; the old orbs still fill just fine.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "繼續收集即可，舊寶珠照樣能正常充能。"
   },
   "efa6e68d0f30d83a": {
     "en": "Fragment raw ores",
@@ -39454,6 +40644,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&6Y型軌道"
   },
+  "f1c2c79309075598": {
+    "en": "The Ultimate Quantum Computer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "終極量子電腦"
+  },
   "f1d5b51a32ab16e3": {
     "en": "This can look pretty scary to new Players so we'll go through it slowly to understand it better! \\n\\nAt the top, we can see 4 different Bars. These are where we can see how much &2Fissile Fuel&f, &bCoolant&f, &6Heated Coolant&f, and &8Nuclear Waste&r. \\n\\nBetween the Bars we'll find the main menu of the &2&lReactor&r. It will tell us whether it is on or off, how &2Fissile Fuel&r is being used up every Tick, how much Temperature it rises every Tick, and how much Damage the &2&lReactor&r has suffered! \\n\\nBelow all of these we'll see 2 Buttons! One to turn on the &2&lReactor&r saying Activate and the other to turn it off saying SCRAM. Next to the SCRAM Button is a little image to help Players know if it is on or off. Green when on, Red when off. \\n\\nBelow those Buttons we'll see how Hot our &2&lReactor&r is and below it will show a visual of the Temperature change.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -39518,6 +40713,11 @@
     "en": "To see &6Mechanical Saws&r on their own, check out the second Page! This one talks about them in &aContraptions&r. \\n\\nWhen moved in a &aContraption&r, the &6Mechanical Saw&r will break any Tree that it comes in contact with! It will need to hit the bottom of the Tree and break all of the Logs on the lowest part of the Tree. \\n\\nOnce it breaks those Logs, the entire Tree will be cut down into Item form. \\n\\nIf the &aContraption&r has an Inventory, the Tree parts will be collected into it. If not, the Tree will remain in nature... on the ground.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "要單獨檢視&6動力鋸&r，請檢視第二頁！這一頁討論它們在&a動態結構&r中的使用。\\n\\n當在&a動態結構&r中移動時，&6動力鋸&r會破壞它接觸到的任何樹木！它需要擊中樹的底部並破壞樹最低部分的所有原木。\\n\\n一旦它破壞了那些原木，整棵樹將被砍伐成物品形式。\\n\\n如果&a動態結構&r有容器，樹的部件將被收集進去。如果沒有，樹將留在自然中……在地上。"
+  },
+  "f25413190ba7fd1c": {
+    "en": "Stones and the Master",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "儀式石與主石"
   },
   "f2544ddee7142830": {
     "en": "&a&lEvocation",
@@ -39724,10 +40924,20 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "在廣闊的 &2主世界&r 大地上，&c輪滑鞋&r 正等待著大膽的 &2冒險者&r。只要穿上它，每一步都會將佩戴者繼續向前 &c拉動&r，把移動本身化為勢不可擋的 &c動量&r。 \\n\\n- 它有 1 個能力： \\n\\n &b加速&r： \\n 當你持續 &c奔跑&r 時，會逐漸獲得 &b移動速度&r 加成，並在幾秒後達到 &c最大增益&r。你跑得越快，地面就會變得越 &2溼滑&r，同時也越刺激、越危險。 \\n\\n- 這是一件關於 &c速度&r 與 &6動量&r 的 &6遺物&r……每一步都像在身後留下 &c火焰&r 一般。"
   },
+  "f38f45ccd0bc669b": {
+    "en": "Why is my Eterna capped to 30?",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "為什麼我的永恆值卡在 30？"
+  },
   "f393b678d8372feb": {
     "en": "The &5Enchantment Library&r is the single greatest &5Enchanted Book&r storage, ever! \\n\\nTo Craft it you'll need 4 &3Ender Chests&r, 1 &5Enchanting Table&r, and 4 of any of the &d&lInfused&r &7Bookshelves&r: &4Infused Hellshelf&r, &bInfused Seashelves&r, and &9Deepshelves&r. \\n\\nTo use it, you can either Shift Left Click &5Enchanted Books&r or bring them into the &9Blue Slot&r. This will add the &5Books&r to the &5Library&r. \\n\\nThe &5Books&r are sorted by name and are held in Points. Each Level of &5Enchanted Book&r determines the Level, and it is reflected on how many &5Books&r would be needed to get that Level. Level 1, is 1 Point. Level 2 is 2 Points. Level 3 is 4 Points. Level 4 is 8 Points. \\n\\nEach &5Book&r is stored to a max of 32768 Points, and they can be extracted by Left Clicking the stored &5Book&r. Each Click will add another Level to the &5Book&r in the &6Orange Slot&r. \\n\\nYou can Click different &5Books&r to add to the &5Book&r in the &6Orange Slot&r, similar to combining &5Books&r in an Anvil. \\n\\nThe max Level of &5Enchanted Book&r is determined by the highest Level of &5Book&r you've put in. It doesn't matter if you have 32000 Points, if you only put in &5Sharpness III&r, you can only take out &5Sharpness III&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&5附魔圖書館&r是史上最偉大的&5附魔書&r儲存！\\n\\n要製作它，你需要4個&3終界箱&r、1個&5附魔檯&r和4個任何&d&l灌注&r的&7書架&r：&4灌注地獄書架&r、&b灌注海洋書架&r和&9深暗書架&r。\\n\\n使用它時，你可以Shift左鍵點選&5附魔書&r或將它們放入&9藍色插槽&r。這將把&5書&r新增到&5圖書館&r中。\\n\\n&5書&r按名稱排序，並以點數形式儲存。每級&5附魔書&r決定等級，並反映需要多少&5書&r才能達到該等級。1級是1點。2級是2點。3級是4點。4級是8點。\\n\\n每個&5書&r最多儲存32768點，並且可以透過左鍵點選儲存的&5書&r來提取。每次點選都會在&6橙色插槽&r中的&5書&r上新增一個等級。\\n\\n你可以點選不同的&5書&r來新增到&6橙色插槽&r中的&5書&r，類似於在鐵砧上合併&5書&r。\\n\\n&5附魔書&r的最大等級由你放入的最高等級的&5書&r決定。即使你有32000點，如果你只放入&5鋒利III&r，你只能取出&5鋒利III&r。"
+  },
+  "f3961005b4152316": {
+    "en": "&3Abandoned Spire",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3廢棄尖塔"
   },
   "f3a39e7816ed4b87": {
     "en": "Buffs:\\n\\n - Absorption II (3:00)\\n - Speed II (3:00)\\n - Resistance II (3:00)\\n - Regeneration II (3:00)",
@@ -39968,6 +41178,11 @@
     "en": "The third MEGA tier of storage component, providing &e16777216&f (16384k) bytes of storage.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "第三級儲存元件，提供&e16777216&f（16384k）位元組的儲存。"
+  },
+  "f4e6166c69218f94": {
+    "en": "Cowcatchers",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "排障器"
   },
   "f4e88893411a865a": {
     "en": "Infinity Booster",
@@ -40329,6 +41544,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&b冰龍巢穴"
   },
+  "f75bd545d478f837": {
+    "en": "&3Underminer",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3幽礦掘客"
+  },
   "f75c5ed62b43370d": {
     "en": "Inventories are too Small",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -40373,6 +41593,11 @@
     "en": "Free(ish) durability!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "免費（差不多）的耐久度！"
+  },
+  "f7e27fd44232deab": {
+    "en": "&3Sturdy Boots&r will let you walk over Powdered Snow. \\n\\nThat's it.",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3堅固靴子&r能讓你在粉雪上自由行走。\\n\\n僅此而已。"
   },
   "f7e4f2d7069fd2cf": {
     "en": "Molten Electrum over Gold/Silver Bee Spawn Egg",
@@ -40499,6 +41724,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&4機械融合砧&r是合成&4&l災變&r物品組合所必需的。\\n\\n你可以像普通鐵砧一樣放置它，但這個沒有耐久度……謝天謝地！\\n\\n檢視JEI獲取配方，你將一個物品放在左側槽位，另一個放在中間槽位，最終產物會出現在右側槽位。"
   },
+  "f8b0184c04ed3bcb": {
+    "en": "Arrows not welcome",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "箭矢勿近"
+  },
   "f8b18212fbf7bc49": {
     "en": "&6Bronze&r is a combination of &6Copper&r and Tin. \\n\\nThere is a dozen different ways to make the alloy, I won't tell you the right way to do so.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -40533,6 +41763,11 @@
     "en": "&fEssence of Continuity",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "&f連續精華"
+  },
+  "f91c8e824353b5c5": {
+    "en": "Supremium Pickaxes",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "終極精華鎬"
   },
   "f91e87725d5e2027": {
     "en": "&aCreating &9Spawn Eggs",
@@ -40803,6 +42038,11 @@
     "en": "&aFlowglaze Sword",
     "source": "Batch10B_Verified_Item_Grounding_TW",
     "zh_tw": "&a流璃劍"
+  },
+  "fafb5f62a212fa6c": {
+    "en": "&3&lCreate Aquatic Ambitions",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "&3&l機械動力：海洋野望"
   },
   "fafbc317865b1528": {
     "en": "The &6&lHeat Generator&r has 2 modes to generate &aEnergy&r. \\n\\nPassive: Surrounding the &6&lGenerator&r with &cLava Source&r or flowing blocks creates passive &aEnergy&r by creating &6Heat&r. \\n\\nPlace one &cLava Source Block&r on top, and let it flow over the sides. \\n\\nMake sure to connect &bPipes&r first!\\n\\nActive: Placing combustible materials such as &0Coal&r or &6Wood&r into the &6&lGenerator&r will burn the fuel to create &cEnergy&r. \\n\\nIt now creates 320FE/t.",
@@ -41359,6 +42599,11 @@
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "閱讀將有所幫助"
   },
+  "fe001cd31698d5f4": {
+    "en": "Mangrove Hut",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "紅樹林小屋"
+  },
   "fe10152fbc0c89a3": {
     "en": "To grow Nether Star Seeds you'll need a Crux below the Farmland. Yes growing Nether Stars needed to be made more expensive! \\n\\nTo make the Nether Star Crux you'll need &7Withering Souls&r which have a 1/3 chance drop from &8Withers&r.",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
@@ -41648,6 +42893,11 @@
     "en": "Welcome to the Bumble!",
     "source": "Batch10A_Harvest_all-the-mods-10_native_tw",
     "zh_tw": "歡迎來到蜂巢！"
+  },
+  "ffebcb95ab79d956": {
+    "en": "One of the realm's ten",
+    "source": "Batch13D_Curated_ATM10_FTB_ZH_TW",
+    "zh_tw": "異界十獸之一"
   },
   "ffee86444973faf2": {
     "en": "I'm all about that (Seed) Base",

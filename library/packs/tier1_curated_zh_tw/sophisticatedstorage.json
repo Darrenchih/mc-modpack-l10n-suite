@@ -1,0 +1,5 @@
+{
+  "gui.sophisticatedstorage.status.tier_upgrade_access_denied": "你無法升級無權開啟的容器",
+  "gui.sophisticatedstorage.status.tier_upgrade_open_storage": "請先關閉容器再升級其等級",
+  "gui.sophisticatedstorage.status.tier_upgrade_packed_storage": "請先拆開打包狀態再升級其等級"
+}

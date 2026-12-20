@@ -1,0 +1,10 @@
+{
+  "gui.kiwi.config.invalid": "數值無效，請在儲存前修正。",
+  "gui.kiwi.config.range": "範圍：%s ~ %s",
+  "kiwi.config.configUiPreference": "設定介面偏好",
+  "kiwi.config.configUiPreference.auto.desc": "若已安裝 Cloth Config 則優先使用，否則使用 Jade。",
+  "kiwi.config.configUiPreference.cloth": "Cloth Config",
+  "kiwi.config.configUiPreference.cloth.desc": "優先使用 Cloth Config 的設定畫面。",
+  "kiwi.config.configUiPreference.desc": "選擇開啟哪個模組的設定畫面。若首選模組未安裝，則回退至其他可用畫面。",
+  "kiwi.config.configUiPreference.jade.desc": "優先使用 Jade 的設定畫面。"
+}

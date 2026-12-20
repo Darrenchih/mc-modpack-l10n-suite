@@ -1,0 +1,4 @@
+{
+  "book.powah.text.reactors_redstone": "可透過向任意輸入/輸出連接埠通入紅石訊號來控制反應爐開關（紅石線需直線接入方塊），並在反應爐介面中調整紅石模式。",
+  "book.powah.title.reactors_redstone": "外部紅石控制"
+}

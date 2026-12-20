@@ -1,5 +1,14 @@
 {
   "config.fallingleaves.spawn_breaking_leaves": "此方块被击打或枯萎时是否掉落树叶？",
+  "config.fallingleaves2.particle_implementation": "粒子实现方式",
+  "config.fallingleaves2.particle_implementation.@Tooltip": "「原版」指使用游戏原版方法，其他模组也可借此添加自定义效果。\n「常规」、「针叶」与「樱花」为本模组自定义实现。\n「樱花」最接近原版实现并使用原版纹理。",
+  "config.fallingleaves2.particle_implementation.CHERRY": "樱花",
+  "config.fallingleaves2.particle_implementation.CONIFER": "针叶",
+  "config.fallingleaves2.particle_implementation.REGULAR": "常规",
   "text.autoconfig.fallingleaves.option.cherrySpawnRate": "樱花花瓣生成倍率",
-  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "以 10% 为倍增单位调整原版樱花花瓣的生成率，例如：\n5 = 50%（一半倍率）\n10 = 100%（原始倍率）\n20 = 200%（双倍倍率）"
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "以 10% 为倍增单位调整原版樱花花瓣的生成率，例如：\n5 = 50%（一半倍率）\n10 = 100%（原始倍率）\n20 = 200%（双倍倍率）",
+  "text.autoconfig.fallingleaves2.option.alwaysUseVanillaParticles": "始终使用「原版」粒子实现",
+  "text.autoconfig.fallingleaves2.option.alwaysUseVanillaParticles.@Tooltip": "注意：原版粒子不受以下选项影响：\n落叶大小、存活时间、所需垂直空间与风力。",
+  "text.autoconfig.fallingleaves2.option.useVanillaTextures": "使用原版纹理",
+  "text.autoconfig.fallingleaves2.option.useVanillaTextures.@Tooltip": "此选项仅适用于「常规」粒子实现"
 }

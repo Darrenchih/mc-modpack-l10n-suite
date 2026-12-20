@@ -8,6 +8,18 @@
   "config.rei.options.debug.display_registry_analysis": "显示注册表分析",
   "config.rei.options.debug.display_registry_analysis.desc": "各类别中展示项注册情况的详细分析。",
   "config.rei.options.groups.accessibility.inventory_search": "背包搜索",
+  "text.rei.config.cheating": "作弊模式：",
+  "text.rei.config.disable_credits_button": "隐藏致谢按钮：",
+  "text.rei.config.enable_util_buttons": "启用实用功能按钮：",
+  "text.rei.config.load_default_plugin": "加载默认插件：",
+  "text.rei.config.load_default_plugin.restart_tooltip": "通常不建议禁用此项。\n请重启 Minecraft 以应用此设置。",
+  "text.rei.config.max_recipes_per_page": "每页最大配方数：",
   "text.rei.display_registry_analysis": "显示注册表分析",
-  "text.rei.display_registry_analysis.displays": "%d 个展示项"
+  "text.rei.display_registry_analysis.displays": "%d 个展示项",
+  "text.rei.gamemode_button.tooltip": "切换游戏模式\n§7切换至 %s 模式。",
+  "text.rei.gamemode_command": "作弊给予命令：",
+  "text.rei.give_command": "作弊给予命令：",
+  "text.rei.give_command.suggestion": "输入命令。",
+  "text.rei.give_command.tooltip": "此命令仅在服务器启用作弊模式时使用。",
+  "text.rei.weather_button.tooltip": "切换天气\n§7切换至 %s。"
 }

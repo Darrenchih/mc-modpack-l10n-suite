@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "library_name": "MC Verified Localization Library (mc-l10n-library)",
-  "updated_at": "2026-12-19T19:43:42",
+  "updated_at": "2026-12-19T20:08:57",
   "priority_order": [
     "user_custom",
     "tier1_curated",
@@ -148,10 +148,12 @@
           "status": "VERIFIED_PASS"
         },
         "betterdungeons": {
-          "keys": 28,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
-          "status": "VERIFIED_PASS"
+          "keys": 29,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "betterendisland": {
           "keys": 18,
@@ -724,10 +726,12 @@
           "status": "VERIFIED_PASS"
         },
         "kiwi": {
-          "keys": 51,
-          "mc_version": "1.20.1",
-          "source": "Otherworld_DND_Polished_v2",
-          "status": "VERIFIED_PASS"
+          "keys": 59,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "kleeslabs": {
           "keys": 7,
@@ -784,10 +788,12 @@
           "status": "VERIFIED_PASS"
         },
         "midnightlib": {
-          "keys": 9,
-          "mc_version": "1.10.2-1.21.1",
-          "source": "World_Top20_Incremental_Curated",
-          "status": "VERIFIED_PASS"
+          "keys": 21,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "minecells": {
           "keys": 52,
@@ -1105,10 +1111,12 @@
           "status": "VERIFIED_PASS"
         },
         "sophisticatedstorage": {
-          "keys": 25,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
-          "status": "VERIFIED_PASS"
+          "keys": 28,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "soulsweapons": {
           "keys": 7,
@@ -1286,16 +1294,20 @@
           "status": "VERIFIED_PASS"
         },
         "dynamic_fps": {
-          "keys": 14,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
-          "status": "VERIFIED_PASS"
+          "keys": 24,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "emi": {
-          "keys": 6,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
-          "status": "VERIFIED_PASS"
+          "keys": 245,
+          "source": "Batch13C1_Curated_EMI_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:44"
         },
         "enhancedblockentities": {
           "keys": 8,
@@ -1310,10 +1322,12 @@
           "status": "VERIFIED_PASS"
         },
         "fallingleaves": {
-          "keys": 3,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
-          "status": "VERIFIED_PASS"
+          "keys": 12,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "fastquit": {
           "keys": 14,
@@ -1370,16 +1384,20 @@
           "status": "VERIFIED_PASS"
         },
         "openpartiesandclaims": {
-          "keys": 523,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
-          "status": "VERIFIED_PASS"
+          "keys": 525,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "particlerain": {
-          "keys": 108,
-          "mc_version": "1.10.2-1.21.1",
-          "source": "World_Top20_Incremental_Curated",
-          "status": "VERIFIED_PASS"
+          "keys": 176,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "presencefootsteps": {
           "keys": 23,
@@ -1394,10 +1412,12 @@
           "status": "VERIFIED_PASS"
         },
         "roughlyenoughitems": {
-          "keys": 11,
-          "mc_version": "1.20.1",
-          "source": "Modrinth_Top150_Popular_1.20.1",
-          "status": "VERIFIED_PASS"
+          "keys": 23,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "rrls": {
           "keys": 19,
@@ -1598,12 +1618,12 @@
           "status": "VERIFIED_PASS"
         },
         "guardvillagers": {
-          "keys": 24,
-          "source": "Batch8B_Curated_zh_cn",
+          "keys": 45,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
           "upstream_license": "MIT",
           "redistributable": true,
-          "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
-          "updated_at": "2026-12-19T19:20:51"
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "hugestructureblocks": {
           "keys": 1,
@@ -1792,11 +1812,12 @@
           "status": "VERIFIED_PASS"
         },
         "travelersbackpack": {
-          "keys": 35,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "Top50_Batch2_Bilingual_ZH_CN",
-          "license": "MIT / Clean-room Curated Original",
-          "status": "VERIFIED_PASS"
+          "keys": 161,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "ukus-armor-hud": {
           "keys": 33,
@@ -2147,10 +2168,12 @@
           "status": "VERIFIED_PASS"
         },
         "extremesoundmuffler": {
-          "keys": 29,
-          "mc_version": "1.21.1",
-          "source": "All_The_Mods_10_v8.6_1.21.1_NeoForge",
-          "status": "VERIFIED_PASS"
+          "keys": 62,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "factory_blocks": {
           "keys": 101,
@@ -6546,6 +6569,54 @@
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
           "updated_at": "2026-12-19T19:20:51"
+        },
+        "ae2wtlib": {
+          "keys": 8,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "bountiful": {
+          "keys": 7,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "lollipop": {
+          "keys": 3,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "nethersdelight": {
+          "keys": 3,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "powah": {
+          "keys": 2,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "voidtotem": {
+          "keys": 1,
+          "source": "Batch13C2_Curated_OSS18_zh_cn",
+          "upstream_license": "GPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         }
       }
     },
@@ -25106,11 +25177,12 @@
           "status": "VERIFIED_PASS"
         },
         "midnightlib": {
-          "keys": 6,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "Top50_Batch2_Bilingual_ZH_TW",
-          "license": "MIT / Clean-room Independent Taiwan Traditional",
-          "status": "VERIFIED_PASS"
+          "keys": 18,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "notenoughanimations": {
           "keys": 38,
@@ -25148,11 +25220,12 @@
           "status": "VERIFIED_PASS"
         },
         "travelersbackpack": {
-          "keys": 23,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "Top50_Batch2_Bilingual_ZH_TW",
-          "license": "MIT / Clean-room Independent Taiwan Traditional",
-          "status": "VERIFIED_PASS"
+          "keys": 149,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "armorstatues": {
           "keys": 21,
@@ -25253,25 +25326,28 @@
           "status": "VERIFIED_PASS"
         },
         "dynamic_fps": {
-          "keys": 14,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "Top50_Batch4_FullMR_ZH_TW",
-          "license": "MIT / Clean-room Independent Taiwan Traditional (patchouli upstream CC-BY-NC-SA-3.0)",
-          "status": "VERIFIED_PASS"
+          "keys": 24,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "emi": {
-          "keys": 4,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "Top50_Batch4_FullMR_ZH_TW",
-          "license": "MIT / Clean-room Independent Taiwan Traditional (patchouli upstream CC-BY-NC-SA-3.0)",
-          "status": "VERIFIED_PASS"
+          "keys": 243,
+          "source": "Batch13C1_Curated_EMI_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:44"
         },
         "fallingleaves": {
-          "keys": 3,
-          "mc_version": "1.20.1/1.21.1",
-          "source": "Top50_Batch4_FullMR_ZH_TW",
-          "license": "MIT / Clean-room Independent Taiwan Traditional (patchouli upstream CC-BY-NC-SA-3.0)",
-          "status": "VERIFIED_PASS"
+          "keys": 12,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "gammautils": {
           "keys": 3,
@@ -25570,12 +25646,12 @@
           "updated_at": "2026-12-19T19:20:51"
         },
         "guardvillagers": {
-          "keys": 19,
-          "source": "Batch8B_Curated_Taiwan_zh_tw",
+          "keys": 40,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
           "upstream_license": "MIT",
           "redistributable": true,
-          "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
-          "updated_at": "2026-12-19T19:20:51"
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         },
         "harvestcraft": {
           "keys": 6,
@@ -25640,6 +25716,110 @@
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
           "updated_at": "2026-12-19T19:20:51"
+        },
+        "ae2wtlib": {
+          "keys": 8,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "betterdungeons": {
+          "keys": 1,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "bountiful": {
+          "keys": 7,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "extremesoundmuffler": {
+          "keys": 33,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "kiwi": {
+          "keys": 8,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "lollipop": {
+          "keys": 3,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "nethersdelight": {
+          "keys": 3,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "openpartiesandclaims": {
+          "keys": 2,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "particlerain": {
+          "keys": 68,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "powah": {
+          "keys": 2,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "roughlyenoughitems": {
+          "keys": 12,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "MIT",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "sophisticatedstorage": {
+          "keys": 3,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "LGPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
+        },
+        "voidtotem": {
+          "keys": 1,
+          "source": "Batch13C2_Curated_OSS18_Taiwan_zh_tw",
+          "upstream_license": "GPL-3.0-only",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_REDISTRIBUTABLE",
+          "updated_at": "2026-12-19T20:08:57"
         }
       }
     },
@@ -25695,26 +25875,21 @@
           "status": "BULK_QA_PASS"
         },
         "additional_lights": {
-          "keys": 117,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 117
-          },
+          "keys": 145,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "additionalbanners": {
-          "keys": 76,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "exact_en_tm": 3,
-            "domain_exact_en_tm": 73
-          },
+          "keys": 390,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "LGPL-2.1-only",
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "additionalentityattributes": {
@@ -26051,14 +26226,12 @@
           "status": "BULK_QA_PASS"
         },
         "architects": {
-          "keys": 1,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 1
-          },
+          "keys": 199,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "LicenseRef-All-Rights-Reserved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_RESTRICTED_UPSTREAM",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "architects_palette": {
@@ -26436,25 +26609,21 @@
           "status": "BULK_QA_PASS"
         },
         "bibliocraft": {
-          "keys": 1,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 1
-          },
+          "keys": 433,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "bibliowoods": {
-          "keys": 312,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 312
-          },
+          "keys": 1727,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "biolith": {
@@ -26561,14 +26730,12 @@
           "status": "BULK_QA_PASS"
         },
         "botany": {
-          "keys": 1,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 1
-          },
+          "keys": 45,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "bountiful": {
@@ -27038,14 +27205,12 @@
           "status": "BULK_QA_PASS"
         },
         "conquest": {
-          "keys": 36,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 36
-          },
+          "keys": 3575,
+          "source": "Batch13B3_Conquest_Arch_zh_cn",
           "upstream_license": "LicenseRef-All-Rights-Reserved",
           "redistributable": false,
-          "license_policy": "LOCAL_INDEX_ONLY_RESTRICTED_UPSTREAM",
+          "license_policy": "LOCAL_INDEX_ONLY",
+          "generated_at": "2026-12-19T20:05:55",
           "status": "BULK_QA_PASS"
         },
         "conquest_armory": {
@@ -28556,14 +28721,12 @@
           "status": "BULK_QA_PASS"
         },
         "hearth_and_timber": {
-          "keys": 1,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 1
-          },
+          "keys": 127,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "LicenseRef-Custom",
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "hearthfire": {
@@ -28783,15 +28946,12 @@
           "status": "BULK_QA_PASS"
         },
         "iron_bushes": {
-          "keys": 4,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "exact_en_tm": 1,
-            "domain_exact_en_tm": 3
-          },
+          "keys": 51,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "iron_fishing_rods": {
@@ -29480,14 +29640,12 @@
           "status": "BULK_QA_PASS"
         },
         "mcwfurnitures": {
-          "keys": 60,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 60
-          },
+          "keys": 404,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "LicenseRef-All-Rights-Reserved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_RESTRICTED_UPSTREAM",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "meadow": {
@@ -30324,14 +30482,12 @@
           "status": "BULK_QA_PASS"
         },
         "paintable": {
-          "keys": 18,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 18
-          },
+          "keys": 395,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "LicenseRef-Makers-Mods-License",
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "paintbrush": {
@@ -30918,15 +31074,12 @@
           "status": "BULK_QA_PASS"
         },
         "roguelike": {
-          "keys": 2,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 1,
-            "exact_en_tm": 1
-          },
+          "keys": 22562,
+          "source": "Batch13B_Roguelike_Curated_Grammar_zh_cn",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
-          "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "license_policy": "LOCAL_INDEX_ONLY",
+          "generated_at": "2026-12-19T20:02:57",
           "status": "BULK_QA_PASS"
         },
         "roots": {
@@ -31664,14 +31817,12 @@
           "status": "BULK_QA_PASS"
         },
         "storage_shelves": {
-          "keys": 2,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 2
-          },
+          "keys": 71,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "structurecontrol": {
@@ -32138,14 +32289,12 @@
           "status": "BULK_QA_PASS"
         },
         "twilightdecor": {
-          "keys": 22,
-          "source": "Batch7_Bulk_zh_cn_TM_Fill_v2",
-          "methods": {
-            "domain_exact_en_tm": 22
-          },
+          "keys": 124,
+          "source": "Batch13B2_Cartesian14_zh_cn",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "twod_projectiles": {
@@ -32814,6 +32963,24 @@
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
           "status": "BULK_QA_PASS"
+        },
+        "bibliobiomes": {
+          "keys": 157,
+          "source": "Batch13B2_Cartesian14_zh_cn",
+          "upstream_license": "curseforge_local",
+          "redistributable": false,
+          "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
+          "generated_at": "2026-12-19T20:04:45",
+          "status": "BULK_QA_PASS"
+        },
+        "enchanted-vertical-slabs": {
+          "keys": 58,
+          "source": "Batch13B2_Cartesian14_zh_cn",
+          "upstream_license": "CC-BY-NC-4.0",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
+          "generated_at": "2026-12-19T20:04:45",
+          "status": "BULK_QA_PASS"
         }
       }
     },
@@ -33040,31 +33207,21 @@
           "status": "BULK_QA_PASS"
         },
         "additional_lights": {
-          "keys": 274,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 270,
-            "exact_en_taiwan_tm": 4
-          },
+          "keys": 302,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:42:39",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "additionalbanners": {
-          "keys": 118,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 62,
-            "exact_en_taiwan_tm": 56
-          },
+          "keys": 432,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "LGPL-2.1-only",
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
-          "generated_at": "2026-12-19T19:42:39",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "additionalentityattributes": {
@@ -34429,16 +34586,12 @@
           "status": "BULK_QA_PASS"
         },
         "architects": {
-          "keys": 1,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 1
-          },
+          "keys": 199,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "LicenseRef-All-Rights-Reserved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_RESTRICTED_UPSTREAM",
-          "generated_at": "2026-12-19T19:42:41",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "architects_palette": {
@@ -36211,43 +36364,30 @@
           "status": "BULK_QA_PASS"
         },
         "bibliobiomes": {
-          "keys": 9577,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 9577
-          },
+          "keys": 9734,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:42:45",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "bibliocraft": {
-          "keys": 2005,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 1992,
-            "exact_en_taiwan_tm": 13
-          },
+          "keys": 2437,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:42:45",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "bibliowoods": {
-          "keys": 11145,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 11145
-          },
+          "keys": 12560,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_local",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:42:46",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "biggercraftingtables": {
@@ -36738,17 +36878,12 @@
           "status": "BULK_QA_PASS"
         },
         "botany": {
-          "keys": 330,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 321,
-            "exact_en_taiwan_tm": 9
-          },
+          "keys": 374,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:42:47",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "botanypots": {
@@ -38816,17 +38951,12 @@
           "status": "BULK_QA_PASS"
         },
         "conquest": {
-          "keys": 14227,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 14163,
-            "exact_en_taiwan_tm": 64
-          },
+          "keys": 17766,
+          "source": "Batch13B3_Conquest_Arch_Taiwan_zh_tw",
           "upstream_license": "LicenseRef-All-Rights-Reserved",
           "redistributable": false,
-          "license_policy": "LOCAL_INDEX_ONLY_RESTRICTED_UPSTREAM",
-          "generated_at": "2026-12-19T19:42:54",
+          "license_policy": "LOCAL_INDEX_ONLY",
+          "generated_at": "2026-12-19T20:05:55",
           "status": "BULK_QA_PASS"
         },
         "conquest_armory": {
@@ -45268,17 +45398,12 @@
           "status": "BULK_QA_PASS"
         },
         "hearth_and_timber": {
-          "keys": 215,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 200,
-            "exact_en_taiwan_tm": 15
-          },
+          "keys": 341,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "LicenseRef-Custom",
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
-          "generated_at": "2026-12-19T19:43:06",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "hearthfire": {
@@ -46560,16 +46685,12 @@
           "status": "BULK_QA_PASS"
         },
         "iron_bushes": {
-          "keys": 4,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 4
-          },
+          "keys": 51,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:43:09",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "iron_fishing_rods": {
@@ -49086,17 +49207,12 @@
           "status": "BULK_QA_PASS"
         },
         "mcwfurnitures": {
-          "keys": 722,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "exact_en_taiwan_tm": 27,
-            "en_guided_tw_lexicon+opencc_s2twp": 695
-          },
+          "keys": 1066,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "LicenseRef-All-Rights-Reserved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_RESTRICTED_UPSTREAM",
-          "generated_at": "2026-12-19T19:43:13",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "mcwholidays": {
@@ -52293,16 +52409,12 @@
           "status": "BULK_QA_PASS"
         },
         "paintable": {
-          "keys": 18,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "en_guided_tw_lexicon+opencc_s2twp": 18
-          },
+          "keys": 395,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "LicenseRef-Makers-Mods-License",
           "redistributable": true,
           "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
-          "generated_at": "2026-12-19T19:43:21",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "paintbrush": {
@@ -54919,17 +55031,12 @@
           "status": "BULK_QA_PASS"
         },
         "roguelike": {
-          "keys": 2,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "exact_en_taiwan_tm": 1,
-            "en_guided_tw_lexicon+opencc_s2twp": 1
-          },
+          "keys": 22562,
+          "source": "Batch13B_Roguelike_Curated_Grammar_Taiwan_zh_tw",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
-          "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:43:28",
+          "license_policy": "LOCAL_INDEX_ONLY",
+          "generated_at": "2026-12-19T20:02:58",
           "status": "BULK_QA_PASS"
         },
         "rogues": {
@@ -57508,17 +57615,12 @@
           "status": "BULK_QA_PASS"
         },
         "storage_shelves": {
-          "keys": 2,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "exact_en_taiwan_tm": 1,
-            "en_guided_tw_lexicon+opencc_s2twp": 1
-          },
+          "keys": 71,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:43:33",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "storagedelight": {
@@ -59655,17 +59757,12 @@
           "status": "BULK_QA_PASS"
         },
         "twilightdecor": {
-          "keys": 28,
-          "source": "Batch7_Bulk_zh_tw_Terminology_Pipeline_v2",
-          "engine": "opencc_s2twp",
-          "methods": {
-            "exact_en_taiwan_tm": 25,
-            "en_guided_tw_lexicon+opencc_s2twp": 3
-          },
+          "keys": 124,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
           "upstream_license": "curseforge_resolved",
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
-          "generated_at": "2026-12-19T19:43:38",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         },
         "twilightdelight": {
@@ -61786,6 +61883,15 @@
           "redistributable": false,
           "license_policy": "LOCAL_INDEX_ONLY_UNVERIFIED_LICENSE",
           "generated_at": "2026-12-19T19:43:42",
+          "status": "BULK_QA_PASS"
+        },
+        "enchanted-vertical-slabs": {
+          "keys": 58,
+          "source": "Batch13B2_Cartesian14_Taiwan_zh_tw",
+          "upstream_license": "CC-BY-NC-4.0",
+          "redistributable": true,
+          "license_policy": "OPEN_SOURCE_CLEAN_ROOM",
+          "generated_at": "2026-12-19T20:04:45",
           "status": "BULK_QA_PASS"
         }
       }

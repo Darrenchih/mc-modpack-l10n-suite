@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-19T19:45:18",
+  "updated_at": "2026-12-20T18:13:04",
   "captured_date": "2026-12-19",
   "merge_policy": "CurseForge 与 Modrinth 下载量口径不可直接相加比较；分别抓取两平台下载榜前 50，去重合并为 50 个独立整合包（CurseForge 前 30 不重复包 + Modrinth 前 20 非重复热门包，双平台重合包同时标注双榜排名，不伪造单一总排名）。",
   "library_audit_post_batch1": {
@@ -460,14 +460,14 @@
     "full_top50_deduplicated_union": {
       "unique_namespaces_with_lang": 2456,
       "total_translatable_keys": 535251,
-      "zh_cn_curated_keys": 448259,
-      "zh_cn_curated_pct": 83.75,
-      "zh_cn_with_bulk_keys": 459160,
-      "zh_cn_with_bulk_pct": 85.78,
-      "zh_tw_curated_keys": 125280,
-      "zh_tw_curated_pct": 23.41,
-      "zh_tw_with_bulk_keys": 454724,
-      "zh_tw_with_bulk_pct": 84.96
+      "zh_cn_curated_keys": 448335,
+      "zh_cn_curated_pct": 83.76,
+      "zh_cn_with_bulk_keys": 487101,
+      "zh_cn_with_bulk_pct": 91.0,
+      "zh_tw_curated_keys": 125397,
+      "zh_tw_curated_pct": 23.43,
+      "zh_tw_with_bulk_keys": 482608,
+      "zh_tw_with_bulk_pct": 90.16
     }
   },
   "batches_completed": [
@@ -991,12 +991,61 @@
       "target_tiers": [
         "All 4 tiers + library/ftb_tm + docs/top50_pack_coverage_proof.md"
       ],
-      "license_and_source": "Final 50-pack per-pack coverage proof (100% Modrinth 1,670 + 100% CurseForge 2,805 audited; 2456 unique namespaces / 535251 translatable keys), fresh N=300 random sample audit (seed=1200, auto_fmt_errs=0, auto_leak_errs=0), and full redistributable/ARR compliance inventory (2539 local-only restricted files excluded from Git push).",
+      "license_and_source": "Final 50-pack per-pack coverage proof (100% Modrinth 1,670 + 100% CurseForge 2,805 audited; 2456 unique namespaces / 535251 translatable keys), fresh N=300 random sample audit (seed=1200, auto_fmt_errs=0, auto_leak_errs=0), and full redistributable/ARR compliance inventory (2540 local-only restricted files excluded from Git push).",
       "qa_gate": {
         "all_4_tiers_issues": 0,
         "sample_300_auto_fmt_errs": 0,
         "sample_300_auto_leak_errs": 0,
-        "restricted_files_inventoried": 2539
+        "restricted_files_inventoried": 2540
+      }
+    },
+    {
+      "batch_id": "Batch 13",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (+568 keys across 19 OSS >=6-pack mods)",
+        "packs/tier1_curated_zh_tw (+568 independent Taiwan keys across 19 OSS >=6-pack mods)",
+        "packs/tier2_bulk_zh_cn (+29,810 keys: roguelike 22,560 + conquest 3,539 + 14 Cartesian mods 3,711)",
+        "packs/tier2_bulk_zh_tw (+29,810 independent Taiwan keys: roguelike 22,560 + conquest 3,539 + 14 Cartesian mods 3,711)",
+        "library/ftb_tm (+250 curated ATM10 bilingual FTB quests -> 8,579 cn / 8,583 tw; ATM10 live 94.53%)"
+      ],
+      "license_and_source": "Batch 13A residual gap triage (docs/top50_residual_gap_triage.md) + Batch 13B curated combinatorial grammar sweep (roguelike 22,560 + conquest 3,539 + 14 Cartesian mods 3,711; 140 human-audited random samples: 0/140 errors) + Batch 13C 19 open-source >=6-pack mods clean-room curation (EMI 239 + 18 OSS mods 329 = +568 bilingual Tier-1 keys, redistributable=True) + Batch 13D ATM10 FTB Quests curation (+250 bilingual pairs -> ATM10 live 94.53%). NOT committed/pushed per Link directive.",
+      "zh_cn_keys_added_total": 30628,
+      "zh_tw_keys_added_total": 30628,
+      "qa_gate": {
+        "all_4_tiers_issues": 0,
+        "batch13_human_sample_audit": "140/140 PASS (0.00% error rate across 40 roguelike/conquest + 60 Cartesian14 + 40 conquest_arch)",
+        "mainland_term_leak_guard": "PASS (0 leaks)",
+        "unit_tests": "39/39 PASS"
+      }
+    },
+    {
+      "batch": "Batch 13",
+      "status": "VERIFIED_PASS",
+      "completed_at": "2026-12-20T18:13:04",
+      "summary": "Residual Gap Triage + Combinatorial Grammar Sweep (roguelike 22,560/22,560 + conquest 3,539 + 14 Cartesian mods 3,711 = +29,810 zh_cn & +29,810 independent Taiwan zh_tw in tier2_bulk_*) + 19 high-freq OSS mods (+568 zh_cn & +568 zh_tw in tier1_curated*, 100% redistributable) + ATM10 FTB Quests (+250 bilingual pairs -> 8,579 cn / 8,583 tw, ATM10 live 94.53%) + conquest reduplication polish (96 cn / 437 tw fixed). Full Top-50 union crossed 91.00% zh_cn (487,101/535,251) & 90.16% zh_tw (482,608/535,251). Human sample audit: 140 samples (138/140 spotless pre-fix; 2/40 木木 reduplication fixed -> 140/140 clean, 0 format/leak errors). All 4 tiers QA: 0 issues. Unittest: 39/39 PASS. Local-only / not pushed pending Darren confirmation.",
+      "metrics": {
+        "union_translatable_keys": 535251,
+        "zh_cn_curated_plus_builtin": 448335,
+        "zh_cn_with_bulk": 487101,
+        "zh_cn_with_bulk_pct": 91.0,
+        "zh_cn_missing": 48150,
+        "zh_tw_curated_plus_builtin": 125397,
+        "zh_tw_with_bulk": 482608,
+        "zh_tw_with_bulk_pct": 90.16,
+        "zh_tw_missing": 52643,
+        "ftb_tm_zh_cn": 8579,
+        "ftb_tm_zh_tw": 8583,
+        "atm10_live_ftb_covered": 9396,
+        "atm10_live_ftb_total": 9940,
+        "atm10_live_ftb_pct": 94.53,
+        "human_sample_n": 140,
+        "human_sample_pre_fix_errors": 2,
+        "human_sample_post_fix_errors": 0,
+        "qa_issues_all_4_tiers": 0,
+        "unittest_passed": 39,
+        "unittest_total": 39
       }
     }
   ],
@@ -2587,7 +2636,7 @@
       "verified_books": 5135
     }
   },
-  "latest_verified_batch": "Batch 7 (Bulk Pipeline + 300-Sample Audit + Throughput Proof)",
+  "latest_verified_batch": "Batch 13 (Residual Gap Triage, Combinatorial Grammar Sweep, 19 OSS Mods Curated & ATM10 FTB Quests +250)",
   "library_current_verified": {
     "tier1_curated": {
       "files": 1052,
@@ -2715,39 +2764,207 @@
   "ftb_quests_summary": {
     "packs_scanned": 17,
     "packs_ok": 17,
-    "tm_zh_cn_entries": 8329,
-    "tm_zh_tw_entries": 8333,
+    "tm_zh_cn_entries": 8579,
+    "tm_zh_tw_entries": 8583,
     "atm10_live_cn": {
       "entries_total": 9940,
       "already_zh": 8754,
-      "tm_reusable": 367,
-      "missing_entries": 819,
-      "coverage_pct": 91.76
+      "tm_reusable": 642,
+      "missing_entries": 544,
+      "coverage_pct": 94.53
     },
     "atm10_live_tw": {
       "entries_total": 9940,
       "already_zh": 8754,
-      "tm_reusable": 367,
-      "missing_entries": 819,
-      "coverage_pct": 91.76
-    }
+      "tm_reusable": 642,
+      "missing_entries": 544,
+      "coverage_pct": 94.53
+    },
+    "tm_zh_cn": 8579,
+    "tm_zh_tw": 8583,
+    "atm10_live_coverage_pct": 94.53,
+    "atm10_live_covered": 9396,
+    "atm10_live_total": 9940,
+    "atm10_live_missing": 544
   },
   "compliance_summary": {
     "tier1_curated": {
-      "redistributable_true": 511,
+      "redistributable_true": 517,
       "redistributable_false": 561
     },
     "tier1_curated_zh_tw": {
-      "redistributable_true": 65,
+      "redistributable_true": 78,
       "redistributable_false": 35
     },
     "tier2_bulk_zh_cn": {
-      "redistributable_true": 221,
-      "redistributable_false": 410
+      "redistributable_true": 222,
+      "redistributable_false": 411
     },
     "tier2_bulk_zh_tw": {
-      "redistributable_true": 607,
+      "redistributable_true": 608,
       "redistributable_false": 1533
     }
+  },
+  "residual_gap_triage": {
+    "triage_doc": "docs/top50_residual_gap_triage.md",
+    "total_namespaces_with_gaps": 1150,
+    "cause_cn": {
+      "arr_local_only_pure_en": 11005,
+      "tw_only_qa_filtered_or_uncached_cn": 0,
+      "restricted_or_cf_pure_en": 22500,
+      "oss_redistributable_pure_en": 14496,
+      "roguelike_procedural_or_bulk_en": 341
+    },
+    "cause_tw": {
+      "arr_local_only_pure_en": 11061,
+      "tw_only_qa_filtered_or_uncached_cn": 3534,
+      "restricted_or_cf_pure_en": 24311,
+      "oss_redistributable_pure_en": 13397,
+      "roguelike_procedural_or_bulk_en": 341
+    },
+    "tw_with_cn_ref_unconverted_total": 5587,
+    "fetch_blockers": {
+      "mr_full": 220,
+      "cf_top333": 7,
+      "cf_med346": 5,
+      "cf_low2126": 203
+    },
+    "top15_contributors": [
+      {
+        "namespace": "tensura",
+        "pack_count": 1,
+        "license": "LicenseRef-All-Rights-Reserved",
+        "redistributable": false,
+        "cn_missing": 3707,
+        "tw_missing": 3695,
+        "cause": "arr_local_only_pure_en"
+      },
+      {
+        "namespace": "figura",
+        "pack_count": 1,
+        "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+        "redistributable": true,
+        "cn_missing": 1722,
+        "tw_missing": 1720,
+        "cause": "oss_redistributable_pure_en"
+      },
+      {
+        "namespace": "primal",
+        "pack_count": 1,
+        "license": "curseforge_resolved",
+        "redistributable": false,
+        "cn_missing": 967,
+        "tw_missing": 968,
+        "cause": "restricted_or_cf_pure_en"
+      },
+      {
+        "namespace": "structurize",
+        "pack_count": 6,
+        "license": "curseforge_local",
+        "redistributable": false,
+        "cn_missing": 211,
+        "tw_missing": 914,
+        "cause": "restricted_or_cf_pure_en"
+      },
+      {
+        "namespace": "axiom",
+        "pack_count": 4,
+        "license": "LicenseRef-All-Rights-Reserved",
+        "redistributable": false,
+        "cn_missing": 826,
+        "tw_missing": 818,
+        "cause": "arr_local_only_pure_en"
+      },
+      {
+        "namespace": "the_deep_void",
+        "pack_count": 1,
+        "license": "curseforge_resolved",
+        "redistributable": false,
+        "cn_missing": 786,
+        "tw_missing": 782,
+        "cause": "restricted_or_cf_pure_en"
+      },
+      {
+        "namespace": "mysticism",
+        "pack_count": 1,
+        "license": "LicenseRef-All-Rights-Reserved",
+        "redistributable": false,
+        "cn_missing": 762,
+        "tw_missing": 754,
+        "cause": "arr_local_only_pure_en"
+      },
+      {
+        "namespace": "mahoutsukai",
+        "pack_count": 4,
+        "license": "curseforge_local",
+        "redistributable": false,
+        "cn_missing": 0,
+        "tw_missing": 690,
+        "cause": "tw_only_qa_filtered_or_uncached_cn"
+      },
+      {
+        "namespace": "cobblepedia",
+        "pack_count": 1,
+        "license": "GPL-3.0-only",
+        "redistributable": true,
+        "cn_missing": 685,
+        "tw_missing": 684,
+        "cause": "oss_redistributable_pure_en"
+      },
+      {
+        "namespace": "witchery",
+        "pack_count": 1,
+        "license": "curseforge_resolved",
+        "redistributable": false,
+        "cn_missing": 640,
+        "tw_missing": 636,
+        "cause": "restricted_or_cf_pure_en"
+      },
+      {
+        "namespace": "mushroomquest",
+        "pack_count": 1,
+        "license": "curseforge_resolved",
+        "redistributable": false,
+        "cn_missing": 604,
+        "tw_missing": 594,
+        "cause": "restricted_or_cf_pure_en"
+      },
+      {
+        "namespace": "furniture",
+        "pack_count": 1,
+        "license": "LicenseRef-custom",
+        "redistributable": true,
+        "cn_missing": 591,
+        "tw_missing": 585,
+        "cause": "oss_redistributable_pure_en"
+      },
+      {
+        "namespace": "punchy",
+        "pack_count": 2,
+        "license": "LicenseRef-All-Rights-Reserved",
+        "redistributable": false,
+        "cn_missing": 583,
+        "tw_missing": 578,
+        "cause": "arr_local_only_pure_en"
+      },
+      {
+        "namespace": "wizardry",
+        "pack_count": 2,
+        "license": "curseforge_resolved",
+        "redistributable": false,
+        "cn_missing": 582,
+        "tw_missing": 570,
+        "cause": "restricted_or_cf_pure_en"
+      },
+      {
+        "namespace": "sgjourney",
+        "pack_count": 1,
+        "license": "curseforge_resolved",
+        "redistributable": false,
+        "cn_missing": 566,
+        "tw_missing": 576,
+        "cause": "restricted_or_cf_pure_en"
+      }
+    ]
   }
 }

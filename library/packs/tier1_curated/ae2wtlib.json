@@ -1,0 +1,10 @@
+{
+  "text.autoconfig.ae2wtlib.option.enableTrinket": "启用 Trinkets 饰品联动",
+  "text.autoconfig.ae2wtlib.option.enableTrinket.@Tooltip[0]": "若此设置与所连接服务器不一致，可能导致异常。",
+  "text.autoconfig.ae2wtlib.option.enableTrinket.@Tooltip[1]": "仅在安装了 Trinkets 模组时生效。",
+  "text.autoconfig.ae2wtlib.option.outOfRangePowerMultiplier": "超距能耗倍率",
+  "text.autoconfig.ae2wtlib.option.outOfRangePowerMultiplier.@Tooltip": "若此值低于 1，在某些情况下处于无线访问点范围内反而会消耗更多能量。",
+  "text.autoconfig.ae2wtlib.option.wutBatterySizeMultiplier": "无线通用终端电池容量倍率",
+  "text.autoconfig.ae2wtlib.option.wutChargeRateMultiplier": "无线通用终端充电速率倍率",
+  "text.autoconfig.ae2wtlib.title": "AE2 无线终端"
+}

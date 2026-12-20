@@ -4,5 +4,17 @@
   "midnightconfig.action.list_index": "正在編輯索引 %s 的清單項目",
   "midnightconfig.colorChooser.title": "選擇顏色",
   "midnightlib.curseforge": "CurseForge",
-  "midnightlib.modrinth": "Modrinth"
+  "midnightlib.midnightconfig.background_texture": "設定畫面背景材質",
+  "midnightlib.midnightconfig.config_screen_list": "啟用設定畫面清單",
+  "midnightlib.midnightconfig.enum.ConfigButton.FALSE": "§c關",
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": "§b模組選單",
+  "midnightlib.midnightconfig.enum.ConfigButton.TRUE": "§a開",
+  "midnightlib.midnightconfig.midnighthats_description": "§n午夜禮帽（MidnightHats）",
+  "midnightlib.midnightconfig.midnightlib_description": "§n午夜前置函式庫（MidnightLib）",
+  "midnightlib.midnightconfig.special_hats": "啟用贊助者帽子",
+  "midnightlib.midnightconfig.title": "MidnightLib 設定",
+  "midnightlib.modrinth": "Modrinth",
+  "midnightlib.overview.title": "MidnightConfig 總覽",
+  "modmenu.descriptionTranslation.midnightlib": "Team MidnightDust 系列模組的通用前置函式庫。\n提供設定 API、其他模組自動連動、通用工具與外觀裝扮。",
+  "modmenu.summaryTranslation.midnightlib": "Team MidnightDust 系列模組的通用前置函式庫。"
 }

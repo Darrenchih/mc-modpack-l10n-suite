@@ -1,5 +1,14 @@
 {
   "config.fallingleaves.spawn_breaking_leaves": "此方塊被敲擊或自然腐爛時是否掉落樹葉粒子？",
+  "config.fallingleaves2.particle_implementation": "粒子實作方式",
+  "config.fallingleaves2.particle_implementation.@Tooltip": "「原版」指使用遊戲原版方法，其他模組也可藉此新增自訂效果。\n「常規」、「針葉」與「櫻花」為本模組自訂實作。\n「櫻花」最接近原版實作並使用原版材質。",
+  "config.fallingleaves2.particle_implementation.CHERRY": "櫻花",
+  "config.fallingleaves2.particle_implementation.CONIFER": "針葉",
+  "config.fallingleaves2.particle_implementation.REGULAR": "常規",
   "text.autoconfig.fallingleaves.option.cherrySpawnRate": "櫻花花瓣生成率",
-  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "以 10% 為單位調整原版櫻花花瓣生成率，例如：\n5 = 50%（一半頻率）\n10 = 100%（原版頻率）\n20 = 200%（雙倍頻率）"
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "以 10% 為單位調整原版櫻花花瓣生成率，例如：\n5 = 50%（一半頻率）\n10 = 100%（原版頻率）\n20 = 200%（雙倍頻率）",
+  "text.autoconfig.fallingleaves2.option.alwaysUseVanillaParticles": "始終使用「原版」粒子實作",
+  "text.autoconfig.fallingleaves2.option.alwaysUseVanillaParticles.@Tooltip": "注意：原版粒子不受以下選項影響：\n落葉大小、存活時間、所需垂直空間與風力。",
+  "text.autoconfig.fallingleaves2.option.useVanillaTextures": "使用原版材質",
+  "text.autoconfig.fallingleaves2.option.useVanillaTextures.@Tooltip": "此選項僅適用於「常規」粒子實作"
 }

@@ -1,0 +1,4 @@
+{
+  "book.powah.text.reactors_redstone": "可通过向任意输入/输出端口通入红石信号来控制反应堆开关（红石线需直线接入方块），并在反应堆界面中调整红石模式。",
+  "book.powah.title.reactors_redstone": "外部红石控制"
+}

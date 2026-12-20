@@ -2027,3 +2027,6 @@ library/packs/tier2_bulk_zh_tw/zerocore.json
 library/packs/tier2_bulk_zh_tw/zombie_extreme.json
 library/packs/tier2_bulk_zh_tw/zombieawareness.json
 library/packs/tier2_bulk_zh_tw/zycraft.json
+
+# Batch 13 newly created local-only restricted/ARR files (never publish)
+library/packs/tier2_bulk_zh_cn/bibliobiomes.json

@@ -1,0 +1,5 @@
+{
+  "info.lollipop.side.config.extract": "输入输出模式：%s输出",
+  "info.lollipop.side.config.none": "输入输出模式：%s关闭",
+  "info.lollipop.side.config.receive": "输入输出模式：%s接收"
+}

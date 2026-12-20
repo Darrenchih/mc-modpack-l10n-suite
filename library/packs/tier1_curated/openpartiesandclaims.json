@@ -192,6 +192,7 @@
   "gui.xaero_pac_player_config_playerConfig.claims.allowedToClaim": "允许占领领地",
   "gui.xaero_pac_player_config_playerConfig.claims.bonusAnchorRange": "+ 领地锚范围",
   "gui.xaero_pac_player_config_playerConfig.claims.bonusAnchors": "+ 领地锚数量",
+  "gui.xaero_pac_player_config_playerConfig.claims.protection.exceptions.blocksByEnchantments": "附魔触发方块保护例外",
   "gui.xaero_pac_player_config_playerConfig.claims.protection.exceptions.blocksByExplosions": "允许爆炸影响方块",
   "gui.xaero_pac_player_config_playerConfig.claims.protection.exceptions.blocksByMobs": "允许生物影响方块",
   "gui.xaero_pac_player_config_playerConfig.claims.protection.exceptions.blocksByOther": "允许其他来源影响方块",
@@ -521,5 +522,6 @@
   "gui.xaero_parties_rename_defaulted": "此服务器不允许在玩家配置中修改队伍名称选项！",
   "gui.xaero_parties_rename_invalid": "输入的队伍名称无效！队伍名称长度不得超过 %1$d 个字符，且只能包含字母、空格、数字（0-9）或以下字符：%2$s。",
   "gui.xaero_parties_rename_not_admin": "你的队伍职级至少需要达到管理员（ADMIN）才能更改队伍名称。",
-  "gui.xaero_parties_rename_success": "%1$s 将队伍重命名为 %2$s！"
+  "gui.xaero_parties_rename_success": "%1$s 将队伍重命名为 %2$s！",
+  "key.category.openpartiesandclaims.controls": "开放队伍与领地"
 }

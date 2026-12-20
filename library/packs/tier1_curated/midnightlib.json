@@ -6,6 +6,18 @@
   "midnightconfig.color_chooser.hue": "色相：%s",
   "midnightconfig.color_chooser.saturation": "饱和度：%s",
   "midnightlib.curseforge": "CurseForge",
+  "midnightlib.midnightconfig.background_texture": "配置界面背景纹理",
+  "midnightlib.midnightconfig.config_screen_list": "启用配置界面列表",
+  "midnightlib.midnightconfig.enum.ConfigButton.FALSE": "§c关",
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": "§b模组菜单",
+  "midnightlib.midnightconfig.enum.ConfigButton.TRUE": "§a开",
+  "midnightlib.midnightconfig.midnighthats_description": "§n午夜礼帽（MidnightHats）",
+  "midnightlib.midnightconfig.midnightlib_description": "§n午夜前置库（MidnightLib）",
+  "midnightlib.midnightconfig.special_hats": "启用赞助者帽子",
+  "midnightlib.midnightconfig.title": "MidnightLib 配置",
   "midnightlib.modrinth": "Modrinth",
-  "midnightlib.wiki": "Wiki"
+  "midnightlib.overview.title": "MidnightConfig 总览",
+  "midnightlib.wiki": "Wiki",
+  "modmenu.descriptionTranslation.midnightlib": "Team MidnightDust 系列模组的通用前置库。\n提供配置 API、其他模组自动联动、通用工具与外观装扮。",
+  "modmenu.summaryTranslation.midnightlib": "Team MidnightDust 系列模组的通用前置库。"
 }

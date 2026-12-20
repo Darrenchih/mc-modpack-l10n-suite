@@ -1,0 +1,14 @@
+{
+  "text.rei.config.cheating": "作弊模式：",
+  "text.rei.config.disable_credits_button": "隱藏致謝按鈕：",
+  "text.rei.config.enable_util_buttons": "啟用實用功能按鈕：",
+  "text.rei.config.load_default_plugin": "載入預設外掛：",
+  "text.rei.config.load_default_plugin.restart_tooltip": "通常不建議停用此項。\n請重新啟動 Minecraft 以套用此設定。",
+  "text.rei.config.max_recipes_per_page": "每頁最大配方數：",
+  "text.rei.gamemode_button.tooltip": "切換遊戲模式\n§7切換至 %s 模式。",
+  "text.rei.gamemode_command": "作弊給予指令：",
+  "text.rei.give_command": "作弊給予指令：",
+  "text.rei.give_command.suggestion": "輸入指令。",
+  "text.rei.give_command.tooltip": "此指令僅於伺服器啟用作弊模式時使用。",
+  "text.rei.weather_button.tooltip": "切換天氣\n§7切換至 %s。"
+}
