@@ -93,7 +93,7 @@
   "smoothfont.tooltip.excludeIntMultiple": "排除整数倍\\n对整数倍字体不生效。（例如1024*1024大小的，能被整除的就不会生效）",
   "smoothfont.tooltip.font.antiAlias": "抗锯齿\\n文字渲染更加平滑。\\n§f中等§7：圆整绘入像素。\\n§f高精度§7：非圆整绘入像素。",
   "smoothfont.tooltip.font.doubleRendering": "加粗\\n加粗字体\\n§f仅ASCII§7：仅加粗ASCII字符。\\n§f除ASCII以外§7：加粗除了ASCII以外的字符。\\n§f所有§7：加粗所有字符。",
-  "smoothfont.tooltip.font.fontAlignBaseline": "对齐基线/对齐框底\\n在垂直对齐方式中选择参考位置。\\n§f基线§7：对齐字体基线\\n§f框底§7: 对齐字形框的底部\\n通常\"§基线§7\" 更推荐. 如果字体之间的垂直位置未对齐, 试试\"§f框底§7\".",
+  "smoothfont.tooltip.font.fontAlignBaseline": "对齐基线/对齐框底\\n在垂直对齐方式中选择参考位置。\\n§f基线§7：对齐字体基线\\n§f框底§7: 对齐字形框的底部\\n通常\"§r基线§7\" 更推荐. 如果字体之间的垂直位置未对齐, 试试\"§f框底§7\".",
   "smoothfont.tooltip.font.fontAlignBaseline2": "基准线对齐/顶线对齐\\n选择垂直对齐的参考位置。\\n§f基准线§7：依据基准线对齐字体。\\n§f顶线§7：依据顶线对齐字体（即字体顶端）。\\n通常情况下推荐“§f基准线§7”。如果使用小点整字体（8px 或者 10px 等等），垂直方向不重合，可以试试“§f顶线§7”。",
   "smoothfont.tooltip.font.fontAutoSizing": "自动调整文字大小 / 固定大小\\n这是一种检测指定分辨率下选出合适的文字大小的方法\\n§f自动§7：自动调整到合适的字体大小\\n§f固定大小§7：分辨率=字体大小\\n通常来说\"§f自动§7\"是推荐使用的。\"§f固定大小§7\"对于在低分辨率时使用8/12的点阵字体，会更加方便。",
   "smoothfont.tooltip.font.fontDetailList": "字体列表模式\\n§f常规§7：按字体名称排列\\n§f详细§7：排列所有字体",

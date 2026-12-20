@@ -1,0 +1,19 @@
+{
+  "gui.taczaddon.gun_smith_table.crafted": "已製作 %s",
+  "gui.taczaddon.gun_smith_table.default_prop": "選擇屬性",
+  "gui.taczaddon.gun_smith_table.failed": "製作中止：%s",
+  "gui.taczaddon.gun_smith_table.failure.duplicate_request": "該請求已處理",
+  "gui.taczaddon.gun_smith_table.failure.insufficient_materials": "材料不足",
+  "gui.taczaddon.gun_smith_table.failure.invalid_menu": "工作檯介面未開啟",
+  "gui.taczaddon.gun_smith_table.failure.invalid_recipe": "配方已失效",
+  "gui.taczaddon.gun_smith_table.failure.invalid_session": "工作檯會話已過期",
+  "gui.taczaddon.gun_smith_table.failure.source_changed": "使用的材料已變化",
+  "gui.taczaddon.gun_smith_table.failure.transaction_failed": "事務被拒絕",
+  "gui.taczaddon.gun_smith_table.page_index": "%s (第%s頁-共%s頁)",
+  "key.taczaddon.switch_gun.desc": "快速切槍",
+  "taczaddon.unlock.duplicate": "這把槍已經解鎖了該配件",
+  "taczaddon.unlock.hold_gun": "請主手持有相容槍械",
+  "taczaddon.unlock.success": "配件已解鎖",
+  "tooltip.taczaddon.ammo_box": "Shift+右鍵收集全部彈藥",
+  "tooltip.taczaddon.more_attachment_info": "持槍檢視屬性詳情"
+}

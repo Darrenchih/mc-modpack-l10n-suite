@@ -1,0 +1,19 @@
+{
+  "allthetrims.website": "我的網站",
+  "emi.category.allthetrims.smithing": "盔甲紋飾",
+  "item.allthetrims.dummy_armour": "任意盔甲",
+  "item.allthetrims.dummy_material": "任意材料",
+  "item.allthetrims.dummy_trim_template": "任意紋飾模板",
+  "item.allthetrims.dummy_trimmed_armour": "任意帶紋飾盔甲",
+  "text.allthetrims.material": "%s質",
+  "tooltip.elytratrims.missing": "§c需要安裝 Elytra Trims 才能算繪紋飾",
+  "yacl.allthetrims.category.general": "常規",
+  "yacl.allthetrims.description.debug1": "切換除錯模式",
+  "yacl.allthetrims.description.debug2": "啟用後將在遊戲資料夾中生成除錯檔案",
+  "yacl.allthetrims.description.debug3": "§c需要重啟遊戲並進入世界才能生成除錯檔案",
+  "yacl.allthetrims.description.main": "主要設定",
+  "yacl.allthetrims.group.main": "主要",
+  "yacl.allthetrims.name.debug": "除錯",
+  "yacl.allthetrims.title": "All The Trims 設定",
+  "yacl.allthetrims.tooltip.general": "一般設定"
+}

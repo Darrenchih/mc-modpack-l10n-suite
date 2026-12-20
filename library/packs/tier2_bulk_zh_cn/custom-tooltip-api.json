@@ -1,0 +1,18 @@
+{
+  "customtooltips.group.background": "背景",
+  "customtooltips.group.formatting": "文字样式",
+  "customtooltips.group.target": "发现目标",
+  "customtooltips.option.background_opacity": "背景不透明度",
+  "customtooltips.option.background_texture": "背景纹理",
+  "customtooltips.option.background_type.value.gradient": "渐变",
+  "customtooltips.option.background_type.value.solid": "填满",
+  "customtooltips.option.colors": "颜色",
+  "customtooltips.option.position": "位置",
+  "customtooltips.option.position.value.append": "附加",
+  "customtooltips.option.primary_color": "主色彩",
+  "customtooltips.option.secondary_color": "辅助色",
+  "customtooltips.option.style": "样式",
+  "customtooltips.option.style.value.rainbow": "彩虹",
+  "customtooltips.option.style.value.solid": "填满",
+  "customtooltips.option.target": "发现目标"
+}

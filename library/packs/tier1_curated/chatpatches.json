@@ -1,0 +1,16 @@
+{
+  "modmenu.nameTranslation.chatpatches": "聊天补丁",
+  "options.chat.drafts.tooltip": "聊天栏被强制关闭时将保留未发送的消息草稿，下次打开聊天栏即可继续发送。",
+  "text.chatpatches.context.delete.confirm": "确定要删除这条消息吗？此操作无法撤销。",
+  "text.chatpatches.context.formattedTime": "格式化时间",
+  "text.chatpatches.contextDeletionSizzle": "播放删除消息滋滋声",
+  "text.chatpatches.contextDeletionWarning": "显示删除消息警告",
+  "text.chatpatches.contextTimeFormat": "复制时间格式",
+  "text.chatpatches.counterDividerList": "防折叠消息列表",
+  "text.chatpatches.desc.contextDeletionSizzle": "删除消息后是否播放熔岩滋滋音效提示？",
+  "text.chatpatches.desc.contextDeletionWarning": "尝试删除消息时是否弹出警告确认界面？请注意已删除的消息无法恢复。",
+  "text.chatpatches.desc.contextTimeFormat": "用于「复制时间」右键选项的时间戳格式文本。详见「帮助 > 日期与时间格式」说明。",
+  "text.chatpatches.desc.counterDividerList": "开启重复计数时不会被折叠合并的消息列表。主要用于避免刻意发送的分隔线被折叠，也可按需自定义。注意：时间戳与重复计数不会参与比对，但玩家消息中的用户名会参与比对。",
+  "text.chatpatches.desc.searchEmptyShowsFullChat": "当搜索结果为空时是否显示全部聊天消息？禁用此项则显示空白聊天窗口。",
+  "text.chatpatches.searchEmptyShowsFullChat": "空搜索结果时显示全部消息"
+}

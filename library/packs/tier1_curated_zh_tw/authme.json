@@ -1,0 +1,9 @@
+{
+  "gui.authme.error.notPurchased": "此帳號尚未購買 Minecraft！",
+  "gui.authme.method.button.mojang.unavailable": "無法使用，點擊了解詳情",
+  "text.rconfig.authme.description": "在 Minecraft 遊戲內驗證身分並重新驗證連線階段",
+  "text.rconfig.authme.option.authButton.description": "控制多人遊戲畫面上驗證按鈕的行為",
+  "text.rconfig.authme.option.methods.description": "控制可用登入方式的行為",
+  "text.rconfig.authme.option.methods.microsoft.description": "控制微軟帳號登入方式的行為",
+  "text.rconfig.authme.option.methods.offline.description": "控制離線登入方式的行為"
+}

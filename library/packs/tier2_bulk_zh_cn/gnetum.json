@@ -1,0 +1,5 @@
+{
+  "gnetum.config.element.minecraft.food_level": "饱食度",
+  "gnetum.config.element.minecraft.player_health": "生命值",
+  "gnetum.config.element.minecraft.vignette": "晕影"
+}

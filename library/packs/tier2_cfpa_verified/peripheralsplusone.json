@@ -157,7 +157,7 @@
   "peripheralsplusone.lore.1.header": "§l 第一个程序员的旅程; 内容 1: 月亮的基本原理 §r",
   "peripheralsplusone.lore.1.pg1": "§lLog 1: §r今天我发现了一些事情⋯⋯很离奇. 我发现, 在封闭的环境中, 红石可以作为一个处理矩阵！使我能够创建一台计算机！这将需要更多的研究来发现如何更近一步, 但是我已经接近了⋯⋯",
   "peripheralsplusone.lore.1.pg2": "§lLog 2: §r 我想出了一种通过图形用户界面与计算机交互的方法, 这样做使我能够创建一种本编程语言！我叫它'Lua'，就是葡萄牙语的 '月亮'.",
-  "peripheralsplusone.lore.1.pg3": "§lLog 3: §r§ 啊，我该怎么使用 Lua？§r, 人们可能会这样问. 其实很简单, 一个简单的“Hello World”程序可以通过一行“print(“Hello World”)”来完成， 就是这样！这是非常了不起的, 真的, 这种语言多么有活力啊.",
+  "peripheralsplusone.lore.1.pg3": "§lLog 3: §r 啊，我该怎么使用 Lua？§r, 人们可能会这样问. 其实很简单, 一个简单的“Hello World”程序可以通过一行“print(“Hello World”)”来完成， 就是这样！这是非常了不起的, 真的, 这种语言多么有活力啊.",
   "peripheralsplusone.lore.1.pg4": "§lLog 4: §r 玩电脑很有趣, 但肯定还有更多有趣的事情！要是我能想出办法让电脑与世界互动该多好. 然后, 电脑变得不仅仅可以娱乐, 它更实用了！",
   "peripheralsplusone.lore.1.title": "第一个程序员; 内容 1",
   "peripheralsplusone.lore.2.header": "§l 第一个程序员的旅程; 内容 2: 特别的包裹 §r",

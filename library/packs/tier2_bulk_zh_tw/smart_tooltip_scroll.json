@@ -1,0 +1,7 @@
+{
+  "category.smart_tooltip_scroll.keys": "智慧提示文字滾動",
+  "key.smart_tooltip_scroll.bypass_scroll": "跳過提示文字滾動",
+  "smart_tooltip_scroll.option.scroll_easing_style.value.classic": "經典",
+  "smart_tooltip_scroll.option.scroll_easing_style.value.smooth": "平滑",
+  "smart_tooltip_scroll.option.title_overflow_mode.value.wrap": "腰帶"
+}

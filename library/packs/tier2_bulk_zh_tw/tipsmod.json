@@ -1,0 +1,18 @@
+{
+  "tip.tipsmod.compass_spawn.text": "指南針會指向世界的出生點。",
+  "tip.tipsmod.elytra_boost.text": "使用鞘翅飛行時燃放煙花火箭可以加速！",
+  "tip.tipsmod.enderman_projectiles.text": "終界使者無法被彈射物擊中。",
+  "tip.tipsmod.enderman_pumpkin.text": "戴上雕刻南瓜可以降低被終界使者注意到的風險。",
+  "tip.tipsmod.enderman_stare.text": "直視終界使者的眼睛會使其對你產生敵意。",
+  "tip.tipsmod.locked_repeaters.text": "用另一個紅石中繼器從側面充能中繼器，可以將其鎖定並保持當前狀態。",
+  "tip.tipsmod.nether_travel.text": "在地獄每移動 1 格相當於在主世界移動 8 格。",
+  "tip.tipsmod.obsidian_formation.text": "水流接觸到熔岩源方塊時會形成黑曜石。",
+  "tip.tipsmod.sheared_cave_vines.text": "可以用剪刀修剪洞穴藤蔓的末端，以阻止其繼續生長。",
+  "tip.tipsmod.shears_dispenser.text": "你可以將剪刀放入發射器中來剪羊毛。",
+  "tip.tipsmod.spider_jockey.text": "極少數情況下，骷髏會騎著蜘蛛投入戰鬥！",
+  "tipsmod.tip.enderman_projectiles": "終界使者無法被彈射物擊中。",
+  "tipsmod.tip.locked_repeaters": "用另一個紅石中繼器從側面充能中繼器，可以將其鎖定並保持當前狀態。",
+  "tipsmod.tip.sheared_cave_vines": "可以用剪刀修剪洞穴藤蔓的末端，以阻止其繼續生長。",
+  "tipsmod.tip.shears_dispenser": "你可以將剪刀放入發射器中來剪羊毛。",
+  "tipsmod.tip.water_doors": "可以在水下放置門來製造一個水下氣室。"
+}

@@ -1,0 +1,16 @@
+{
+  "canvas.byAuthor": "作者：%1$s",
+  "canvas.generation.0": "原版",
+  "canvas.generation.1": "原版的複製品",
+  "canvas.signButton": "告示牌",
+  "item.xercapaint.item_canvas": "畫布",
+  "item.xercapaint.item_canvas_large": "畫布（大）",
+  "item.xercapaint.item_canvas_long": "畫面（橫向）",
+  "item.xercapaint.item_canvas_tall": "畫布（豎向）",
+  "item.xercapaint.item_easel": "畫架",
+  "item.xercapaint.item_palette": "調色盤",
+  "itemGroup.paint_tab": "繪畫之樂",
+  "palette.basic_count": "%1$s 基本色",
+  "palette.custom_count": "%1$s 自訂顏色",
+  "palette.empty": "空調色盤"
+}

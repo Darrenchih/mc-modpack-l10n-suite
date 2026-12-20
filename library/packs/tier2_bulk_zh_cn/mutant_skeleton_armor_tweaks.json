@@ -1,0 +1,10 @@
+{
+  "msat.category.general": "常规配置",
+  "msat.config_screen.title": "突变骷髅盔甲调整",
+  "msat.tooltip.chestplate_crossbow.disabled": "§7- 弩兼容",
+  "msat.tooltip.chestplate_crossbow.enabled": "§a- 弩兼容",
+  "msat.tooltip.chestplate_draw_speed.enabled": "§a- 更快拉弓速度",
+  "msat.tooltip.jump_boost": "II (∞)",
+  "msat.tooltip.skull_multishot": "为弓启用多重射击",
+  "msat.tooltip.speed": "II (∞)"
+}

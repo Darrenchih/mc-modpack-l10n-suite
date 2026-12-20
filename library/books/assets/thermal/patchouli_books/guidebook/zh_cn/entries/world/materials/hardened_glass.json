@@ -38,7 +38,6 @@
       "B.out": "thermal:enderium_glass#2",
       "B.text": "炫耀资本。"
     },
-    //The following pages appear when Expansion is NOT installed.
     {
       "flag": "!mod:thermal_expansion",
       "type": "text",

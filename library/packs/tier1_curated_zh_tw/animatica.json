@@ -1,0 +1,7 @@
+{
+  "option.animatica.animated_textures.tooltip": "允許使用資源包中的動態材質。",
+  "option.animatica.page": "動畫",
+  "option.animatica.play_once_restart": "單次動畫重置時機",
+  "option.animatica.play_once_restart.on_reload": "重新載入資源時",
+  "option.animatica.play_once_restart.when_drawn": "顯示時"
+}

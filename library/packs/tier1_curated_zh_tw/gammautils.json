@@ -1,0 +1,5 @@
+{
+  "text.autoconfig.gammautils.option.nightVision.hudMessage.enabledColor": "顏色：已啟用",
+  "text.gammautils.message.dynamicGammaDisabled": "已停用動態伽瑪調整",
+  "text.gammautils.message.dynamicGammaEnabled": "已恢復動態伽瑪調整"
+}

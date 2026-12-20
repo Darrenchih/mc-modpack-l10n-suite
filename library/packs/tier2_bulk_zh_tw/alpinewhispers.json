@@ -1,0 +1,17 @@
+{
+  "alpinewhispers.configuration.food": "食物",
+  "alpinewhispers.configuration.startPercent": "迷霧起始倍數",
+  "alpinewhispers.configuration.steam": "蒸汽",
+  "block.alpinewhispers.fairy_lights": "聖誕彩燈",
+  "block.alpinewhispers.frozen_dirt": "霜凍泥土",
+  "block.alpinewhispers.garland": "花環",
+  "block.alpinewhispers.icicles": "冰錐",
+  "block.alpinewhispers.snow_globe": "雪花玻璃球",
+  "entity.alpinewhispers.reindeer": "馴鹿",
+  "hud.alpinewhispers.privy.grinding": "伐木機械鋸：研磨",
+  "item.alpinewhispers.reindeer": "馴鹿",
+  "item.alpinewhispers.winter_magic_music_disc": "音樂唱片",
+  "text.autoconfig.alpinewhispers.option.bathtub.steam": "蒸汽",
+  "text.autoconfig.alpinewhispers.option.fog.startPercent": "迷霧起始倍數",
+  "text.autoconfig.alpinewhispers.option.food": "食物"
+}

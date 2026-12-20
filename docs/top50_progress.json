@@ -1,0 +1,2753 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-19T19:45:18",
+  "captured_date": "2026-12-19",
+  "merge_policy": "CurseForge 与 Modrinth 下载量口径不可直接相加比较；分别抓取两平台下载榜前 50，去重合并为 50 个独立整合包（CurseForge 前 30 不重复包 + Modrinth 前 20 非重复热门包，双平台重合包同时标注双榜排名，不伪造单一总排名）。",
+  "library_audit_post_batch1": {
+    "audit_elapsed_sec": 69.13,
+    "manifest_ok": true,
+    "hard_error_count": 0,
+    "json_errors_count": 0,
+    "bom_files_count": 0,
+    "missing_manifest_refs_count": 0,
+    "dangling_section_count": 0,
+    "control_char_count": 0,
+    "key_leak_count": 0,
+    "unclosed_patchouli_count": 0,
+    "total_lang_files": 4728,
+    "total_lang_keys": 795289,
+    "total_book_files": 4232,
+    "total_glossary_files": 3,
+    "tier_stats": {
+      "tier1_curated": {
+        "files": 1034,
+        "keys": 91115,
+        "issues": 0
+      },
+      "tier1_curated_zh_tw": {
+        "files": 25,
+        "keys": 287,
+        "issues": 0
+      },
+      "tier2_cfpa_verified": {
+        "files": 3669,
+        "keys": 703887,
+        "issues": 0
+      },
+      "user_custom": {
+        "files": 0,
+        "keys": 0,
+        "issues": 0
+      },
+      "user_custom_zh_tw": {
+        "files": 0,
+        "keys": 0,
+        "issues": 0
+      }
+    },
+    "registry_summary": {
+      "version": "3.0.0",
+      "library_dir": "library",
+      "updated_at": "2026-12-19T18:19:19",
+      "user_custom_namespaces": 0,
+      "user_custom_keys": 0,
+      "user_custom_tw_namespaces": 0,
+      "user_custom_tw_keys": 0,
+      "tier1_namespaces": 1034,
+      "tier1_keys": 91115,
+      "tier1_tw_namespaces": 25,
+      "tier1_tw_keys": 287,
+      "tier2_namespaces": 3669,
+      "tier2_keys": 703892,
+      "total_unique_namespaces": 4302,
+      "verified_books": 5135
+    }
+  },
+  "top50_inventory_summary": {
+    "total_locked_packs": 50,
+    "packs_inventoried_ok": 50,
+    "packs_blocked": 0,
+    "unique_mr_mod_projects": 1670,
+    "resolved_mr_projects": 1446,
+    "unique_cf_mod_projects": 2805,
+    "resolved_cf_mod_projects": 2710,
+    "packs_with_ftb_quests": 17,
+    "packs_with_kubejs": 13,
+    "packs_with_datapacks": 19,
+    "packs_with_resourcepacks": 24
+  },
+  "key_level_audit": {
+    "scope_note": "已抽样盘点 Top-50 中最高频 400 个 Modrinth Mod（实际可读 395，其中 118 个无 lang 文件，5 个抓取失败）+ 本机完整 ATM10（494 jar + 167 嵌套 jar）+ 本机 Vault Hunters 3rd Ed（172 jar）；剩余 1,270 个 Modrinth Mod 与 2,723 个 CurseForge-only Mod 项目待 Stage 2/3 继续抽 key，未验证项不计入已完成。",
+    "mr_mods_inspected": 400,
+    "mr_fetch_ok": 395,
+    "mr_fetch_err": 5,
+    "mr_no_lang_mods": 118,
+    "namespaces_audited": 672,
+    "total_translatable_keys": 220184,
+    "before_batch1": {
+      "zh_cn_covered_keys": 215951,
+      "zh_cn_missing_keys": 4233,
+      "zh_cn_coverage_pct": 98.08,
+      "zh_cn_category_counts": {
+        "已完整": 626,
+        "部分缺译": 35,
+        "完全无中文": 11,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 55282,
+      "zh_tw_missing_keys": 164902,
+      "zh_tw_coverage_pct": 25.11,
+      "zh_tw_category_counts": {
+        "已完整": 66,
+        "部分缺译": 123,
+        "完全无中文": 483,
+        "无可译文本": 0
+      }
+    },
+    "after_batch1": {
+      "zh_cn_covered_keys": 215975,
+      "zh_cn_missing_keys": 4209,
+      "zh_cn_coverage_pct": 98.09,
+      "zh_cn_category_counts": {
+        "已完整": 629,
+        "部分缺译": 32,
+        "完全无中文": 11,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 55565,
+      "zh_tw_missing_keys": 164619,
+      "zh_tw_coverage_pct": 25.24,
+      "zh_tw_category_counts": {
+        "已完整": 89,
+        "部分缺译": 114,
+        "完全无中文": 469,
+        "无可译文本": 0
+      }
+    },
+    "blocked_mods": [
+      {
+        "slug": "do-a-barrel-roll",
+        "title": "Do a Barrel Roll",
+        "pack_count": 4,
+        "license": "GPL-3.0-only",
+        "error": "HTTP Error 500: Domain Not Found"
+      },
+      {
+        "slug": "DungeonsArise-1.20.x-2.1.58-fabric-release.jar",
+        "title": "DungeonsArise-1.20.x-2.1.58-fabric-release.jar",
+        "pack_count": 2,
+        "license": "unknown",
+        "error": "NO_DOWNLOAD_URL"
+      },
+      {
+        "slug": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+        "title": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+        "pack_count": 2,
+        "license": "unknown",
+        "error": "NO_DOWNLOAD_URL"
+      },
+      {
+        "slug": "Quest Kill Task-0.2.0+1.20.1-fabric.jar",
+        "title": "Quest Kill Task-0.2.0+1.20.1-fabric.jar",
+        "pack_count": 2,
+        "license": "unknown",
+        "error": "NO_DOWNLOAD_URL"
+      },
+      {
+        "slug": "gpumemleakfix-fabric-1.20.1-1.8.jar",
+        "title": "gpumemleakfix-fabric-1.20.1-1.8.jar",
+        "pack_count": 2,
+        "license": "unknown",
+        "error": "NO_DOWNLOAD_URL"
+      }
+    ],
+    "after_batch2": {
+      "zh_cn_covered_keys": 216010,
+      "zh_cn_missing_keys": 4174,
+      "zh_cn_coverage_pct": 98.1,
+      "zh_cn_category_counts": {
+        "已完整": 636,
+        "部分缺译": 26,
+        "完全无中文": 10,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 55809,
+      "zh_tw_missing_keys": 164375,
+      "zh_tw_coverage_pct": 25.35,
+      "zh_tw_category_counts": {
+        "已完整": 100,
+        "部分缺译": 105,
+        "完全无中文": 467,
+        "无可译文本": 0
+      }
+    },
+    "current_verified": {
+      "audit_source": "top50_full_mr_gap_audit.json",
+      "mr_mods_inspected": 1670,
+      "mr_fetch_ok": 1450,
+      "mr_no_lang_mods": 441,
+      "mr_fetch_err": 220,
+      "namespaces_audited": 1304,
+      "total_translatable_keys": 359485,
+      "zh_cn_covered_keys": 325220,
+      "zh_cn_missing_keys": 34265,
+      "zh_cn_coverage_pct": 90.47,
+      "zh_cn_category_counts": {
+        "已完整": 988,
+        "部分缺译": 117,
+        "完全无中文": 199,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 100852,
+      "zh_tw_missing_keys": 258633,
+      "zh_tw_coverage_pct": 28.05,
+      "zh_tw_category_counts": {
+        "已完整": 175,
+        "部分缺译": 164,
+        "完全无中文": 965,
+        "无可译文本": 0
+      }
+    },
+    "curseforge_top333_verified": {
+      "audit_source": "top50_cf_top333_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 240,
+      "total_translatable_keys": 52233,
+      "zh_cn_covered_keys": 46599,
+      "zh_cn_missing_keys": 5634,
+      "zh_cn_coverage_pct": 89.21,
+      "zh_cn_category_counts": {
+        "已完整": 172,
+        "部分缺译": 61,
+        "完全无中文": 7,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 12616,
+      "zh_tw_missing_keys": 39617,
+      "zh_tw_coverage_pct": 24.15,
+      "zh_tw_category_counts": {
+        "已完整": 21,
+        "部分缺译": 39,
+        "完全无中文": 180,
+        "无可译文本": 0
+      },
+      "total_cf_unique_projects": 2805,
+      "targets_ge5_packs": 333,
+      "meta_ok": 333,
+      "jar_ok": 326,
+      "no_lang_jars": 89,
+      "blockers_count": 7
+    },
+    "mr_curated_only": {
+      "audit_source": "top50_full_mr_gap_audit.json",
+      "mr_mods_inspected": 1670,
+      "mr_fetch_ok": 1450,
+      "mr_no_lang_mods": 441,
+      "mr_fetch_err": 220,
+      "namespaces_audited": 1304,
+      "total_translatable_keys": 359485,
+      "zh_cn_covered_keys": 325472,
+      "zh_cn_missing_keys": 34013,
+      "zh_cn_coverage_pct": 90.54,
+      "zh_cn_category_counts": {
+        "已完整": 995,
+        "部分缺译": 111,
+        "完全无中文": 198,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 101101,
+      "zh_tw_missing_keys": 258384,
+      "zh_tw_coverage_pct": 28.12,
+      "zh_tw_category_counts": {
+        "已完整": 175,
+        "部分缺译": 178,
+        "完全无中文": 951,
+        "无可译文本": 0
+      }
+    },
+    "mr_with_bulk_layer": {
+      "audit_source": "top50_full_mr_gap_audit.json",
+      "mr_mods_inspected": 1670,
+      "mr_fetch_ok": 1450,
+      "mr_no_lang_mods": 441,
+      "mr_fetch_err": 220,
+      "namespaces_audited": 1304,
+      "total_translatable_keys": 359485,
+      "zh_cn_covered_keys": 331224,
+      "zh_cn_missing_keys": 28261,
+      "zh_cn_coverage_pct": 92.14,
+      "zh_cn_category_counts": {
+        "已完整": 1018,
+        "部分缺译": 229,
+        "完全无中文": 57,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 329645,
+      "zh_tw_missing_keys": 29840,
+      "zh_tw_coverage_pct": 91.7,
+      "zh_tw_category_counts": {
+        "已完整": 827,
+        "部分缺译": 420,
+        "完全无中文": 57,
+        "无可译文本": 0
+      }
+    },
+    "cf_top333_curated_only": {
+      "audit_source": "top50_cf_top333_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 240,
+      "total_translatable_keys": 52233,
+      "zh_cn_covered_keys": 46777,
+      "zh_cn_missing_keys": 5456,
+      "zh_cn_coverage_pct": 89.55,
+      "zh_cn_category_counts": {
+        "已完整": 177,
+        "部分缺译": 58,
+        "完全无中文": 5,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 12813,
+      "zh_tw_missing_keys": 39420,
+      "zh_tw_coverage_pct": 24.53,
+      "zh_tw_category_counts": {
+        "已完整": 21,
+        "部分缺译": 53,
+        "完全无中文": 166,
+        "无可译文本": 0
+      }
+    },
+    "cf_top333_with_bulk_layer": {
+      "audit_source": "top50_cf_top333_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 240,
+      "total_translatable_keys": 52233,
+      "zh_cn_covered_keys": 48420,
+      "zh_cn_missing_keys": 3813,
+      "zh_cn_coverage_pct": 92.7,
+      "zh_cn_category_counts": {
+        "已完整": 190,
+        "部分缺译": 46,
+        "完全无中文": 4,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 47176,
+      "zh_tw_missing_keys": 5057,
+      "zh_tw_coverage_pct": 90.32,
+      "zh_tw_category_counts": {
+        "已完整": 173,
+        "部分缺译": 64,
+        "完全无中文": 3,
+        "无可译文本": 0
+      }
+    },
+    "cf_med346_curated_only": {
+      "audit_source": "top50_cf_med346_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 237,
+      "total_translatable_keys": 57586,
+      "zh_cn_covered_keys": 30905,
+      "zh_cn_missing_keys": 26681,
+      "zh_cn_coverage_pct": 53.67,
+      "zh_cn_category_counts": {
+        "已完整": 163,
+        "部分缺译": 64,
+        "完全无中文": 10,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 7205,
+      "zh_tw_missing_keys": 50381,
+      "zh_tw_coverage_pct": 12.51,
+      "zh_tw_category_counts": {
+        "已完整": 11,
+        "部分缺译": 28,
+        "完全无中文": 198,
+        "无可译文本": 0
+      }
+    },
+    "cf_med346_with_bulk_layer": {
+      "audit_source": "top50_cf_med346_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 237,
+      "total_translatable_keys": 57586,
+      "zh_cn_covered_keys": 32547,
+      "zh_cn_missing_keys": 25039,
+      "zh_cn_coverage_pct": 56.52,
+      "zh_cn_category_counts": {
+        "已完整": 176,
+        "部分缺译": 59,
+        "完全无中文": 2,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 33163,
+      "zh_tw_missing_keys": 24423,
+      "zh_tw_coverage_pct": 57.59,
+      "zh_tw_category_counts": {
+        "已完整": 162,
+        "部分缺译": 73,
+        "完全无中文": 2,
+        "无可译文本": 0
+      }
+    },
+    "cf_low2126_curated_only": {
+      "audit_source": "top50_cf_low2126_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 1349,
+      "total_translatable_keys": 191844,
+      "zh_cn_covered_keys": 157903,
+      "zh_cn_missing_keys": 33941,
+      "zh_cn_coverage_pct": 82.31,
+      "zh_cn_category_counts": {
+        "已完整": 768,
+        "部分缺译": 348,
+        "完全无中文": 233,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 18651,
+      "zh_tw_missing_keys": 173193,
+      "zh_tw_coverage_pct": 9.72,
+      "zh_tw_category_counts": {
+        "已完整": 55,
+        "部分缺译": 78,
+        "完全无中文": 1216,
+        "无可译文本": 0
+      }
+    },
+    "cf_low2126_with_bulk_layer": {
+      "audit_source": "top50_cf_low2126_audit.json",
+      "mr_mods_inspected": 0,
+      "mr_fetch_ok": 0,
+      "mr_no_lang_mods": 0,
+      "mr_fetch_err": 0,
+      "namespaces_audited": 1349,
+      "total_translatable_keys": 191844,
+      "zh_cn_covered_keys": 164972,
+      "zh_cn_missing_keys": 26872,
+      "zh_cn_coverage_pct": 85.99,
+      "zh_cn_category_counts": {
+        "已完整": 817,
+        "部分缺译": 454,
+        "完全无中文": 78,
+        "无可译文本": 0
+      },
+      "zh_tw_covered_keys": 166442,
+      "zh_tw_missing_keys": 25402,
+      "zh_tw_coverage_pct": 86.76,
+      "zh_tw_category_counts": {
+        "已完整": 742,
+        "部分缺译": 529,
+        "完全无中文": 78,
+        "无可译文本": 0
+      }
+    },
+    "full_top50_deduplicated_union": {
+      "unique_namespaces_with_lang": 2456,
+      "total_translatable_keys": 535251,
+      "zh_cn_curated_keys": 448259,
+      "zh_cn_curated_pct": 83.75,
+      "zh_cn_with_bulk_keys": 459160,
+      "zh_cn_with_bulk_pct": 85.78,
+      "zh_tw_curated_keys": 125280,
+      "zh_tw_curated_pct": 23.41,
+      "zh_tw_with_bulk_keys": 454724,
+      "zh_tw_with_bulk_pct": 84.96
+    }
+  },
+  "batches_completed": [
+    {
+      "batch_id": "Batch 1",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (zh_cn)",
+        "packs/tier1_curated_zh_tw (independent zh_tw)"
+      ],
+      "license_and_source": "Clean-room original bilingual curation (MIT); preserve_existing=True (zero overwrite of existing curated/CFPA keys). Note: jade upstream is CC-BY-NC-SA-4.0 (local/non-commercial compliant).",
+      "zh_cn_namespaces_updated": 3,
+      "zh_cn_keys_added": 24,
+      "zh_tw_namespaces_added": 25,
+      "zh_tw_keys_ingested": 287,
+      "zh_tw_keys_gap_closed_in_audit": 283,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "duplicate_key_check": true,
+        "script_purity_check": "PASS (zh_cn zero Traditional leak, zh_tw zero Simplified leak)",
+        "full_library_audit_hard_errors": 0
+      },
+      "details": [
+        {
+          "namespace": "iris",
+          "pack_count": 26,
+          "license": "LGPL-3.0-only",
+          "translatable_keys": 73,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 6,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "modmenu",
+          "pack_count": 22,
+          "license": "MIT",
+          "translatable_keys": 151,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 9,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "entityculling",
+          "pack_count": 21,
+          "license": "LicenseRef-tr7zw-Protective-License",
+          "translatable_keys": 25,
+          "cn_added": 5,
+          "cn_status_after": "已完整",
+          "tw_added": 2,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "modernfix",
+          "pack_count": 17,
+          "license": "LGPL-3.0-only",
+          "translatable_keys": 156,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 23,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "entity_model_features",
+          "pack_count": 16,
+          "license": "LGPL-3.0-only",
+          "translatable_keys": 278,
+          "cn_added": 18,
+          "cn_status_after": "已完整",
+          "tw_added": 10,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "placeholderapi",
+          "pack_count": 14,
+          "license": "LGPL-3.0-only",
+          "translatable_keys": 1,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 1,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "jade",
+          "pack_count": 13,
+          "license": "CC-BY-NC-SA-4.0",
+          "translatable_keys": 513,
+          "cn_added": 1,
+          "cn_status_after": "已完整",
+          "tw_added": 30,
+          "tw_status_after": "部分缺译"
+        },
+        {
+          "namespace": "forgeconfigapiport",
+          "pack_count": 13,
+          "license": "MPL-2.0",
+          "translatable_keys": 2,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 2,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "moreculling",
+          "pack_count": 12,
+          "license": "GPL-3.0-only",
+          "translatable_keys": 55,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 6,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "controlling",
+          "pack_count": 12,
+          "license": "MIT",
+          "translatable_keys": 13,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 2,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "owo",
+          "pack_count": 11,
+          "license": "MIT",
+          "translatable_keys": 17,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 17,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "geckolib",
+          "pack_count": 10,
+          "license": "MIT",
+          "translatable_keys": 31,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 31,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "sound_physics_remastered",
+          "pack_count": 10,
+          "license": "GPL-3.0-only",
+          "translatable_keys": 72,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 2,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "chat_heads",
+          "pack_count": 10,
+          "license": "MPL-2.0",
+          "translatable_keys": 28,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 1,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "ponder",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 62,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 40,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "nuggets",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 25,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 25,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "cumulus_menus",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 21,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 21,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "flywheel",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 12,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 12,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "olympus",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 11,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 11,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "ae2addonlib",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 10,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 3,
+          "tw_status_after": "部分缺译"
+        },
+        {
+          "namespace": "trender",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 10,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 10,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "apollib",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 7,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 7,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "nitrogen_internals",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 6,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 6,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "ae2wtlib_api",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 5,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 5,
+          "tw_status_after": "已完整"
+        },
+        {
+          "namespace": "spectrelib",
+          "pack_count": 1,
+          "license": "curseforge_local",
+          "translatable_keys": 1,
+          "cn_added": 0,
+          "cn_status_after": "已完整",
+          "tw_added": 1,
+          "tw_status_after": "已完整"
+        }
+      ]
+    },
+    {
+      "batch_id": "Batch 2",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (zh_cn)",
+        "packs/tier1_curated_zh_tw (independent zh_tw)"
+      ],
+      "license_and_source": "Clean-room original bilingual curation (MIT); preserve_existing=True. Covers sodium, sodium-extra, notenoughanimations, midnightlib, animatica, cubes-without-borders, authme, cull-less-leaves, toolscroll, skyboxify, travelersbackpack + final 2 jade zh_tw keys.",
+      "zh_cn_namespaces_updated": 7,
+      "zh_cn_keys_added": 35,
+      "zh_tw_namespaces_updated": 11,
+      "zh_tw_keys_added": 244,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "duplicate_key_check": true,
+        "script_purity_check": "PASS (zh_cn zero Traditional leak, zh_tw zero Simplified leak)",
+        "tier1_and_tier1_tw_issues": 0
+      }
+    },
+    {
+      "batch_id": "Batch 3",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (zh_cn)",
+        "packs/tier1_curated_zh_tw (independent zh_tw)"
+      ],
+      "license_and_source": "MIT / Clean-room Curated Original (Upstream: neruina MIT, armorstatues MPL-2.0, distanthorizons LGPL-3.0, deeperdarker AGPL-3.0, resourcify LGPL-3.0, fzzy_config TDL-M, bookshelf LGPL-2.1). preserve_existing=True.",
+      "zh_cn_namespaces_updated": 5,
+      "zh_cn_keys_added": 217,
+      "zh_tw_namespaces_updated": 5,
+      "zh_tw_keys_added": 420,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "script_purity_check": "PASS (0 Traditional in zh_cn, 0 Simplified in zh_tw)",
+        "tier1_and_tier1_tw_issues": 0,
+        "unit_tests": "38/38 PASS"
+      }
+    },
+    {
+      "batch_id": "Batch 4",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (zh_cn)",
+        "packs/tier1_curated_zh_tw (independent zh_tw)"
+      ],
+      "license_and_source": "Full 1,670/1,670 Modrinth HTTP Range audit + 24 high-frequency open-source mods bilingual curation (MIT/LGPL/GPL; patchouli upstream CC-BY-NC-SA-3.0). preserve_existing=True.",
+      "zh_cn_namespaces_updated": 10,
+      "zh_cn_keys_added": 38,
+      "zh_tw_namespaces_updated": 21,
+      "zh_tw_keys_added": 360,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "script_purity_check": "PASS",
+        "tier1_and_tier1_tw_issues": 0,
+        "unit_tests": "38/38 PASS"
+      }
+    },
+    {
+      "batch_id": "Batch 5",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (zh_cn)",
+        "packs/tier1_curated_zh_tw (independent zh_tw)"
+      ],
+      "license_and_source": "Unlocked #11 Cursed Walking (50/50 packs) + resolved 333/333 CF top mods via GET /v1/cf/mods/{id} + bilingual curation for storagedrawers, itemfilters, geckolib3, curios, ftbteams, ftbguilibrary (MIT clean-room).",
+      "zh_cn_namespaces_updated": 4,
+      "zh_cn_keys_added": 85,
+      "zh_tw_namespaces_updated": 6,
+      "zh_tw_keys_added": 301,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "script_purity_check": "PASS",
+        "tier1_and_tier1_tw_issues": 0,
+        "unit_tests": "38/38 PASS"
+      }
+    },
+    {
+      "batch_id": "Batch 6",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated (zh_cn)",
+        "packs/tier1_curated_zh_tw (independent zh_tw)"
+      ],
+      "license_and_source": "Top-50 pack overrides audit (50/50 packs) + ATM10 KubeJS (atm + modern_industrialization custom machines, 11+11) + independent bilingual FTB Quests TM (library/ftb_tm/tm_zh_cn.json & tm_zh_tw.json, 59+59 live-verified tm_reusable on ATM10) (MIT clean-room).",
+      "zh_cn_namespaces_updated": 2,
+      "zh_cn_keys_added": 70,
+      "zh_tw_namespaces_updated": 2,
+      "zh_tw_keys_added": 70,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "script_purity_check": "PASS",
+        "tier1_and_tier1_tw_issues": 0,
+        "unit_tests": "38/38 PASS"
+      }
+    },
+    {
+      "batch_id": "Batch 7",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier2_bulk_zh_cn (isolated)",
+        "packs/tier2_bulk_zh_tw (isolated)"
+      ],
+      "license_and_source": "Dual bulk pipeline (zh_cn domain-scoped TM + zh_tw 6-stage en_us-anchored Taiwan MC lexicon & OpenCC s2twp); strictly isolated from tier1_curated / tier1_curated_zh_tw; provenance & redistributable flags recorded per namespace.",
+      "zh_cn_namespaces_updated": 222,
+      "zh_cn_keys_added": 6053,
+      "zh_tw_namespaces_updated": 1087,
+      "zh_tw_keys_added": 198296,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "mainland_term_leak_guard": "PASS (0 leaks)",
+        "script_purity_check": "PASS (0 Simplified in tier2_bulk_zh_tw)",
+        "human_sample_audit": "Pass 1: 240 samples (6.25% -> fixed 9 root causes) -> Pass 2 fresh 60 samples (1.67%, 0% format errors)",
+        "unit_tests": "39/39 PASS"
+      }
+    },
+    {
+      "batch_id": "Batch 8A",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier2_bulk_zh_cn (isolated)",
+        "packs/tier2_bulk_zh_tw (isolated)"
+      ],
+      "license_and_source": "Zero-quota builtin zh_cn remote jar caching (2 ns / 1823 builtin keys, 47 ok / 0 blockers) + enriched TM + 6-stage Taiwan zh_tw bulk pipeline; strictly isolated from tier1_curated / tier1_curated_zh_tw.",
+      "zh_cn_namespaces_updated": 222,
+      "zh_cn_keys_added": 32,
+      "zh_tw_namespaces_updated": 1126,
+      "zh_tw_keys_added": 40203,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "mainland_term_leak_guard": "PASS (0 leaks)",
+        "all_4_tiers_issues": 0,
+        "fetch_blockers": 0
+      }
+    },
+    {
+      "batch_id": "Batch 8B",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier1_curated",
+        "packs/tier1_curated_zh_tw",
+        "packs/tier2_bulk_zh_cn",
+        "packs/tier2_bulk_zh_tw"
+      ],
+      "license_and_source": "Clean-room bilingual curation for 32 high-freq/OSS mods (17 >=5-pack + extrautils2 + harvestcraft + alchemicalwizardry + 12 open-source 2-4 pack mods: wakes, stfu, passablefoliage, guardvillagers, universal_graves, modern_industrialization, chatpatches, justzoom, packed_packs, cameraoverhaul, universal_ores, bridgingmod; 427 curated bilingual pairs) + Method 0 same-ns CI CFPA rescue (+1254 keys).",
+      "zh_cn_namespaces_updated": 32,
+      "zh_cn_keys_added": 427,
+      "zh_tw_namespaces_updated": 32,
+      "zh_tw_keys_added": 427,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "all_4_tiers_issues": 0,
+        "mainland_term_leak_guard": "PASS (0 leaks)"
+      }
+    },
+    {
+      "batch_id": "Batch 9",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier2_bulk_zh_cn (isolated)",
+        "packs/tier2_bulk_zh_tw (isolated)"
+      ],
+      "license_and_source": "CurseForge medium-freq 3-4 pack mods (346 targets, meta_ok=346, jar_ok=341, no_lang=103, blockers=5, 237 ns / 57586 keys) + builtin zh_cn caching + dual bulk pipeline (0 Gemini quota).",
+      "zh_cn_namespaces_updated": 270,
+      "zh_cn_keys_total_bulk": 8256,
+      "zh_tw_namespaces_updated": 1259,
+      "zh_tw_keys_total_bulk": 256100,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "all_4_tiers_issues": 0,
+        "mainland_term_leak_guard": "PASS (0 leaks)"
+      }
+    },
+    {
+      "batch_id": "Batch 10",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "library/ftb_tm/tm_zh_cn.json",
+        "library/ftb_tm/tm_zh_tw.json"
+      ],
+      "license_and_source": "Scanned 17/17 FTB quest packs via HTTP Range (mediafilez.forgecdn.net) + local ATM10; grew bilingual FtbTranslationMemory to 8329 zh_cn / 8333 zh_tw (+148 curated cross-pack/ATM10 pairs + 241 verified item-grounding/template pairs; ATM10 live coverage -> 91.76% zh_cn & 91.76% zh_tw).",
+      "zh_cn_tm_entries": 8329,
+      "zh_tw_tm_entries": 8333,
+      "qa_gate": {
+        "json_parseable": true,
+        "ftb_format_and_image_tags_preserved": true,
+        "mainland_term_leak_guard": "PASS (0 leaks)",
+        "atm10_live_verified": true
+      }
+    },
+    {
+      "batch_id": "Batch 11",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "packs/tier2_bulk_zh_cn (isolated)",
+        "packs/tier2_bulk_zh_tw (isolated)"
+      ],
+      "license_and_source": "CurseForge low-freq 1-2 pack mods (2126 targets -> 2,805/2,805 CF projects audited! meta_ok=2031, jar_ok=1923, no_lang=535, blockers=203, 1349 ns / 191844 keys) + builtin zh_cn caching + full-universe dual bulk pipeline (0 Gemini quota).",
+      "zh_cn_namespaces_updated": 631,
+      "zh_cn_keys_total_bulk": 15623,
+      "zh_tw_namespaces_updated": 2140,
+      "zh_tw_keys_total_bulk": 346922,
+      "qa_gate": {
+        "json_parseable": true,
+        "key_aligned": true,
+        "placeholder_aligned": true,
+        "all_4_tiers_issues": 0,
+        "mainland_term_leak_guard": "PASS (0 leaks)"
+      }
+    },
+    {
+      "batch_id": "Batch 12",
+      "date": "2026-12-19",
+      "status": "VERIFIED_PASS",
+      "target_tiers": [
+        "All 4 tiers + library/ftb_tm + docs/top50_pack_coverage_proof.md"
+      ],
+      "license_and_source": "Final 50-pack per-pack coverage proof (100% Modrinth 1,670 + 100% CurseForge 2,805 audited; 2456 unique namespaces / 535251 translatable keys), fresh N=300 random sample audit (seed=1200, auto_fmt_errs=0, auto_leak_errs=0), and full redistributable/ARR compliance inventory (2539 local-only restricted files excluded from Git push).",
+      "qa_gate": {
+        "all_4_tiers_issues": 0,
+        "sample_300_auto_fmt_errs": 0,
+        "sample_300_auto_leak_errs": 0,
+        "restricted_files_inventoried": 2539
+      }
+    }
+  ],
+  "upcoming_batches": [
+    {
+      "batch_id": "Batch 3",
+      "focus": "Top-50 剩余高频开源 Mod 精校（neruina 87 双语、armorstatues 21 双语、distanthorizons 24 cn、deeperdarker 42 cn、resourcify 43 cn、fzzy_config 99 tw、bookshelf 192 tw）",
+      "top_zh_cn_targets": [
+        {
+          "namespace": "rechiseledcreate",
+          "pack_count": 4,
+          "missing_cn": 1,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "mcwbridges",
+          "pack_count": 4,
+          "missing_cn": 1,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "justzoom",
+          "pack_count": 4,
+          "missing_cn": 14,
+          "license": "LicenseRef-DSMSLv3.1"
+        },
+        {
+          "namespace": "neruina",
+          "pack_count": 4,
+          "missing_cn": 87,
+          "license": "MIT"
+        },
+        {
+          "namespace": "axiom",
+          "pack_count": 4,
+          "missing_cn": 1203,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "sounds",
+          "pack_count": 3,
+          "missing_cn": 2,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "friendsandfoes",
+          "pack_count": 3,
+          "missing_cn": 19,
+          "license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "namespace": "armorstatues",
+          "pack_count": 3,
+          "missing_cn": 21,
+          "license": "MPL-2.0"
+        },
+        {
+          "namespace": "distanthorizons",
+          "pack_count": 3,
+          "missing_cn": 24,
+          "license": "LGPL-3.0-only"
+        },
+        {
+          "namespace": "flashback",
+          "pack_count": 3,
+          "missing_cn": 33,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "deeperdarker",
+          "pack_count": 3,
+          "missing_cn": 42,
+          "license": "AGPL-3.0-only"
+        },
+        {
+          "namespace": "resourcify",
+          "pack_count": 3,
+          "missing_cn": 43,
+          "license": "LGPL-3.0-only"
+        }
+      ],
+      "top_zh_tw_targets": [
+        {
+          "namespace": "fancymenu",
+          "pack_count": 14,
+          "missing_tw": 5142,
+          "license": "LicenseRef-DSMSLv3.1"
+        },
+        {
+          "namespace": "xaeroworldmap",
+          "pack_count": 13,
+          "missing_tw": 295,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "xaerobetterpvp",
+          "pack_count": 12,
+          "missing_tw": 78,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "xaerominimap",
+          "pack_count": 12,
+          "missing_tw": 626,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "balm",
+          "pack_count": 10,
+          "missing_tw": 36,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "fzzy_config",
+          "pack_count": 10,
+          "missing_tw": 99,
+          "license": "LicenseRef-TDL-M"
+        },
+        {
+          "namespace": "bookshelf",
+          "pack_count": 10,
+          "missing_tw": 192,
+          "license": "LGPL-2.1-only"
+        },
+        {
+          "namespace": "skinlayers3d",
+          "pack_count": 9,
+          "missing_tw": 7,
+          "license": "LicenseRef-tr7zw-Protective-License"
+        },
+        {
+          "namespace": "dynamic_fps",
+          "pack_count": 9,
+          "missing_tw": 14,
+          "license": "MIT"
+        },
+        {
+          "namespace": "jei",
+          "pack_count": 9,
+          "missing_tw": 482,
+          "license": "MIT"
+        },
+        {
+          "namespace": "betterstats",
+          "pack_count": 8,
+          "missing_tw": 2,
+          "license": "LicenseRef-Better-Statistics-Screen-License"
+        },
+        {
+          "namespace": "visuality",
+          "pack_count": 8,
+          "missing_tw": 17,
+          "license": "MIT"
+        },
+        {
+          "namespace": "voicechat",
+          "pack_count": 8,
+          "missing_tw": 22,
+          "license": "LicenseRef-All-Rights-Reserved"
+        },
+        {
+          "namespace": "comforts",
+          "pack_count": 8,
+          "missing_tw": 84,
+          "license": "LGPL-3.0-or-later"
+        },
+        {
+          "namespace": "betteradvancements",
+          "pack_count": 7,
+          "missing_tw": 1,
+          "license": "LicenseRef-Dont-Be-a-Jerk"
+        }
+      ]
+    },
+    {
+      "batch_id": "Batch 4",
+      "focus": "全量拉齐剩余 1,270 个 Modrinth Mod（HTTP Range 抽 en_us/zh_cn/zh_tw）+ 持续分批精校"
+    },
+    {
+      "batch_id": "Batch 5",
+      "focus": "解析 CurseForge 专属 2,723 个 Mod 项目 ID + 修复 #11 Cursed Walking 完整流式下载"
+    },
+    {
+      "batch_id": "Batch 6",
+      "focus": "整合包层文本（FTB Quests / KubeJS / Datapack / Config / ResourcePack）按热门任务包逐包建账与精校"
+    }
+  ],
+  "packs": [
+    {
+      "index": 1,
+      "name": "RLCraft",
+      "slug": "rlcraft",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 1,
+      "cf_downloads": 30832998,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "2.9.3",
+      "selection_reason": "CurseForge #1",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 187,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 2214,
+      "datapack_files": 0,
+      "resourcepack_files": 1,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 2,
+      "name": "All the Mods 10 - ATM10",
+      "slug": "all-the-mods-10",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 2,
+      "cf_downloads": 23599060,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Neoforge",
+      "locked_version": "8.8",
+      "selection_reason": "CurseForge #2",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 498,
+      "ftb_quests_files": 1021,
+      "kubejs_files": 733,
+      "config_files": 243,
+      "datapack_files": 11,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 3,
+      "name": "The Pixelmon Modpack",
+      "slug": "the-pixelmon-modpack",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 3,
+      "cf_downloads": 20252903,
+      "mr_rank": 8,
+      "mr_downloads": 2479441,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Neoforge",
+      "locked_version": "9.4.3",
+      "selection_reason": "CurseForge #3（双平台同步收录，Modrinth #8）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 14,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 551,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 4,
+      "name": "Better MC [FORGE] BMC4",
+      "slug": "better-mc-forge-bmc4",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 4,
+      "cf_downloads": 19455625,
+      "mr_rank": 5,
+      "mr_downloads": 3810433,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Fabric",
+      "locked_version": "v40",
+      "selection_reason": "CurseForge #4（双平台同步收录，Modrinth #5）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 333,
+      "ftb_quests_files": 14,
+      "kubejs_files": 0,
+      "config_files": 471,
+      "datapack_files": 52,
+      "resourcepack_files": 6,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 5,
+      "name": "All the Mods 9 - ATM9",
+      "slug": "all-the-mods-9",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 5,
+      "cf_downloads": 13725265,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Forge",
+      "locked_version": "1.1.1",
+      "selection_reason": "CurseForge #5",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 435,
+      "ftb_quests_files": 145,
+      "kubejs_files": 155,
+      "config_files": 159,
+      "datapack_files": 2,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 6,
+      "name": "Prominence™ II: Hasturian Era",
+      "slug": "prominence-2-hasturian-era",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 6,
+      "cf_downloads": 13634351,
+      "mr_rank": 10,
+      "mr_downloads": 2278670,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Fabric",
+      "locked_version": "v4.2.0",
+      "selection_reason": "CurseForge #6（双平台同步收录，Modrinth #10）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 466,
+      "ftb_quests_files": 96,
+      "kubejs_files": 0,
+      "config_files": 1198,
+      "datapack_files": 60,
+      "resourcepack_files": 51,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 7,
+      "name": "SkyFactory 4",
+      "slug": "skyfactory-4",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 7,
+      "cf_downloads": 14318050,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "4.2.4",
+      "selection_reason": "CurseForge #7",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 202,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 989,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 8,
+      "name": "DawnCraft - Echoes of Legends",
+      "slug": "dawn-craft",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 8,
+      "cf_downloads": 10658699,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.18.2",
+      "loader": "Forge",
+      "locked_version": "2.0.14",
+      "selection_reason": "CurseForge #8",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 305,
+      "ftb_quests_files": 17,
+      "kubejs_files": 0,
+      "config_files": 589,
+      "datapack_files": 33,
+      "resourcepack_files": 8,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 9,
+      "name": "DeceasedCraft - Urban Zombie Apocalypse",
+      "slug": "deceasedcraft",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 9,
+      "cf_downloads": 10510773,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Forge",
+      "locked_version": "5.11.22",
+      "selection_reason": "CurseForge #9",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 433,
+      "ftb_quests_files": 66,
+      "kubejs_files": 239,
+      "config_files": 2081,
+      "datapack_files": 23,
+      "resourcepack_files": 2,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 10,
+      "name": "All the Mods 8 - ATM8",
+      "slug": "all-the-mods-8",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 10,
+      "cf_downloads": 9324678,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.19.2",
+      "loader": "Forge",
+      "locked_version": "1.1.0",
+      "selection_reason": "CurseForge #10",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 381,
+      "ftb_quests_files": 81,
+      "kubejs_files": 96,
+      "config_files": 163,
+      "datapack_files": 4,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 11,
+      "name": "Cursed Walking - A Modern Zombie Apocalypse",
+      "slug": "cursed-walking-a-modern-zombie-apocalypse",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 11,
+      "cf_downloads": 8980431,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Forge",
+      "locked_version": "v3.3 (patch)",
+      "selection_reason": "CurseForge #11",
+      "inventory_status": "ok_cf_manifest_stream",
+      "mods_count": 245,
+      "ftb_quests_files": 17,
+      "kubejs_files": 81,
+      "config_files": 2210,
+      "datapack_files": 42,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 12,
+      "name": "Fabulously Optimized",
+      "slug": "fabulously-optimized",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 12,
+      "cf_downloads": 8367103,
+      "mr_rank": 1,
+      "mr_downloads": 20249169,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.3",
+      "loader": "Fabric",
+      "locked_version": "15.0.0",
+      "selection_reason": "CurseForge #12（双平台同步收录，Modrinth #1）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 48,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 48,
+      "datapack_files": 0,
+      "resourcepack_files": 1,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 13,
+      "name": "Roguelike Adventures and Dungeons",
+      "slug": "roguelike-adventures-and-dungeons",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 14,
+      "cf_downloads": 7668982,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "1.56",
+      "selection_reason": "CurseForge #14",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 249,
+      "ftb_quests_files": 2721,
+      "kubejs_files": 0,
+      "config_files": 1521,
+      "datapack_files": 0,
+      "resourcepack_files": 16,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 14,
+      "name": "SevTech: Ages",
+      "slug": "sevtech-ages",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 15,
+      "cf_downloads": 7230282,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "3.2.3",
+      "selection_reason": "CurseForge #15",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 254,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 757,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 15,
+      "name": "FTB Presents SkyFactory 3",
+      "slug": "ftb-presents-skyfactory-3",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 16,
+      "cf_downloads": 6838269,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.10.2",
+      "loader": "Forge",
+      "locked_version": "3.0.22",
+      "selection_reason": "CurseForge #16",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 185,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 308,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 16,
+      "name": "All the Mods 6 - ATM6",
+      "slug": "all-the-mods-6",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 17,
+      "cf_downloads": 6485035,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.16.5",
+      "loader": "Forge",
+      "locked_version": "1.9.2",
+      "selection_reason": "CurseForge #17",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 367,
+      "ftb_quests_files": 31,
+      "kubejs_files": 88,
+      "config_files": 410,
+      "datapack_files": 3,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 17,
+      "name": "Cave Horror Project 1 - Best Horror Modpack with Quests!",
+      "slug": "cave-horror-project",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 18,
+      "cf_downloads": 6300370,
+      "mr_rank": 13,
+      "mr_downloads": 1981197,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Forge",
+      "locked_version": "v3.6.2-m",
+      "selection_reason": "CurseForge #18（双平台同步收录，Modrinth #13）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 164,
+      "ftb_quests_files": 18,
+      "kubejs_files": 14,
+      "config_files": 400,
+      "datapack_files": 0,
+      "resourcepack_files": 2,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 18,
+      "name": "Vault Hunters Third Edition",
+      "slug": "vault-hunters-1-18-2",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 19,
+      "cf_downloads": 5973948,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.18.2",
+      "loader": "Forge",
+      "locked_version": "3.22.3",
+      "selection_reason": "CurseForge #19",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 163,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 3545,
+      "datapack_files": 4,
+      "resourcepack_files": 3,
+      "patchouli_files": 62,
+      "blocker": ""
+    },
+    {
+      "index": 19,
+      "name": "FTB Infinity Evolved",
+      "slug": "ftb-infinity-evolved",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 21,
+      "cf_downloads": 5733090,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.7.10",
+      "loader": "Forge",
+      "locked_version": "3.1.0",
+      "selection_reason": "CurseForge #21",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 132,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 393,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 20,
+      "name": "COBBLEVERSE - Pokemon Adventure [Cobblemon]",
+      "slug": "cobbleverse-cobblemon",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 22,
+      "cf_downloads": 5798056,
+      "mr_rank": 4,
+      "mr_downloads": 7635243,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Fabric",
+      "locked_version": "1.8.1",
+      "selection_reason": "CurseForge #22（双平台同步收录，Modrinth #4）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 137,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 218,
+      "datapack_files": 9,
+      "resourcepack_files": 13,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 21,
+      "name": "Cisco's Fantasy Medieval RPG [Ultimate]",
+      "slug": "ciscos-adventure-rpg-ultimate",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 23,
+      "cf_downloads": 5289091,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.19.2",
+      "loader": "Forge",
+      "locked_version": "V9A",
+      "selection_reason": "CurseForge #23",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 301,
+      "ftb_quests_files": 34,
+      "kubejs_files": 5,
+      "config_files": 891,
+      "datapack_files": 269,
+      "resourcepack_files": 64,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 22,
+      "name": "StoneBlock",
+      "slug": "stoneblock",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 24,
+      "cf_downloads": 4992996,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "1.0.38",
+      "selection_reason": "CurseForge #24",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 216,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 508,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 23,
+      "name": "MC  Eternal",
+      "slug": "minecraft-eternal",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 25,
+      "cf_downloads": 4869538,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "1.6.2.3",
+      "selection_reason": "CurseForge #25",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 339,
+      "ftb_quests_files": 3126,
+      "kubejs_files": 0,
+      "config_files": 2217,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 24,
+      "name": "Roguelike Adventures and Dungeons 2",
+      "slug": "roguelike-adventures-and-dungeons-2",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 26,
+      "cf_downloads": 4827685,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.16.5",
+      "loader": "Forge",
+      "locked_version": "1.18",
+      "selection_reason": "CurseForge #26",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 291,
+      "ftb_quests_files": 128,
+      "kubejs_files": 12,
+      "config_files": 951,
+      "datapack_files": 991,
+      "resourcepack_files": 461,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 25,
+      "name": "Mustard Virus by Forge Labs",
+      "slug": "zombie-apocalypse-slow-zombies-by-forge-labs",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 27,
+      "cf_downloads": 4728091,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "2.1",
+      "selection_reason": "CurseForge #27",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 34,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 192,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 26,
+      "name": "Crazy Craft Updated",
+      "slug": "crazy-craft-updated",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 28,
+      "cf_downloads": 4546031,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.16.5",
+      "loader": "Forge",
+      "locked_version": "0.13.5",
+      "selection_reason": "CurseForge #28",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 335,
+      "ftb_quests_files": 11,
+      "kubejs_files": 13,
+      "config_files": 1751,
+      "datapack_files": 5,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 27,
+      "name": "Immersed With Shaders",
+      "slug": "immersed-with-shaders",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 29,
+      "cf_downloads": 4527867,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.4",
+      "loader": "Fabric",
+      "locked_version": "v1",
+      "selection_reason": "CurseForge #29",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 69,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 72,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 28,
+      "name": "Medieval MC [FABRIC] MMC1",
+      "slug": "medieval-mc-fabric-mmc1",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 30,
+      "cf_downloads": 4402300,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.19.2",
+      "loader": "Fabric",
+      "locked_version": "v24",
+      "selection_reason": "CurseForge #30",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 403,
+      "ftb_quests_files": 22,
+      "kubejs_files": 0,
+      "config_files": 189,
+      "datapack_files": 130,
+      "resourcepack_files": 9,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 29,
+      "name": "FTB Presents Stoneblock 2",
+      "slug": "ftb-presents-stoneblock-2",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 31,
+      "cf_downloads": 4446942,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.12.2",
+      "loader": "Forge",
+      "locked_version": "1.16.1",
+      "selection_reason": "CurseForge #31",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 225,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 1036,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 30,
+      "name": "All in One [Modded One Block]",
+      "slug": "all-in-one-modded-one-block",
+      "primary_platform": "curseforge",
+      "platforms": [
+        "curseforge"
+      ],
+      "cf_rank": 32,
+      "cf_downloads": 4293723,
+      "mr_rank": null,
+      "mr_downloads": null,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.16.5",
+      "loader": "Forge",
+      "locked_version": "1.5.4",
+      "selection_reason": "CurseForge #32",
+      "inventory_status": "ok_cf_manifest",
+      "mods_count": 113,
+      "ftb_quests_files": 20,
+      "kubejs_files": 14,
+      "config_files": 75,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 31,
+      "name": "Zombie Invade 100 Days",
+      "slug": "zombie-invade-100-days",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 2,
+      "mr_downloads": 15584373,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Forge",
+      "locked_version": "2.3-Fix",
+      "selection_reason": "Modrinth #2",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 143,
+      "ftb_quests_files": 0,
+      "kubejs_files": 4,
+      "config_files": 273,
+      "datapack_files": 0,
+      "resourcepack_files": 1,
+      "patchouli_files": 61,
+      "blocker": ""
+    },
+    {
+      "index": 32,
+      "name": "Cobblemon Official Modpack [Fabric]",
+      "slug": "cobblemon-fabric",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "curseforge",
+        "modrinth"
+      ],
+      "cf_rank": 35,
+      "cf_downloads": 3880667,
+      "mr_rank": 3,
+      "mr_downloads": 11705930,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Fabric",
+      "locked_version": "1.8.4",
+      "selection_reason": "Modrinth #3（同时在 CurseForge #35）",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 75,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 796,
+      "datapack_files": 1629,
+      "resourcepack_files": 1,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 33,
+      "name": "Sodium Plus",
+      "slug": "sodiumplus",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 6,
+      "mr_downloads": 3041053,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.1.2",
+      "loader": "Fabric",
+      "locked_version": "2.3.7-alpha.1",
+      "selection_reason": "Modrinth #6",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 65,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 253,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 34,
+      "name": "Vanilla Perfected",
+      "slug": "vanilla-perfected",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 7,
+      "mr_downloads": 2763937,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.3",
+      "loader": "Fabric",
+      "locked_version": "1.0.0+26.3",
+      "selection_reason": "Modrinth #7",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 78,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 94,
+      "datapack_files": 0,
+      "resourcepack_files": 9,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 35,
+      "name": "SkyBlock Enhanced (Hypixel)",
+      "slug": "skyblock-enhanced",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 11,
+      "mr_downloads": 2163068,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.2",
+      "loader": "Fabric",
+      "locked_version": "5.4.17",
+      "selection_reason": "Modrinth #11",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 68,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 2,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 36,
+      "name": "Slimes Adventure",
+      "slug": "slimes-adventure",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 12,
+      "mr_downloads": 2136506,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Fabric",
+      "locked_version": "1.13.4",
+      "selection_reason": "Modrinth #12",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 125,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 524,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 37,
+      "name": "OptiFabric",
+      "slug": "optifabric-modpack",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 14,
+      "mr_downloads": 1799774,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.3",
+      "loader": "Fabric",
+      "locked_version": "9.0.3",
+      "selection_reason": "Modrinth #14",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 36,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 1,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 38,
+      "name": "FPS Modpack",
+      "slug": "fps",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 15,
+      "mr_downloads": 1767862,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.4",
+      "loader": "Fabric",
+      "locked_version": "3.5",
+      "selection_reason": "Modrinth #15",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 13,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 5,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 39,
+      "name": "Cobblemon Delta",
+      "slug": "cobblemondelta",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 16,
+      "mr_downloads": 1748371,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Fabric",
+      "locked_version": "4.7.2",
+      "selection_reason": "Modrinth #16",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 58,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 0,
+      "datapack_files": 0,
+      "resourcepack_files": 1,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 40,
+      "name": "Fresh & Smooth",
+      "slug": "fresh-smooth",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 17,
+      "mr_downloads": 1639392,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.3",
+      "loader": "Fabric",
+      "locked_version": "3.0.0+26.3",
+      "selection_reason": "Modrinth #17",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 107,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 325,
+      "datapack_files": 0,
+      "resourcepack_files": 61,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 41,
+      "name": "Create+",
+      "slug": "create_plus",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 18,
+      "mr_downloads": 1580873,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.19.2",
+      "loader": "Forge",
+      "locked_version": "5.2.1b",
+      "selection_reason": "Modrinth #18",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 286,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 340,
+      "datapack_files": 67,
+      "resourcepack_files": 7,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 42,
+      "name": "Remarkably Optimized",
+      "slug": "remarkably",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 19,
+      "mr_downloads": 1547829,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.4.1",
+      "loader": "Fabric",
+      "locked_version": "1.15.77",
+      "selection_reason": "Modrinth #19",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 26,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 9,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 43,
+      "name": "Aged",
+      "slug": "aged",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 20,
+      "mr_downloads": 1529126,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.1",
+      "loader": "Fabric",
+      "locked_version": "4.0.3",
+      "selection_reason": "Modrinth #20",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 186,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 63,
+      "datapack_files": 968,
+      "resourcepack_files": 323,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 44,
+      "name": "红石生电优化【Redstone Survival Optimization】",
+      "slug": "rso",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 21,
+      "mr_downloads": 1325604,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.3",
+      "loader": "Fabric",
+      "locked_version": "26.3-4.0",
+      "selection_reason": "Modrinth #21",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 80,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 228,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 45,
+      "name": "Pokemon Elysium",
+      "slug": "pokemon-elysium",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 22,
+      "mr_downloads": 1277696,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Fabric",
+      "locked_version": "1.2.1",
+      "selection_reason": "Modrinth #22",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 171,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 249,
+      "datapack_files": 0,
+      "resourcepack_files": 8,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 46,
+      "name": "Skyblocker Modpack - Hypixel Skyblock",
+      "slug": "skyblocker-modpack",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 23,
+      "mr_downloads": 1170628,
+      "captured_date": "2026-12-19",
+      "mc_version": "26.2",
+      "loader": "Fabric",
+      "locked_version": "3.5.37",
+      "selection_reason": "Modrinth #23",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 34,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 9,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 47,
+      "name": "ArdaCraft",
+      "slug": "ardacraft",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 24,
+      "mr_downloads": 1166091,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Fabric",
+      "locked_version": "27",
+      "selection_reason": "Modrinth #24",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 113,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 273,
+      "datapack_files": 0,
+      "resourcepack_files": 1,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 48,
+      "name": "Hoplite for Lunar Client",
+      "slug": "hoplite-for-lunar-client",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 25,
+      "mr_downloads": 1098079,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.21.11",
+      "loader": "Fabric",
+      "locked_version": "0.1.0",
+      "selection_reason": "Modrinth #25",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 15,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 0,
+      "datapack_files": 0,
+      "resourcepack_files": 0,
+      "patchouli_files": 0,
+      "blocker": ""
+    },
+    {
+      "index": 49,
+      "name": "Landscapes Reimagined Genesis",
+      "slug": "landscapes-reimagined-genesis",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 26,
+      "mr_downloads": 1082667,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.20.1",
+      "loader": "Fabric",
+      "locked_version": "3.3.0",
+      "selection_reason": "Modrinth #26",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 320,
+      "ftb_quests_files": 0,
+      "kubejs_files": 78,
+      "config_files": 1011,
+      "datapack_files": 18,
+      "resourcepack_files": 5,
+      "patchouli_files": 49,
+      "blocker": ""
+    },
+    {
+      "index": 50,
+      "name": "RealisticCraft",
+      "slug": "realisticcraft",
+      "primary_platform": "modrinth",
+      "platforms": [
+        "modrinth"
+      ],
+      "cf_rank": null,
+      "cf_downloads": null,
+      "mr_rank": 27,
+      "mr_downloads": 1010617,
+      "captured_date": "2026-12-19",
+      "mc_version": "1.19",
+      "loader": "Fabric",
+      "locked_version": "1.1.1",
+      "selection_reason": "Modrinth #27",
+      "inventory_status": "ok_mrpack",
+      "mods_count": 58,
+      "ftb_quests_files": 0,
+      "kubejs_files": 0,
+      "config_files": 10,
+      "datapack_files": 0,
+      "resourcepack_files": 1,
+      "patchouli_files": 0,
+      "blocker": ""
+    }
+  ],
+  "blockers": [
+    {
+      "scope": "Modrinth 1,670 全量抽扫中的 220 个抓取失败 Mod",
+      "reason": "主要为无公开直链 URL 的嵌入式 jar 引用、404/500 失效上游或非标准归档；其余 1,450/1,670（86.8%）已成功抽扫，失败项均按 Mod 记入 top50_full_mr_gap_audit.json 的 blocked_mods，未阻塞推进。"
+    },
+    {
+      "scope": "CurseForge 其余 2,472 个低频 Mod 项目（出现 <5 个包，共 2,805 去重项目）与 Top-333 中的 7 个 jar 卡点",
+      "reason": "单条 GET /v1/cf/mods/{id} 已实测 333/333（100%）畅通，Top-333 中 326 个 jar 成功提取，仅 7 个因作者禁分发或 >25MB 跳过；剩余 2,472 个低频 CF Mod 标记为 NOT RUN（待后续批次按频次 2–4 包继续分批拉取）。"
+    },
+    {
+      "scope": "授权受限（All-Rights-Reserved / 非商用）模组边界",
+      "reason": "xaeroworldmap / xaerominimap / xaerobetterpvp / balm / axiom 等标注 LicenseRef-All-Rights-Reserved；fancymenu / drippyloadingscreen 为 DSMSLv3；jade / patchouli / Tier 2 CFPA 为 CC BY-NC-SA。严格分层标注，仅本机/非商用工具索引，绝不公开商用散布。"
+    }
+  ],
+  "library_audit_post_batch2": {
+    "tier1_curated_verified": {
+      "files": 1039,
+      "keys": 91150,
+      "issues": 0
+    },
+    "tier1_curated_zh_tw_verified": {
+      "files": 35,
+      "keys": 531,
+      "issues": 0
+    },
+    "tier2_and_books_last_full_audit_hard_errors": 0,
+    "registry_summary": {
+      "version": "3.0.0",
+      "library_dir": "library",
+      "updated_at": "2026-12-19T18:26:48",
+      "user_custom_namespaces": 0,
+      "user_custom_keys": 0,
+      "user_custom_tw_namespaces": 0,
+      "user_custom_tw_keys": 0,
+      "tier1_namespaces": 1039,
+      "tier1_keys": 91150,
+      "tier1_tw_namespaces": 35,
+      "tier1_tw_keys": 531,
+      "tier2_namespaces": 3669,
+      "tier2_keys": 703892,
+      "total_unique_namespaces": 4307,
+      "verified_books": 5135
+    }
+  },
+  "latest_verified_batch": "Batch 7 (Bulk Pipeline + 300-Sample Audit + Throughput Proof)",
+  "library_current_verified": {
+    "tier1_curated": {
+      "files": 1052,
+      "keys": 91501,
+      "issues": 0
+    },
+    "tier1_curated_zh_tw": {
+      "files": 69,
+      "keys": 1623,
+      "issues": 0
+    },
+    "tier2_cfpa_verified": {
+      "files": 3669,
+      "keys": 703887,
+      "issues": 0
+    },
+    "tier2_bulk_zh_cn": {
+      "files": 222,
+      "keys": 6053,
+      "issues": 0
+    },
+    "tier2_bulk_zh_tw": {
+      "files": 1087,
+      "keys": 198296,
+      "issues": 0
+    },
+    "ftb_tm": {
+      "tm_zh_cn_entries": 59,
+      "tm_zh_tw_entries": 59
+    },
+    "total_book_files": 4232,
+    "total_glossary_files": 3
+  },
+  "pack_overrides_audit": {
+    "atm10_ftb_cn": {
+      "layout": "lang_v21",
+      "entries_total": 9940,
+      "already_zh": 8754,
+      "tm_reusable": 0,
+      "missing_entries": 1186
+    },
+    "atm10_ftb_tw": {
+      "layout": "lang_v21",
+      "entries_total": 9940,
+      "already_zh": 8754,
+      "tm_reusable": 0,
+      "missing_entries": 1186
+    },
+    "atm10_kubejs_lang_cn_total": 1902,
+    "atm10_kubejs_lang_cn_missing": 1768,
+    "atm10_datapack_hardcoded": 1,
+    "vh3_patchouli_missing_cn": 542,
+    "vh3_datapack_hardcoded": 5
+  },
+  "batch7_pipeline_audit": {
+    "metrics": {
+      "pass": 2,
+      "total_wall_sec": 25.63,
+      "tm_build_sec": 4.69,
+      "exact_en_cn_tm_size": 135323,
+      "domain_en_cn_tm_size": 146619,
+      "exact_key_tm_size": 744045,
+      "curated_en_tw_tm_size": 32622,
+      "zh_cn_bulk": {
+        "elapsed_sec": 0.419,
+        "candidates_scanned": 36746,
+        "filled_keys": 6053,
+        "remaining_unmatched": 30693,
+        "qa_rejected": 1,
+        "namespaces_written": 222,
+        "by_method": {
+          "domain_exact_en_tm": 5415,
+          "exact_en_tm": 299,
+          "exact_key_tier12": 337,
+          "dynamic_template": 2
+        },
+        "throughput_keys_per_sec": 14435.2,
+        "throughput_keys_per_hour": 51966572
+      },
+      "zh_tw_bulk": {
+        "elapsed_sec": 15.015,
+        "tw_engine": "opencc_s2twp",
+        "total_missing_scanned": 270545,
+        "generated_keys": 198296,
+        "no_cn_ref_skipped": 71807,
+        "untranslated_en_skipped": 917,
+        "qa_rejected": 442,
+        "mainland_leak_rejected": 0,
+        "namespaces_written": 1087,
+        "by_method": {
+          "en_guided_tw_lexicon+opencc_s2twp": 190829,
+          "exact_en_taiwan_tm": 7467
+        },
+        "throughput_keys_per_sec": 13206.2,
+        "throughput_keys_per_hour": 47542257
+      }
+    },
+    "pass1_audit": {
+      "sample_size": 240,
+      "zh_tw_sample": 180,
+      "zh_cn_sample": 60,
+      "zh_tw_defects": 12,
+      "zh_tw_error_rate_pct": 6.67,
+      "zh_cn_defects": 3,
+      "zh_cn_error_rate_pct": 5.0,
+      "combined_error_rate_pct": 6.25,
+      "format_placeholder_defects": 0,
+      "defect_breakdown": {
+        "taiwan_mc_terminology_mismatch": 5,
+        "opencc_it_overconversion": 2,
+        "variant_or_archaic_char": 3,
+        "cross_domain_1word_tm_collision": 4,
+        "upstream_untranslated_en_passthrough": 1
+      }
+    },
+    "pass2_verification": {
+      "pass1_defects_fixed": "12 / 15 verified fixed in Pass 2 (+2 final polish rules added for 連線->連接 & 防凋靈->防凋零)",
+      "fresh_sample_size": 60,
+      "fresh_zh_tw_defects": 1,
+      "fresh_zh_cn_defects": 0,
+      "fresh_combined_error_rate_pct": 1.67,
+      "format_placeholder_defects": 0
+    }
+  },
+  "ftb_quests_summary": {
+    "packs_scanned": 17,
+    "packs_ok": 17,
+    "tm_zh_cn_entries": 8329,
+    "tm_zh_tw_entries": 8333,
+    "atm10_live_cn": {
+      "entries_total": 9940,
+      "already_zh": 8754,
+      "tm_reusable": 367,
+      "missing_entries": 819,
+      "coverage_pct": 91.76
+    },
+    "atm10_live_tw": {
+      "entries_total": 9940,
+      "already_zh": 8754,
+      "tm_reusable": 367,
+      "missing_entries": 819,
+      "coverage_pct": 91.76
+    }
+  },
+  "compliance_summary": {
+    "tier1_curated": {
+      "redistributable_true": 511,
+      "redistributable_false": 561
+    },
+    "tier1_curated_zh_tw": {
+      "redistributable_true": 65,
+      "redistributable_false": 35
+    },
+    "tier2_bulk_zh_cn": {
+      "redistributable_true": 221,
+      "redistributable_false": 410
+    },
+    "tier2_bulk_zh_tw": {
+      "redistributable_true": 607,
+      "redistributable_false": 1533
+    }
+  }
+}

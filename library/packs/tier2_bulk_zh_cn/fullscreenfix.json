@@ -1,0 +1,11 @@
+{
+  "button.apply": "应用",
+  "button.cancel": "取消",
+  "button.done": "完成",
+  "option.fullscreen": "全屏",
+  "option.fullscreen.off": "关",
+  "option.fullscreenResolution.default": "默认",
+  "value.fullscreenResolution.default": "默认",
+  "value.no": "否",
+  "value.yes": "是"
+}

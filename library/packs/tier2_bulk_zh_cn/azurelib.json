@@ -1,0 +1,11 @@
+{
+  "text.azurelib.screen.color.blue": "蓝：%s",
+  "text.azurelib.screen.color.green": "绿：%s",
+  "text.azurelib.screen.color.red": "红：%s",
+  "text.azurelib.screen.dialog.cancel": "取消",
+  "text.azurelib.screen.dialog.confirm": "确认",
+  "text.azurelib.value.back": "返回",
+  "text.azurelib.value.edit": "编辑",
+  "text.azurelib.value.false": "否",
+  "text.azurelib.value.true": "是"
+}

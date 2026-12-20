@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.smoothboot.option.threadCount": "執行緒數",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap": "引導工作執行緒數",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[0]": "注意：已知增加此值會降低效能。",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[1]": "最好保持為 1。",
+  "text.autoconfig.smoothboot.option.threadCount.main": "主工作執行緒數",
+  "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[0]": "此值會顯著影響載入時間。",
+  "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[1]": "也可能會影響遊戲內效能。",
+  "text.autoconfig.smoothboot.option.threadPriority": "執行緒優先順序",
+  "text.autoconfig.smoothboot.option.threadPriority.bootstrap": "引導工作執行緒優先順序",
+  "text.autoconfig.smoothboot.option.threadPriority.game": "遊戲執行緒優先順序",
+  "text.autoconfig.smoothboot.option.threadPriority.integratedServer": "內建伺服器端執行緒優先順序",
+  "text.autoconfig.smoothboot.option.threadPriority.io": "IO 工作執行緒優先順序",
+  "text.autoconfig.smoothboot.option.threadPriority.main": "主工作執行緒優先順序",
+  "text.autoconfig.smoothboot.title": "ThreadTweak"
+}

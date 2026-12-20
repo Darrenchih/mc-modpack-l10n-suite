@@ -1,0 +1,23 @@
+{
+  "advancements.creepydecorations.broken_doll.desc": "合成一個破損玩偶",
+  "advancements.creepydecorations.broken_doll.title": "遺落的童年",
+  "advancements.creepydecorations.emerging_hand.desc": "合成一隻破土之手",
+  "advancements.creepydecorations.emerging_hand.title": "墳墓挖得不夠深",
+  "advancements.creepydecorations.haunted_pumpkin.desc": "合成一個鬧鬼南瓜",
+  "advancements.creepydecorations.haunted_pumpkin.title": "仍在發光",
+  "advancements.creepydecorations.leg_shackle.desc": "合成一副腳鐐",
+  "advancements.creepydecorations.leg_shackle.title": "無處可逃",
+  "advancements.creepydecorations.mossy_gravestone.desc": "合成一塊佈滿苔蘚的墓碑",
+  "advancements.creepydecorations.mossy_gravestone.title": "荒草蔓生的記憶",
+  "advancements.creepydecorations.root.desc": "獻給陰森之地的扭曲裝飾。",
+  "advancements.creepydecorations.root.title": "駭人的裝飾",
+  "advancements.creepydecorations.wooden_cross.desc": "合成一個陳舊木十字架",
+  "advancements.creepydecorations.wooden_cross.title": "腐朽中的信仰",
+  "block.creepydecorations.broken_doll": "破損的娃娃",
+  "block.creepydecorations.emerging_hand": "浮現的手",
+  "block.creepydecorations.haunted_pumpkin": "滿面愁容的南瓜",
+  "block.creepydecorations.leg_shackle": "腿部鎖鏈",
+  "block.creepydecorations.mossy_gravestone": "長滿青苔的墓碑",
+  "block.creepydecorations.wooden_cross": "古老的十字架",
+  "creativetab.creepydecorations.creepy_decorations_creative_tab": "駭人的裝飾"
+}

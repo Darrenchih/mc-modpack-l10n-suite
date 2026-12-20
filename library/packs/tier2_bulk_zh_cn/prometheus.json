@@ -1,0 +1,21 @@
+{
+  "dimension.minecraft.overworld": "主世界",
+  "dimension.minecraft.the_end": "末地",
+  "dimension.minecraft.the_nether": "下界",
+  "option.prometheus.cosmetics/v1": "装饰品、模板&装备",
+  "option.prometheus.permissions": "权限",
+  "option.prometheus.teleport/v1": "传送",
+  "prometheus.heading.name.recording": "录制中",
+  "prometheus.options.permissions.title": "权限",
+  "prometheus.ui.add": "添加",
+  "prometheus.ui.back": "返回",
+  "prometheus.ui.edit": "编辑",
+  "prometheus.ui.move_down": "下移",
+  "prometheus.ui.move_up": "上移",
+  "prometheus.ui.next": "下一页",
+  "prometheus.ui.prev": "上一页",
+  "prometheus.ui.remove": "移除",
+  "prometheus.ui.save": "保存",
+  "prometheus.ui.undo": "撤销",
+  "rei.prometheus.prometheus.tooltip": "归家"
+}

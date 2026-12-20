@@ -1,0 +1,12 @@
+{
+  "Use /locate structure betterwitchhuts:witch_hut instead!": "請改用 /locate structure betterwitchhuts:witch_hut！",
+  "text.autoconfig.betterwitchhuts-fabric-1_20.option.general.disableVanillaWitchHuts": "停用原版女巫小屋",
+  "text.autoconfig.betterwitchhuts-fabric-1_20.option.general.disableVanillaWitchHuts.@Tooltip": "是否應停用原版女巫小屋。",
+  "text.autoconfig.betterwitchhuts-fabric-1_20.title": "YUNG 的更好女巫小屋",
+  "text.autoconfig.betterwitchhuts-fabric-1_21.option.general.disableVanillaWitchHuts": "停用原版女巫小屋",
+  "text.autoconfig.betterwitchhuts-fabric-1_21.option.general.disableVanillaWitchHuts.@Tooltip": "是否應停用原版女巫小屋。",
+  "text.autoconfig.betterwitchhuts-fabric-1_21.title": "YUNG 的更好女巫小屋",
+  "text.autoconfig.betterwitchhuts-fabric-26_1.option.general.disableVanillaWitchHuts": "停用原版女巫小屋",
+  "text.autoconfig.betterwitchhuts-fabric-26_1.option.general.disableVanillaWitchHuts.@Tooltip": "是否應停用原版女巫小屋。",
+  "text.autoconfig.betterwitchhuts-fabric-26_1.title": "YUNG 的更好女巫小屋"
+}

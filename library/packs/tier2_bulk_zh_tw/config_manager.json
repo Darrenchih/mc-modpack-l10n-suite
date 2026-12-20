@@ -1,0 +1,12 @@
+{
+  "config_manager.close": "關閉",
+  "config_manager.confirmation": "你確定嗎？",
+  "config_manager.error": "發生錯誤",
+  "config_manager.reset_config": "重置模組包設定",
+  "config_manager.success": "重啟你的遊戲",
+  "config_manager.title": "管理模組包設定",
+  "config_manager.update_config": "更新模組包設定",
+  "config_manager.warning.game_restart": "你需要重啟遊戲",
+  "config_manager.warning.lose_all_config": "§c§l你當前的所有設定都將被刪除，並完全替換為模組包的預設設定§r\\n",
+  "config_manager.warning.lose_some_config": "§e你的部分設定將被替換為模組包的預設設定。§l你當前的設定可能會被部分覆蓋§r\\n"
+}

@@ -1,0 +1,10 @@
+{
+  "block.voidz.infested_void_stone": "被蠹魚寄生的虛空石",
+  "block.voidz.item_group": "虛空之境（VoidZ）",
+  "block.voidz.void_portal": "虛空傳送門",
+  "block.voidz.void_stone": "虛空石",
+  "death.attack.infested": "%1$s 被虛空吞噬了",
+  "text.autoconfig.voidz.option.allow_boss_respawn": "允許頭目重生",
+  "text.autoconfig.voidz.option.boss_respawn_time": "頭目重生冷卻時間",
+  "text.autoconfig.voidz.title": "VoidZ 設定"
+}

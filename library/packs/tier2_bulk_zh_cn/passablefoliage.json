@@ -1,0 +1,8 @@
+{
+  "fml.menu.mods.info.description.passablefoliage": "移除树叶的碰撞箱。",
+  "passablefoliage.config.fallDamageMultiplier": "摔落伤害系数",
+  "passablefoliage.config.modules": "模块",
+  "passablefoliage.config.modules.enchantment": "魔咒",
+  "passablefoliage.config.sounds": "Sounds",
+  "passablefoliage.config.sounds.volume": "音量"
+}

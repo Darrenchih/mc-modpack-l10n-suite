@@ -1,0 +1,14 @@
+{
+  "candlelight.configuration.effects": "效果",
+  "candlelight.configuration.food": "食物",
+  "candlelight.configuration.misc": "杂项",
+  "hud.candlelight.side_table.off": "关",
+  "hud.candlelight.side_table.on": "开",
+  "hud.candlelight.table_set.glass": "玻璃",
+  "text.autoconfig.candlelight.option.effects": "效果",
+  "text.autoconfig.candlelight.option.effects.completionistBannerEffect.bannerEffectRadius": "半径",
+  "text.autoconfig.candlelight.option.effects.goldRingEffect": "金环",
+  "text.autoconfig.candlelight.option.infoTooltips.showSideTableInfo": "抽屉桌",
+  "text.autoconfig.candlelight.option.misc": "杂项",
+  "tooltip.candlelight.banner.thankyou_2": "当放置时"
+}

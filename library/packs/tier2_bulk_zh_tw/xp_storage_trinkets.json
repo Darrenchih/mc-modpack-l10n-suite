@@ -1,0 +1,13 @@
+{
+  "item.xp_storage_trinkets.cristalis_lazuli": "紫晶化青金石",
+  "item.xp_storage_trinkets.xp_conduit": "經驗導環",
+  "item.xp_storage_trinkets.xp_saver": "經驗護身符",
+  "itemGroup.xp_storage_trinkets.trinkets": "經驗儲存：飾品",
+  "text.autoconfig.xp_storage_trinkets.option.xpConduitAllowed": "啟用經驗導環",
+  "text.autoconfig.xp_storage_trinkets.option.xpConduitMaxDamage": "經驗導環耐久度",
+  "text.autoconfig.xp_storage_trinkets.option.xpConduitTransfer": "經驗導環傳輸量（%）",
+  "text.autoconfig.xp_storage_trinkets.option.xpSaverAllowed": "啟用經驗護身符",
+  "text.autoconfig.xp_storage_trinkets.option.xpSaverMaxDamage": "經驗護身符耐久度",
+  "text.autoconfig.xp_storage_trinkets.option.xpSaverTransfer": "經驗護身符傳輸量（%）",
+  "text.autoconfig.xp_storage_trinkets.title": "經驗儲存：飾品設定"
+}

@@ -23,7 +23,9 @@ SHIELD_RE = re.compile(
     r"|\$\([^)]*\)"
     r"|(?<!\d)%(?:\d+\$)?[-+#0,]*\d*(?:\.\d+)?[sdifoxXegGaAbhHcCn%]"
     r"|\$?\{[A-Za-z0-9_.\-:]+\}"
-    r"|[&§][0-9a-fk-orx])",
+    r"|<\/?[a-zA-Z][a-zA-Z0-9_:#\- ]*>"
+    r"|https?://\S+"
+    r"|[&§][0-9a-fk-orxyz])",
     re.IGNORECASE,
 )
 
@@ -376,6 +378,47 @@ class TaiwanTraditionalConverter:
             converted = converted.replace(f"\uE000{idx}\uE001", tok)
 
         return converted
+
+    def convert_with_en(self, en_us: str, zh_cn: str) -> str:
+        """en_us-guided Taiwan localization: uses English source context to disambiguate Minecraft/mod terms
+        (e.g. Chest -> 儲物箱 vs Chestplate -> 胸甲, Texture Pack -> 材質包 vs Resource Pack -> 資源包,
+        Silk Touch -> 絲綢之觸, Block -> 方塊) on top of official Taiwan MC lexicon + OpenCC s2twp."""
+        if not isinstance(zh_cn, str) or not zh_cn:
+            return zh_cn
+        en_low = (en_us or "").lower()
+        pre_cn = zh_cn
+
+        # Context-aware disambiguation BEFORE phrase & OpenCC pass
+        if "texture pack" in en_low and "resource pack" not in en_low:
+            pre_cn = pre_cn.replace("材质包", "\uE010材質包\uE011")
+        if ("chest" in en_low and "chestplate" not in en_low and "mimic" not in en_low
+                and "treasure" not in en_low and "箱子" in pre_cn):
+            pre_cn = pre_cn.replace("箱子", "儲物箱")
+        if "slab" in en_low and "台阶" in pre_cn:
+            pre_cn = pre_cn.replace("台阶", "半磚")
+        if "stairs" in en_low:
+            if "台阶" in pre_cn:
+                pre_cn = pre_cn.replace("台阶", "階梯")
+            if "楼梯" in pre_cn:
+                pre_cn = pre_cn.replace("楼梯", "階梯")
+        if "silk touch" in en_low and "精准采集" in pre_cn:
+            pre_cn = pre_cn.replace("精准采集", "絲綢之觸")
+        if "ender chest" in en_low and "末影箱" in pre_cn:
+            pre_cn = pre_cn.replace("末影箱", "終界箱")
+        if "connect" in en_low and any(w in en_low for w in ("glass", "block", "pipe", "cable", "rail", "fence", "texture", "pane")):
+            pre_cn = pre_cn.replace("连接", "\uE012")
+
+        out = self.convert(pre_cn)
+        out = out.replace("\uE010", "").replace("\uE011", "").replace("\uE012", "連接")
+
+        # Post-guard: avoid OpenCC general IT over-conversion on MC-specific nouns
+        if "storage cell" in en_low or "item cell" in en_low or "fluid cell" in en_low:
+            out = out.replace("記憶卡", "儲存元件")
+        if "ram" not in en_low and "memory" not in en_low and "記憶卡" in out:
+            out = out.replace("記憶卡", "儲存元件")
+        if "registry" in en_low and "登錄檔" in out:
+            out = out.replace("登錄檔", "註冊表")
+        return out
 
     def convert_dict(self, mapping: dict[str, str]) -> dict[str, str]:
         return {k: self.convert(v) if isinstance(v, str) else v for k, v in mapping.items()}

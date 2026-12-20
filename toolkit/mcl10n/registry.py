@@ -123,7 +123,10 @@ class VerifiedModRegistry:
             self.user_dir = os.path.join(self.registry_dir, "packs", "user_custom")
             self.user_tw_dir = os.path.join(self.registry_dir, "packs", "user_custom_zh_tw")
             self.tier1_dir = os.path.join(self.registry_dir, "packs", "tier1_curated")
+            self.tier1_tw_dir = os.path.join(self.registry_dir, "packs", "tier1_curated_zh_tw")
             self.tier2_dir = os.path.join(self.registry_dir, "packs", "tier2_cfpa_verified")
+            self.tier2_bulk_cn_dir = os.path.join(self.registry_dir, "packs", "tier2_bulk_zh_cn")
+            self.tier2_bulk_tw_dir = os.path.join(self.registry_dir, "packs", "tier2_bulk_zh_tw")
             self.books_dir = os.path.join(self.registry_dir, "books")
             self.glossaries_dir = os.path.join(self.registry_dir, "glossaries")
         else:
@@ -131,7 +134,10 @@ class VerifiedModRegistry:
             self.user_dir = os.path.join(self.registry_dir, "user_custom")
             self.user_tw_dir = os.path.join(self.registry_dir, "user_custom_zh_tw")
             self.tier1_dir = os.path.join(self.registry_dir, "tier1_curated")
+            self.tier1_tw_dir = os.path.join(self.registry_dir, "tier1_curated_zh_tw")
             self.tier2_dir = os.path.join(self.registry_dir, "tier2_cfpa_verified")
+            self.tier2_bulk_cn_dir = os.path.join(self.registry_dir, "tier2_bulk_zh_cn")
+            self.tier2_bulk_tw_dir = os.path.join(self.registry_dir, "tier2_bulk_zh_tw")
             self.books_dir = os.path.join(self.registry_dir, "verified_books")
             self.glossaries_dir = os.path.join(TOOLKIT_ROOT, "glossaries")
 
@@ -159,6 +165,15 @@ class VerifiedModRegistry:
                 data["tiers"].setdefault(
                     "user_custom_zh_tw", {"label": "用户自定义 / 个人 AI 繁中扩展库 (台灣正體最高优先级)", "path": "packs/user_custom_zh_tw", "namespaces": {}}
                 )
+                data["tiers"].setdefault(
+                    "tier1_curated_zh_tw", {"label": "精校已验证台灣正體模组库 (Tier 1 zh_tw)", "path": "packs/tier1_curated_zh_tw", "namespaces": {}}
+                )
+                data["tiers"].setdefault(
+                    "tier2_bulk_zh_cn", {"label": "批量填补简中扩展库 (Tier 2 Bulk zh_cn)", "path": "packs/tier2_bulk_zh_cn", "namespaces": {}}
+                )
+                data["tiers"].setdefault(
+                    "tier2_bulk_zh_tw", {"label": "批量术语在地化台灣正體库 (Tier 2 Bulk zh_tw)", "path": "packs/tier2_bulk_zh_tw", "namespaces": {}}
+                )
                 return data
             except Exception:
                 pass
@@ -166,12 +181,15 @@ class VerifiedModRegistry:
             "schema_version": "3.4.0",
             "library_name": os.path.basename(self.registry_dir) or "mc-l10n-library",
             "updated_at": "",
-            "priority_order": ["user_custom_zh_tw", "user_custom", "tier1_curated", "tier2_cfpa_verified"],
+            "priority_order": ["user_custom_zh_tw", "user_custom", "tier1_curated_zh_tw", "tier1_curated", "tier2_cfpa_verified"],
             "tiers": {
                 "user_custom": {"label": "用户自定义 / 个人 AI 扩展库 (最高优先级)", "path": "packs/user_custom", "namespaces": {}},
                 "user_custom_zh_tw": {"label": "用户自定义 / 个人 AI 繁中扩展库 (台灣正體最高优先级)", "path": "packs/user_custom_zh_tw", "namespaces": {}},
                 "tier1_curated": {"label": "精校已验证模组库 (Tier 1)", "path": "packs/tier1_curated", "namespaces": {}},
+                "tier1_curated_zh_tw": {"label": "精校已验证台灣正體模组库 (Tier 1 zh_tw)", "path": "packs/tier1_curated_zh_tw", "namespaces": {}},
                 "tier2_cfpa_verified": {"label": "CFPA 社区已验证扩展库 (Tier 2)", "path": "packs/tier2_cfpa_verified", "namespaces": {}},
+                "tier2_bulk_zh_cn": {"label": "批量填补简中扩展库 (Tier 2 Bulk zh_cn)", "path": "packs/tier2_bulk_zh_cn", "namespaces": {}},
+                "tier2_bulk_zh_tw": {"label": "批量术语在地化台灣正體库 (Tier 2 Bulk zh_tw)", "path": "packs/tier2_bulk_zh_tw", "namespaces": {}},
             },
             "books_count": 0,
         }
@@ -211,9 +229,14 @@ class VerifiedModRegistry:
         if mode == "user_only":
             return u_set
         t1 = set(tiers.get("tier1_curated", {}).get("namespaces", {}).keys())
+        if loc == "zh_tw":
+            t1 |= set(tiers.get("tier1_curated_zh_tw", {}).get("namespaces", {}).keys())
         if mode == "tier1_only":
             return u_set | t1
         t2 = set(tiers.get("tier2_cfpa_verified", {}).get("namespaces", {}).keys())
+        t2 |= set(tiers.get("tier2_bulk_zh_cn", {}).get("namespaces", {}).keys())
+        if loc == "zh_tw":
+            t2 |= set(tiers.get("tier2_bulk_zh_tw", {}).get("namespaces", {}).keys())
         return u_set | t1 | t2
 
     def load_namespace_translations(
@@ -230,6 +253,10 @@ class VerifiedModRegistry:
         loc = normalize_locale(target_locale)
         merged: dict[str, str] = {}
         if mode == "all_verified":
+            p2b = os.path.join(self.tier2_bulk_cn_dir, f"{ns}.json")
+            if os.path.isfile(p2b):
+                with open(p2b, "r", encoding="utf-8") as f:
+                    merged.update(json.load(f))
             p2 = os.path.join(self.tier2_dir, f"{ns}.json")
             if os.path.isfile(p2):
                 with open(p2, "r", encoding="utf-8") as f:
@@ -247,6 +274,16 @@ class VerifiedModRegistry:
         if loc == "zh_tw":
             tw_conv = self.get_tw_converter()
             merged = tw_conv.convert_dict(merged)
+            if mode == "all_verified":
+                p2tw = os.path.join(self.tier2_bulk_tw_dir, f"{ns}.json")
+                if os.path.isfile(p2tw):
+                    with open(p2tw, "r", encoding="utf-8") as f:
+                        merged.update(json.load(f))
+            if mode in ("tier1_only", "all_verified"):
+                p1tw = os.path.join(self.tier1_tw_dir, f"{ns}.json")
+                if os.path.isfile(p1tw):
+                    with open(p1tw, "r", encoding="utf-8") as f:
+                        merged.update(json.load(f))
             ptw = os.path.join(self.user_tw_dir, f"{ns}.json")
             if os.path.isfile(ptw):
                 with open(ptw, "r", encoding="utf-8") as f:
@@ -347,10 +384,20 @@ class VerifiedModRegistry:
         target_tier: str = "tier1_curated",
         source_pack: str = "Curated",
         mc_version: str = "1.20.1/1.21.1",
+        license_note: str = "MIT / Curated Original",
+        preserve_existing: bool = False,
         extra_books_zip: str | None = None,
     ) -> dict[str, Any]:
-        """Import a directory of curated per-namespace zh_cn JSON files into tier1_curated or user_custom."""
-        dst_dir = self.user_dir if target_tier == "user_custom" else self.tier1_dir
+        """Import curated per-namespace JSON files into tier1_curated, tier1_curated_zh_tw, user_custom, or user_custom_zh_tw."""
+        tier_dirs = {
+            "user_custom": self.user_dir,
+            "user_custom_zh_tw": self.user_tw_dir,
+            "tier1_curated": self.tier1_dir,
+            "tier1_curated_zh_tw": self.tier1_tw_dir,
+            "tier2_bulk_zh_cn": self.tier2_bulk_cn_dir,
+            "tier2_bulk_zh_tw": self.tier2_bulk_tw_dir,
+        }
+        dst_dir = tier_dirs.get(target_tier, self.tier1_dir)
         os.makedirs(dst_dir, exist_ok=True)
         tier_meta = self.index.setdefault("tiers", {}).setdefault(
             target_tier, {"label": target_tier, "path": f"packs/{target_tier}", "namespaces": {}}
@@ -374,13 +421,20 @@ class VerifiedModRegistry:
             if os.path.isfile(dst):
                 with open(dst, "r", encoding="utf-8") as ef:
                     existing = json.load(ef)
-            existing.update(clean)
-            with open(dst, "w", encoding="utf-8") as f:
+            if preserve_existing:
+                for k, v in clean.items():
+                    if k not in existing:
+                        existing[k] = v
+            else:
+                existing.update(clean)
+            with open(dst, "w", encoding="utf-8", newline="\n") as f:
                 json.dump(existing, f, ensure_ascii=False, indent=2, sort_keys=True)
+                f.write("\n")
             tier_meta[ns] = {
                 "keys": len(existing),
                 "mc_version": mc_version,
                 "source": source_pack,
+                "license": license_note,
                 "status": "VERIFIED_PASS",
             }
             added_ns += 1
@@ -633,6 +687,7 @@ class VerifiedModRegistry:
         tiers = self.index.get("tiers", {})
         utw_set = set(tiers.get("user_custom_zh_tw", {}).get("namespaces", {}).keys())
         u_set = set(tiers.get("user_custom", {}).get("namespaces", {}).keys())
+        t1tw_set = set(tiers.get("tier1_curated_zh_tw", {}).get("namespaces", {}).keys())
         t1_set = set(tiers.get("tier1_curated", {}).get("namespaces", {}).keys())
 
         # Optional: compile dynamic numeric-variable regex templates from verified pairs in this scan
@@ -705,6 +760,8 @@ class VerifiedModRegistry:
                     tier_label = "用户/AI自定义繁中"
                 elif ns in u_set:
                     tier_label = "用户/AI自定义" if loc == "zh_cn" else "用户/AI自定义→台湾正体"
+                elif loc == "zh_tw" and ns in t1tw_set:
+                    tier_label = "Tier 1 精校繁中"
                 elif ns in t1_set:
                     tier_label = "Tier 1 精校" if loc == "zh_cn" else "Tier 1 精校→台湾正体"
                 elif ns in allowed:
@@ -791,8 +848,11 @@ class VerifiedModRegistry:
         u = tiers.get("user_custom", {}).get("namespaces", {})
         utw = tiers.get("user_custom_zh_tw", {}).get("namespaces", {})
         t1 = tiers.get("tier1_curated", {}).get("namespaces", {})
+        t1tw = tiers.get("tier1_curated_zh_tw", {}).get("namespaces", {})
         t2 = tiers.get("tier2_cfpa_verified", {}).get("namespaces", {})
-        union = set(u.keys()) | set(utw.keys()) | set(t1.keys()) | set(t2.keys())
+        t2b_cn = tiers.get("tier2_bulk_zh_cn", {}).get("namespaces", {})
+        t2b_tw = tiers.get("tier2_bulk_zh_tw", {}).get("namespaces", {})
+        union = set(u.keys()) | set(utw.keys()) | set(t1.keys()) | set(t1tw.keys()) | set(t2.keys()) | set(t2b_cn.keys()) | set(t2b_tw.keys())
         return {
             "version": self.index.get("schema_version", "3.4.0"),
             "library_dir": self.registry_dir,
@@ -803,8 +863,14 @@ class VerifiedModRegistry:
             "user_custom_tw_keys": sum(int(v.get("keys", 0)) for v in utw.values()),
             "tier1_namespaces": len(t1),
             "tier1_keys": sum(int(v.get("keys", 0)) for v in t1.values()),
+            "tier1_tw_namespaces": len(t1tw),
+            "tier1_tw_keys": sum(int(v.get("keys", 0)) for v in t1tw.values()),
             "tier2_namespaces": len(t2),
             "tier2_keys": sum(int(v.get("keys", 0)) for v in t2.values()),
+            "tier2_bulk_cn_namespaces": len(t2b_cn),
+            "tier2_bulk_cn_keys": sum(int(v.get("keys", 0)) for v in t2b_cn.values()),
+            "tier2_bulk_tw_namespaces": len(t2b_tw),
+            "tier2_bulk_tw_keys": sum(int(v.get("keys", 0)) for v in t2b_tw.values()),
             "total_unique_namespaces": len(union),
             "verified_books": self.index.get("books_count", 0),
         }

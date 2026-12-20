@@ -1,0 +1,21 @@
+{
+  "block.betterend.end_stone_brick_cracked": "裂纹末地石砖",
+  "block.betterend.end_stone_brick_cracked_slab": "裂纹末地石砖台阶",
+  "block.betterend.end_stone_brick_cracked_stairs": "裂纹末地石砖楼梯",
+  "block.betterend.end_stone_brick_cracked_wall": "裂纹末地石砖墙",
+  "block.betterend.end_stone_slab": "末地石台阶",
+  "block.betterend.end_stone_stairs": "末地石楼梯",
+  "block.betterend.end_stone_wall": "末地石墙",
+  "item.betterend.aeternium_upgrade_smithing_template": "锻造模板",
+  "item.betterend.handle_attachment_smithing_template": "锻造模板",
+  "item.betterend.leather_handle_attachment_smithing_template": "锻造模板",
+  "item.betterend.netherite_upgrade_smithing_template": "锻造模板",
+  "item.betterend.plate_upgrade_smithing_template": "锻造模板",
+  "item.betterend.terminite_upgrade_smithing_template": "锻造模板",
+  "item.betterend.thallasium_upgrade_smithing_template": "锻造模板",
+  "item.betterend.tool_assembly_smithing_template": "锻造模板",
+  "item.minecraft.lingering_potion.effect.betterend_end_veil": "滞留型末地面纱药水",
+  "item.minecraft.potion.effect.betterend_end_veil": "末地面纱药水",
+  "item.minecraft.splash_potion.effect.betterend_end_veil": "喷溅型末地面纱药水",
+  "item.minecraft.tipped_arrow.effect.betterend_end_veil": "末地面纱之箭"
+}

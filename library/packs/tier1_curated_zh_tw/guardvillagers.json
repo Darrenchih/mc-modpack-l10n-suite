@@ -1,0 +1,21 @@
+{
+  "guardvillagers.midnightconfig.amountOfHealthRegenerated": "守衛生命回復量",
+  "guardvillagers.midnightconfig.armorerRepairGuardArmor": "盔甲匠修復守衛盔甲",
+  "guardvillagers.midnightconfig.attackAllMobs": "守衛攻擊所有怪物",
+  "guardvillagers.midnightconfig.blackSmithHealing": "鐵匠修復鐵魔像",
+  "guardvillagers.midnightconfig.clericHealing": "牧師治療守衛",
+  "guardvillagers.midnightconfig.convertVillagerIfHaveHotv": "轉化村民需擁有村莊英雄效果",
+  "guardvillagers.midnightconfig.friendlyFire": "友軍傷害",
+  "guardvillagers.midnightconfig.giveGuardStuffHotv": "給予守衛裝備需村莊英雄效果",
+  "guardvillagers.midnightconfig.guardAlwaysShield": "守衛始終舉盾",
+  "guardvillagers.midnightconfig.guardArrowsHurtVillagers": "守衛箭矢會誤傷村民",
+  "guardvillagers.midnightconfig.guardAttackMobBlacklist": "守衛攻擊黑名單",
+  "guardvillagers.midnightconfig.guardFormation": "守衛編隊陣型",
+  "guardvillagers.midnightconfig.guardVillagerHelpRange": "守衛支援範圍",
+  "guardvillagers.midnightconfig.guardsOpenDoors": "守衛可以開門",
+  "guardvillagers.midnightconfig.guardsRunFromPolarBears": "守衛躲避北極熊",
+  "guardvillagers.midnightconfig.raidAnimals": "突襲者攻擊動物",
+  "guardvillagers.midnightconfig.setGuardPatrolHotv": "設定守衛巡邏需村莊英雄效果",
+  "guardvillagers.midnightconfig.useSteveModel": "使用史蒂夫模型",
+  "guardvillagers.midnightconfig.witchesVillager": "女巫攻擊村民"
+}

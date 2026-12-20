@@ -1,0 +1,7 @@
+{
+  "despawntweaks.configuration.Structures": "結構",
+  "despawntweaks.configuration.StructuresMods": "結構模組",
+  "despawntweaks.configuration.allowEquipmentDrops": "允許掉落裝備",
+  "despawntweaks.configuration.allowMobsSpawnedBySpawnersToDespawn": "允許生怪磚生成的生物消失",
+  "despawntweaks.configuration.enableLetMeDespawnOptimization": "啟用 Let Me Despawn 最佳化"
+}

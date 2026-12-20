@@ -1,0 +1,10 @@
+{
+  "msat.category.general": "常規設定",
+  "msat.config_screen.title": "突變骷髏盔甲調整",
+  "msat.tooltip.chestplate_crossbow.disabled": "§7- 弩相容",
+  "msat.tooltip.chestplate_crossbow.enabled": "§a- 弩相容",
+  "msat.tooltip.chestplate_draw_speed.enabled": "§a- 更快拉弓速度",
+  "msat.tooltip.jump_boost": "II (∞)",
+  "msat.tooltip.skull_multishot": "為弓啟用分裂箭矢",
+  "msat.tooltip.speed": "II (∞)"
+}

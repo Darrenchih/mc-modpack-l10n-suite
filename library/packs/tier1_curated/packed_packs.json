@@ -1,0 +1,9 @@
+{
+  "packed_packs.options.folders_module_by_default": "默认锁定文件夹",
+  "packed_packs.profile.default.resource_pack.load": "加载条件",
+  "packed_packs.profile.default.resource_pack.load.info": "决定默认配置方案何时自动加载。",
+  "packed_packs.profile.default.resource_pack.load.no_options": "缺少 options 文件时",
+  "packed_packs.profile.default.resource_pack.load.no_options.info": "当 options.txt 不存在时自动加载默认配置方案。",
+  "packed_packs.profile.default.resource_pack.load.no_options_or_version": "缺少 options 或版本文件时",
+  "packed_packs.profile.default.resource_pack.load.no_options_or_version.info": "当 options.txt 或 packed_packs 配置目录中的 __version.json 不存在时自动加载默认配置方案。"
+}

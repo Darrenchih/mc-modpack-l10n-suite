@@ -1,0 +1,6 @@
+{
+  "block.totally_lit.glowstone_lantern": "輝石燈籠",
+  "block.totally_lit.unlit_torch": "未點燃的火把",
+  "text.autoconfig.totally_lit.category.lanterns": "燈籠",
+  "text.autoconfig.totally_lit.category.torches": "火把"
+}

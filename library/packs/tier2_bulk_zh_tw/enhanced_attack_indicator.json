@@ -1,0 +1,14 @@
+{
+  "enhanced_attack_indicator.midnightconfig.disableAxes": "停用斧頭的攻擊冷卻時間顯示",
+  "enhanced_attack_indicator.midnightconfig.disablePickaxesAndShovels": "停用鎬子和鍬的攻擊冷卻時間顯示",
+  "enhanced_attack_indicator.midnightconfig.enum.WeaponCoolDownImportance.FIRST": "最高",
+  "enhanced_attack_indicator.midnightconfig.enum.WeaponCoolDownImportance.LAST": "最後",
+  "enhanced_attack_indicator.midnightconfig.enum.WeaponCoolDownImportance.MIDDLE": "中等",
+  "enhanced_attack_indicator.midnightconfig.showBlockBreaking": "顯示破壞方塊進度",
+  "enhanced_attack_indicator.midnightconfig.showFoodAndPotions": "顯示食物和藥水",
+  "enhanced_attack_indicator.midnightconfig.showItemContainerFullness": "顯示界伏盒充滿度",
+  "enhanced_attack_indicator.midnightconfig.showItemCooldowns": "顯示物品冷卻時間",
+  "enhanced_attack_indicator.midnightconfig.showRangeWeaponDraw": "顯示遠端武器的拉動",
+  "enhanced_attack_indicator.midnightconfig.showSleep": "顯示睡眠進度",
+  "enhanced_attack_indicator.midnightconfig.weaponCoolDownImportance": "攻擊冷卻時間優先順序"
+}

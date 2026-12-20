@@ -1,0 +1,8 @@
+{
+  "config.shut_up_gl_error.discord": "前往 Discord 交流",
+  "config.shut_up_gl_error.github": "於 GitHub 回報問題",
+  "config.shut_up_gl_error.mode": "模式",
+  "config.shut_up_gl_error.mode.log_always": "始終寫入日誌",
+  "config.shut_up_gl_error.mode.log_once": "僅記錄一次",
+  "config.shut_up_gl_error.mode.silent": "靜音略過"
+}

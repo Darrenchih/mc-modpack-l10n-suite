@@ -1,0 +1,21 @@
+{
+  "biome.blueprint.original_source_marker": "初始來源標記",
+  "blueprint.config.disable_experimental_settings_screen": "停用實驗性設定提示螢幕",
+  "blueprint.config.max_screen_shakers": "最大螢幕抖動來源數量",
+  "blueprint.config.screen_shake_scale": "螢幕抖動程度",
+  "blueprint.config.slabfish_hat.backpack": "揹包",
+  "blueprint.config.slabfish_hat.backpack.tooltip": "切換板魚帽子的揹包。對3級及以上的贊助者可用。",
+  "blueprint.config.slabfish_hat.enabled": "板魚帽子",
+  "blueprint.config.slabfish_hat.enabled.tooltip": "切換板魚帽子。對2級及以上的贊助者可用。",
+  "blueprint.config.slabfish_hat.sweater": "毛衣",
+  "blueprint.config.slabfish_hat.sweater.tooltip": "切換板魚帽子的毛衣。對2級及以上的贊助者可用。",
+  "blueprint.config.slabfish_hat.type": "種類",
+  "blueprint.config.slabfish_hat.type.tooltip": "切換板魚帽子的種類。對4級及以上的贊助者可用。",
+  "blueprint.message.redirect": "正在重定向",
+  "blueprint.screen.slabfish_settings": "板魚帽子設定⋯⋯",
+  "blueprint.screen.slabfish_settings.title": "板魚帽子設定",
+  "blueprint.screen.slabfish_settings.tooltip": "為Team Abnormals的贊助者提供的板魚帽子的相關設定。你可以在%s成為贊助者。",
+  "entity.blueprint.boat": "船",
+  "entity.blueprint.chest_boat": "儲物箱船",
+  "entity.blueprint.falling_block": "下落的方塊"
+}

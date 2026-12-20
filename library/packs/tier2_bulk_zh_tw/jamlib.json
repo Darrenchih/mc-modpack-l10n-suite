@@ -1,0 +1,20 @@
+{
+  "config.jamlib.edit_manually": "手動編輯",
+  "config.jamlib.matches_regex_tooltip": "數值應匹配以下正規表示式：%s",
+  "config.jamlib.open": "開啟",
+  "config.jamlib.requires_restart_tooltip": "需要重啟遊戲以使此更改生效",
+  "config.jamlib.reset": "重置",
+  "config.jamlib.reset_tooltip": "重置為預設值",
+  "config.jamlib.selection_screen_title": "選擇 %s 的設定",
+  "config.jamlib.within_range_tooltip": "數值應在 %d 與 %d 之間",
+  "text.jamlib.renamed_1": "以下模組檔案已被重新命名——這通常是模組被%s的跡象。",
+  "text.jamlib.renamed_1.1": "未經許可二次分發",
+  "text.jamlib.renamed_2": "諸如 %s 之類的網站會%s，並可能被用於%s。模組的官方釋出平臺為 %s 和 %s。",
+  "text.jamlib.renamed_2.1": "9minecraft",
+  "text.jamlib.renamed_2.2": "損害模組作者的利益",
+  "text.jamlib.renamed_2.3": "傳播惡意軟體",
+  "text.jamlib.renamed_2.4": "CurseForge",
+  "text.jamlib.renamed_2.5": "Modrinth",
+  "text.jamlib.renamed_3": "此訊息僅會顯示一次。%s。",
+  "text.jamlib.renamed_3.1": "如果您認為這是誤報，請聯絡模組作者"
+}

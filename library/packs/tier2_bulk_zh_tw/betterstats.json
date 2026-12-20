@@ -1,0 +1,18 @@
+{
+  "betterstats.gui.ctx_menu.close": "關閉",
+  "betterstats.gui.ctx_menu.pin_to_hud": "置頂至 hud (Beta)",
+  "betterstats.gui.filters": "篩選",
+  "betterstats.gui.menu_bar.about": "關於",
+  "betterstats.gui.menu_bar.about.source": "原始碼",
+  "betterstats.gui.menu_bar.mods_other": "其他 （模組）",
+  "betterstats.gui.menu_bar.view": "檢視",
+  "betterstats.gui.menu_bar.view.vanilla_stats": "顯示原版統計資料",
+  "betterstats.gui.no_stats_yet": "目前還沒有統計資料顯示...",
+  "betterstats.gui.show_empty_stats": "顯示空的統計資料",
+  "betterstats.hud": "統計 hud (Beta)",
+  "betterstats.hud.entity.deaths": "死亡數",
+  "betterstats.hud.entity.kills": "擊殺數",
+  "betterstats.hud.hint.add_widget": "右鍵點選一個統計資料 ([Shift]+滑鼠右鍵) 以新增至此處。",
+  "betterstats.hud.hint.del_widget": "按 Backspace (<-) 可以刪除一個懸停的條目。",
+  "betterstats.hud.hint.esc_close": "按 Escape（ESC）關閉此螢幕。"
+}

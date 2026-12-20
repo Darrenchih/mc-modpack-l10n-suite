@@ -1,0 +1,21 @@
+{
+  "anchors.everything.sound.name": "全部",
+  "main_screen.btn.all": "全部",
+  "main_screen.btn.blocks": "方块",
+  "main_screen.btn.delete.muffled.tooltip": "删除消音音效",
+  "main_screen.btn.mods": "模组",
+  "main_screen.btn.muffled": "已消音",
+  "main_screen.btn.next_sounds.tooltip": "下一个音效",
+  "main_screen.btn.previous_sounds.tooltip": "上一个音效",
+  "main_screen.btn.recent": "最近",
+  "main_screen.btn.tms.tooltip.start": "开始消音",
+  "main_screen.btn.tms.tooltip.stop": "停止消音",
+  "main_screen.btn.tooltip": "显示 %s 音效",
+  "main_screen.searchbar.hint": "搜索",
+  "main_screen.tab.general": "常规",
+  "new_anchor.btn.accept.tooltip": "接受",
+  "new_anchor.btn.anchors.set": "设置锚点",
+  "new_anchor.btn.cancel.tooltip": "取消",
+  "new_anchor.namebar": "名称：",
+  "new_anchor.rangebar": "范围："
+}

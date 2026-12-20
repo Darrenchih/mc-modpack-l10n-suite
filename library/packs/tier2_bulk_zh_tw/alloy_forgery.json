@@ -1,0 +1,11 @@
+{
+  "container.alloy_forgery.rei.button": "切換等級覆蓋",
+  "emi.category.alloy_forgery.alloy_forge": "冶煉合金",
+  "tag.item.c.copper_ores": "銅礦石",
+  "tag.item.c.gold_ores": "金礦石",
+  "tag.item.c.iron_ores": "鐵礦石",
+  "tag.item.c.raw_copper_blocks": "粗銅塊",
+  "tag.item.c.raw_gold_blocks": "粗金塊",
+  "tag.item.c.raw_iron_blocks": "粗鐵塊",
+  "tooltip.alloy_forgery.invalid_tier": "此配方需要 %d 級鍛造控制器"
+}

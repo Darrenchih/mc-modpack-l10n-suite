@@ -1,0 +1,9 @@
+{
+  "key.category.firstperson.keybind": "FirstPerson 模組",
+  "text.firstperson.tab.autovanillahands": "自動原版手部",
+  "text.firstperson.tab.autovanillahands.tooltip": "手持物品時自動切換為原版手部模型",
+  "text.firstperson.tab.disableitems": "停用物品",
+  "text.firstperson.tab.disableitems.tooltip": "手持指定物品時停用 FirstPerson 模組",
+  "text.firstperson.tab.layers": "顯示圖層",
+  "text.firstperson.tab.settings": "設定"
+}

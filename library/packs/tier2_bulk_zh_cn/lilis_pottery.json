@@ -1,0 +1,22 @@
+{
+  "block.lilis_pottery.black_brick_slab": "黑砖墙台阶",
+  "block.lilis_pottery.black_brick_stairs": "黑砖墙楼梯",
+  "block.lilis_pottery.black_brick_wall": "黑砖墙",
+  "block.lilis_pottery.black_clay": "黑粘土",
+  "block.lilis_pottery.black_vase": "黑色花瓶",
+  "block.lilis_pottery.blue_bricks": "嵌蓝红砖块",
+  "block.lilis_pottery.blue_vase": "蓝色花瓶",
+  "block.lilis_pottery.chiseled_bricks": "錾制红砖块",
+  "block.lilis_pottery.kiln": "窑",
+  "block.lilis_pottery.planter": "种植盆",
+  "block.lilis_pottery.red_bricks": "嵌红红砖块",
+  "block.lilis_pottery.red_vase": "红色花瓶",
+  "block.lilis_pottery.urn": "瓮",
+  "block.lilis_pottery.vase": "花瓶",
+  "block.lilis_pottery.white_vase": "白色花瓶",
+  "block.lilis_pottery.yellow_clay": "黄粘土",
+  "block.lilis_pottery.yellow_vase": "黄色花瓶",
+  "item.lilis_pottery.black_brick": "黑砖",
+  "item.lilis_pottery.yellow_brick": "黄砖",
+  "tooltip.lilis_pottery.canbeplaced": "可放置"
+}

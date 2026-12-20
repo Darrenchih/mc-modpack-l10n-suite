@@ -1,0 +1,23 @@
+{
+  "resourcify.categories.creation": "建築創作",
+  "resourcify.categories.game_map": "遊戲地圖",
+  "resourcify.categories.modded_world": "模組世界",
+  "resourcify.categories.parkour": "跑酷",
+  "resourcify.categories.puzzle": "解謎",
+  "resourcify.categories.survival": "生存",
+  "resourcify.config.data-pack.description": "在資料包畫面顯示瀏覽按鈕。",
+  "resourcify.config.data-pack.title": "啟用資料包瀏覽",
+  "resourcify.config.open_link.description": "可行時，點擊能在 Resourcify 中開啟的連結（例如 Modrinth 專案頁面）將直接於 Resourcify 內開啟。",
+  "resourcify.config.open_link.title": "在 Resourcify 中開啟連結",
+  "resourcify.config.resource-pack.description": "在資源包畫面顯示瀏覽與更新按鈕。",
+  "resourcify.config.resource-pack.title": "啟用資源包瀏覽",
+  "resourcify.config.shader-pack.description": "在光影包畫面顯示瀏覽與更新按鈕。",
+  "resourcify.config.shader-pack.title": "啟用光影包瀏覽",
+  "resourcify.config.thumbnail.description": "可行時在縮圖使用原解析度圖片而非低解析度預覽圖，這會導致圖片庫等畫面載入速度明顯變慢。",
+  "resourcify.config.thumbnail.title": "全解析度縮圖",
+  "resourcify.config.world.description": "在選擇世界畫面顯示瀏覽按鈕。",
+  "resourcify.config.world.title": "啟用世界地圖瀏覽",
+  "resourcify.type.world": "世界地圖",
+  "resourcify.updates.source": "來源：",
+  "resourcify.updates.up-to-date": "已是最新版本"
+}

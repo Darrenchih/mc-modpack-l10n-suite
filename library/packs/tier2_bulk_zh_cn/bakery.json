@@ -1,0 +1,22 @@
+{
+  "bakery.configuration.Effects": "效果",
+  "bakery.configuration.Food": "食物",
+  "bakery.configuration.Misc": "杂项",
+  "bakery.configuration.animations": "动画",
+  "bakery.configuration.sugarRushAttackSpeed": "攻击速度",
+  "bakery.configuration.vitalityEffectInterval": "间隔",
+  "hud.bakery.blank_cake.cut": "切制",
+  "hud.bakery.blank_cake.fill": "填充",
+  "hud.bakery.jam_pot.cooking": "烹饪",
+  "hud.bakery.jam_pot.next": "下一页",
+  "hud.bakery.station.cake": "蛋糕",
+  "hud.bakery.station.jam_roll": "果酱卷",
+  "item.bakery.perfect_jam": "完美的%s",
+  "text.autoconfig.bakery.option.effects": "效果",
+  "text.autoconfig.bakery.option.effects.completionistBannerEffect.bannerEffectRadius": "半径",
+  "text.autoconfig.bakery.option.effects.sugarRushEffect.sugarRushAttackSpeed": "攻击速度",
+  "text.autoconfig.bakery.option.misc": "杂项",
+  "tooltip.bakery.banner.thankyou_2": "当放置时",
+  "tooltip.bakery.jam_consistency.perfect": "完美",
+  "tooltip.bakery.jam_cook": "由 %s 制作"
+}

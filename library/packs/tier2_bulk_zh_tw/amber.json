@@ -1,0 +1,7 @@
+{
+  "amber.doctor.status.error": "錯誤",
+  "amber.doctor.status.ok": "確定",
+  "amber.doctor.status.unknown": "未知",
+  "amber.doctor.status.warning": "警告",
+  "amber.doctor.upload.confirm": "上傳"
+}

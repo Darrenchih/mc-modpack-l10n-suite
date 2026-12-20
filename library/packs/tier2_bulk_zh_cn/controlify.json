@@ -1,0 +1,20 @@
+{
+  "controlify.flick_snap.none": "关",
+  "controlify.gui.config.category.aiming": "瞄准",
+  "controlify.gui.config.category.general": "通用",
+  "controlify.gui.config.category.hardware": "硬件",
+  "controlify.gui.config.category.interface": "界面",
+  "controlify.gui.config.group.gameplay": "游戏玩法",
+  "controlify.gui.controller_selection.info.type": "类型：%s",
+  "controlify.gui.group.feedback_groups": "分组设置",
+  "controlify.gui.group.lights": "灯",
+  "controlify.gui.gyro_activation": "激活",
+  "controlify.gui.gyro_vertical_ratio": "垂直比例",
+  "controlify.gyro_activation.always": "始终",
+  "controlify.gyro_activation.toggle": "切换",
+  "controlify.gyro_space.player": "玩家",
+  "controlify.gyro_space.world": "世界",
+  "controlify.keyboard.special.done": "完成",
+  "controlify.steam_api_mode.disabled": "已禁用",
+  "controlify.steam_api_mode.enabled": "已启用"
+}

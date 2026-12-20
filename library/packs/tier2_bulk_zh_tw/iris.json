@@ -1,0 +1,6 @@
+{
+  "iris.keybind.reload": "重新載入光影",
+  "iris.keybinds": "Iris",
+  "iris.shaders.reloaded": "已重新載入光影！",
+  "iris.shaders.reloaded.failure": "重新載入光影失敗！原因：%s"
+}

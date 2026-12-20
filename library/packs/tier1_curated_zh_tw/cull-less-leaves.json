@@ -1,0 +1,13 @@
+{
+  "cull-less-leaves.option.depth": "剔除深度",
+  "cull-less-leaves.option.depth.tooltip": "在剔除內部樹葉前保留的外層樹葉層數。\n1 = 速度最快但外觀較簡略。\n2 = 推薦設定。\n4 = 速度最慢但外觀最飽滿。",
+  "cull-less-leaves.option.enabled": "啟用",
+  "cull-less-leaves.option.fast_mangrove_roots_culling": "快速紅樹林根部剔除",
+  "cull-less-leaves.option.fast_mangrove_roots_culling.tooltip": "對紅樹林根部執行 1 層深度剔除；因根部以單層生成，更高深度無效，此項效能提升有限。",
+  "cull-less-leaves.option.random_rejection": "隨機剔除比例",
+  "cull-less-leaves.option.random_rejection.tooltip": "在允許的深度範圍內，隨機剔除一定比例的內層樹葉。",
+  "cull-less-leaves.sodium.option.depth": "樹葉剔除深度",
+  "cull-less-leaves.sodium.option.enabled": "剔除樹葉",
+  "cull-less-leaves.sodium.option.enabled.description": "啟用 Cull Less Leaves 模組。",
+  "cull-less-leaves.title": "樹葉減少剔除（Cull Less Leaves）"
+}

@@ -30,9 +30,9 @@ FANCYMENU_PROP_RE = re.compile(
     re.IGNORECASE,
 )
 
-# KubeJS safe string extraction patterns (tooltips / display names / Text.of / Component.literal)
+# KubeJS & PonderJS safe string extraction patterns (tooltips / display names / Ponder scene.text / player.tell / Text.of / Component.literal)
 KUBEJS_CALL_RE = re.compile(
-    r"""(?:\.(?:displayName|tooltip|add|addAdvanced)\s*\([^)]*?|Text\.of\s*\(|Component\.literal\s*\()(['"])((?:\\.|(?!\1)[^\\\n]){3,240})\1""",
+    r"""(?:\.(?:displayName|tooltip|add|addAdvanced|text|title|tell|renameItem|setStatusMessage)\s*\([^)]*?|Text\.of\s*\(|Component\.literal\s*\()(['"])((?:\\.|(?!\1)[^\\\n]){3,240})\1""",
 )
 
 # Skip pure MC IDs, tags, file paths, placeholders, or JS code snippets
@@ -105,11 +105,11 @@ def scan_modpack_extras(
             if miss:
                 kjs_lang_missing[ns] = miss
 
-    # 2. KubeJS client_scripts & startup_scripts string literals (tooltips / display names)
+    # 2. KubeJS client_scripts, startup_scripts & server_scripts string literals (tooltips / PonderJS / chat messages)
     kjs_script_hits: dict[str, dict[str, str]] = {}
     kjs_script_files = 0
     kjs_script_strings = 0
-    for sub in ("client_scripts", "startup_scripts"):
+    for sub in ("client_scripts", "startup_scripts", "server_scripts"):
         sdir = os.path.join(inst, "kubejs", sub)
         if not os.path.isdir(sdir):
             continue

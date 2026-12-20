@@ -1318,7 +1318,7 @@
   "enderio.gui.xp_obelisk.button.retrieve.10.line2": "玩家经验",
   "enderio.gui.xp_obelisk.button.retrieve.all.line1": "取出全部",
   "enderio.gui.xp_obelisk.button.retrieve.all.line2": "玩家经验",
-  "enderio.gui.xp_obelisk.button.retrieve.all.line3": "§使你达到 %d 级",
+  "enderio.gui.xp_obelisk.button.retrieve.all.line3": "使你达到 %d 级",
   "enderio.gui.xp_obelisk.button.retrieve.empty": "§4经验方尖碑为空",
   "enderio.gui.xp_obelisk.button.store.1.line1": "储存 1 级",
   "enderio.gui.xp_obelisk.button.store.1.line2": "玩家经验",

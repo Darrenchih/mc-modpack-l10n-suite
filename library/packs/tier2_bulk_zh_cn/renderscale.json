@@ -1,0 +1,9 @@
+{
+  "key.renderscale.options": "打开配置",
+  "text.autoconfig.renderscale.category.advanced": "高级",
+  "text.autoconfig.renderscale.category.default": "通用",
+  "text.autoconfig.renderscale.option.aggressionLevel.NORMAL": "普通",
+  "text.autoconfig.renderscale.option.downscaleFilter.AUTO": "自动",
+  "text.autoconfig.renderscale.option.sharpeningMode.OFF": "关",
+  "text.autoconfig.renderscale.option.targetFrameRate.off": "关"
+}

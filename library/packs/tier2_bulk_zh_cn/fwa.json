@@ -1,0 +1,15 @@
+{
+  "fwa.config.category.general": "常规",
+  "fwa.config.done": "完成",
+  "fwa.config.value.default": "默认",
+  "fwa.config.value.elastic": "橡胶",
+  "fwa.config.value.end": "停止",
+  "fwa.config.value.false": "已禁用",
+  "fwa.config.value.fast": "快速",
+  "fwa.config.value.linear": "线性",
+  "fwa.config.value.model": "模型",
+  "fwa.config.value.slow": "慢",
+  "fwa.config.value.start": "开始",
+  "fwa.config.value.texture": "纹理",
+  "fwa.config.value.true": "已启用"
+}

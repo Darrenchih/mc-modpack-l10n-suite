@@ -1,0 +1,12 @@
+{
+  "yacl3.config.stfu:config.adminChat.disabled": "已停用",
+  "yacl3.config.stfu:config.adminChat.enabled": "已啟用",
+  "yacl3.config.stfu:config.category.advanced": "進階",
+  "yacl3.config.stfu:config.category.basic": "基礎",
+  "yacl3.config.stfu:config.category.basic.group.loading": "載入中",
+  "yacl3.config.stfu:config.category.basic.group.rendering": "算繪",
+  "yacl3.config.stfu:config.compactChat.all": "始終",
+  "yacl3.config.stfu:config.compactChat.never": "從不",
+  "yacl3.config.stfu:config.disableParticles": "停用粒子效果",
+  "yacl3.config.stfu:config.recipeToasts": "配方彈出提示框"
+}

@@ -1,0 +1,23 @@
+{
+  "block.minecraft.banner.base.black": "黑色底",
+  "block.minecraft.banner.base.blue": "藍色底",
+  "block.minecraft.banner.base.brown": "棕色底",
+  "block.minecraft.banner.base.cyan": "青色底",
+  "block.minecraft.banner.base.gray": "灰色底",
+  "block.minecraft.banner.base.green": "綠色底",
+  "block.minecraft.banner.base.light_blue": "淺藍色底",
+  "block.minecraft.banner.base.light_gray": "淺灰色底",
+  "block.minecraft.banner.base.lime": "淺綠色底",
+  "block.minecraft.banner.base.magenta": "洋紅色底",
+  "block.minecraft.banner.base.orange": "橙色底",
+  "block.minecraft.banner.base.pink": "粉紅色底",
+  "block.minecraft.banner.base.purple": "紫色底",
+  "block.minecraft.banner.base.red": "紅色底",
+  "block.minecraft.banner.base.white": "白色底",
+  "block.minecraft.banner.base.yellow": "黃色底",
+  "item.customizableelytra.cape_hidden": "隱藏披風圖案",
+  "item.customizableelytra.elytra_wing": "鞘翅翼",
+  "item.customizableelytra.glowing_wing": "熒光",
+  "item.customizableelytra.left_wing": "左翼：",
+  "item.customizableelytra.right_wing": "右翼："
+}

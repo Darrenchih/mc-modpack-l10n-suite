@@ -1,0 +1,17 @@
+{
+  "config.mapdistancefix.category.formatting": "格式設定",
+  "config.mapdistancefix.category.general": "常規",
+  "config.mapdistancefix.option.distanceFormat": "距離格式",
+  "config.mapdistancefix.option.distanceFormat.tooltip": "用於顯示距離的格式字串。使用 ％d 表示距離數值。\n示例：「％dm」將顯示為「100m」",
+  "config.mapdistancefix.option.shortUnitThreshold": "簡短單位閾值",
+  "config.mapdistancefix.option.shortUnitThreshold.tooltip": "開始使用簡短單位的距離（以方塊為單位）",
+  "config.mapdistancefix.option.showDistance": "顯示距離",
+  "config.mapdistancefix.option.showDistance.tooltip": "在玩家圖示上顯示到地圖中心的距離",
+  "config.mapdistancefix.option.showDistanceInsideBoundaries": "在邊界內顯示距離",
+  "config.mapdistancefix.option.showDistanceInsideBoundaries.tooltip": "當玩家位於地圖邊界內時也顯示距離",
+  "config.mapdistancefix.option.showDistanceWhenOffMap": "超出地圖時顯示距離",
+  "config.mapdistancefix.option.showDistanceWhenOffMap.tooltip": "當玩家位於地圖邊界外時顯示距離",
+  "config.mapdistancefix.option.useShortUnits": "使用簡短單位",
+  "config.mapdistancefix.option.useShortUnits.tooltip": "對於較遠的距離使用縮寫單位（例如用「1.5k」代替「1500m」）",
+  "config.mapdistancefix.title": "地圖距離修復設定"
+}

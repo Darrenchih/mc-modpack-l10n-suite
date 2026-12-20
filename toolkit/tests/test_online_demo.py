@@ -272,10 +272,17 @@ class TestOnlineDemoAndSecurity(unittest.TestCase):
             ("/api/patch/feed-install", {"entry": {}}),
             ("/api/glossary/sync", {"source": "http://169.254.169.254/latest/meta-data"}),
             ("/api/strict-package", {"upload_token": "any", "install": True}),
+            ("/api/launchers/one-click", {"instance": "/tmp"}),
         ]:
             st, _, raw = c.request("POST", path, json_body=payload)
             self.assertEqual(st, 403, f"Expected 403 for {path}, got {st}: {raw!r}")
             self.assertNotIn(b"root:x:0:0", raw)
+
+        # GET /api/launchers/detect blocked (403) while /api/launchers/guides stays read-only (200)
+        self.assertEqual(c.request("GET", "/api/launchers/detect")[0], 403)
+        st_g, _, raw_g = c.request("GET", "/api/launchers/guides")
+        self.assertEqual(st_g, 200)
+        self.assertGreaterEqual(len(json.loads(raw_g).get("guides", [])), 10)
 
         # Read-only endpoints remain available
         st_ed, _, raw_ed = c.request("POST", "/api/editor/load", json_body={"namespace": "ars_nouveau", "limit": 5})

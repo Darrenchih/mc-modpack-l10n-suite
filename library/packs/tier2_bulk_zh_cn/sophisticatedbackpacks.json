@@ -1,0 +1,16 @@
+{
+  "gui.sophisticatedbackpacks.settings.buttons.another_player_can_open.off": "其他玩家不可打开",
+  "gui.sophisticatedbackpacks.settings.buttons.another_player_can_open.off.tooltip": "即使该背包已被穿戴，其他玩家也无法通过对该玩家后背右击打开它",
+  "gui.sophisticatedbackpacks.settings.buttons.another_player_can_open.on": "其他玩家可以打开",
+  "gui.sophisticatedbackpacks.settings.buttons.another_player_can_open.on.tooltip": "当该背包被穿戴且设置为可见时，其他玩家可以对该玩家后背右击打开它",
+  "gui.sophisticatedbackpacks.status.backpack_cannot_be_open_by_another_player": "该背包无法被其他玩家打开",
+  "gui.sophisticatedbackpacks.upgrades.advanced_refill": "高级补货",
+  "gui.sophisticatedbackpacks.upgrades.advanced_refill.tooltip": "高级补货设置",
+  "gui.sophisticatedbackpacks.upgrades.refill.scroll.tooltip": "用滚轮改变槽位",
+  "gui.sophisticatedbackpacks.upgrades.refill.target_slot.any.tooltip": "任意槽位",
+  "gui.sophisticatedbackpacks.upgrades.refill.target_slot.hotbar.tooltip": "快捷栏%s",
+  "gui.sophisticatedbackpacks.upgrades.refill.target_slot.main_hand.tooltip": "主手",
+  "gui.sophisticatedbackpacks.upgrades.refill.target_slot.off_hand.tooltip": "副手",
+  "gui.sophisticatedbackpacks.upgrades.refill.target_slot.tooltip": "补充%s",
+  "item.sophisticatedbackpacks.advanced_refill_upgrade": "高级补货升级"
+}

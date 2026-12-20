@@ -1,0 +1,23 @@
+{
+  "commands.hourglass.config.failure": "設定設定失敗：%s",
+  "commands.hourglass.config.query": "設定%s將要被設定為：%s",
+  "commands.hourglass.config.set": "設定%s現在被設定為：%s",
+  "commands.hourglass.query.levelNotApplicable": "沙漏並不控制這個維度。",
+  "commands.hourglass.query.sleeperCount.success": "%s%%的玩家正在睡覺。[%s/%s]",
+  "commands.hourglass.query.timeSpeed.success": "時間速度為%s",
+  "hourglass.configgui.clockAlignment": "時鐘校準",
+  "hourglass.configgui.clockMargin": "時鐘邊距",
+  "hourglass.configgui.clockScale": "時鐘刻度",
+  "hourglass.configgui.pixels": "%s畫素",
+  "hourglass.configgui.preventClockWobble": "防止時鐘擺動",
+  "hourglass.configgui.screenAlignment.bottomCenter": "正下方",
+  "hourglass.configgui.screenAlignment.bottomLeft": "左下角",
+  "hourglass.configgui.screenAlignment.bottomRight": "右下角",
+  "hourglass.configgui.screenAlignment.centerCenter": "中心",
+  "hourglass.configgui.screenAlignment.centerLeft": "中間偏左",
+  "hourglass.configgui.screenAlignment.centerRight": "右居中",
+  "hourglass.configgui.screenAlignment.topCenter": "正上方",
+  "hourglass.configgui.screenAlignment.topLeft": "左上角",
+  "hourglass.configgui.screenAlignment.topRight": "右上角",
+  "hourglass.configgui.title": "沙漏設定"
+}

@@ -1,0 +1,11 @@
+{
+  "modmenu.experimental": "（模組選單的更新檢查仍為實驗性功能！）",
+  "modmenu.searchTerms.hasUpdate": "更新 版本 可更新",
+  "option.modmenu.game_menu_button_style": "遊戲選單按鈕",
+  "option.modmenu.game_menu_button_style.below_bugs": "位於回報錯誤下方",
+  "option.modmenu.game_menu_button_style.icon": "圖示",
+  "option.modmenu.game_menu_button_style.replace_bugs": "取代回報錯誤",
+  "option.modmenu.quick_configure": "快速設定",
+  "option.modmenu.quick_configure.false": "停用",
+  "option.modmenu.quick_configure.true": "啟用"
+}

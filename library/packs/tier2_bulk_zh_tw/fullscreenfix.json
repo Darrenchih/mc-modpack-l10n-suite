@@ -1,0 +1,12 @@
+{
+  "button.apply": "應用",
+  "button.cancel": "取消",
+  "button.done": "完成",
+  "option.fullscreen": "全螢幕",
+  "option.fullscreen.borderless": "無邊框",
+  "option.fullscreen.off": "關",
+  "option.fullscreenResolution.default": "預設",
+  "value.fullscreenResolution.default": "預設",
+  "value.no": "否",
+  "value.yes": "是"
+}

@@ -1,0 +1,12 @@
+{
+  "config.utility_belt.client.hotbarPosition.bottom_left": "左下角",
+  "config.utility_belt.client.hotbarPosition.bottom_right": "右下角",
+  "config.utility_belt.client.hotbarPosition.middle_left": "正左方",
+  "config.utility_belt.client.hotbarPosition.middle_right": "正右方",
+  "config.utility_belt.client.hotbarPosition.top_left": "左上角",
+  "config.utility_belt.client.hotbarPosition.top_right": "右上角",
+  "config.utility_belt.client.title": "用戶端設定",
+  "config.utility_belt.discord": "前往 Discord 交流",
+  "item.utility_belt.pouch": "腰包",
+  "text.utility_belt.tooltip.size": "尺寸：%d"
+}

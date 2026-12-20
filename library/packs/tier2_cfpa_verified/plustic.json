@@ -235,7 +235,7 @@
   "modifier.invariant_armor.name": "不变",
   "modifier.jaded.desc": "§o猫§r\\n怪物被此工具攻击时会被暂时阻止其治疗能力",
   "modifier.jaded.name": "筋疲力尽",
-  "modifier.jetpackpancakehippos.desc": "§触地得分！§r\\n给予玩家使用能量飞行的能力。（和喷气背包一样）也增加耐久。",
+  "modifier.jetpackpancakehippos.desc": "触地得分！§r\\n给予玩家使用能量飞行的能力。（和喷气背包一样）也增加耐久。",
   "modifier.jetpackpancakehippos.name": "喷气式煎饼河马（%s）",
   "modifier.light.desc": "§o低重量§r\\n增加挖掘及攻击速度。",
   "modifier.light.name": "轻金属",

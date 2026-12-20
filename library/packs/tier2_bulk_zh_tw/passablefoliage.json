@@ -1,0 +1,10 @@
+{
+  "enchantment.passablefoliage.leaf_walker": "樹葉行者",
+  "enchantment.passablefoliage.leaf_walker.desc": "允許玩家在樹葉類方塊上方行走。",
+  "fml.menu.mods.info.description.passablefoliage": "移除樹葉方塊的碰撞體積。",
+  "passablefoliage.config.fallDamageMultiplier": "摔落傷害倍率",
+  "passablefoliage.config.modules": "模組",
+  "passablefoliage.config.modules.enchantment": "魔咒",
+  "passablefoliage.config.sounds": "Sounds",
+  "passablefoliage.config.sounds.volume": "音量"
+}

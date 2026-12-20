@@ -1,0 +1,20 @@
+{
+  "feytweaks.midnightconfig.beaconCulling": "光束剔除：",
+  "feytweaks.midnightconfig.beacons": "§l§n烽火台",
+  "feytweaks.midnightconfig.beamDistance": "隱藏光束的最小距離：",
+  "feytweaks.midnightconfig.fastGlowToShadow": "發光效果的輪廓 -> 文字陰影 + 最佳化 [Beta]：",
+  "feytweaks.midnightconfig.glowToShadow": "發光效果的輪廓 -> 文字陰影：",
+  "feytweaks.midnightconfig.hideBeam": "隱藏遠處光束：",
+  "feytweaks.midnightconfig.hideGlow": "隱藏遠處發光效果：",
+  "feytweaks.midnightconfig.hideGlowDistance": "隱藏§n發光效果§r的最小距離：",
+  "feytweaks.midnightconfig.hideTexts": "隱藏遠處文字：",
+  "feytweaks.midnightconfig.optimizeBeam": "光束最佳化：",
+  "feytweaks.midnightconfig.optimizeGlow": "熒光最佳化 [Beta]：",
+  "feytweaks.midnightconfig.signCulling": "文字剔除：",
+  "feytweaks.midnightconfig.signs": "§l§n告示牌",
+  "feytweaks.midnightconfig.simpleGlow": "始終隱藏發光效果：",
+  "feytweaks.midnightconfig.textDistance": "隱藏§n文字§r的最小距離：",
+  "feytweaks.midnightconfig.title": "FeyTweaks",
+  "feytweaks.midnightconfig.toggleMod": "啟用模組：",
+  "key.feytweaks.openConfigKey": "開啟設定選單"
+}

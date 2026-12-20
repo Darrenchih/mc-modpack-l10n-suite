@@ -1,0 +1,10 @@
+{
+  "gui.constructionwand.require_opt_key_actions": "使用手杖功能時需按住選項鍵",
+  "gui.constructionwand.require_opt_key_actions.tooltip": "此處的手杖功能指快速切換核心與鎖定旋轉方向。",
+  "gui.constructionwand.require_opt_key_menu": "開啟手杖選單時需按住選項鍵",
+  "gui.constructionwand.require_opt_key_menu.tooltip": "無論此選項是否開啟，手杖選單快捷鍵皆會生效！",
+  "gui.constructionwand.settings": "建築手杖用戶端設定",
+  "gui.constructionwand.settings_text": "別忘了檢查你的按鍵綁定！",
+  "key.constructionwand.menu_key": "開啟手杖選單",
+  "key.constructionwand.opt_key": "手杖選項鍵"
+}

@@ -1,0 +1,8 @@
+{
+  "midnightconfig.action.color_chooser": "開啟色彩選擇器",
+  "midnightconfig.action.file_chooser": "開啟檔案選擇器",
+  "midnightconfig.action.list_index": "正在編輯索引 %s 的清單項目",
+  "midnightconfig.colorChooser.title": "選擇顏色",
+  "midnightlib.curseforge": "CurseForge",
+  "midnightlib.modrinth": "Modrinth"
+}

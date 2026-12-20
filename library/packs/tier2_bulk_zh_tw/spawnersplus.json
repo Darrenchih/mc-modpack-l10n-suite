@@ -1,0 +1,22 @@
+{
+  "block.spawnersplus.inactive_spawner": "未啟用的生怪磚",
+  "enchantment.spawnersplus.desc": "允許一些生物死亡時掉落靈魂",
+  "enchantment.spawnersplus.soul_stealing": "攝魂",
+  "item.spawnersplus.blaze_soul": "烈焰使者靈魂",
+  "item.spawnersplus.cave_spider_soul": "洞穴蜘蛛靈魂",
+  "item.spawnersplus.creeper_soul": "苦力怕靈魂",
+  "item.spawnersplus.drowned_soul": "沉屍靈魂",
+  "item.spawnersplus.husk_soul": "屍殼靈魂",
+  "item.spawnersplus.magma_cube_soul": "岩漿立方怪靈魂",
+  "item.spawnersplus.silverfish_soul": "蠹魚靈魂",
+  "item.spawnersplus.skeleton_soul": "骷髏靈魂",
+  "item.spawnersplus.soul_item_tooltip": "在未啟用的生怪磚上使用",
+  "item.spawnersplus.spawner_fragment": "生怪磚碎片",
+  "item.spawnersplus.spawner_silencer": "生怪磚阻隔器",
+  "item.spawnersplus.spawner_silencer_tooltip": "手持時停止執行生怪磚",
+  "item.spawnersplus.spider_soul": "蜘蛛靈魂",
+  "item.spawnersplus.stray_soul": "流髑靈魂",
+  "item.spawnersplus.wither_skeleton_soul": "凋零骷髏靈魂",
+  "item.spawnersplus.zombie_soul": "殭屍靈魂",
+  "itemGroup.spawnersplus.itemGroupName": "生怪磚拓展"
+}

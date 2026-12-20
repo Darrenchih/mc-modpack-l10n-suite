@@ -1,0 +1,13 @@
+{
+  "attribute.name.stamina.max_stamina": "体力",
+  "enchantment.stamina.vigor": "生气勃勃",
+  "generic.max_stamina": "体力",
+  "item.minecraft.lingering_potion.effect.fatigue": "滞留型挖掘疲劳药水",
+  "item.minecraft.lingering_potion.effect.long_fatigue": "滞留型疲劳药水",
+  "item.minecraft.potion.effect.fatigue": "挖掘疲劳药水",
+  "item.minecraft.potion.effect.long_fatigue": "疲劳药水",
+  "item.minecraft.splash_potion.effect.fatigue": "喷溅型挖掘疲劳药水",
+  "item.minecraft.splash_potion.effect.long_fatigue": "喷溅型疲劳药水",
+  "item.minecraft.tipped_arrow.effect.fatigue": "挖掘疲劳之箭",
+  "item.minecraft.tipped_arrow.effect.long_fatigue": "疲劳之箭"
+}

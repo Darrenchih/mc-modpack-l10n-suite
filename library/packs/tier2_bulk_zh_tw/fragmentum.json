@@ -1,0 +1,15 @@
+{
+  "config.fragmentum.anyReloadWrapper": "%s\n\n§6⚠ 此選項需要重新載入世界或執行 /reload 命令才能生效！",
+  "config.fragmentum.format.blocks": "%s 個方塊",
+  "config.fragmentum.format.chunks": "%s 個區塊",
+  "config.fragmentum.format.minutes": "%s 分鐘",
+  "config.fragmentum.format.potency.1": "II",
+  "config.fragmentum.format.potency.2": "III",
+  "config.fragmentum.format.potency.3": "VI",
+  "config.fragmentum.format.potency.5": "VI",
+  "config.fragmentum.format.potency.6": "VII",
+  "config.fragmentum.format.potency.7": "VIII",
+  "config.fragmentum.format.potency.8": "IX",
+  "config.fragmentum.format.seconds": "%s 秒",
+  "config.fragmentum.worldReloadWrapper": "%s\n\n§6⚠ 此選項需要重新載入世界才能生效！"
+}

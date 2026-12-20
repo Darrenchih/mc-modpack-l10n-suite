@@ -1,0 +1,16 @@
+{
+  "modmenu.nameTranslation.chatpatches": "聊天修補",
+  "options.chat.drafts.tooltip": "聊天欄被強制關閉時將保留未傳送的訊息草稿，下次開啟聊天欄即可繼續傳送。",
+  "text.chatpatches.context.delete.confirm": "確定要刪除這則訊息嗎？此操作無法復原。",
+  "text.chatpatches.context.formattedTime": "格式化時間",
+  "text.chatpatches.contextDeletionSizzle": "播放刪除訊息滋滋聲",
+  "text.chatpatches.contextDeletionWarning": "顯示刪除訊息警告",
+  "text.chatpatches.contextTimeFormat": "複製時間格式",
+  "text.chatpatches.counterDividerList": "防摺疊訊息清單",
+  "text.chatpatches.desc.contextDeletionSizzle": "刪除訊息後是否播放熔岩滋滋音效提示？",
+  "text.chatpatches.desc.contextDeletionWarning": "嘗試刪除訊息時是否彈出警告確認畫面？請注意已刪除的訊息無法復原。",
+  "text.chatpatches.desc.contextTimeFormat": "用於「複製時間」右鍵選項的時間戳記格式文字。詳見「說明 > 日期與時間格式」說明。",
+  "text.chatpatches.desc.counterDividerList": "開啟重複計數時不會被摺疊合併的訊息清單。主要用於避免刻意傳送的分隔線被摺疊，也可依需求自訂。注意：時間戳記與重複計數不會參與比對，但玩家訊息中的使用者名稱會參與比對。",
+  "text.chatpatches.desc.searchEmptyShowsFullChat": "當搜尋結果為空時是否顯示全部聊天訊息？停用此項則顯示空白聊天視窗。",
+  "text.chatpatches.searchEmptyShowsFullChat": "空搜尋結果時顯示全部訊息"
+}

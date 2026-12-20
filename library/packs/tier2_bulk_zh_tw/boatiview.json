@@ -1,0 +1,12 @@
+{
+  "boatiview.configuration.section.boatiview.client.toml": "用戶端設定",
+  "boatiview.configuration.section.boatiview.client.toml.title": "用戶端設定",
+  "boatiview.configuration.show_hands": "在移動的船中算繪手持物品",
+  "boatiview.configuration.title": "划船物品顯示",
+  "boatiview.configuration.whitelisted_items": "在移動的船中算繪的物品",
+  "text.autoconfig.boatiview.option.client.itemsToShowInMovingBoat": "在移動的船中算繪的物品",
+  "text.autoconfig.boatiview.option.client.showHandsInMovingBoat": "在移動的船中算繪手持物品",
+  "text.autoconfig.boatiview.option.clientConfig.show_hands": "在移動的船中算繪手持物品",
+  "text.autoconfig.boatiview.option.clientConfig.whitelisted_items": "在移動的船中算繪的物品",
+  "text.autoconfig.boatiview.title": "划船物品顯示"
+}

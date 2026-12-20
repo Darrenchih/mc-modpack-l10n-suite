@@ -1,0 +1,11 @@
+{
+  "config.fallingtrees.client": "用戶端",
+  "config.fallingtrees.common": "普通",
+  "text.autoconfig.fallingtrees_client.category.animation": "動畫",
+  "text.autoconfig.fallingtrees_client.category.default": "預設",
+  "text.autoconfig.fallingtrees_client.option.soundSettings.enabled": "啟用",
+  "text.autoconfig.fallingtrees_common.category.default": "預設",
+  "text.autoconfig.fallingtrees_common.category.features": "核心功能",
+  "text.autoconfig.fallingtrees_common.category.filter": "篩選",
+  "text.autoconfig.fallingtrees_common.option.filter.leaves": "葉子"
+}

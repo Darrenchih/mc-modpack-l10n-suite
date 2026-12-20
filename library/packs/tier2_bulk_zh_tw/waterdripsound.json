@@ -1,0 +1,17 @@
+{
+  "config.waterdripsound.blockAnimateCountMultiplier": "方塊粒子數量倍率",
+  "config.waterdripsound.blockAnimateNotSupported": "§e由於模組衝突，方塊粒子選項已停用：",
+  "config.waterdripsound.blockAnimateNotSupported.effective": "§e模組「Effective」已包含此功能",
+  "config.waterdripsound.blockAnimateRangeMultiplier": "方塊粒子範圍倍率",
+  "config.waterdripsound.dripChance": "滴落機率",
+  "config.waterdripsound.enable": "啟用",
+  "config.waterdripsound.general": "滴水聲設定",
+  "config.waterdripsound.soundCategory": "滴落音效類別",
+  "config.waterdripsound.useDripstoneSounds": "使用滴水石音效",
+  "config.waterdripsound.volume": "音量",
+  "key.waterdripsound.category": "通用",
+  "tooltip.config.waterdripsound.blockAnimateCountMultiplier": "倍增每刻更新粒子效果的方塊數量\n此值設定得越高，對效能的影響越明顯！\n1.0 = 原版，數值越高意味著生成粒子的方塊越多\n要保持與原版相同的密度，此值應設為範圍倍率的平方\n（例如：範圍 2.0 -> 數量 4.0，範圍 3.0 -> 數量 9.0，以此類推）",
+  "tooltip.config.waterdripsound.blockAnimateRangeMultiplier": "倍增方塊粒子效果的最大範圍\n（滴水、煙霧、落葉、螢火蟲、氣泡柱等）\n同時也會影響部分方塊的環境音效（火焰、熔岩、傳送門等）\n1.0 = 原版，數值越高意味著粒子可在更遠處生成",
+  "tooltip.config.waterdripsound.dripChance": "方塊隨機播放動畫效果時生成滴落粒子的機率\n10 分之 1 = 原版，數值越高越罕見",
+  "tooltip.config.waterdripsound.useDripstoneSounds": "若啟用，則使用 1.17 中加入的\n滴水石水/熔岩滴落音效。\n若不啟用，則使用舊版模組的音效。"
+}

@@ -1,0 +1,16 @@
+{
+  "nbt_ac.options.advanced_settings": "高级设置",
+  "nbt_ac.options.common.reset_settings": "重置设置",
+  "nbt_ac.options.debugging_options": "调试选项",
+  "nbt_ac.options.field.debug_mode": "调试模式",
+  "nbt_ac.options.field.json_string_suggestion.0": "无",
+  "nbt_ac.options.field.placing_of_irrelevant.0": "正常",
+  "nbt_ac.options.field.placing_of_irrelevant.2": "隐藏",
+  "nbt_ac.options.field.save_suggestions.0": "已禁用",
+  "nbt_ac.options.field.save_suggestions.1": "已启用",
+  "nbt_ac.options.field.string_quotation_marks.true": "始终",
+  "nbt_ac.options.field.tag_quotation_marks.true": "始终",
+  "nbt_ac.options.item_components": "物品组件",
+  "nbt_ac.options.style": "样式",
+  "nbt_ac.options.suggestions": "建议选项"
+}

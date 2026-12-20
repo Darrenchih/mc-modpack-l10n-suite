@@ -1,0 +1,14 @@
+{
+  "gui.authme.error.notPurchased": "该账号尚未购买 Minecraft！",
+  "gui.authme.method.button.microsoft.selectAccount": "按住 Ctrl + 点击以选择账号",
+  "gui.authme.method.button.mojang.unavailable": "不可用，点击了解详情",
+  "gui.authme.microsoft.warning.accept": "我知道自己在做什么",
+  "gui.authme.microsoft.warning.body": "如果并非由你本人更改此项，这可能会导致你的账号令牌泄露。确定仍要继续吗？",
+  "gui.authme.microsoft.warning.cancel": "返回安全设置",
+  "gui.authme.microsoft.warning.title": "警告！检测到非默认的微软验证选项",
+  "text.rconfig.authme.description": "在 Minecraft 游戏内验证身份并重新刷新会话",
+  "text.rconfig.authme.option.authButton.description": "控制多人游戏界面上身份验证按钮的行为",
+  "text.rconfig.authme.option.methods.description": "控制可用登录方式的行为",
+  "text.rconfig.authme.option.methods.microsoft.description": "控制微软账号登录方式的行为",
+  "text.rconfig.authme.option.methods.offline.description": "控制离线登录方式的行为"
+}

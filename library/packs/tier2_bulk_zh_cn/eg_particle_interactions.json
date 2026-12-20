@@ -1,0 +1,13 @@
+{
+  "eg_particle_interactions.config.block_ambient.block_rustle_blocks": "%s个方块",
+  "eg_particle_interactions.config.enum_option.brush_particle_behaviour.block_override_or_dust": "粉",
+  "eg_particle_interactions.config.enum_option.brush_particle_behaviour.none": "已禁用",
+  "eg_particle_interactions.config.fluids.underwater_bubble_streams_blocks": "%s个方块",
+  "eg_particle_interactions.config.general.debug": "调试",
+  "eg_particle_interactions.config.general.general": "通用设置",
+  "eg_particle_interactions.config.particle_type.axe_strip_particles": "斧：削皮",
+  "eg_particle_interactions.config.particle_type.embers": "灰烬能量",
+  "eg_particle_interactions.config.particle_type.fire_particles": "火：噼啪作响",
+  "eg_particle_interactions.config.particle_type.lightning_strike": "雷击",
+  "eg_particle_interactions.config.particle_type.sparks": "电火花"
+}

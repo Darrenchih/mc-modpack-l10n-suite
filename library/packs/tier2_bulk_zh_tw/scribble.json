@@ -1,0 +1,11 @@
+{
+  "config.scribble.category.appearance": "外觀",
+  "config.scribble.category.miscellaneous": "雜項",
+  "config.scribble.option.edit_history_size": "復原/重做歷史記錄大小",
+  "config.scribble.value.show_action_buttons.always": "總是",
+  "config.scribble.value.show_action_buttons.never": "從不",
+  "text.scribble.action.insert_new_page_here": "在此插入新頁",
+  "text.scribble.action.redo": "重做",
+  "text.scribble.action.settings": "單擊開啟設定…",
+  "text.scribble.action.undo": "復原"
+}

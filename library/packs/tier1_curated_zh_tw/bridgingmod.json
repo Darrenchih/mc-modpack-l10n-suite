@@ -1,0 +1,4 @@
+{
+  "config.bridgingmod.broken_yacl.description": "部分版本的 YACL 會導致遊戲當機。請改用經本模組測試相容的 YACL v3.4.2。",
+  "config.bridgingmod.broken_yacl.title": "YetAnotherConfigLib 在此處將導致當機。"
+}

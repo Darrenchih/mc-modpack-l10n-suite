@@ -1,0 +1,5 @@
+{
+  "config.fallingleaves.spawn_breaking_leaves": "此方塊被敲擊或自然腐爛時是否掉落樹葉粒子？",
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate": "櫻花花瓣生成率",
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "以 10% 為單位調整原版櫻花花瓣生成率，例如：\n5 = 50%（一半頻率）\n10 = 100%（原版頻率）\n20 = 200%（雙倍頻率）"
+}

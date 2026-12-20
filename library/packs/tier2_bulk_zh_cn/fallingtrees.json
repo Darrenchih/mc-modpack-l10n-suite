@@ -1,0 +1,9 @@
+{
+  "config.fallingtrees.client": "客户端",
+  "config.fallingtrees.common": "普通",
+  "text.autoconfig.fallingtrees_client.category.default": "默认",
+  "text.autoconfig.fallingtrees_client.option.soundSettings.enabled": "启用",
+  "text.autoconfig.fallingtrees_common.category.default": "默认",
+  "text.autoconfig.fallingtrees_common.category.features": "核心功能",
+  "text.autoconfig.fallingtrees_common.category.filter": "过滤"
+}

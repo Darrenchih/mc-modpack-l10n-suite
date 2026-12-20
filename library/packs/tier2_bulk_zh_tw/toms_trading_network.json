@@ -1,0 +1,15 @@
+{
+  "button.toms_trading_network.vending_machine.trade": "交易",
+  "label.toms_trading_network.vending_machine.cost": "消耗",
+  "label.toms_trading_network.vending_machine.input": "輸入",
+  "label.toms_trading_network.vending_machine.output": "輸出",
+  "tooltip.toms_trading_network.hold_shift_for_info": "按住shift鍵以獲取更多資訊。",
+  "tooltip.toms_trading_network.side.back": "返回",
+  "tooltip.toms_trading_network.side.bottom": "底部",
+  "tooltip.toms_trading_network.side.front": "前面",
+  "tooltip.toms_trading_network.side.left": "左",
+  "tooltip.toms_trading_network.side.right": "右",
+  "tooltip.toms_trading_network.side.top": "頂部",
+  "tooltip.toms_trading_network.side_config1": "只能存入",
+  "tooltip.toms_trading_network.side_config2": "只能取出"
+}

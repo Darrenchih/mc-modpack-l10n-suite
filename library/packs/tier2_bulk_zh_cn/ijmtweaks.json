@@ -1,0 +1,15 @@
+{
+  "category.ijmtweaks.screen": "屏幕",
+  "category.ijmtweaks.utility": "功能",
+  "category.ijmtweaks.visual": "视觉",
+  "enum.ijmtweaks.fireOverlayType.default": "默认",
+  "enum.ijmtweaks.fireOverlayType.hidden": "隐藏",
+  "enum.ijmtweaks.fireOverlayType.reduced": "降低",
+  "group.ijmtweaks.creative.name": "创造模式",
+  "group.ijmtweaks.debug.name": "调试",
+  "group.ijmtweaks.general.name": "通用",
+  "group.ijmtweaks.movement.name": "移动设置",
+  "group.ijmtweaks.overlay.name": "叠加层",
+  "group.ijmtweaks.rendering.name": "渲染",
+  "key.ijmtweaks.zoom": "缩放"
+}

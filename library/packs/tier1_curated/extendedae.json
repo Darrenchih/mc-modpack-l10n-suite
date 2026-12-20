@@ -1,0 +1,7 @@
+{
+  "config.extendedae.option.busSpeed": "ME 扩展总线速度",
+  "config.extendedae.option.infCellCost": "无限元件能量消耗",
+  "config.extendedae.option.infCellTypeID": "无限元件类型",
+  "config.extendedae.option.tapeWhitelist": "ME 包装胶带白名单",
+  "config.extendedae.option.wirelessConnectorMaxRange": "无线连接器最大距离"
+}

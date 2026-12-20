@@ -1,0 +1,14 @@
+{
+  "packAction.copyId.description": "按住 %s 以複製",
+  "packAction.copyId.success": "已複製！",
+  "packAction.copyId.title": "複製資源包 ID",
+  "packAction.reloadSettings.description": "按住 %s 以過載",
+  "packAction.reloadSettings.success": "已過載！",
+  "packAction.reloadSettings.title": "過載設定",
+  "packAction.restoreDefaults.description": "按住 %s 以恢復",
+  "packAction.restoreDefaults.success": "已恢復！",
+  "packAction.restoreDefaults.title": "恢復預設資源包",
+  "packAction.toggleDebug.description": "按住 %s 以切換",
+  "packAction.toggleDebug.success": "已切換！",
+  "packAction.toggleDebug.title": "切換資源包 ID 顯示"
+}

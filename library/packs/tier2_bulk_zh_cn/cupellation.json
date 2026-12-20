@@ -1,0 +1,12 @@
+{
+  "block.cupellation.slag": "炉渣",
+  "block.cupellation.smelter": "冶炼炉",
+  "block.cupellation.smelter.slag": "炉渣",
+  "emi.category.cupellation.smelter": "冶炼工",
+  "emi.smelter.yield": "%s mB",
+  "metal.cupellation.copper": "熔融铜",
+  "metal.cupellation.gold": "熔融金",
+  "metal.cupellation.iron": "熔融铁",
+  "metal.cupellation.netherite": "熔融下界合金",
+  "metal.cupellation.unknown": "未知"
+}

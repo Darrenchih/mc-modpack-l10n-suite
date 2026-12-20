@@ -1,0 +1,8 @@
+{
+  "moreculling.config.category.item_frame": "物品展示框剔除",
+  "moreculling.config.category.leaves": "樹葉剔除",
+  "moreculling.config.option.dontCull": "排除剔除清單",
+  "moreculling.config.option.dontCull.tooltip": "在此新增不想被剔除的方塊 ID，例如 minecraft:bamboo",
+  "moreculling.config.option.paintingCulling": "畫作剔除",
+  "moreculling.config.option.paintingCulling.tooltip": "剔除畫作的背面與內部隱藏面"
+}

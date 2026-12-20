@@ -1,0 +1,9 @@
+{
+  "gui.charmofundying.config.renderTotem.description": "啟用後，將在玩家身上算繪已裝備的圖騰。",
+  "gui.charmofundying.config.renderTotem.name": "算繪已裝備的圖騰",
+  "gui.charmofundying.config.xOffset.description": "圖騰在玩家身上算繪的水平偏移量。",
+  "gui.charmofundying.config.xOffset.name": "水平算繪偏移量",
+  "gui.charmofundying.config.yOffset.description": "圖騰在玩家身上算繪的垂直偏移量。",
+  "gui.charmofundying.config.yOffset.name": "垂直算繪偏移量",
+  "trinkets.slot.charm.charm": "護符"
+}

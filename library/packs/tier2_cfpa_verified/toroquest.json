@@ -143,7 +143,7 @@
   "quests.capture_fugitives.description": "§l追捕§r %s个藏匿在%s里的亡命之徒并把他们带给我的守卫。你已经抓获了%s名§l奖励：§r %s%s 声望",
   "quests.capture_fugitives.title": "§l赏金猎人§r",
   "quests.chop.description": "用这把斧子§l砍伐§r%s个%s并将它们和斧子，或5个绿宝石一并交还。%s§l奖励：§r %s%s 声望",
-  "quests.chop.title": "§双木林，三木森§r",
+  "quests.chop.title": "双木林，三木森§r",
   "quests.courier.description": "将这封书信§l寄送§r至%s%s并将其回信送返%s§l奖励：§r %s%s 声望",
   "quests.courier.title": "§l信使任务§r",
   "quests.dig.description": "用这把锹§l挖掘§r%s个%s并将它们和锹，或5个绿宝石一并交还。%s§l奖励：§r %s%s 声望",

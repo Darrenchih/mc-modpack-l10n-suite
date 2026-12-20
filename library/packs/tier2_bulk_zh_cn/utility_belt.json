@@ -1,0 +1,11 @@
+{
+  "config.utility_belt.client.hotbarPosition.bottom_left": "左下方",
+  "config.utility_belt.client.hotbarPosition.bottom_right": "右下方",
+  "config.utility_belt.client.hotbarPosition.middle_left": "正左方",
+  "config.utility_belt.client.hotbarPosition.middle_right": "正右方",
+  "config.utility_belt.client.hotbarPosition.top_left": "左上方",
+  "config.utility_belt.client.hotbarPosition.top_right": "右上方",
+  "config.utility_belt.client.title": "客户端配置",
+  "item.utility_belt.pouch": "腰带包",
+  "text.utility_belt.tooltip.size": "尺寸：%d"
+}

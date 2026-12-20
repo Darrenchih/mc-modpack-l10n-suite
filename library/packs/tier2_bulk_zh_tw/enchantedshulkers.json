@@ -1,0 +1,22 @@
+{
+  "commands.enchantedshulkers.set": "選項%s已被設定為：%s",
+  "enchantedshulkers.ui.big_augment_sgui.minimize": "最小化",
+  "enchantment.enchantedshulkers.augment": "增強",
+  "enchantment.enchantedshulkers.refill": "補充",
+  "enchantment.enchantedshulkers.refill.desc": "手上的物品用完時，揹包中的界伏盒內如果有相同的物品，就將之自動補充到手裡",
+  "enchantment.enchantedshulkers.siphon": "虹吸",
+  "enchantment.enchantedshulkers.siphon.desc": "如果被拾起的物品已經包含在界伏盒中，那麼它會直接進入界伏盒",
+  "enchantment.enchantedshulkers.vacuum": "真空",
+  "enchantment.enchantedshulkers.void": "虛空",
+  "text.autoconfig.enchantedshulkers.option.customModels": "防止閃爍與自訂模型重疊",
+  "text.autoconfig.enchantedshulkers.option.customModels.@Tooltip[0]": "對封閉的容器使用不同的方塊模型和紋",
+  "text.autoconfig.enchantedshulkers.option.customModels.@Tooltip[1]": "理，以防止重疊閃爍這並不會改變封閉",
+  "text.autoconfig.enchantedshulkers.option.customModels.@Tooltip[2]": "容器的外觀，但始終使用原版紋理。因",
+  "text.autoconfig.enchantedshulkers.option.customModels.@Tooltip[3]": "此在使用自訂資源包時停用此功能。",
+  "text.autoconfig.enchantedshulkers.option.customModels.@Tooltip[4]": "此選項只在上述選項開啟的情況下生效。",
+  "text.autoconfig.enchantedshulkers.option.glintWhenPlaced": "對被放置的容器應用附魔光效",
+  "text.autoconfig.enchantedshulkers.option.glintWhenPlaced.@Tooltip[0]": "對被放置於世界中的潛影",
+  "text.autoconfig.enchantedshulkers.option.glintWhenPlaced.@Tooltip[1]": "盒和終界箱應用附魔光效",
+  "text.autoconfig.enchantedshulkers.option.refillInInventory": "在物品欄開啟時補充",
+  "text.autoconfig.enchantedshulkers.title": "附魔界伏盒 - 用戶端設定"
+}

@@ -1,0 +1,15 @@
+{
+  "fml.menu.mods.info.description.iris_search": "一個為Iris模組新增搜尋欄的模組。",
+  "iris_search.button.clear": "清除搜尋欄",
+  "iris_search.button.search": "搜尋",
+  "iris_search.option_search.hint": "搜尋設定……",
+  "iris_search.option_search.jump_hint": "Ctrl+Click 開啟選單",
+  "iris_search.option_search.tip.changed": "§7提示: §r§e*§r 只顯示已改動的選項 - §e*§r發光",
+  "iris_search.option_search.tip.jump": "§7Tip: §r§eCtrl+Click§r 搜尋結果以跳轉至其選單",
+  "iris_search.option_search.tip.menu": "§7提示: §r§e名稱:§r 在選單中搜尋 - §e水:§r 泡沫",
+  "iris_search.pack_search.hint": "搜尋光影包……",
+  "iris_search.pack_search.no_results": "沒有光影包符合你的搜尋",
+  "iris_search.tooltip.clear": "退出搜尋 (Esc)",
+  "iris_search.tooltip.search": "搜尋光影包設定 (Ctrl + F)",
+  "modmenu.descriptionTranslation.iris_search": "一個為Iris模組新增搜尋欄的模組。"
+}

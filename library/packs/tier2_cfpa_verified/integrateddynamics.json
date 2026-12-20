@@ -1557,7 +1557,7 @@
   "operator.integrateddynamics": "运算符",
   "operator.integrateddynamics.applied.operatorName": "%s [%s]",
   "operator.integrateddynamics.applied.operator_name": "柯里化运算符 %s [%s]",
-  "operator.integrateddynamics.applied.type": "§已接收参数：§r%s",
+  "operator.integrateddynamics.applied.type": "已接收参数：§r%s",
   "operator.integrateddynamics.arithmetic": "算术",
   "operator.integrateddynamics.arithmetic.addition": "加",
   "operator.integrateddynamics.arithmetic.basename": "%s运算符",

@@ -76,7 +76,7 @@
   "ie.manual.entry.industrialwires.panel_creator1": "那里。这通常意味着它要么与另一个组件重叠，要么有部分超出了面板。<br>左上方的按钮（D）用于拆解现有面板，这需要将面板放在按钮下方的格子中。拆解后面板的组件会重新放置在右侧 GUI 中，从而能重新安排它们的位置。<br>下一个按钮（C）能将 GUI 右边的组件放在 GUI",
   "ie.manual.entry.industrialwires.panel_creator2": "左边的半成品控制面板中，将其组装成一个常规的控制面板。<br>标记为（R）的按钮可以清除 GUI 里所有组件并把它们放在你的物品栏里。<br>最后一个按钮（S）能切换吸附模式。默认情况下组件能放在面板内的任何地方。第一种吸附模式强制组件对齐到 16x16 网格，第二种吸附模式则强迫组件对齐到已摆放的组件。",
   "ie.manual.entry.industrialwires.panel_meter": "面板仪表能用来较为准确地显示模拟红石信号。面板仪表有两种不同的样式：宽和窄。两种样式只有视觉上的区别。",
-  "ie.manual.entry.industrialwires.redstone": "一个面板网络可以包含任意数量的§红石控制器§r。你可以在GUI中为每个红石控制器分配不同的 ID，但也可以使用具有相同 ID 的多个红石控制器。与红石信号交互的每个组件在其 GUI 中有两个设置：红石频道颜色和红石控制器 ID。§红石控制器：线缆§r可与 IE 的红石线缆连接，§红石控制器：其他§r能连接到 Project：Red 和 Charset（以及与其中之一兼容的线缆 / 设备）的红石线缆，如果有的话。",
+  "ie.manual.entry.industrialwires.redstone": "一个面板网络可以包含任意数量的§r红石控制器§r。你可以在GUI中为每个红石控制器分配不同的 ID，但也可以使用具有相同 ID 的多个红石控制器。与红石信号交互的每个组件在其 GUI 中有两个设置：红石频道颜色和红石控制器 ID。§r红石控制器：线缆§r可与 IE 的红石线缆连接，§r红石控制器：其他§r能连接到 Project：Red 和 Charset（以及与其中之一兼容的线缆 / 设备）的红石线缆，如果有的话。",
   "ie.manual.entry.industrialwires.redstone.name": "红石连接",
   "ie.manual.entry.industrialwires.redstone.subtext": "也可能是血管",
   "ie.manual.entry.industrialwires.rgb_led": "RGB 指示灯由 3 个分别为红色、绿色和蓝色的指示灯放在一起组成。它们可以被独立控制，从而能在无需拆解和重新制作面板的情况下显示许多不同的颜色。",

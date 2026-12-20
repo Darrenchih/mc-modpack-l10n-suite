@@ -1,0 +1,7 @@
+{
+  "easiervillagertrading.config.swapshift": "將「全部交易」設為預設值",
+  "easiervillagertrading.config.tt.swapshift": "如果為false，則使用shift進行全部交易\n如果為true，則正常單擊交易全部，shift單擊交易一次",
+  "msg.cantrade": "可交易",
+  "msg.notradeinv": "缺少材料或物品欄已滿",
+  "msg.tradelocked": "交易已鎖定，請交易其他物品！"
+}

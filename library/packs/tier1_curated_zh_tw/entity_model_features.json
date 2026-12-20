@@ -1,0 +1,12 @@
+{
+  "entity_model_features.config.load_warn.1": "EMF 發生載入錯誤",
+  "entity_model_features.config.load_warn.2": "你可以從「模型 > 除錯 >」重新記錄這些錯誤",
+  "entity_model_features.config.load_warn.3": "請查看遊戲日誌或 EMF 設定以了解詳情",
+  "entity_model_features.config.load_warn.title": "重新記錄所有載入錯誤",
+  "entity_model_features.config.load_warn.title2": "重新記錄所有載入錯誤（含堆疊追蹤）",
+  "entity_model_features.config.load_warn.tooltip": "此選項會依發生順序，將上次重新載入資源期間遇到的所有 EMF 載入錯誤重新輸出至日誌\n因缺少前後文日誌，並非每則錯誤都具備完整排查資訊",
+  "entity_model_features.config.optifine_fallback_properties": "使用備援 .properties 檔案",
+  "entity_model_features.config.optifine_fallback_properties.tooltip": "啟用後，若找不到對應的 .properties 檔案，EMF 會嘗試改用備援檔案\n例如找不到 pig_baby.properties 時，pig_baby.jem 會改用 pig.properties。\nOptiFine 僅支援此種備援方式，實際上不支援像 pig_baby.properties 這樣的單一模型設定檔",
+  "entity_model_features.config.show_reload_error_toast": "顯示重新載入錯誤通知",
+  "entity_model_features.config.show_reload_error_toast.tooltip": "啟用後，若重新載入資源期間發生錯誤，畫面將彈出提示通知\n方便即時掌握重載時發生的異常"
+}

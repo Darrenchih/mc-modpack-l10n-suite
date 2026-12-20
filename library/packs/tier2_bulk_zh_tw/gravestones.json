@@ -1,0 +1,15 @@
+{
+  "block.gravestones.gravestone": "墓碑",
+  "text.autoconfig.gravestones.option.mainSettings": "主設定",
+  "text.autoconfig.gravestones.option.mainSettings.dropType": "墓碑掉落型別",
+  "text.autoconfig.gravestones.option.mainSettings.dropType.@Tooltip": "取回物品後墓碑會怎樣",
+  "text.autoconfig.gravestones.option.mainSettings.enableGraveLooting": "啟用墓碑掠奪",
+  "text.autoconfig.gravestones.option.mainSettings.enableGraveLooting.@Tooltip": "其他玩家是否可以搶走一名玩家墓碑裡的東西",
+  "text.autoconfig.gravestones.option.mainSettings.enableGraves": "啟用墓碑",
+  "text.autoconfig.gravestones.option.mainSettings.enableGraves.@Tooltip": "啟用墓碑模組功能",
+  "text.autoconfig.gravestones.option.mainSettings.retrievalType": "墓碑取回型別",
+  "text.autoconfig.gravestones.option.mainSettings.retrievalType.@Tooltip": "玩家如何取回墓碑裡的物品",
+  "text.autoconfig.gravestones.option.mainSettings.xpPercentage": "保留的經驗率",
+  "text.autoconfig.gravestones.option.mainSettings.xpPercentage.@Tooltip": "玩家死亡後保留多少百分比的經驗",
+  "text.autoconfig.gravestones.title": "墓碑設定"
+}

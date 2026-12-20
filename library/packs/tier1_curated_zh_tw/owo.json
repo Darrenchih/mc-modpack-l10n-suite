@@ -1,0 +1,19 @@
+{
+  "text.owo.config.button.done": "完成",
+  "text.owo.config.button.exit_minecraft": "離開 Minecraft",
+  "text.owo.config.button.ignore_restart": "稍後重新啟動",
+  "text.owo.config.button.range.edit_as_text": "以文字編輯",
+  "text.owo.config.button.range.edit_with_slider": "以滑桿編輯",
+  "text.owo.config.button.reload": "重新載入",
+  "text.owo.config.list.add_entry": "新增項目",
+  "text.owo.config.must_restart": "你所做的部分變更需要重新啟動遊戲才能生效",
+  "text.owo.config.search": "搜尋...",
+  "text.owo.config.search.matches": "第 %d / %d 筆",
+  "text.owo.config.search.no_matches": "沒有符合項目",
+  "text.owo.config.sections_tooltip": "分類區段",
+  "text.owo.configure_hot_reload.choose_file": "選擇檔案",
+  "text.owo.configure_hot_reload.choose_ui_model_source": "選擇 UI 模型來源",
+  "text.owo.configure_hot_reload.reload_from.unset": "未設定",
+  "text.owo.configure_hot_reload.save": "儲存",
+  "text.owo.configure_hot_reload.title": "設定熱重載"
+}

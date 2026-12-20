@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import concurrent.futures
+import io
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 import zipfile
@@ -207,3 +209,141 @@ def crawl_popular_mods(
     audit["mc_version"] = mc_version
     audit["top_requested"] = len(hits)
     return audit
+
+
+def search_top_modpacks(limit: int = 50, offset: int = 0) -> list[dict[str, Any]]:
+    """Fetch top most-downloaded Minecraft modpacks from Modrinth public API."""
+    qs = urllib.parse.urlencode({
+        "limit": min(limit, 100),
+        "offset": offset,
+        "index": "downloads",
+        "facets": json.dumps([["project_type:modpack"]]),
+    })
+    data = _get_json(f"{MODRINTH_API}/search?{qs}")
+    return data.get("hits", [])
+
+
+def _fetch_modpack_mods_from_mrpack(hit: dict[str, Any]) -> dict[str, Any]:
+    """Download a modpack's latest `.mrpack` index in memory (<= 15MB) and list all mods inside."""
+    pid = hit.get("project_id", "")
+    slug = hit.get("slug", "")
+    title = hit.get("title", slug)
+    downloads = hit.get("downloads", 0)
+    try:
+        versions = _get_json(f"{MODRINTH_API}/project/{pid}/version", timeout=20)
+        if not versions:
+            return {"slug": slug, "title": title, "downloads": downloads, "ok": False, "mods": []}
+        mrpack_url = ""
+        mc_versions: list[str] = []
+        for v in versions[:5]:
+            for f in v.get("files", []):
+                if f.get("filename", "").lower().endswith(".mrpack") and f.get("size", 0) <= 15 * 1024 * 1024:
+                    mrpack_url = f["url"]
+                    mc_versions = v.get("game_versions", [])
+                    break
+            if mrpack_url:
+                break
+        if not mrpack_url:
+            return {"slug": slug, "title": title, "downloads": downloads, "ok": False, "mods": []}
+
+        req = urllib.request.Request(mrpack_url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            raw = resp.read()
+        mods: list[dict[str, str]] = []
+        with zipfile.ZipFile(io.BytesIO(raw), "r") as zf:
+            if "modrinth.index.json" in zf.namelist():
+                idx_obj = json.loads(zf.read("modrinth.index.json").decode("utf-8"))
+                for item in idx_obj.get("files", []):
+                    path = str(item.get("path") or "").replace("\\", "/")
+                    if not path.lower().startswith("mods/") or not path.lower().endswith(".jar"):
+                        continue
+                    fname = os.path.basename(path)
+                    sha1 = str((item.get("hashes") or {}).get("sha1") or "")
+                    dl = (item.get("downloads") or [""])[0]
+                    mods.append({"filename": fname, "sha1": sha1, "url": dl})
+        return {
+            "slug": slug,
+            "title": title,
+            "downloads": downloads,
+            "mc_versions": mc_versions[:3],
+            "ok": True,
+            "mod_count": len(mods),
+            "mods": mods,
+        }
+    except Exception as exc:
+        return {"slug": slug, "title": title, "downloads": downloads, "ok": False, "error": str(exc), "mods": []}
+
+
+def _normalize_mod_stem(filename: str) -> str:
+    stem = os.path.splitext(filename)[0].lower()
+    stem = re.sub(r"[-+_](?:mc|forge|neoforge|fabric|quilt|1\.\d+(?:\.\d+)?).*$", "", stem)
+    stem = re.sub(r"[-+_]\d[\d.]*.*$", "", stem)
+    return re.sub(r"[^a-z0-9_]", "", stem.replace("-", "_"))
+
+
+def index_top_modpacks_modrinth(
+    *,
+    limit: int = 50,
+    max_workers: int = 8,
+    library_dir: str | None = None,
+) -> dict[str, Any]:
+    """Crawl the Top N most-downloaded Modrinth modpacks, list every unique mod, and diff against our library."""
+    hits = search_top_modpacks(limit=limit)
+    pack_results: list[dict[str, Any]] = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = [pool.submit(_fetch_modpack_mods_from_mrpack, h) for h in hits]
+        for fut in concurrent.futures.as_completed(futs):
+            pack_results.append(fut.result())
+
+    pack_results.sort(key=lambda x: -x.get("downloads", 0))
+
+    # Deduplicate mods across all 50 modpacks by normalized stem & collect frequency
+    reg = VerifiedModRegistry(library_dir) if library_dir else VerifiedModRegistry()
+    lib_ns = reg.get_allowed_namespaces("all_verified")
+    lib_norm = {re.sub(r"[^a-z0-9]", "", ns.lower()): ns for ns in lib_ns}
+
+    mod_agg: dict[str, dict[str, Any]] = {}
+    for p in pack_results:
+        if not p.get("ok"):
+            continue
+        seen_in_pack: set[str] = set()
+        for m in p["mods"]:
+            stem = _normalize_mod_stem(m["filename"])
+            if not stem or stem in seen_in_pack:
+                continue
+            seen_in_pack.add(stem)
+            rec = mod_agg.setdefault(stem, {
+                "stem": stem,
+                "sample_filename": m["filename"],
+                "sample_url": m["url"],
+                "pack_count": 0,
+                "packs": [],
+                "in_library": (stem in lib_ns) or (re.sub(r"[^a-z0-9]", "", stem) in lib_norm),
+            })
+            rec["pack_count"] += 1
+            if len(rec["packs"]) < 8:
+                rec["packs"].append(p["slug"])
+
+    all_mods = sorted(mod_agg.values(), key=lambda x: (-x["pack_count"], x["stem"]))
+    covered = [m for m in all_mods if m["in_library"]]
+    uncovered = [m for m in all_mods if not m["in_library"]]
+
+    return {
+        "requested_modpacks": len(hits),
+        "parsed_modpacks": sum(1 for p in pack_results if p.get("ok")),
+        "unique_mods_total": len(all_mods),
+        "covered_by_library_count": len(covered),
+        "uncovered_candidates_count": len(uncovered),
+        "top_modpacks": [
+            {
+                "slug": p["slug"],
+                "title": p["title"],
+                "downloads": p["downloads"],
+                "mod_count": p.get("mod_count", 0),
+                "ok": p.get("ok", False),
+            }
+            for p in pack_results
+        ],
+        "top_50_uncovered_candidates": uncovered[:50],
+        "all_unique_mods": all_mods,
+    }

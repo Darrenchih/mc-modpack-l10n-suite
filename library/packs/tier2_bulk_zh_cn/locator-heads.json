@@ -1,0 +1,21 @@
+{
+  "category.locator-heads.compass": "罗盘",
+  "category.locator-heads.filters": "玩家筛选",
+  "category.locator-heads.general": "通用",
+  "enum.locator-heads.border_thickness.medium": "中",
+  "enum.locator-heads.border_thickness.normal": "正常",
+  "enum.locator-heads.name_display_mode.always": "始终",
+  "enum.locator-heads.name_display_mode.off": "从不",
+  "enum.locator-heads.player_filter_mode.all": "所有玩家",
+  "option.locator-heads.show_compass": "显示罗盘方位",
+  "option.locator-heads.show_player_names": "显示玩家名称",
+  "text.autoconfig.locator-heads.category.compass": "指南针",
+  "text.autoconfig.locator-heads.category.default": "通用设置",
+  "text.autoconfig.locator-heads.category.general": "通用设置",
+  "text.autoconfig.locator-heads.category.playerFiltering": "玩家筛选",
+  "text.autoconfig.locator-heads.option.playerFilterMode.ALL": "所有玩家",
+  "text.autoconfig.locator-heads.option.showCompass": "显示罗盘方位",
+  "text.autoconfig.locator-heads.option.showPlayerNames": "显示玩家名称",
+  "text.autoconfig.locator-heads.option.showPlayerNames.ALWAYS": "总是",
+  "text.autoconfig.locator-heads.option.showPlayerNames.OFF": "从不"
+}

@@ -1,0 +1,12 @@
+{
+  "accessories.slot.pocket": "口袋",
+  "text.config.accessories_compat.option.addPocketSlot": "新增口袋欄位",
+  "text.config.accessories_compat.option.addPocketSlot.tooltip": "新增一個模擬 Curio 欄位的口袋欄位",
+  "text.config.accessories_compat.option.dumpDataWhenNullEntries": "出現空條目時轉儲資料",
+  "text.config.accessories_compat.option.dumpDataWhenNullEntries.tooltip": "當 Trinkets 因空值出現錯誤並導致崩潰時非常有用",
+  "text.config.accessories_compat.option.showPocketSlotInTooltip": "在工具提示中顯示口袋欄位",
+  "text.config.accessories_compat.option.showPocketSlotInTooltip.tooltip": "若物品未隱式支援該欄位，則在工具提示中顯示口袋欄位",
+  "text.config.accessories_compat.option.slotIdRedirects": "欄位 ID 重定向",
+  "text.config.accessories_compat.option.slotIdRedirects.tooltip": "需要將 Trinket 欄位重定向到常規飾品欄位型別時非常有用",
+  "text.config.accessories_compat.title": "飾品相容層設定"
+}

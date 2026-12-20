@@ -1,0 +1,4 @@
+{
+  "commands.config.getwithtype": "已於 %s 找到 %s 的 %s 類型設定檔",
+  "commands.config.noconfig": "找不到 %s 的 %s 類型設定檔"
+}

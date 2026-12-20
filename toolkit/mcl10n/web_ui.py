@@ -46,6 +46,7 @@ from .hotfix import (
     inspect_hotfix_patch,
     install_hotfix_from_feed,
 )
+from .launchers import LAUNCHER_GUIDES, ONE_CLICK_JOBS, detect_installed_launchers, one_click_localize_instance
 from .packager import build_resource_pack, install_resource_pack_and_enable
 from .qa_linter import run_modpack_qa_lint
 from .registry import VerifiedModRegistry, normalize_locale, resolve_default_library_dir, save_toolkit_library_path
@@ -91,6 +92,10 @@ ONLINE_DISABLED_ENDPOINTS: dict[str, str] = {
     "/api/ftb-apply": "线上模式已停用向本地整合包写入 FTB 任务书",
     "/api/extras-kubejs-cn2tw": "线上模式已停用就地修改 KubeJS 文件",
     "/api/extras-apply": "线上模式已停用向本地整合包写入扩展译文",
+    "/api/launchers/detect": "线上模式禁止扫描服务器本机目录，请参照启动器教程上传 .zip",
+    "/api/launchers/one-click": "线上模式禁止直接写入服务器本机目录，请生成并下载 .zip 后放入启动器",
+    "/api/launchers/one-click/start": "线上模式禁止直接写入服务器本机目录，请生成并下载 .zip 后放入启动器",
+    "/api/launchers/one-click/status": "线上模式禁止查询服务器本机安装任务",
 }
 
 FORBIDDEN_ONLINE_PATH_FIELDS = (
@@ -1206,6 +1211,24 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                 SANDBOX.cleanup_after_download(dtok)
             return
 
+        if parsed.path == "/api/launchers/guides":
+            return self._send_json({"guides": LAUNCHER_GUIDES})
+
+        if parsed.path == "/api/launchers/detect":
+            if is_online_mode():
+                return self._send_json({"error": ONLINE_DISABLED_ENDPOINTS["/api/launchers/detect"]}, status=HTTPStatus.FORBIDDEN)
+            return self._send_json(detect_installed_launchers())
+
+        if parsed.path == "/api/launchers/one-click/status":
+            if is_online_mode():
+                return self._send_json({"error": ONLINE_DISABLED_ENDPOINTS["/api/launchers/one-click/status"]}, status=HTTPStatus.FORBIDDEN)
+            qs = parse_qs(parsed.query)
+            jid = (qs.get("id") or [""])[0].strip()
+            job = ONE_CLICK_JOBS.get(jid)
+            if not job:
+                return self._send_json({"error": "任务不存在或已过期"}, status=404)
+            return self._send_json(job)
+
         if parsed.path == "/api/registry":
             reg = VerifiedModRegistry()
             tiers = reg.index.get("tiers", {})
@@ -1362,6 +1385,39 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
             if parsed.path == "/api/pick-file":
                 chosen = _open_native_file_dialog(payload.get("title", "选择补丁文件"))
                 return self._send_json({"path": chosen})
+
+            if parsed.path == "/api/launchers/one-click":
+                inst = (payload.get("instance") or "").strip()
+                if not inst:
+                    return self._send_json({"error": "请指定启动器整合包目录"}, 400)
+                loc = normalize_locale(payload.get("target_locale", "zh_cn"))
+                mode = payload.get("mode", "all_verified")
+                install_mode = str(payload.get("install_mode") or "inplace").strip()
+                lname = str(payload.get("launcher_name") or "").strip()
+                return self._send_json(one_click_localize_instance(
+                    inst,
+                    target_locale=loc,
+                    mode=mode,
+                    install_mode=install_mode,
+                    launcher_name=lname,
+                ))
+
+            if parsed.path == "/api/launchers/one-click/start":
+                inst = (payload.get("instance") or "").strip()
+                if not inst:
+                    return self._send_json({"error": "请指定启动器整合包目录"}, 400)
+                loc = normalize_locale(payload.get("target_locale", "zh_cn"))
+                mode = payload.get("mode", "all_verified")
+                install_mode = str(payload.get("install_mode") or "inplace").strip()
+                lname = str(payload.get("launcher_name") or "").strip()
+                jid = ONE_CLICK_JOBS.start(
+                    inst,
+                    target_locale=loc,
+                    mode=mode,
+                    install_mode=install_mode,
+                    launcher_name=lname,
+                )
+                return self._send_json({"job_id": jid, "status": "running"})
 
             if parsed.path == "/api/patch/export":
                 reg = VerifiedModRegistry()

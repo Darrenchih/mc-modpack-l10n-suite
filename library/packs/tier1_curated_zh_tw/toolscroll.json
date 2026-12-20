@@ -1,0 +1,4 @@
+{
+  "entry.tooltipscroll.matrix_compatibility": "矩陣相容模式",
+  "entrytooltip.tooltipscroll.matrix_compatibility": "變更 Tooltip Scroll 處理提示框移動的方式。\n可能改善與部分模組的相容性。\n啟用後會停用「從頂端開始」功能。"
+}

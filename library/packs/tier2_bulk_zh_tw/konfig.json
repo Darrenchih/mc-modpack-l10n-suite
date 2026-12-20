@@ -1,0 +1,11 @@
+{
+  "konfig.config.konfig.konfig.debug.enabled": "啟用偵錯紀錄",
+  "konfig.config.konfig.konfig.debug.mode": "測試模式",
+  "konfig.screen.done": "完成",
+  "konfig.screen.list.add": "新增",
+  "konfig.screen.list.count": "%sç‰©å「�",
+  "konfig.screen.list.empty": "無物品",
+  "konfig.screen.list.new_item": "新條目",
+  "konfig.screen.reset": "重置",
+  "konfig.value.konfig.konfig.debug.mode.standard": "標準"
+}

@@ -1,0 +1,10 @@
+{
+  "fadeless.midnightconfig.enum.ChatFade.DISABLED": "§c已停用",
+  "fadeless.midnightconfig.enum.ChatFade.ENABLED": "§a已啟用",
+  "fadeless.midnightconfig.enum.OverlayFade.DISABLED": "§c已停用",
+  "fadeless.midnightconfig.enum.OverlayFade.ENABLED": "§a已啟用",
+  "fadeless.midnightconfig.enum.SubtitleFade.DISABLED": "§c已停用",
+  "fadeless.midnightconfig.enum.SubtitleFade.ENABLED": "§a已啟用",
+  "fadeless.midnightconfig.enum.TitleScreenFadeEnabled.DISABLED": "§c已停用",
+  "fadeless.midnightconfig.enum.TitleScreenFadeEnabled.ENABLED": "§a已啟用"
+}

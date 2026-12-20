@@ -1,0 +1,4 @@
+{
+  "commands.terrablender.biomeparams.failed": "無法判定生態域參數",
+  "commands.terrablender.biomeparams.success": "座標 %s %s %s 的參數：%s"
+}

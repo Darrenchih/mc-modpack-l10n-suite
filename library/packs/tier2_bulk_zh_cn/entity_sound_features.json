@@ -1,0 +1,6 @@
+{
+  "entity_sound_features.config.announce.all": "全部",
+  "entity_sound_features.config.entity_search.exact": "精准模式",
+  "entity_sound_features.config.suffix_behaviour.first": "第一端",
+  "entity_sound_features.config.suffix_behaviour.random": "随机"
+}

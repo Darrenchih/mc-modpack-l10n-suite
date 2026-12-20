@@ -1,0 +1,8 @@
+{
+  "block.universal_graves.container_grave": "墓碑",
+  "text.graves.cost.creative": "创造模式",
+  "text.graves.cost.item": "物品",
+  "text.graves.cost.level": "经验等级",
+  "text.graves.gui.cost": "花费：",
+  "text.graves.gui.teleport.cost": "花费："
+}

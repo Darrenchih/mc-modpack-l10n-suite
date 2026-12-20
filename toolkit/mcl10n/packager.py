@@ -142,16 +142,17 @@ def install_resource_pack_and_enable(
     os.makedirs(rp_dir, exist_ok=True)
     pack_filename = os.path.basename(pack_zip_path)
     dst_zip = os.path.join(rp_dir, pack_filename)
-    shutil.copy2(pack_zip_path, dst_zip)
+    if os.path.realpath(pack_zip_path) != os.path.realpath(dst_zip):
+        shutil.copy2(pack_zip_path, dst_zip)
 
     options_path = os.path.join(instance_dir, "options.txt")
     options_updated = False
+    entry_token = f"file/{pack_filename}"
     if os.path.isfile(options_path):
         backup_file_if_needed(instance_dir, options_path, backup_root_name)
         with open(options_path, "r", encoding="utf-8", errors="replace") as f:
             lines = f.readlines()
 
-        entry_token = f"file/{pack_filename}"
         new_lines: list[str] = []
         found_lang = False
         found_rp = False
@@ -183,6 +184,16 @@ def install_resource_pack_and_enable(
 
         with open(options_path, "w", encoding="utf-8") as f:
             f.writelines(new_lines)
+        options_updated = True
+    else:
+        # Freshly downloaded modpack not yet launched: create minimal options.txt so first launch is already Chinese!
+        init_lines = [
+            "resourcePacks:" + json.dumps(["vanilla", entry_token], ensure_ascii=False, separators=(",", ":")) + "\n",
+        ]
+        if set_language_zh_cn:
+            init_lines.append(f"lang:{loc}\n")
+        with open(options_path, "w", encoding="utf-8") as f:
+            f.writelines(init_lines)
         options_updated = True
 
     rollback = write_rollback_script(instance_dir, backup_root_name)

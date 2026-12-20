@@ -1,0 +1,12 @@
+{
+  "enchantment.yo_hooks.gentle_touch": "轻柔之触",
+  "entity.yo_hooks.hook_entity": "抓钩",
+  "item.yo_hooks.diamond_hook_head": "钻石鱼钩",
+  "item.yo_hooks.gold_hook_head": "金钩手",
+  "item.yo_hooks.iron_hook_head": "铁鱼钩",
+  "yacl3.config.yo_hooks:client_config.category.client.group.client": "客户端",
+  "yacl3.config.yo_hooks:common_config.category.common.group.common": "普通",
+  "yacl3.config.yo_hooks:common_config.stiffness": "硬度",
+  "yacl3.config.yo_hooks:server_config.category.server.group.server": "服务端",
+  "yacl3.config.yo_hooks:server_config.whitelistMode": "白名单"
+}

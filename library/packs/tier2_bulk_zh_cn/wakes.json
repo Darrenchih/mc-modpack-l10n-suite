@@ -1,0 +1,10 @@
+{
+  "wakes.configuration.itemSpawning": "物品",
+  "wakes.configuration.mobSpawning": "生物",
+  "wakes.configuration.playerSpawning": "玩家",
+  "wakes.configuration.splashPlaneDepth": "深度",
+  "wakes.configuration.splashPlaneHeight": "高度",
+  "wakes.configuration.splashPlaneOffset": "偏移",
+  "wakes.configuration.splashPlaneScale": "缩放",
+  "wakes.configuration.splashPlaneWidth": "宽度"
+}

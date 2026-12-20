@@ -1,0 +1,6 @@
+{
+  "cull-less-leaves.option.fast_mangrove_roots_culling": "快速红树根剔除",
+  "cull-less-leaves.option.fast_mangrove_roots_culling.tooltip": "对红树根执行 1 层深度剔除；由于红树根以单层结构生成，更高深度并无意义，此项优化幅度较小。",
+  "cull-less-leaves.option.random_rejection": "随机剔除比例",
+  "cull-less-leaves.option.random_rejection.tooltip": "在允许的深度范围内，按比例随机剔除内层树叶。"
+}

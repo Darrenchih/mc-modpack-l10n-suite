@@ -1,0 +1,4 @@
+{
+  "options.skyboxify.renderOccluder": "算繪遮擋體",
+  "options.skyboxify.renderOccluder.tooltip": "在啟用並套用天空盒資源包時，強制開啟天空遮擋體算繪。"
+}

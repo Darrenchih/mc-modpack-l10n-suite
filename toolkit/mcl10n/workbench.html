@@ -212,10 +212,10 @@
   [data-mode="online"] .online-flex { display: flex !important; }
   [data-mode="online"] .online-inline-flex { display: inline-flex !important; }
   .upload-status {
-    flex: 1; min-width: 0; padding: 0 12px; height: 36px;
-    display: flex; align-items: center; gap: 8px;
-    font-size: 13px; color: var(--text-secondary);
-    overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+    flex: 1; min-width: 0; padding: 6px 12px; min-height: 36px;
+    display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px;
+    font-size: 13px; color: var(--text-secondary); line-height: 1.4;
+    overflow-wrap: anywhere; word-break: break-word;
   }
   .upload-status strong { color: var(--text); font-family: var(--font-mono); font-size: 12.5px; }
   .upload-prog-wrap {
@@ -241,6 +241,81 @@
     font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary);
     background: var(--canvas); border: 1px solid var(--border-strong);
     padding: 3px 9px; border-radius: var(--r-pill);
+  }
+
+  /* Launcher Hub: Auto-Detected Modpacks (One-Click Play) + 14-Launcher Guides */
+  .launcher-hub {
+    background: var(--surface-1); border: 1px solid var(--border);
+    border-radius: var(--r-lg); padding: 11px 16px;
+    display: flex; flex-direction: column; gap: 10px;
+    box-shadow: var(--bevel);
+  }
+  .launcher-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+  .launcher-title-wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; }
+  .launcher-title { font-size: 13px; font-weight: 700; color: var(--text); }
+  .launcher-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .launcher-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px;
+    max-height: 210px; overflow-y: auto; padding-right: 4px;
+    overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
+  }
+  .launcher-card {
+    background: var(--canvas); border: 1px solid var(--border); border-radius: var(--r-md);
+    padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+  }
+  .launcher-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .launcher-card-name {
+    font-size: 13px; font-weight: 700; color: var(--text); line-height: 1.35;
+    overflow-wrap: anywhere; word-break: break-word;
+  }
+  .launcher-card-meta {
+    font-size: 11.5px; color: var(--text-muted); font-family: var(--font-mono);
+    line-height: 1.4; overflow-wrap: anywhere;
+  }
+  .launcher-card-btns { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .guide-drawer {
+    background: var(--canvas); border: 1px solid var(--border); border-radius: var(--r-md);
+    padding: 12px 14px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .guide-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .guide-body {
+    display: flex; flex-direction: column; gap: 7px; font-size: 12.5px;
+    color: var(--text-secondary); line-height: 1.55; overflow-wrap: anywhere;
+  }
+  .guide-body code {
+    font-family: var(--font-mono); font-size: 11.5px; color: var(--accent);
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 4px;
+    padding: 2px 6px; word-break: break-all;
+  }
+  .guide-steps { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+  .guide-note {
+    font-size: 12px; color: var(--text-muted);
+    padding: 7px 10px; border-radius: var(--r-sm);
+    background: var(--surface-1); border-left: 2.5px solid var(--accent);
+  }
+  .oc-prog-box {
+    background: var(--canvas); border: 1px solid var(--accent-border);
+    border-radius: var(--r-md); padding: 10px 12px;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .oc-prog-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    font-size: 12.5px;
+  }
+  .oc-prog-stage { font-weight: 700; color: var(--text); }
+  .oc-prog-meta { font-family: var(--font-mono); font-size: 12px; color: var(--accent); font-weight: 700; }
+  .oc-prog-track {
+    height: 8px; border-radius: var(--r-pill); background: var(--surface-2);
+    border: 1px solid var(--border); overflow: hidden;
+  }
+  .oc-prog-fill {
+    height: 100%; width: 0%; background: var(--accent);
+    transition: width 220ms ease-out;
+  }
+  .oc-prog-detail {
+    font-size: 12px; color: var(--text-muted); line-height: 1.45; overflow-wrap: anywhere;
   }
 
   .skip-link {
@@ -366,8 +441,8 @@
   .lib-dock-path {
     font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary);
     background: var(--canvas); border: 1px solid var(--border-subtle);
-    border-radius: var(--r-sm); padding: 5px 8px;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    border-radius: var(--r-sm); padding: 5px 8px; line-height: 1.4;
+    max-height: 54px; overflow-y: auto; overflow-wrap: anywhere; word-break: break-word;
   }
   .lib-dock-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 
@@ -381,21 +456,21 @@
 
   /* Top Command Bar */
   .topbar {
-    height: var(--header-h); padding: 0 var(--space-5);
+    min-height: var(--header-h); height: auto; padding: 8px var(--space-5);
     background: var(--surface-1); border-bottom: 1px solid var(--border);
-    display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
-    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px var(--space-4);
+    flex-wrap: wrap; flex-shrink: 0;
   }
-  .topbar-left { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .topbar-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 240px; }
   .topbar-title {
-    font-size: 16.5px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font-size: 16.5px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25;
+    overflow-wrap: anywhere;
   }
   .topbar-sub {
-    font-size: 12px; color: var(--text-muted); line-height: 1.3;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font-size: 12px; color: var(--text-muted); line-height: 1.35;
+    overflow-wrap: anywhere;
   }
-  .topbar-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex-shrink: 0; }
 
   /* Ctrl+K Quick Command Trigger */
   .cmdk-trigger {
@@ -685,9 +760,16 @@
   }
   .subtab.active .count-chip { background: var(--accent-tint); color: var(--accent); }
 
-  .table-scroll { flex: 1; overflow: auto; min-height: 0; scroll-padding-top: 42px; }
+  .table-scroll { flex: 1; overflow: auto; min-height: 0; scroll-padding-top: 42px; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  th, td { padding: 9px 14px; border-bottom: 1px solid var(--border-subtle); text-align: left; vertical-align: middle; }
+  th, td {
+    padding: 9px 14px; border-bottom: 1px solid var(--border-subtle); text-align: left;
+    vertical-align: top; line-height: 1.45; overflow-wrap: anywhere; word-break: break-word;
+  }
+  .cell-scroll {
+    max-height: 84px; overflow-y: auto; padding-right: 4px;
+    overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
+  }
   th {
     position: sticky; top: 0; z-index: 2; background: var(--surface-2);
     color: var(--text-secondary); font-size: 11.5px; font-weight: 600;
@@ -772,7 +854,7 @@
   }
   @media (hover: hover) and (pointer: fine) { .cat-mod-btn:hover { background: var(--surface-2); color: var(--text); } }
   .cat-mod-btn.active { background: var(--accent-tint); border-color: var(--accent-border); color: var(--text); font-weight: 600; }
-  .cat-mod-name { font-family: var(--font-mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cat-mod-name { font-family: var(--font-mono); overflow-wrap: anywhere; word-break: break-word; line-height: 1.35; }
   .cat-mod-meta { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); flex-shrink: 0; }
 
   .cat-work { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--canvas); }
@@ -787,7 +869,7 @@
   .cat-grid { flex: 1; overflow-y: auto; min-height: 0; scroll-padding-top: 42px; }
   .cat-row {
     display: grid;
-    grid-template-columns: minmax(180px, 0.85fr) minmax(180px, 0.9fr) minmax(280px, 1.6fr) 128px;
+    grid-template-columns: minmax(135px, 0.85fr) minmax(135px, 0.9fr) minmax(210px, 1.65fr) 108px;
     gap: 12px; align-items: start; padding: 11px 16px;
     border-bottom: 1px solid var(--border-subtle); background: var(--surface-1);
   }
@@ -800,25 +882,49 @@
     font-size: 11.5px; font-weight: 600; color: var(--text-secondary);
     padding: 9px 16px; border-bottom: 1px solid var(--border); align-items: center;
   }
-  .cat-key { font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); word-break: break-all; padding-top: 6px; }
-  .cat-en { font-size: 13px; color: var(--text-muted); word-break: break-word; padding-top: 5px; }
-  .cat-edit-col { display: flex; flex-direction: column; gap: 6px; }
+  .cat-key {
+    font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary);
+    overflow-wrap: anywhere; word-break: break-word; line-height: 1.45;
+    padding: 6px 4px 2px 0; max-height: 140px; overflow-y: auto;
+    overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
+  }
+  .cat-en {
+    font-size: 13px; color: var(--text-muted);
+    overflow-wrap: anywhere; word-break: break-word; white-space: pre-wrap; line-height: 1.45;
+    padding: 5px 4px 2px 0; max-height: 140px; overflow-y: auto;
+    overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
+  }
+  .cat-edit-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .cat-input {
-    width: 100%; height: 34px; padding: 0 10px; border-radius: var(--r-sm);
+    width: 100%; min-height: 36px; max-height: 160px; padding: 7px 10px; border-radius: var(--r-sm);
     border: 1px solid var(--border-strong); background: var(--canvas); color: var(--text);
-    font: inherit; font-size: 13px; outline: none;
+    font: inherit; font-size: 13px; line-height: 1.45; outline: none;
+    resize: vertical; overflow-y: auto; white-space: pre-wrap; word-break: break-word;
+    overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
     transition: border-color var(--dur-fast) var(--ease-out);
   }
   .cat-input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-tint); }
+  .mc-width-chip {
+    display: inline-flex; align-items: center; gap: 5px; align-self: flex-start;
+    font-family: var(--font-mono); font-size: 11px; color: var(--text-muted);
+    padding: 1px 7px; border-radius: var(--r-pill);
+    background: var(--surface-2); border: 1px solid var(--border);
+  }
+  .mc-width-chip.is-over {
+    color: var(--warn); background: var(--warn-tint); border-color: var(--warn-border); font-weight: 600;
+  }
 
   /* Authentic Minecraft Tooltip Live Preview Chip (Grounded Signature Detail) */
   .mc-tip {
-    display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px;
-    padding: 5px 10px; border-radius: 4px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 2px;
+    max-width: 100%; max-height: 160px; overflow-y: auto;
+    padding: 6px 10px; border-radius: 4px;
     background: #100010; color: #f8fafc;
     border: 1.5px solid #3c1675;
     box-shadow: inset 0 0 0 1px rgba(139, 92, 246, 0.35);
-    font-family: var(--font-sans); font-size: 12.5px; line-height: 1.45;
+    font-family: var(--font-sans); font-size: 12.5px; line-height: 1.5;
+    white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere;
+    overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(139, 92, 246, 0.55) transparent;
   }
   .mc-ph {
     display: inline-block; padding: 0 4px; margin: 0 1px; border-radius: 3px;
@@ -1134,6 +1240,39 @@
           <div class="online-limits-bar online-only online-flex" id="onlineLimitsBar">
             <span class="online-limits-meta" id="onlineLimitsMeta"></span>
             <span class="online-legal-note" id="onlineLegalNote" data-i18n="onlineLegalShort">非商业 · 无广告 · Tier 2 源自 CFPA (CC BY-NC-SA 4.0) · 上传整合包仅用于本次扫描打包，不公开/不训练/不转售</span>
+          </div>
+        </div>
+
+        <!-- 14-Launcher Auto-Detect (One-Click Install) + Step-by-Step Guides -->
+        <div class="launcher-hub" id="launcherHub">
+          <div class="launcher-head">
+            <div class="launcher-title-wrap">
+              <span class="launcher-title" id="launcherHubTitle" data-i18n="launcherHubTitle">启动器一键接入（CurseForge / Modrinth / Prism / PCL2 / HMCL / XMCL / FTB / Lunar 等 14 款）</span>
+              <span class="tag tag-info local-only" id="launcherCountBadge">检测中...</span>
+            </div>
+            <div class="launcher-actions">
+              <button type="button" class="btn btn-xs btn-subtle local-only" id="btnDetectLaunchers" onclick="detectLaunchers(true)">
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-refresh"/></svg>
+                <span data-i18n="btnDetectLaunchers">重新扫描启动器</span>
+              </button>
+              <button type="button" class="btn btn-xs btn-subtle" id="btnToggleGuides" onclick="toggleLauncherGuides()">
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-book"/></svg>
+                <span id="btnToggleGuidesTxt" data-i18n="btnShowGuides">查看各启动器教程</span>
+              </button>
+            </div>
+          </div>
+          <div class="oc-prog-box hidden" id="oneClickProgBox" aria-live="polite">
+            <div class="oc-prog-top">
+              <span class="oc-prog-stage" id="ocProgStage">准备中...</span>
+              <span class="oc-prog-meta num" id="ocProgMeta">0% · 0.0s</span>
+            </div>
+            <div class="oc-prog-track"><div class="oc-prog-fill" id="ocProgFill"></div></div>
+            <div class="oc-prog-detail" id="ocProgDetail"></div>
+          </div>
+          <div class="launcher-grid local-only hidden" id="launcherList"></div>
+          <div class="guide-drawer hidden" id="launcherGuideDrawer">
+            <div class="guide-tabs" id="launcherGuideTabs" role="tablist"></div>
+            <div class="guide-body" id="launcherGuideBody"></div>
           </div>
         </div>
 
@@ -1632,6 +1771,10 @@ const I18N = {
     onlineBadge: '私有演示', onlineBadgeMulti: '公开演示', btnLogout: '退出登录',
     onlineLimitsFmt: (c) => `配额：单档 ≤ ${c.max_upload_mb} MB · 解压 ≤ ${c.max_unpacked_mb} MB · ≤ ${c.max_jars_per_upload} .jar · ${c.max_scans_per_hour} 次/时 · 单人 1 / 全站 ${c.max_concurrent_scans} 并发 · 超时 ${c.scan_timeout_sec}s · 保留 ${c.upload_ttl_min}m`,
     onlineLegalShort: '非商业 · 无广告 · Tier 2 源自 CFPA (CC BY-NC-SA 4.0) · 上传整合包仅用于本次扫描打包，不公开/不训练/不转售',
+    launcherHubTitle: '启动器一键接入（CurseForge / Modrinth / Prism / PCL2 / HMCL / XMCL / FTB / Lunar 等 14 款）',
+    btnDetectLaunchers: '重新扫描启动器', btnShowGuides: '查看各启动器教程', btnHideGuides: '收起启动器教程',
+    btnOneClickPlay: '一键原地汉化', btnOneClickClone: '复制副本再汉化', btnUsePathOnly: '仅填入路径', launcherFound: (n) => `已发现 ${n} 个本机整合包`,
+    launcherNone: '未在默认路径发现整合包（可用上方「浏览」手动选目录）', launcherInstalledTag: '已装汉化包',
     uploadIdle: '请上传整合包 .zip 文件', btnUploadZip: '上传整合包 .zip',
     step3Online: '生成并下载资源包',
     btnDownloadZip: '下载资源包 (.zip)', ftbOnlineHint: '复用首页已上传的整合包 .zip（请先在首页上传）',
@@ -1746,6 +1889,10 @@ const I18N = {
     onlineBadge: '私有演示', onlineBadgeMulti: '公開演示', btnLogout: '登出',
     onlineLimitsFmt: (c) => `配額：單檔 ≤ ${c.max_upload_mb} MB · 解壓 ≤ ${c.max_unpacked_mb} MB · ≤ ${c.max_jars_per_upload} .jar · ${c.max_scans_per_hour} 次/時 · 單人 1 / 全站 ${c.max_concurrent_scans} 併發 · 逾時 ${c.scan_timeout_sec}s · 保留 ${c.upload_ttl_min}m`,
     onlineLegalShort: '非商業 · 無廣告 · Tier 2 源自 CFPA (CC BY-NC-SA 4.0) · 上傳整合包僅用於本次掃描打包，不公開/不訓練/不轉售',
+    launcherHubTitle: '啟動器一鍵接入（CurseForge / Modrinth / Prism / PCL2 / HMCL / XMCL / FTB / Lunar 等 14 款）',
+    btnDetectLaunchers: '重新掃描啟動器', btnShowGuides: '檢視各啟動器教學', btnHideGuides: '收合啟動器教學',
+    btnOneClickPlay: '一鍵原地漢化', btnOneClickClone: '複製副本再漢化', btnUsePathOnly: '僅填入路徑', launcherFound: (n) => `已偵測 ${n} 個本機整合包`,
+    launcherNone: '未於預設路徑偵測到整合包（可用上方「瀏覽」手動選擇目錄）', launcherInstalledTag: '已裝漢化包',
     uploadIdle: '請上傳整合包 .zip 檔案', btnUploadZip: '上傳整合包 .zip',
     step3Online: '產生並下載資源包',
     btnDownloadZip: '下載資源包 (.zip)', ftbOnlineHint: '復用首頁已上傳的整合包 .zip（請先於首頁上傳）',
@@ -1871,6 +2018,10 @@ let lastRegistrySummary = null;
 let glossaryData = {terms: [], disambiguation_rules: []};
 let edState = {ns: '', offset: 0, limit: 80, totalFiltered: 0, dirty: {}, rows: []};
 let modalOpener = null;
+let detectedLaunchers = [];
+let launcherGuides = [];
+let activeGuideId = 'curseforge';
+let guidesOpen = false;
 let cmdkOpener = null;
 let cmdkItems = [];
 let cmdkSel = 0;
@@ -2369,6 +2520,165 @@ function onCmdkKey(e) {
   else if (e.key === 'Enter' && cmdkItems.length) { e.preventDefault(); execCmdk(cmdkSel); }
 }
 
+/* View 1: Launcher Auto-Discovery, One-Click Install & 14-Launcher Guides */
+async function loadLauncherGuides() {
+  try {
+    const d = await api('/api/launchers/guides');
+    launcherGuides = d.guides || [];
+    if (launcherGuides.length && !launcherGuides.some(g => g.id === activeGuideId)) {
+      activeGuideId = launcherGuides[0].id;
+    }
+    renderLauncherGuides();
+  } catch (_) {}
+}
+function toggleLauncherGuides() {
+  guidesOpen = !guidesOpen;
+  document.getElementById('launcherGuideDrawer').classList.toggle('hidden', !guidesOpen);
+  document.getElementById('btnToggleGuidesTxt').textContent = guidesOpen ? t('btnHideGuides') : t('btnShowGuides');
+  if (guidesOpen && !launcherGuides.length) loadLauncherGuides();
+}
+function selectLauncherGuide(id) {
+  activeGuideId = id;
+  renderLauncherGuides();
+}
+function renderLauncherGuides() {
+  const tabsEl = document.getElementById('launcherGuideTabs');
+  const bodyEl = document.getElementById('launcherGuideBody');
+  if (!tabsEl || !bodyEl || !launcherGuides.length) return;
+  tabsEl.innerHTML = launcherGuides.map(g => `
+    <button type="button" role="tab" aria-selected="${g.id === activeGuideId}" class="pill ${g.id === activeGuideId ? 'active' : ''}" onclick="selectLauncherGuide('${esc(g.id)}')">${esc(g.name)}</button>
+  `).join('');
+  const cur = launcherGuides.find(g => g.id === activeGuideId) || launcherGuides[0];
+  bodyEl.innerHTML = `
+    <div><strong>默认目录：</strong><code>${esc(cur.default_path)}</code></div>
+    ${!appConfig.online_mode ? `<div><strong>本地一键用法：</strong>${esc(cur.local_tip)}</div>` : ''}
+    <div><strong>${appConfig.online_mode ? '在线网页版 3 步使用：' : '手动打包 / 在线版 3 步：'}</strong></div>
+    <ol class="guide-steps">${(cur.web_steps || []).map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+    <div class="guide-note">${esc(cur.note)}</div>
+  `;
+}
+async function detectLaunchers(showToast = false) {
+  if (appConfig.online_mode) return;
+  const badge = document.getElementById('launcherCountBadge');
+  const listEl = document.getElementById('launcherList');
+  try {
+    const d = await api('/api/launchers/detect');
+    detectedLaunchers = d.instances || [];
+    if (badge) badge.textContent = detectedLaunchers.length ? t('launcherFound', detectedLaunchers.length) : t('launcherNone');
+    if (listEl) {
+      if (!detectedLaunchers.length) {
+        listEl.classList.add('hidden');
+        listEl.innerHTML = '';
+      } else {
+        listEl.classList.remove('hidden');
+        listEl.innerHTML = detectedLaunchers.map((inst, idx) => `
+          <div class="launcher-card">
+            <div class="launcher-card-top">
+              <div style="min-width:0">
+                <div class="launcher-card-name">${esc(inst.name)}</div>
+                <div class="launcher-card-meta">${esc(inst.launcher_name)} · ${inst.jar_count} mods${inst.has_ftbquests ? ' · FTB任务' : ''}${inst.has_kubejs ? ' · KubeJS' : ''}</div>
+              </div>
+              ${(inst.already_installed_packs && inst.already_installed_packs.length) ? `<span class="tag tag-ok">${t('launcherInstalledTag')}</span>` : ''}
+            </div>
+            <div class="launcher-card-btns">
+              <button type="button" class="btn btn-xs btn-primary" id="btnOneClick-${idx}" onclick="oneClickLocalize(${idx}, 'inplace')">${t('btnOneClickPlay')}</button>
+              <button type="button" class="btn btn-xs" id="btnOneClickClone-${idx}" onclick="oneClickLocalize(${idx}, 'clone')">${t('btnOneClickClone')}</button>
+              <button type="button" class="btn btn-xs btn-subtle" onclick="useDetectedLauncher(${idx})">${t('btnUsePathOnly')}</button>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+    if (showToast) addLog(detectedLaunchers.length ? t('launcherFound', detectedLaunchers.length) : t('launcherNone'));
+  } catch (e) {
+    if (badge) badge.textContent = t('launcherNone');
+    if (showToast) addLog(e.message, 'err');
+  }
+}
+function useDetectedLauncher(idx) {
+  const inst = detectedLaunchers[idx];
+  if (!inst) return;
+  document.getElementById('instPath').value = inst.game_dir;
+  runStrictScan();
+}
+async function oneClickLocalize(idx, installMode = 'inplace') {
+  const inst = detectedLaunchers[idx];
+  if (!inst) return;
+  const b1 = document.getElementById('btnOneClick-' + idx);
+  const b2 = document.getElementById('btnOneClickClone-' + idx);
+  if (b1) b1.disabled = true;
+  if (b2) b2.disabled = true;
+  document.getElementById('instPath').value = inst.game_dir;
+  const mode = document.getElementById('modeSel').value;
+
+  const pBox = document.getElementById('oneClickProgBox');
+  const pStage = document.getElementById('ocProgStage');
+  const pMeta = document.getElementById('ocProgMeta');
+  const pFill = document.getElementById('ocProgFill');
+  const pDetail = document.getElementById('ocProgDetail');
+  const modeTag = installMode === 'clone' ? '复制副本再汉化' : '原地一键汉化';
+  if (pBox) {
+    pBox.classList.remove('hidden');
+    pStage.textContent = `[${modeTag}] ${inst.name} — 正在启动...`;
+    pMeta.textContent = '0% · 0.0s';
+    pFill.style.width = '4%';
+    pDetail.textContent = '正在准备任务...';
+  }
+
+  try {
+    const started = await api('/api/launchers/one-click/start', {
+      instance: inst.game_dir,
+      target_locale: targetLocale,
+      mode,
+      install_mode: installMode,
+      launcher_name: inst.launcher_name
+    });
+    const jid = started.job_id;
+    let finalJob = null;
+    while (true) {
+      await new Promise(r => setTimeout(r, 280));
+      const j = await api('/api/launchers/one-click/status?id=' + encodeURIComponent(jid));
+      if (pBox) {
+        pStage.textContent = `[${modeTag}] ${inst.name} — ${j.stage || ''}`;
+        pMeta.textContent = `${j.pct || 0}% · ${(j.elapsed_sec || 0).toFixed(1)}s`;
+        pFill.style.width = `${Math.max(4, j.pct || 0)}%`;
+        pDetail.textContent = j.detail || '';
+      }
+      if (j.status === 'done') { finalJob = j; break; }
+      if (j.status === 'error') throw new Error(j.error || '一键汉化失败');
+    }
+
+    const d = finalJob.result;
+    document.getElementById('instPath').value = d.game_dir;
+    setPipelineState('stepScan', 'done');
+    setPipelineState('stepQa', 'done');
+    setPipelineState('stepPkg', 'done');
+    const syncNote = (d.server_sync_hints && d.server_sync_hints.length)
+      ? '单人游玩直接启动即可；若开联机服，请同步：' + d.server_sync_hints.join('、')
+      : '单人 / 联机客户端均已就绪，现在打开启动器即可直接玩中文版！';
+    showDiagBanner({
+      kind: 'ok',
+      title: `${modeTag}完成 · ${inst.name}`,
+      metricsHtml: `
+        <span class="kpi-label">已补全模组: <strong class="mono" style="color:var(--ok)">${d.namespaces}</strong></span>
+        <span class="kpi-label">补充词条: <strong class="mono" style="color:var(--text)">${d.lang_keys}</strong></span>
+        <span class="kpi-label">手册文件: <strong class="mono" style="color:var(--text)">${d.extra_assets}</strong></span>
+        <span class="kpi-label">options.txt 自动启用: <strong class="mono" style="color:var(--ok)">${d.installed && d.installed.options_updated ? '已启用' : '请游戏内勾选'}</strong></span>
+      `,
+      detailsText: `${d.message}\n目标整合包目录：${d.game_dir}\n资源包位置：${d.output_zip}\n${syncNote}`
+    });
+    addLog(d.message);
+    await detectLaunchers(false);
+    await runStrictScan();
+  } catch (e) {
+    if (pDetail) pDetail.textContent = '失败：' + e.message;
+    addLog(e.message, 'err');
+  } finally {
+    if (b1) b1.disabled = false;
+    if (b2) b2.disabled = false;
+  }
+}
+
 /* View 1: Scanner, Diagnostics & Packager */
 async function pickFolder() { const d = await api('/api/pick-folder', {title: 'Target Folder'}); if (d.path) document.getElementById('instPath').value = d.path; }
 async function runStrictScan() {
@@ -2415,7 +2725,7 @@ async function runStrictScan() {
         <tr>
           <td><button type="button" class="ns-link" onclick="jumpToEditor('${esc(r.namespace)}')">${esc(r.namespace)}</button></td>
           <td><span class="tag tag-ok">${esc(r.tier)}</span></td>
-          <td style="color:var(--text-muted)">${esc((r.jars || []).join(', '))}</td>
+          <td style="color:var(--text-muted)"><div class="cell-scroll">${esc((r.jars || []).join(', '))}</div></td>
           <td>
             <div class="mini-bar-cell">
               <div class="mini-bar"><div class="mini-bar-fill" style="width:${pct}%"></div></div>
@@ -2655,6 +2965,42 @@ function updateSaveBtn() {
   const badge = document.getElementById('navDirtyBadge');
   if (badge) { badge.textContent = n; badge.classList.toggle('hidden', n === 0); }
 }
+function estimateMcPx(text) {
+  const clean = String(text || '').replace(/[§&][0-9a-fk-or]/gi, '');
+  let w = 0;
+  for (const ch of clean) {
+    const cp = ch.codePointAt(0);
+    if (cp > 0x2E7F) w += 9;
+    else if ("il.,':;!| ".includes(ch)) w += 3;
+    else if ('mwMW@#%'.includes(ch)) w += 7;
+    else w += 5.5;
+  }
+  return Math.round(w);
+}
+function mcWidthLimitForKey(key) {
+  const kl = String(key || '').toLowerCase();
+  if (['.desc', '.description', '.tooltip', '.lore', '.info', '.comment', '.summary', '.text', 'book', 'ponder', 'quest'].some(t => kl.includes(t))) return null;
+  if ((kl.startsWith('advancement.') || kl.startsWith('advancements.')) && !kl.endsWith('.title')) return null;
+  if (['key.', 'gui.', 'menu.', 'category.', 'itemgroup.', 'creativetab.'].some(p => kl.startsWith(p))) return 155;
+  if (kl.startsWith('advancement.') || kl.startsWith('advancements.')) return 210;
+  if (['item.', 'block.', 'entity.', 'fluid.'].some(p => kl.startsWith(p))) return 225;
+  return null;
+}
+function renderMcWidthChip(key, val) {
+  const lim = mcWidthLimitForKey(key);
+  if (!lim || !val) return '';
+  const px = estimateMcPx(val);
+  const over = px > lim;
+  const label = over
+    ? `游戏内宽 ${px}/${lim}px · 可能超出边框`
+    : `游戏内宽 ${px}/${lim}px`;
+  return `<span class="mc-width-chip ${over ? 'is-over' : ''}">${label}</span>`;
+}
+function autoSizeTextarea(el) {
+  if (!el) return;
+  el.style.height = 'auto';
+  el.style.height = Math.min(160, Math.max(36, el.scrollHeight + 2)) + 'px';
+}
 function renderEditorRows() {
   if (!edState.rows || !edState.rows.length) {
     document.getElementById('edBody').innerHTML = `<div class="empty-state">${t('emptyData')}</div>`;
@@ -2677,7 +3023,8 @@ function renderEditorRows() {
         <div class="cat-key">${esc(r.key)}</div>
         <div class="cat-en">${esc(r.en || '—')}</div>
         <div class="cat-edit-col">
-          <input class="cat-input" type="text" value="${esc(val)}" data-row="${i}" data-key="${esc(r.key)}" aria-label="${esc(r.key)}" ${ro} oninput="onEdInput(this)" />
+          <textarea class="cat-input" rows="1" data-row="${i}" data-key="${esc(r.key)}" aria-label="${esc(r.key)}" ${ro} oninput="onEdInput(this)">${esc(val)}</textarea>
+          <div id="mc-w-${i}">${renderMcWidthChip(r.key, val)}</div>
           <div id="mc-tip-${i}">${needTip ? renderMcTooltipHtml(val) : ''}</div>
         </div>
         <div style="display:flex;align-items:center;gap:6px;justify-content:flex-end;padding-top:3px">
@@ -2687,6 +3034,7 @@ function renderEditorRows() {
       </div>
     `;
   }).join('');
+  document.querySelectorAll('#edBody textarea.cat-input').forEach(autoSizeTextarea);
 }
 async function loadEditorPage(offset) {
   const ns = document.getElementById('edNs').value.trim();
@@ -2711,10 +3059,13 @@ async function loadEditorPage(offset) {
   } catch (e) { addLog(e.message, 'err'); }
 }
 function onEdInput(el) {
+  autoSizeTextarea(el);
   const k = el.getAttribute('data-key');
   const idx = el.getAttribute('data-row');
   edState.dirty[k] = el.value;
   document.getElementById('cat-row-' + idx).classList.add('dirty');
+  const wSlot = document.getElementById('mc-w-' + idx);
+  if (wSlot) wSlot.innerHTML = renderMcWidthChip(k, el.value);
   const tipSlot = document.getElementById('mc-tip-' + idx);
   if (tipSlot) {
     const showAll = document.getElementById('edShowAllMcTip').checked;
@@ -2887,7 +3238,11 @@ document.addEventListener('keydown', (e) => {
 
 setTheme(theme);
 applyUiLang();
-initAppConfig().then(() => loadRegistry());
+initAppConfig().then(() => {
+  loadRegistry();
+  loadLauncherGuides();
+  if (!appConfig.online_mode) detectLaunchers(false);
+});
 </script>
 </body>
 </html>

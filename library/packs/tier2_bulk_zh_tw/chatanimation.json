@@ -1,0 +1,11 @@
+{
+  "chatanimation.config._input": "輸入框",
+  "chatanimation.config._messages": "訊息",
+  "chatanimation.config.enableMessageAnimation": "訊息動畫",
+  "chatanimation.config.enableOpacity": "不透明度動畫",
+  "chatanimation.config.enableTextFieldAnimation": "輸入框動畫",
+  "chatanimation.config.fadeTimeMessage": "持續時間",
+  "chatanimation.config.fadeTimeTextField": "持續時間",
+  "chatanimation.config.removeMessageIndicator": "隱藏指示線",
+  "chatanimation.config.removeMessageIndicator.tooltip": "隱藏訊息左側的指示線。"
+}

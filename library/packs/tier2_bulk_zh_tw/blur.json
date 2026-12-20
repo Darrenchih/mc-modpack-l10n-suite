@@ -1,0 +1,15 @@
+{
+  "blur.midnightconfig.blurExclusions": "模糊排除",
+  "blur.midnightconfig.category.screens": "螢幕",
+  "blur.midnightconfig.category.style": "風格",
+  "blur.midnightconfig.ease": "簡單動畫",
+  "blur.midnightconfig.fadeOutTimeMillis": "淡出時間（以毫秒為單位）",
+  "blur.midnightconfig.fadeTimeMillis": "淡入時間（毫秒）",
+  "blur.midnightconfig.gradientEnd": "漸變結束色",
+  "blur.midnightconfig.gradientEndAlpha": "漸變結束阿爾法通道",
+  "blur.midnightconfig.gradientStart": "漸變起始色",
+  "blur.midnightconfig.gradientStartAlpha": "漸變起始阿爾法通道",
+  "blur.midnightconfig.radius": "半徑",
+  "blur.midnightconfig.showScreenTitle": "顯示螢幕標題",
+  "blur.midnightconfig.title": "模糊設定"
+}

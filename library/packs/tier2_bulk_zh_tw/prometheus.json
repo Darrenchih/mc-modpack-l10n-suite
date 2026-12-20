@@ -1,0 +1,21 @@
+{
+  "dimension.minecraft.overworld": "主世界",
+  "dimension.minecraft.the_end": "終界",
+  "dimension.minecraft.the_nether": "地獄",
+  "option.prometheus.cosmetics/v1": "裝飾品、模板&裝備",
+  "option.prometheus.permissions": "許可權",
+  "option.prometheus.teleport/v1": "傳送",
+  "prometheus.heading.name.music": "音樂",
+  "prometheus.heading.name.recording": "錄製中",
+  "prometheus.options.permissions.title": "許可權",
+  "prometheus.ui.add": "新增",
+  "prometheus.ui.back": "返回",
+  "prometheus.ui.edit": "編輯",
+  "prometheus.ui.move_down": "下移",
+  "prometheus.ui.move_up": "上移",
+  "prometheus.ui.next": "下一頁",
+  "prometheus.ui.prev": "上一頁",
+  "prometheus.ui.remove": "移除",
+  "prometheus.ui.save": "儲存",
+  "prometheus.ui.undo": "復原"
+}

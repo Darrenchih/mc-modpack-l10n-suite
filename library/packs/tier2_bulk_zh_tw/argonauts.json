@@ -1,0 +1,12 @@
+{
+  "argonauts.member.actions": "操作",
+  "argonauts.member.leave": "離開",
+  "argonauts.member.leave_party": "離開隊伍",
+  "argonauts.member.permissions": "許可權",
+  "argonauts.member.remove.button": "移除",
+  "argonauts.member.settings": "設定",
+  "argonauts.permission.cadmus.blocks.break": "破壞方塊",
+  "argonauts.permission.cadmus.blocks.place": "放置方塊",
+  "argonauts.setting.friendly_fire": "友軍傷害",
+  "text.argonauts.member.motd": "每日訊息"
+}

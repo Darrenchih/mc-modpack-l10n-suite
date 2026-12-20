@@ -1,0 +1,17 @@
+{
+  "mcwifipnp.commands.uuidfixer.default.set": "將修復UUID的預設方式設為%s.",
+  "mcwifipnp.commands.uuidfixer.default.show": "修復UUID的預設方式為%s.",
+  "mcwifipnp.commands.uuidfixer.list": "修復UUID的策略清單有%s項:",
+  "mcwifipnp.commands.uuidfixer.name": "修復UUID",
+  "mcwifipnp.commands.uuidfixer.none": "修復UUID的策略清單為空.",
+  "mcwifipnp.commands.uuidfixer.policy.invalid": "無效",
+  "mcwifipnp.commands.uuidfixer.policy.not-exist": "%s不在修復UUID的策略清單裡!",
+  "mcwifipnp.commands.uuidfixer.policy.offline": "離線模式",
+  "mcwifipnp.commands.uuidfixer.policy.online": "正版驗證",
+  "mcwifipnp.commands.uuidfixer.remove.success": "從修復UUID的策略清單中刪除%s的規則.",
+  "mcwifipnp.commands.uuidfixer.set.bad-policy": "無效的策略: %s,應為online、offline、或者一個有效的UUID.",
+  "mcwifipnp.commands.uuidfixer.set.override": "強制%s使用指定的UUID: %s.",
+  "mcwifipnp.commands.uuidfixer.set.success": "將%s的修復UUID的策略設定為%s.",
+  "mcwifipnp.gui.applyGeneralChanges": "應用通用設定",
+  "mcwifipnp.gui.applyforallworld": "應用到所有世界"
+}

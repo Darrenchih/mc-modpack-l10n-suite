@@ -1,0 +1,20 @@
+{
+  "screen.graves.settings": "通用墓碑设置",
+  "text.graves.admin_graves": "所有墓碑",
+  "text.graves.cost.free": "免费",
+  "text.graves.damage_source_info": "你受到了来自 %s 的伤害",
+  "text.graves.damage_source_info.disabled": "已关闭伤害来源显示！",
+  "text.graves.damage_source_info.enabled": "已开启后续伤害来源显示！再次输入此命令即可关闭。",
+  "text.graves.grave_unlock_payment.accepted": "你已解锁该墓碑！",
+  "text.graves.grave_unlock_payment.failed": "你的货币不足，无法解锁该墓碑！需要：%s",
+  "text.graves.grave_unlock_payment.no_access": "你没有权限访问此墓碑！",
+  "text.graves.gui.cost.not_enough": "资源不足！",
+  "text.graves.gui.fetch": "将墓碑移至你的位置",
+  "text.graves.gui.fetch_failed": "无法将墓碑移至你的位置！",
+  "text.graves.gui.teleport": "传送至墓碑",
+  "text.graves.gui.unlock_grave": "解锁墓碑",
+  "text.graves.teleport.teleport_cancelled": "传送已取消",
+  "text.graves.teleport.teleport_location": "正在传送至 %s",
+  "text.graves.teleport.teleport_timer": "将在 %s 秒后传送，请勿移动！",
+  "text.graves.teleport.teleport_timer_moving": "将在 %s 秒后传送"
+}

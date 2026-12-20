@@ -1,0 +1,4 @@
+{
+  "cloth_config.sound_physics_remastered.reverb_attenuation_distance": "殘響衰減距離",
+  "cloth_config.sound_physics_remastered.reverb_attenuation_distance.description": "聲音殘響開始衰減的射線距離。\n設為 0.0 即停用殘響衰減。"
+}

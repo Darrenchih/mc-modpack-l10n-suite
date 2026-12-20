@@ -1,0 +1,16 @@
+{
+  "config.dynamic_fps.battery_critical_level": "電量危急門檻",
+  "config.dynamic_fps.battery_critical_level_tooltip": "設定電池電量低於多少百分比時視為危急電量。",
+  "config.dynamic_fps.battery_indicator_debug": "在除錯畫面（F3）顯示",
+  "config.dynamic_fps.battery_indicator_debug_tooltip": "控制開啟除錯覆蓋層時是否顯示電量指示器。",
+  "config.dynamic_fps.feature.battery": "電池整合",
+  "config.dynamic_fps.feature.idle": "閒置省電",
+  "config.dynamic_fps.feature.misc": "雜項",
+  "config.dynamic_fps.feature.volume_transition": "音量漸變過渡",
+  "config.dynamic_fps.ignore_initial_click": "忽略喚醒首次點擊",
+  "config.dynamic_fps.ignore_initial_click_constant": "始終忽略",
+  "config.dynamic_fps.ignore_initial_click_disabled": "停用",
+  "config.dynamic_fps.ignore_initial_click_in_world": "僅於世界內",
+  "config.dynamic_fps.ignore_initial_click_tooltip": "點擊未聚焦的遊戲視窗時忽略該次點擊，避免誤觸操作。",
+  "toast.dynamic_fps.http_error": "相依函式庫下載失敗"
+}

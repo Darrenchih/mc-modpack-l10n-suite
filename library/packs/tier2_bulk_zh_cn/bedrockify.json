@@ -1,0 +1,8 @@
+{
+  "bedrockify.options.button.bottomLeft": "左下",
+  "bedrockify.options.button.bottomRight": "右下",
+  "bedrockify.options.button.hidden": "隐藏",
+  "bedrockify.options.button.topRight": "右上",
+  "bedrockify.options.categories.gameplay": "游戏玩法",
+  "bedrockify.options.categories.gui": "Gui"
+}

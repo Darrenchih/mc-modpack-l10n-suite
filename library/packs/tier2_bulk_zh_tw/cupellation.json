@@ -1,0 +1,17 @@
+{
+  "block.cupellation.slag": "爐渣",
+  "block.cupellation.smelter": "冶煉爐",
+  "block.cupellation.smelter.slag": "爐渣",
+  "block.cupellation.smelter.smelting": "熔煉",
+  "block.cupellation.smelter.temperature": "溫度",
+  "emi.category.cupellation.smelter": "冶煉工",
+  "emi.smelter.yield": "%s mB",
+  "item.cupellation.tooltip.quality.1": "低",
+  "item.cupellation.tooltip.quality.2": "中",
+  "item.cupellation.tooltip.quality.3": "高",
+  "metal.cupellation.copper": "熔融銅",
+  "metal.cupellation.gold": "熔融金",
+  "metal.cupellation.iron": "熔融鐵",
+  "metal.cupellation.netherite": "熔融獄髓",
+  "metal.cupellation.unknown": "未知"
+}

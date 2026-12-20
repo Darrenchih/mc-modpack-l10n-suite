@@ -1,0 +1,13 @@
+{
+  "tim_core.bits.someone_else": "其他人",
+  "tim_core.buckets.boss": "首領",
+  "tim_core.buckets.common": "常見",
+  "tim_core.buckets.rare": "稀有",
+  "tim_core.buckets.ultra_rare": "極其稀有",
+  "tim_core.buckets.uncommon": "罕見",
+  "tim_core.buckets.unknown": "未知重新整理池",
+  "tim_core.feedback.reserved": "該%1$s已為 %2$s 預留。",
+  "tim_core.pc_and_party_full": "你的電腦和同行寶可夢都已滿。",
+  "tim_core.result.failure": "失敗",
+  "tim_core.result.success": "成功"
+}

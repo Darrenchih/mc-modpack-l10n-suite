@@ -1,0 +1,9 @@
+{
+  "audioimprovements.config.option.musicDiscDistanceMultiplier.global": "全局",
+  "audioimprovements.screen.config.title": "设置",
+  "audioimprovements.screen.configMusicBlocks.section.musicDiscs": "音乐唱片",
+  "audioimprovements.unit.minute": "%s分钟",
+  "audioimprovements.unit.minutes": "%s分钟",
+  "audioimprovements.unit.second": "%s秒",
+  "audioimprovements.unit.seconds": "%s秒"
+}

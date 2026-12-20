@@ -1,0 +1,9 @@
+{
+  "item.create_jetpack.jetpack": "喷气背包",
+  "item.create_jetpack.jetpack.tooltip.control2": "按住[SHIFT]",
+  "key.jetpack.toggle_hover.description": "切换悬停模式",
+  "message.create_jetpack.control.off": "关",
+  "message.create_jetpack.control.on": "开",
+  "overlay.create_jetpack.control.toggle_active": "激活",
+  "overlay.create_jetpack.control.toggle_hover": "悬浮"
+}

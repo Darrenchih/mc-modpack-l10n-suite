@@ -1,0 +1,5 @@
+{
+  "shulkerboxtooltip.colors.shulkerboxtooltip.default.generic_container": "通用容器",
+  "shulkerboxtooltip.config.option.preview.generic_container_preview": "通用容器預覽",
+  "shulkerboxtooltip.config.option.preview.generic_container_preview.tooltip": "如果開啟，帶有容器資料元件但未被顯式支援的物品\\n仍將顯示預覽，就像界伏盒一樣。"
+}

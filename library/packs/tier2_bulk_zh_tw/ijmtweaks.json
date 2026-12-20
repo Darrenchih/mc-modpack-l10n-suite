@@ -1,0 +1,15 @@
+{
+  "category.ijmtweaks.screen": "螢幕",
+  "category.ijmtweaks.utility": "功能",
+  "category.ijmtweaks.visual": "視覺",
+  "enum.ijmtweaks.fireOverlayType.default": "預設",
+  "enum.ijmtweaks.fireOverlayType.hidden": "隱藏",
+  "enum.ijmtweaks.fireOverlayType.reduced": "降低",
+  "group.ijmtweaks.creative.name": "創造模式",
+  "group.ijmtweaks.debug.name": "除錯",
+  "group.ijmtweaks.general.name": "通用",
+  "group.ijmtweaks.movement.name": "移動設定",
+  "group.ijmtweaks.overlay.name": "疊加層",
+  "group.ijmtweaks.rendering.name": "算繪",
+  "key.ijmtweaks.zoom": "縮放"
+}

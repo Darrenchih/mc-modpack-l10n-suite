@@ -1,0 +1,14 @@
+{
+  "konfig.config.konfig.konfig.debug.enabled": "启用调试日志",
+  "konfig.config.konfig.konfig.debug.mode": "调试模式",
+  "konfig.screen.color.blue": "蓝：%s",
+  "konfig.screen.color.green": "绿：%s",
+  "konfig.screen.color.red": "红：%s",
+  "konfig.screen.done": "完成",
+  "konfig.screen.list.add": "添加",
+  "konfig.screen.list.count": "%sç‰©å“�",
+  "konfig.screen.list.empty": "无物品",
+  "konfig.screen.list.new_item": "新条目",
+  "konfig.screen.reset": "重置",
+  "konfig.value.konfig.konfig.debug.mode.standard": "标准"
+}

@@ -1,0 +1,22 @@
+{
+  "category.puffish_skills.skills": "技能",
+  "chat.puffish_skills.new_point": "你獲得了一個新技能點。按%s來開啟你的技能樹。",
+  "command.puffish_skills.experience.get.success": "%3$s的%2$s專精擁有%1$s經驗",
+  "command.puffish_skills.no_such_category": "不存在ID為%s的專精",
+  "command.puffish_skills.no_such_skill": "不存在ID為%s的技能",
+  "command.puffish_skills.open.success.multiple": "為%s個玩家開啟了技能介面",
+  "command.puffish_skills.open.success.single": "為%s開啟了技能介面",
+  "command.puffish_skills.points.get.success": "%3$s的%2$s專精擁有%1$s個技能點",
+  "gamerule.puffish_skills:announceNewPoints": "提示獲得新的技能點",
+  "key.puffish_skills.open": "開啟技能樹",
+  "text.puffish_skills.points_left": "剩餘技能點：",
+  "text.puffish_skills.skills": "技能",
+  "toast.puffish_skills.invalid_config.description": "無效的設定，請檢視遊戲日誌。",
+  "toast.puffish_skills.missing_config.description": "未提供技能樹，請確保新增一個。",
+  "tooltip.puffish_skills.cost": "價格：%s",
+  "tooltip.puffish_skills.current_level": "當前等級：%s",
+  "tooltip.puffish_skills.earned_points": "已獲得的技能點：%s",
+  "tooltip.puffish_skills.experience_progress": "經驗：%s/%s (%s%%)",
+  "tooltip.puffish_skills.spent_points": "已投入的技能點：%s",
+  "tooltip.puffish_skills.to_next_level": "距離下一級：%s"
+}

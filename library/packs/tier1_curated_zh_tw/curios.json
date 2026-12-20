@@ -1,0 +1,12 @@
+{
+  "curios.modifiers.slots.plus.0": "+%s %s 欄位",
+  "curios.modifiers.slots.plus.1": "+%s%% %s 欄位",
+  "curios.modifiers.slots.plus.2": "+%s%% %s 欄位",
+  "curios.modifiers.slots.take.0": "-%s %s 欄位",
+  "curios.modifiers.slots.take.1": "-%s%% %s 欄位",
+  "curios.modifiers.slots.take.2": "-%s%% %s 欄位",
+  "curios.networking.failed": "Curios 連線同步失敗",
+  "curios.tooltip.inactive": "未啟用的欄位",
+  "gui.curios.page": "第 %d / %d 頁",
+  "gui.curios.toggle.cosmetics": "切換外觀顯示"
+}

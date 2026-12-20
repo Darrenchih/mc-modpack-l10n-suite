@@ -1,0 +1,5 @@
+{
+  "block.netherchested.nether_chest": "地獄儲物箱",
+  "block.netherchested.nether_chest.description": "可以在單個槽中儲存海量物品。",
+  "container.nether_chest": "地獄儲物箱"
+}

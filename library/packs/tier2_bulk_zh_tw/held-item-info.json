@@ -1,0 +1,9 @@
+{
+  "text.autoconfig.held-item-info.option.preventOverlap": "防止重疊",
+  "text.autoconfig.held-item-info.option.preventOverlap.@Tooltip[0]": "移動工具提示和疊加訊息",
+  "text.autoconfig.held-item-info.option.showBlockState": "方塊狀態",
+  "text.autoconfig.held-item-info.option.showBlockState.@Tooltip": "顯示方塊狀態，如蜂箱中的蜂蜜等級",
+  "text.autoconfig.held-item-info.option.tooltipBackgroundVisibility.ALWAYS": "總是",
+  "text.autoconfig.held-item-info.option.tooltipBackgroundVisibility.NEVER": "從不",
+  "text.autoconfig.held-item-info.option.tooltipBackgroundVisibility.VANILLA": "原版"
+}

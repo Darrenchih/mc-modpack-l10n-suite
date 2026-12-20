@@ -1,0 +1,6 @@
+{
+  "merequester.midnightconfig.IDLE_ENERGY": "请求器待机能耗",
+  "merequester.midnightconfig.REQUESTS": "单个请求器最大请求数",
+  "merequester.midnightconfig.REQUIRE_CHANNEL": "请求器需要频道",
+  "merequester.midnightconfig.title": "ME 请求器设置"
+}

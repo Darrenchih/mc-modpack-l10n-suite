@@ -1,0 +1,11 @@
+{
+  "argonauts.member.actions": "操作",
+  "argonauts.member.leave": "离开",
+  "argonauts.member.leave_party": "ç¦»å¼€é˜Ÿä¼�",
+  "argonauts.member.permissions": "权限",
+  "argonauts.member.remove.button": "移除",
+  "argonauts.member.settings": "设置",
+  "argonauts.permission.cadmus.blocks.break": "破坏方块",
+  "argonauts.permission.cadmus.blocks.place": "放置方块",
+  "text.argonauts.member.motd": "每日消息"
+}

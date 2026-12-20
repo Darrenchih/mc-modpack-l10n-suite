@@ -1,0 +1,15 @@
+{
+  "armorchroma.tooltip.material": "盔甲材質：%s",
+  "text.autoconfig.armorchroma.option.compressBar": "壓縮護甲條",
+  "text.autoconfig.armorchroma.option.compressBar.@Tooltip": "當你的裝甲值超過 20 時，將護甲條壓縮為不同顏色的邊框",
+  "text.autoconfig.armorchroma.option.displayedArmorCap": "護甲顯示上限",
+  "text.autoconfig.armorchroma.option.displayedArmorCap.@Tooltip": "最多顯示的護甲點數",
+  "text.autoconfig.armorchroma.option.enabled": "啟用模組",
+  "text.autoconfig.armorchroma.option.glintIntensity": "光澤強度",
+  "text.autoconfig.armorchroma.option.renderBackground": "算繪背景",
+  "text.autoconfig.armorchroma.option.renderBackground.@Tooltip": "當你的裝甲值低於 20 時顯示空的護甲圖示",
+  "text.autoconfig.armorchroma.option.renderGlint": "算繪附魔光澤",
+  "text.autoconfig.armorchroma.option.renderGlint.@Tooltip": "顯示附魔光澤",
+  "text.autoconfig.armorchroma.option.reverse": "反轉護甲顯示順序",
+  "text.autoconfig.armorchroma.title": "Armor Chroma 設定"
+}

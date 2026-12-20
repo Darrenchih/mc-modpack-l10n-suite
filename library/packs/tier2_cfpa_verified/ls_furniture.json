@@ -673,7 +673,7 @@
   "tooltip.ls_furniture.screen.divider2": "§7__| 属性 |__",
   "tooltip.ls_furniture.screen.properties": "§7属性：",
   "tooltip.ls_furniture.screen.shift": "§eShift§r了解更多信息",
-  "tooltip.ls_furniture.screen.shift.ctrl": "§Shift-Ctrl§r了解更多信息",
+  "tooltip.ls_furniture.screen.shift.ctrl": "hift-Ctrl§r了解更多信息",
   "tooltip.ls_furniture.shears": "§e右击§r移除坐垫或羊毛",
   "tooltip.ls_furniture.shulkerbox": "§2类潜影盒",
   "tooltip.ls_furniture.sink": "对柜台§e右击§r",

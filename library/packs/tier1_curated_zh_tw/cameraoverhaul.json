@@ -1,0 +1,6 @@
+{
+  "cameraoverhaul.config.cameraSmoothing.desc": "控制鏡頭俯仰角與偏航角的全域平滑插值，不會影響實際準星瞄準。",
+  "cameraoverhaul.config.cameraSmoothing.name": "鏡頭平滑係數",
+  "cameraoverhaul.config.contextTransitionSmoothing.desc": "在行走、游泳等不同狀態設定檔之間切換時的平滑程度。",
+  "cameraoverhaul.config.contextTransitionSmoothing.name": "狀態切換平滑度"
+}

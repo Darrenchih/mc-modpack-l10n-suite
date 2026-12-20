@@ -1,0 +1,15 @@
+{
+  "config.ichunutil.prop.bnsDockBorder.desc": "iChunUtil 判定你正在尝试停靠窗口前的边缘像素距离。",
+  "config.ichunutil.prop.bnsDockBorder.name": "停靠边界尺寸",
+  "config.ichunutil.prop.bnsDockPadding.desc": "添加到停靠窗口的内边距大小。",
+  "config.ichunutil.prop.bnsDockPadding.name": "停靠内边距",
+  "config.ichunutil.prop.bnsDoubleClickSpeed.desc": "判定为双击的时间间隔（单位：刻）。",
+  "config.ichunutil.prop.bnsDoubleClickSpeed.name": "双击速度",
+  "config.ichunutil.prop.bnsMinecraftStyle.desc": "改用 Minecraft 风格渲染 B&S 界面。\n0 = 默认风格\n1 = 原版风格\n2 = 材质包风格。",
+  "config.ichunutil.prop.bnsMinecraftStyle.name": "Minecraft 风格 B&S 界面",
+  "config.ichunutil.prop.bnsTheme.desc": "用于 Boxes & Stuff 的界面主题",
+  "config.ichunutil.prop.bnsTooltipCooldown.desc": "鼠标悬停在元素上多久（单位：刻）后显示提示框。",
+  "config.ichunutil.prop.bnsTooltipCooldown.name": "提示框延迟",
+  "gui.ichunutil.configs.configs": "配置",
+  "gui.ichunutil.configs.needsRestart": "部分配置更改需要重启游戏才能生效！"
+}

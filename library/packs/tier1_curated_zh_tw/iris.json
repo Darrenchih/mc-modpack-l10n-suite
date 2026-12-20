@@ -1,0 +1,8 @@
+{
+  "iris.keybind.wireframe": "線框模式（僅限單人）",
+  "iris.load.failure.generic": "Iris 嘗試載入光影時發生問題，請向 Iris 開發團隊回報此錯誤。",
+  "iris.load.failure.shader": "光影包載入失敗！請將錯誤回報給該光影包的開發者。",
+  "iris.shaders.debug.restartNoDebug": "已啟用光影除錯功能；NeoForge 目前不支援 OpenGL 除錯。",
+  "options.iris.colorSpace": "色彩空間",
+  "options.iris.colorSpace.sodium_tooltip": "畫面轉換所使用的色彩空間，會套用於光影包之上。若不確定請使用 SRGB。"
+}

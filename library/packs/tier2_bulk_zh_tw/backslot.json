@@ -1,0 +1,8 @@
+{
+  "category.backslot.key": "背用武器",
+  "key.backslot.switch_backslot": "切換背用武器",
+  "key.backslot.switch_beltslot": "切換皮帶武器",
+  "text.autoconfig.backslot.category.advanced_settings": "進階設定",
+  "text.autoconfig.backslot.category.default": "預設設定",
+  "text.autoconfig.backslot.title": "背用武器設定"
+}

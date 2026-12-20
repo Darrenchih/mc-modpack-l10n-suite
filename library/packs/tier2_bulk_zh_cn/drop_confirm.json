@@ -1,0 +1,11 @@
+{
+  "category.drop_confirm.general": "通用",
+  "drop_confirm.toggle.off": "关",
+  "drop_confirm.toggle.on": "开",
+  "option.drop_confirm.add": "添加",
+  "option.drop_confirm.blacklisted_items": "黑名单物品",
+  "option.drop_confirm.cancel": "取消",
+  "option.drop_confirm.confirmation_mode.actionbar": "动作栏",
+  "option.drop_confirm.save_and_close": "保存并关闭",
+  "option.drop_confirm.whitelisted_items": "白名单物品"
+}

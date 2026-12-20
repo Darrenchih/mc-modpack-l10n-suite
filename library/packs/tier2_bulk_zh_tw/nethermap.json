@@ -1,0 +1,16 @@
+{
+  "modmenu.descriptionTranslation.nethermap": "使得地圖在地獄和所有其他洞穴維度中更好地工作。",
+  "modmenu.summaryTranslation.nethermap": "改進洞穴維度的地圖",
+  "text.autoconfig.nethermap.option.FixedEntry": "維度條目",
+  "text.autoconfig.nethermap.option.FixedEntry.dimension": "維度 ID",
+  "text.autoconfig.nethermap.option.FixedEntry.height": "高度",
+  "text.autoconfig.nethermap.option.creationHeightEntries": "使用建立高度",
+  "text.autoconfig.nethermap.option.creationHeightEntries.@Tooltip": "此清單會覆蓋預設設定，且可包含所有維度。",
+  "text.autoconfig.nethermap.option.fixedEntries": "使用固定高度",
+  "text.autoconfig.nethermap.option.fixedEntries.@Tooltip": "此清單會覆蓋預設設定，且可包含所有維度。",
+  "text.autoconfig.nethermap.option.fixedHeight": "使用固定高度",
+  "text.autoconfig.nethermap.option.fixedHeight.@Tooltip": "為洞穴維度使用固定高度。",
+  "text.autoconfig.nethermap.option.useMapCreationHeight": "使用地圖建立高度",
+  "text.autoconfig.nethermap.option.useMapCreationHeight.@Tooltip": "在洞穴維度中使用建立地圖時的高度。",
+  "text.autoconfig.nethermap.title": "Better Nether Map 設定"
+}

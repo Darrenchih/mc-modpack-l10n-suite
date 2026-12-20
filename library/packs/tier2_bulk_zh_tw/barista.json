@@ -1,0 +1,22 @@
+{
+  "barista.bar.biome": "生態域",
+  "barista.bar.chunk": "區塊",
+  "barista.bar.day": "白天",
+  "barista.bar.dim": "維度",
+  "barista.bar.facing": "朝向",
+  "barista.bar.health": "生命值",
+  "barista.bar.mods": "模組",
+  "barista.bar.session.minute": "分鐘",
+  "barista.bar.session.minutes": "分鐘",
+  "barista.bar.time": "時間",
+  "barista.bar.time.dawn": "破曉",
+  "barista.bar.time.dusk": "黃昏",
+  "barista.bar.time.midnight": "午夜",
+  "barista.bar.time.night": "夜晚",
+  "barista.bar.time.nighttime": "夜間",
+  "barista.bar.time.noon": "正午",
+  "barista.bar.weather": "天氣",
+  "barista.bar.weather.clear": "通透",
+  "barista.bar.weather.thunder": "雷暴",
+  "barista.key.reload": "裝彈聲"
+}

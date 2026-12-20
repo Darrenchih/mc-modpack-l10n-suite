@@ -1,0 +1,23 @@
+{
+  "armorstatues.dataSync.failure": "無法修改盔甲座資料：%s",
+  "armorstatues.dataSync.failure.noArmorStand": "無有效盔甲座",
+  "armorstatues.dataSync.failure.noPermission": "沒有權限",
+  "armorstatues.dataSync.failure.notFinished": "佇列尚未清空",
+  "armorstatues.dataSync.failure.outOfRange": "超出有效距離",
+  "armorstatues.dataSync.finished": "已完成佇列中盔甲座資料的傳送",
+  "armorstatues.screen.vanillaTweaks.checkTarget": "檢查目標盔甲座",
+  "armorstatues.screen.vanillaTweaks.checkTarget.description": "突顯玩家 3 格內最近且將受調整的盔甲座。受資料包運作方式限制，實際目標不一定與開啟編輯選單的盔甲座相同。",
+  "armorstatues.screen.vanillaTweaks.lock": "鎖定",
+  "armorstatues.screen.vanillaTweaks.lock.description": "鎖定盔甲座後，將無法透過編輯選單調整它，並會停用裝備欄互動。",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndHead": "交換主手與頭盔",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndHead.description": "交換主手與頭盔裝備欄中的物品。",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand": "交換主手與副手",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand.description": "交換主手與副手裝備欄中的物品。",
+  "armorstatues.screen.vanillaTweaks.toolRack": "對齊為牆面工具架",
+  "armorstatues.screen.vanillaTweaks.toolRack.description": "將盔甲座對齊上方牆面的絆線鉤，使手持工具看似懸掛於牆上；同時鎖定盔甲座並停用主手以外的所有欄位。",
+  "armorstatues.screen.vanillaTweaks.triggerSent": "已傳送！",
+  "armorstatues.screen.vanillaTweaks.unlock": "解鎖",
+  "armorstatues.screen.vanillaTweaks.unlock.description": "解鎖盔甲座並還原先前鎖定操作造成的限制。",
+  "statuemenus.screen.type.alignments": "對齊預設",
+  "statuemenus.screen.type.vanillaTweaks": "原版微調"
+}

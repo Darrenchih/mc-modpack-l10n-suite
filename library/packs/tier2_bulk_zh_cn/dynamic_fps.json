@@ -1,0 +1,6 @@
+{
+  "config.dynamic_fps.category.abandoned": "空闲",
+  "config.dynamic_fps.disabled": "禁用",
+  "config.dynamic_fps.enabled": "启用",
+  "config.dynamic_fps.graphics_state_default": "默认"
+}

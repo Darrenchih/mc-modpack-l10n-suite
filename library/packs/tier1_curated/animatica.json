@@ -1,0 +1,7 @@
+{
+  "option.animatica.animated_textures.tooltip": "允许使用资源包中的动态纹理。",
+  "option.animatica.page": "动画",
+  "option.animatica.play_once_restart": "单次动画重置时机",
+  "option.animatica.play_once_restart.on_reload": "重载资源时",
+  "option.animatica.play_once_restart.when_drawn": "显示时"
+}

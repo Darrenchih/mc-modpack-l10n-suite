@@ -1,0 +1,22 @@
+{
+  "chloride.entities.culling.limit.desc": "設定實體算繪數量限制（實體按距離排序）。",
+  "chloride.entities.culling.limit.title": "實體數量限制",
+  "chloride.general.screen.borderless.optimization": "停用無邊框最佳化",
+  "chloride.general.screen.borderless.optimization.desc": "強制停用驅動程式的無邊框最佳化\n\n修復退出遊戲時的黑屏閃爍（在多顯示器環境下明顯），但停用後影格率可能會一點程度的有下降。",
+  "chloride.interface.jei.hint.desc": "啟用後，隱藏JEI/REI/EMI在物品清單隱藏時顯示的搜尋提示訊息。",
+  "chloride.interface.jei.hint.title": "隱藏提示訊息",
+  "chloride.particles.list": "粒子清單",
+  "chloride.particles.list.desc": "開啟逐項粒子切換清單。可在此停用單個粒子型別。",
+  "chloride.particles.list.search": "搜尋粒子……",
+  "chloride.world.far_skybox.desc": "在使用極低算繪距離時防止天空盒被裁剪。\n強制啟用原版在 32 區塊下的天空遠平面",
+  "chloride.world.far_skybox.title": "遠距天空盒",
+  "chloride.world.fog.end.desc": "停用後，移除終界的迷霧效果。",
+  "chloride.world.fog.end.title": "終界迷霧",
+  "chloride.world.fog.nether.desc": "停用後，移除地獄的迷霧效果。",
+  "chloride.world.fog.nether.title": "地獄迷霧",
+  "chloride.world.fog.overworld.desc": "停用後，移除主世界的迷霧效果。",
+  "chloride.world.fog.overworld.title": "主世界迷霧",
+  "chloride.world.void_horizon.desc": "開始算繪深色虛空平面的 Y 軸高度。\n設為 63 可保持原版行為；設為 -64 可消除海平面以下（如超平坦世界）時的半暗天空",
+  "chloride.world.void_horizon.title": "虛空地平線高度",
+  "chloride.world.void_horizon.vanilla": "原版"
+}

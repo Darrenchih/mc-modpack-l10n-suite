@@ -1,0 +1,10 @@
+{
+  "block.voidz.infested_void_stone": "被虫蚀的虚空石",
+  "block.voidz.item_group": "虚空之境（VoidZ）",
+  "block.voidz.void_portal": "虚空传送门",
+  "block.voidz.void_stone": "虚空石",
+  "death.attack.infested": "%1$s 被虚空吞噬了",
+  "text.autoconfig.voidz.option.allow_boss_respawn": "允许 Boss 重生",
+  "text.autoconfig.voidz.option.boss_respawn_time": "Boss 重生冷却时间",
+  "text.autoconfig.voidz.title": "VoidZ 设置"
+}

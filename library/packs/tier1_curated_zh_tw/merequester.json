@@ -1,0 +1,11 @@
+{
+  "item.merequester.wireless_requester_terminal": "無線請求終端",
+  "itemGroup.merequester": "ME 請求器",
+  "key.ae2.wireless_requester_terminal": "開啟無線請求終端",
+  "merequester.midnightconfig.IDLE_ENERGY": "請求器待機耗能",
+  "merequester.midnightconfig.REQUESTS": "單一請求器最大請求數",
+  "merequester.midnightconfig.REQUIRE_CHANNEL": "請求器需要頻道",
+  "merequester.midnightconfig.title": "ME 請求器設定",
+  "tooltip.merequester.cpu": "無可用 CPU",
+  "tooltip.merequester.cpu_desc": "系統找不到適合此合成任務的合成 CPU，待出現可用 CPU 後將自動繼續。"
+}

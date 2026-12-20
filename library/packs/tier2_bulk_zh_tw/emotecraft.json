@@ -1,0 +1,9 @@
+{
+  "emotecraft.menu": "表情設定",
+  "emotecraft.otherconfig.alwaysOpenScreen": "即使相機已分離也可以開啟表情螢幕",
+  "emotecraft.otherconfig.alwaysOpenScreen.tooltip": "即使相機已分離，某些模組（Freecam）也可以控制玩家，此設定將覆蓋表情螢幕狀態",
+  "emotecraft.otherconfig.autoFixEmoteStop": "自動修補表情以平滑停止",
+  "emotecraft.otherconfig.autoFixEmoteStop.tooltip": "如果 stopTick 保留為預設值，表情工藝會將其修改為最後一個關鍵幀\n僅檢查 JSON 表情",
+  "emotecraft.otherconfig.checkPose": "檢查姿勢",
+  "emotecraft.otherconfig.checkPose.tooltip": "如果姿勢不正確，Emotecraft 會停止播放表情動作（關閉此選項可能會導致在切換時無法停止表情動作）。"
+}

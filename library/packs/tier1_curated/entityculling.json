@@ -1,4 +1,9 @@
 {
+  "key.category.minecraft.text.entityculling.title": "实体剔除（EntityCulling）",
+  "text.entityculling.blockEntityFrustumCulling": "方块实体视锥剔除",
+  "text.entityculling.blockEntityFrustumCulling.tooltip": "开启后，将根据相机视锥剔除方块实体的状态提取。如果你的模组加载器或其他模组尚未进行此优化，这有助于提升性能。",
+  "text.entityculling.forceDisplayCulling": "强制展示实体剔除",
+  "text.entityculling.forceDisplayCulling.tooltip": "开启后，没有碰撞箱边界的展示实体将被分配一个默认边界框用于剔除。这能提升未正确配置展示实体的地图或服务器性能，但可能引发视觉显示问题。",
   "text.entityculling.solidLeaves": "实心树叶",
   "text.entityculling.solidLeaves.tooltip": "开启后，树叶在进行遮挡剔除计算时将被视为实心方块。这可提升森林中的性能，但也可能引发视觉显示问题。当关闭“透视树叶（See-Through Leaves）”或使用蓬松树叶资源包时非常实用。"
 }

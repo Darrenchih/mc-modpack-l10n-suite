@@ -1,0 +1,4 @@
+{
+  "text.entityculling.forceDisplayCulling": "強制剔除展示實體",
+  "text.entityculling.forceDisplayCulling.tooltip": "啟用後，沒有碰撞箱邊界的展示實體會被指派預設邊界框以進行剔除。這可提升未正確設定展示實體的地圖或伺服器效能，但可能造成畫面顯示異常。"
+}

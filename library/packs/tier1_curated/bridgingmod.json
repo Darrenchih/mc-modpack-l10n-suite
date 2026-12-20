@@ -1,4 +1,6 @@
 {
+  "config.bridgingmod.broken_yacl.description": "部分版本的 YACL 会导致游戏崩溃。请改用经本模组测试兼容的 YACL v3.4.2。",
+  "config.bridgingmod.broken_yacl.title": "YetAnotherConfigLib 在此处将导致崩溃。",
   "config.bridgingmod.option.minBridgeDistance": "最小搭桥距离",
   "config.bridgingmod.option.minBridgeDistance.description.0": "方块必须距离你多远才能从该处搭桥放置。",
   "config.bridgingmod.option.minBridgeDistanceHorizontal": "最小水平距离",

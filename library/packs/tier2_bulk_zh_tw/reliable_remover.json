@@ -1,0 +1,6 @@
+{
+  "command.reliable_remover.dump.title.hand": "主手物品",
+  "config.reliable_remover.category.blacklist": "黑名單",
+  "config.reliable_remover.category.general": "通用",
+  "config.reliable_remover.option.show_toast": "顯示 Toast"
+}

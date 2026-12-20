@@ -1,0 +1,15 @@
+{
+  "attribute.thermoo.generic.frost_resistance": "冰寒抗性",
+  "attribute.thermoo.generic.heat_resistance": "高溫抗性",
+  "attribute.thermoo.generic.max_temperature": "最高溫度",
+  "attribute.thermoo.generic.min_temperature": "最低溫度",
+  "commands.thermoo.environment.checktemperature.unit.success": "位於 %s, %s, %s (%s) 的溫度為 %s°%s",
+  "commands.thermoo.environment.printcontroller.success": "控制器已記錄至控制檯",
+  "commands.thermoo.temperature.exception.not_living_entity": "目標不是生物實體",
+  "commands.thermoo.temperature.get.current.success": "%s的當前溫度為%d",
+  "commands.thermoo.temperature.get.max.success": "%s能承受最高溫度為%d",
+  "commands.thermoo.temperature.get.min.success": "%s能承受最低溫度為%d",
+  "commands.thermoo.temperature.get.scale.success": "%s的溫度是%d",
+  "commands.thermoo.temperature.set.success.multiple": "已將%s個實體的溫度設定為%d",
+  "commands.thermoo.temperature.set.success.single": "已將%s的溫度設定為%d"
+}

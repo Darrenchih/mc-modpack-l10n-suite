@@ -1,0 +1,20 @@
+{
+  "gui.showmeyourskin.armorScreen.combatTooltip": "在戰鬥中自動停用透明",
+  "gui.showmeyourskin.armorScreen.deleteButtonTooltip": "刪除透明",
+  "gui.showmeyourskin.armorScreen.glintTooltip": "啟用附魔光效",
+  "gui.showmeyourskin.armorScreen.global": "全域性",
+  "gui.showmeyourskin.armorScreen.globalToggleTooltip": "全域性切換，按 %1$s 在遊戲中切換。",
+  "gui.showmeyourskin.armorScreen.nameTagTooltip": "顯示玩家姓名標籤",
+  "gui.showmeyourskin.armorScreen.openButtonTooltip": "開啟護甲透明",
+  "gui.showmeyourskin.armorScreen.overridden": "覆寫",
+  "gui.showmeyourskin.armorScreen.piece.hat": "帽子",
+  "gui.showmeyourskin.armorScreen.piece.shield": "控制場模式",
+  "gui.showmeyourskin.armorScreen.playerSelector": "護甲設定",
+  "gui.showmeyourskin.armorScreen.shieldGlintTooltip": "在盾牌上顯示附魔光效",
+  "gui.showmeyourskin.armorScreen.showElytraTooltip": "顯示鞘翅",
+  "gui.showmeyourskin.armorScreen.title": "護甲設定",
+  "key.showmeyourskin.global_toggle": "切換模組",
+  "key.showmeyourskin.global_toggle.disable": "停用自訂護甲算繪",
+  "key.showmeyourskin.global_toggle.enable": "啟用自訂護甲算繪",
+  "key.showmeyourskin.open_settings": "開啟護甲設定"
+}

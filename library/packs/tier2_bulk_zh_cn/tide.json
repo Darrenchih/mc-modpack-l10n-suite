@@ -1,0 +1,15 @@
+{
+  "text.autoconfig.tide.category.tide_client": "客户端",
+  "text.autoconfig.tide.category.tide_server": "服务器",
+  "text.autoconfig.tide.option.VoidHeightEntry.dimension": "维度",
+  "text.autoconfig.tide.option.VoidHeightEntry.height": "高度",
+  "text.autoconfig.tide.option.VoidHeightEntry.type": "类型",
+  "text.autoconfig.tide.option.client.general": "通用",
+  "text.autoconfig.tide.option.server.general": "通用",
+  "text.autoconfig.tide.option.server.items": "物品",
+  "text.autoconfig.tide.option.server.items.bucketableFishItems.always": "总是",
+  "text.autoconfig.tide.option.server.items.bucketableFishItems.never": "从不",
+  "text.autoconfig.tide.option.server.items.fishItemSizes.always": "总是",
+  "text.autoconfig.tide.option.server.items.fishItemSizes.never": "从不",
+  "text.autoconfig.tide.option.server.journal.showToasts": "显示提示"
+}

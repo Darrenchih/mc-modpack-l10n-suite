@@ -219,7 +219,7 @@
   "tetrapak.stats.deforesting": "毁林",
   "tetrapak.stats.deforesting.tooltip": "此工具会在破坏一棵树最下方方块后砍倒整棵树",
   "tetrapak.stats.expboost": "经验加成",
-  "tetrapak.stats.expboost.tooltip": "使用此工具挖掘方块和击杀生物时，会产生§e%s§的额外经验",
+  "tetrapak.stats.expboost.tooltip": "使用此工具挖掘方块和击杀生物时，会产生§e%s§r的额外经验",
   "tetrapak.stats.floating": "飘浮",
   "tetrapak.stats.floating.tooltip": "此工具能反制重力，使得此工具收集到的掉落物和其自身飘浮",
   "tetrapak.stats.moonsight": "月视",

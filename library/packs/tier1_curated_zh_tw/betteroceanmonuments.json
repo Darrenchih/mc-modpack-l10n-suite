@@ -1,0 +1,9 @@
+{
+  "Use /locate structure betteroceanmonuments:ocean_monument instead!": "請改用 /locate structure betteroceanmonuments:ocean_monument 指令！",
+  "text.autoconfig.betteroceanmonuments-fabric-1_20.option.general.disableVanillaMonuments": "停用原版海底神殿",
+  "text.autoconfig.betteroceanmonuments-fabric-1_20.option.general.disableVanillaMonuments.@Tooltip": "是否停用原版海底神殿的生成。",
+  "text.autoconfig.betteroceanmonuments-fabric-1_20.title": "YUNG 的海底神殿重製",
+  "text.autoconfig.betteroceanmonuments-fabric-1_21.option.general.disableVanillaMonuments": "停用原版海底神殿",
+  "text.autoconfig.betteroceanmonuments-fabric-1_21.option.general.disableVanillaMonuments.@Tooltip": "是否停用原版海底神殿的生成。",
+  "text.autoconfig.betteroceanmonuments-fabric-1_21.title": "YUNG 的海底神殿重製"
+}

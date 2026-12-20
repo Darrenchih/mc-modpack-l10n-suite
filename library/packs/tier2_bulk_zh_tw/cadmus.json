@@ -1,0 +1,9 @@
+{
+  "gui.cadmus.claim_map.close": "關閉",
+  "gui.cadmus.claim_map.loading": "載入中...",
+  "text.cadmus.info.admin": "管理員",
+  "text.cadmus.info.player": "玩家",
+  "text.cadmus.info.team": "團隊",
+  "text.cadmus.info.unknown": "未知",
+  "tooltip.cadmus.claim_map.chunk_loaded": "區塊載入"
+}

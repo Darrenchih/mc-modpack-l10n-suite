@@ -1,0 +1,7 @@
+{
+  "entityviewdistance.menu.option.toggle": "模式：%s",
+  "entityviewdistance.menu.separator.entity_options": "Overrides",
+  "entityviewdistance.side.client": "客户端",
+  "entityviewdistance.side.disabled": "已禁用",
+  "entityviewdistance.side.server": "服务端"
+}

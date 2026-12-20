@@ -1,0 +1,9 @@
+{
+  "packed_packs.options.folders_module_by_default": "預設鎖定資料夾",
+  "packed_packs.profile.default.resource_pack.load": "載入條件",
+  "packed_packs.profile.default.resource_pack.load.info": "決定預設設定檔何時自動載入。",
+  "packed_packs.profile.default.resource_pack.load.no_options": "缺少 options 檔案時",
+  "packed_packs.profile.default.resource_pack.load.no_options.info": "當 options.txt 不存在時自動載入預設設定檔。",
+  "packed_packs.profile.default.resource_pack.load.no_options_or_version": "缺少 options 或版本檔案時",
+  "packed_packs.profile.default.resource_pack.load.no_options_or_version.info": "當 options.txt 或 packed_packs 設定資料夾中的 __version.json 不存在時自動載入預設設定檔。"
+}

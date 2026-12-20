@@ -1,6 +1,11 @@
 {
+  "ae2.guidebook.ContentFrom": "内容来源",
+  "ae2.rei_jei_integration.silk_touch_causes_less_decay": "精准采集可减少衰变",
+  "ae2.rei_jei_integration.spatial_io_causes_none": "空间 I/O 不会导致衰变",
   "dimension.ae2.spatial_storage": "空间储存",
   "gui.ae2.Resume": "恢复",
+  "gui.ae2.SearchSettingsSearchTooltips": "同时搜索提示框文本",
   "gui.ae2.SearchTooltipToolTips": "使用 $ 搜索工具提示（$looting）",
-  "gui.ae2.Suspend": "暂停"
+  "gui.ae2.Suspend": "暂停",
+  "gui.ae2.units.rf": "RF"
 }

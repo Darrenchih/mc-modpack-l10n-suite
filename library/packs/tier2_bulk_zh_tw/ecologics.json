@@ -1,0 +1,23 @@
+{
+  "block.ecologics.coconut_seedling": "椰子苗",
+  "entity.ecologics.chest_boat": "儲物箱船",
+  "text.autoconfig.ecologics.option.beach": "沙灘類生態域",
+  "text.autoconfig.ecologics.option.beach.coconutCrabSpawnChance": "椰子墜落時生成椰子蟹的機率（百分比）",
+  "text.autoconfig.ecologics.option.beach.generateCoconutTrees": "生成椰樹",
+  "text.autoconfig.ecologics.option.beach.generateSeashells": "生成貝殼",
+  "text.autoconfig.ecologics.option.desert": "沙漠類生態域",
+  "text.autoconfig.ecologics.option.desert.generateDesertRuins": "生成沙漠廢墟",
+  "text.autoconfig.ecologics.option.desert.generatePricklyPears": "在自然生成的仙人掌上生成仙人掌果",
+  "text.autoconfig.ecologics.option.desert.pricklyPearGrowthChance": "仙人掌長到最高時長出仙人掌果的機率（百分比）",
+  "text.autoconfig.ecologics.option.desert.spawnCamels": "生成駱駝",
+  "text.autoconfig.ecologics.option.lushCaves": "繁茂洞穴",
+  "text.autoconfig.ecologics.option.lushCaves.generateSurfaceMoss": "生成表面苔蘚",
+  "text.autoconfig.ecologics.option.lushCaves.replaceAzaleaTree": "將原版杜鵑樹的橡木原木替換為杜鵑原木",
+  "text.autoconfig.ecologics.option.plains": "平原類生態域",
+  "text.autoconfig.ecologics.option.plains.generateWalnutTrees": "生成核桃樹",
+  "text.autoconfig.ecologics.option.plains.spawnSquirrels": "生成松鼠",
+  "text.autoconfig.ecologics.option.snowy": "積雪類生態域",
+  "text.autoconfig.ecologics.option.snowy.generateThinIcePatches": "生成薄冰",
+  "text.autoconfig.ecologics.option.snowy.spawnPenguins": "生成企鵝",
+  "text.autoconfig.ecologics.title": "豐富的生態（Ecologics）設定"
+}

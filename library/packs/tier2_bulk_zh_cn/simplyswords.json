@@ -1,0 +1,22 @@
+{
+  "effect.simplyswords.electric": "闪光",
+  "effect.simplyswords.freeze": "冻结",
+  "effect.simplyswords.immolation": "炽焰献祭",
+  "item.simplyswords.diamond_claymore": "钻石阔刃大剑",
+  "item.simplyswords.diamond_glaive": "钻石月刃",
+  "item.simplyswords.diamond_halberd": "钻石战戟",
+  "item.simplyswords.diamond_scythe": "钻石战镰",
+  "item.simplyswords.diamond_spear": "钻石战矛",
+  "item.simplyswords.iron_claymore": "铁阔刃大剑",
+  "item.simplyswords.iron_glaive": "铁制月刃",
+  "item.simplyswords.iron_halberd": "铁制战戟",
+  "item.simplyswords.iron_scythe": "铁制战镰",
+  "item.simplyswords.iron_spear": "铁制战矛",
+  "item.simplyswords.mythicmetals_compat.bronze.bronze_glaive": "青铜月刃",
+  "item.simplyswords.mythicmetals_compat.bronze.bronze_halberd": "青铜战戟",
+  "item.simplyswords.mythicmetals_compat.bronze.bronze_scythe": "青铜战镰",
+  "item.simplyswords.mythicmetals_compat.bronze.bronze_spear": "青铜战矛",
+  "item.simplyswords.netherite_claymore": "下界合金阔刃大剑",
+  "item.simplyswords.runic_tablet": "符文石板",
+  "item.simplyswords.watcher_claymore": "观测者"
+}

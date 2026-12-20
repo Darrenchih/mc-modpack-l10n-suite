@@ -1,0 +1,14 @@
+{
+  "inventoryprofiles.enum.tool_replace_visual_notification.hotbar": "小",
+  "inventoryprofiles.enum.tool_replace_visual_notification.subtitle": "大型",
+  "inventoryprofiles.gui.config.AutoRefillSettings": "自动补货",
+  "inventoryprofiles.gui.editor.category.container": "存储",
+  "inventoryprofiles.gui.editor.category.screen": "屏幕",
+  "inventoryprofiles.gui.editor.name.class.container": "存储",
+  "inventoryprofiles.gui.editor.name.class.screen": "屏幕",
+  "inventoryprofiles.gui.editor.name.screen.force": "强制",
+  "inventoryprofiles.gui.editor.name.screen.ignore": "忽略",
+  "inventoryprofiles.gui.editor.name.screen.player_side": "仅限玩家",
+  "inventoryprofiles.update.or": "或",
+  "inventoryprofiles.update.version": "版本："
+}

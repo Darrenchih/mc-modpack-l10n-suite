@@ -81,6 +81,6 @@
   "message.meecreeps.tooltip.cube_intro": "§a右击：§f生成使命必达先生\\n§a潜行右击：§f让使命必达先生重复上一次的行动",
   "message.meecreeps.tooltip.cube_uses": "§a用途：§e%s",
   "message.meecreeps.tooltip.emptyportalgun": "§a在工作台中\\n§a与弹夹合成",
-  "message.meecreeps.tooltip.portalgun": "§S潜行右击：管理目的地传送点\\n§R右击：制造一个通往当前目的地的传送门\\n§R右击传送门：删除传送门\\n§a剩余能量： §e%s",
+  "message.meecreeps.tooltip.portalgun": "潜行右击：管理目的地传送点\\n§R右击：制造一个通往当前目的地的传送门\\n§R右击传送门：删除传送门\\n§a剩余能量： §e%s",
   "message.meecreeps.where_are_you": "你不在我附近，所以我不得不放弃做一切工作"
 }

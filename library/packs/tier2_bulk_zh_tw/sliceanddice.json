@@ -1,0 +1,17 @@
+{
+  "block.sliceanddice.fertilizer": "肥料",
+  "block.sliceanddice.slicer": "切片機",
+  "block.sliceanddice.sprinkler": "噴灌器",
+  "block.sliceanddice.wet_air": "溼潤空氣",
+  "fluid.sliceanddice.fertilizer": "液態肥料",
+  "item.sliceanddice.fertilizer_bucket": "液態肥料桶",
+  "sliceanddice.gui.contraptions.wrong_direction": "該%s正以_錯誤的方向_旋轉。",
+  "sliceanddice.ponder.slicer.header": "使用切片機切割物品",
+  "sliceanddice.ponder.slicer.text_1": "使用有效刀具右擊切片機主體",
+  "sliceanddice.ponder.slicer.text_2": "切片機也可與工作盆配合工作",
+  "sliceanddice.ponder.sprinkler/intro.header": "頂部噴灌",
+  "sliceanddice.ponder.sprinkler/intro.text_1": "將噴灌器安裝於流體管線下方",
+  "sliceanddice.ponder.sprinkler/uses.header": "噴灌型別",
+  "sliceanddice.ponder.sprinkler/uses.text_1": "不同流體會對生物產生不同影響",
+  "sliceanddice.tooltip.rotationDirection": "旋轉方向"
+}
