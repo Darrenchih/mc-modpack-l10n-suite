@@ -1,0 +1,14 @@
+{
+  "inventorytabs.key.disable_tabs": "停用分頁",
+  "inventorytabs.key.next_tab": "輪換物品欄分頁",
+  "text.autoconfig.inventory_tabs.option.debugEnabled": "在日誌中列印除錯資訊（增加/移除分頁ID）",
+  "text.autoconfig.inventory_tabs.option.doSightChecksFlag": "檢查方塊是否在視線內",
+  "text.autoconfig.inventory_tabs.option.doSightChecksFlag.@Tooltip": "如果§c否§r，你可以穿牆點選物品容器",
+  "text.autoconfig.inventory_tabs.option.excludeTab": "§n不顯示§r以下方塊的分頁：",
+  "text.autoconfig.inventory_tabs.option.excludeTab.@Tooltip": "格式：§e模組名稱:方塊ID§r，或§e模組名稱:標籤ID§r",
+  "text.autoconfig.inventory_tabs.option.includeTab": "§n強制顯示§r以下方塊的分頁：",
+  "text.autoconfig.inventory_tabs.option.includeTab.@Tooltip": "格式：§e模組名稱:方塊ID§r",
+  "text.autoconfig.inventory_tabs.option.rotatePlayer": "旋轉玩家以面向分頁所對應的方塊",
+  "text.autoconfig.inventory_tabs.option.rotatePlayer.@Tooltip": "如果§a是§r，玩家將旋轉至對應方向",
+  "text.autoconfig.inventory_tabs.title": "物品欄分頁設定"
+}

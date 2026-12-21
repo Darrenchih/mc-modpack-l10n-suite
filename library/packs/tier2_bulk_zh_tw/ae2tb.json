@@ -1,0 +1,10 @@
+{
+  "config.emi.group.ae2tb": "AE2 Tangible Bookmarks",
+  "gui.ae2tb.config.title": "AE2 Tangible Bookmarks設定",
+  "item.ae2tb.terminal_bookmark_interact_card": "終端書籤互動卡",
+  "item.ae2tb.terminal_bookmark_interact_card.desc": "可讓終端與JEI/EMI/REI書籤互動",
+  "key.ae2tb.picked_item_autocrafting": "請求自動合成物品",
+  "key.ae2tb.pickup_set_item": "拿取整組物品",
+  "key.ae2tb.pickup_single_item": "拿取單個物品",
+  "key.categories.ae2tb": "AE2 Tangible Bookmarks"
+}

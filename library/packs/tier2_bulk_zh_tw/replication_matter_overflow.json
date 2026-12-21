@@ -1,0 +1,9 @@
+{
+  "block.replication_matter_overflow.matter_void": "物質溢流儲罐",
+  "itemGroup.replication_matter_overflow": "Replication：物質溢流儲罐",
+  "tooltip.replication_matter_overflow.matter_void.line1": "與常規儲罐一樣儲存物質",
+  "tooltip.replication_matter_overflow.matter_void.line2": "裝滿時銷燬多餘物質",
+  "tooltip.replication_matter_overflow.priority.current": "優先順序：%s",
+  "tooltip.replication_matter_overflow.priority.decrease": "降低儲罐優先順序",
+  "tooltip.replication_matter_overflow.priority.increase": "升高儲罐優先順序"
+}

@@ -1,0 +1,21 @@
+{
+  "item.dark_matter.name": "暗物質",
+  "item.diamond_apple.name": "鑽石蘋果",
+  "item.diamond_steak.name": "鑽石牛排",
+  "item.emerald_apple.name": "綠寶石蘋果",
+  "item.emerald_steak.name": "綠寶石牛排",
+  "item.golden_mutton.name": "金羊肉",
+  "item.iron_apple.name": "鐵蘋果",
+  "item.iron_mutton.name": "鐵羊肉",
+  "item.ironfood.dark_matter": "暗物質",
+  "item.ironfood.diamond_apple": "鑽石蘋果",
+  "item.ironfood.diamond_steak": "鑽石牛排",
+  "item.ironfood.emerald_apple": "綠寶石蘋果",
+  "item.ironfood.emerald_steak": "綠寶石牛排",
+  "item.ironfood.golden_mutton": "金羊肉",
+  "item.ironfood.iron_apple": "鐵蘋果",
+  "item.ironfood.iron_mutton": "鐵羊肉",
+  "item.ironfood.ironfoodbook": "鐵食物書",
+  "item.ironfoodbook.name": "鐵食物書",
+  "itemGroup.tabiron_food": "鐵食物"
+}

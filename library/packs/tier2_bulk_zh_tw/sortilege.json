@@ -108,7 +108,7 @@
   "tooltip.sortilege.staff.cost.hunger": "消耗 %s 點飢餓值",
   "tooltip.sortilege.staff.cost.item": "使用 %s 個 %s 作為彈藥",
   "tooltip.sortilege.staff.cost.item.single": "使用 %s 作為彈藥",
-  "tooltip.sortilege.staff.cost.item.spell_engine": "Requires: %s",
+  "tooltip.sortilege.staff.cost.item.spell_engine": "需要：%s",
   "tooltip.sortilege.staff.cost.mana": "消耗 %s 點魔力",
   "tooltip.sortilege.staff.cost.origins_resource": "消耗 %s 個 %s"
 }

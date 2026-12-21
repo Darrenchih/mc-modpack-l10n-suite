@@ -1,0 +1,11 @@
+{
+  "gui.authme.method.button.microsoft.selectAccount": "按住 Ctrl + 點選以選擇賬號",
+  "gui.authme.microsoft.warning.accept": "我知道自己在做什麼",
+  "gui.authme.microsoft.warning.body": "如果並非由你本人更改此項，這可能會導致你的賬號令牌洩露。確定仍要繼續嗎？",
+  "gui.authme.microsoft.warning.cancel": "返回安全設定",
+  "gui.authme.microsoft.warning.title": "警告！檢測到非預設的微軟驗證選項",
+  "text.autoconfig.authme.option.authButton": "身份驗證按鈕",
+  "text.autoconfig.authme.option.authButton.x": "X 座標",
+  "text.autoconfig.authme.option.authButton.y": "Y 座標",
+  "text.autoconfig.authme.title": "Auth Me Config"
+}

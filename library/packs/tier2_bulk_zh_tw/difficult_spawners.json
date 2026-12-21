@@ -1,0 +1,6 @@
+{
+  "config.difficult_spawners.effects": "困難生怪磚",
+  "config.difficult_spawners.spawner_effects": "困難生怪磚",
+  "entity.difficult_spawners.evil_spirit": "惡靈",
+  "item.difficult_spawners.evil_spirit_spawn_egg": "惡靈生怪蛋"
+}

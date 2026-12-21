@@ -29,12 +29,12 @@
   "screen.welcomescreen.title": "Welcome",
   "welcomescreen.action.close": "關閉介面",
   "welcomescreen.anchor.bottom_center": "底部",
-  "welcomescreen.anchor.bottom_left": "左下角",
-  "welcomescreen.anchor.bottom_right": "右下角",
+  "welcomescreen.anchor.bottom_left": "左下",
+  "welcomescreen.anchor.bottom_right": "右下",
   "welcomescreen.anchor.center": "中央",
   "welcomescreen.anchor.center_left": "左",
   "welcomescreen.anchor.center_right": "右",
   "welcomescreen.anchor.top_center": "頂部",
-  "welcomescreen.anchor.top_left": "左上角",
-  "welcomescreen.anchor.top_right": "右上角"
+  "welcomescreen.anchor.top_left": "左上",
+  "welcomescreen.anchor.top_right": "右上"
 }

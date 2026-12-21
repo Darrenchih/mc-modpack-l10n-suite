@@ -1,4 +1,5 @@
 {
+  "inf_music.config.button": "%s: %s",
   "inf_music.config.delay": "延遲",
   "inf_music.config.delay.creative": "創造模式音樂...",
   "inf_music.config.delay.end": "終界音樂...",
@@ -10,7 +11,7 @@
   "inf_music.config.delayPreset": "預設",
   "inf_music.config.delayPreset.custom": "自訂",
   "inf_music.config.delayPreset.default": "MC 預設",
-  "inf_music.config.delayPreset.none": "沒有延時",
+  "inf_music.config.delayPreset.none": "無延遲",
   "inf_music.config.disableMusic": "音樂",
   "inf_music.config.disableMusic.disabled": "已停用",
   "inf_music.config.disableMusic.enabled": "已啟用",
@@ -24,10 +25,11 @@
   "inf_music.config.playImmediately.tooltip": "決定加入世界時是否無視自訂延遲設定直接開始播放音樂。",
   "inf_music.config.randomness": "隨機性",
   "inf_music.config.randomness.none": "無",
+  "inf_music.config.slider": "%s: %s",
   "inf_music.config.title": "無限音樂選項",
   "inf_music.config.title.delay": "無限音樂選項",
   "inf_music.minute": "1 分鐘",
   "inf_music.minutes": "%s 分鐘",
   "inf_music.second": "1 秒",
-  "inf_music.seconds": "§6§l%s§r秒"
+  "inf_music.seconds": "%s秒"
 }

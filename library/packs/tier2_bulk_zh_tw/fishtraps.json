@@ -1,0 +1,7 @@
+{
+  "block.fishtraps.diamond_fish_trap": "鑽石漁網",
+  "block.fishtraps.iron_fish_trap": "鐵漁網",
+  "block.fishtraps.wooden_fish_trap": "木漁網",
+  "item.fishtraps.fish_trap_bait": "魚餌",
+  "itemGroup.fishtraps.fishtraps": "漁網"
+}

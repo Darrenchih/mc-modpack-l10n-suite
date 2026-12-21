@@ -1,0 +1,14 @@
+{
+  "ars_instrumentum.tooltip.mana_cost": "魔力消耗：",
+  "block.ars_instrumentum.arcane_applicator": "奧術應用器",
+  "instrumentum.armarium.hotbar_no_switch": "巫師兵械庫不會切換快捷列物品",
+  "instrumentum.armarium.hotbar_switch": "巫師兵械庫會切換快捷列物品",
+  "item.ars_instrumentum.copy_paste_spell_scroll": "法術轉移卷軸",
+  "item.ars_instrumentum.fake_wilden_tribute": "敗陣仇敵精華",
+  "item.ars_instrumentum.numeric_mana_charm": "魔力數值護符",
+  "item.ars_instrumentum.runic_storage_stone": "儲存符文石",
+  "item.ars_instrumentum.scroll_of_save_starbuncle": "星寶石獸儲存卷軸",
+  "item.ars_instrumentum.wizards_armarium": "巫師兵械庫",
+  "key.ars_nouveau.choose_armarium_slot": "（巫師兵械庫）切換選擇HUD",
+  "key.ars_nouveau.switch_armarium_slot": "切換巫師兵械庫"
+}

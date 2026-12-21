@@ -1,0 +1,8 @@
+{
+  "rarity.common": "常見",
+  "rarity.epic": "史詩",
+  "rarity.rare": "稀有",
+  "rarity.uncommon": "少見",
+  "toast.obscure_tooltips.hint_1": "啟用內建%s資源包",
+  "toast.obscure_tooltips.hint_2": "它包含動畫效果和樣式！"
+}

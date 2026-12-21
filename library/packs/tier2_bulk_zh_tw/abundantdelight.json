@@ -1,0 +1,18 @@
+{
+  "block.abundantdelight.puffball_mushroom_crate": "箱裝馬勃菌",
+  "block.abundantdelight.stuffed_gourdnut_block": "填餡瓜節果",
+  "block.abundantdelight.wisp_cheesecake": "瑩靈芝士派",
+  "item.abundantdelight.cooked_poreshroom_on_log": "熟孢子菇爬木樁",
+  "item.abundantdelight.mossy_pancakes": "苔蘚鬆餅",
+  "item.abundantdelight.poreshroom_on_log": "孢子菇爬木樁",
+  "item.abundantdelight.puffball_mushroom_crate": "箱裝馬勃菌",
+  "item.abundantdelight.puffball_soup": "馬勃湯",
+  "item.abundantdelight.rabbit_sandwich": "兔肉三明治",
+  "item.abundantdelight.red_bamboo_stir_fry": "炒紅竹",
+  "item.abundantdelight.rust_mossy_pancakes": "鏽紅苔蘚鬆餅",
+  "item.abundantdelight.stuffed_gourdnut": "碗裝填餡瓜節果",
+  "item.abundantdelight.stuffed_gourdnut_block": "填餡瓜節果",
+  "item.abundantdelight.wisp_cheesecake": "瑩靈芝士派",
+  "item.abundantdelight.wisp_cheesecake_slice": "瑩靈芝士派切片",
+  "itemGroup.abundantdelight.abundantdelight": "Abundant Delight"
+}

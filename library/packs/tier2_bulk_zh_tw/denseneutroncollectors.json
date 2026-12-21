@@ -1,0 +1,8 @@
+{
+  "container.compressed_neutron_collector": "緻密中子素收集器",
+  "container.double_compressed_neutron_collector": "超密中子素收集器",
+  "container.triple_compressed_neutron_collector": "極密中子素收集器",
+  "tile.denseneutroncollectors:compressed_neutron_collector.name": "緻密中子素收集器",
+  "tile.denseneutroncollectors:double_compressed_neutron_collector.name": "超密中子素收集器",
+  "tile.denseneutroncollectors:triple_compressed_neutron_collector.name": "極密中子素收集器"
+}

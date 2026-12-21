@@ -79,6 +79,6 @@
   "item.all_the_fan_made_discs.music_disc_withering": "音樂唱片",
   "item.all_the_fan_made_discs.music_disc_woodland": "音樂唱片",
   "item.all_the_fan_made_discs.music_disc_wozzy": "音樂唱片",
-  "text.autoconfig.all_the_fan_made_discs.option.stuff.Max_Y": "最大 Y",
-  "text.autoconfig.all_the_fan_made_discs.option.stuff.Min_Y": "最小 Y"
+  "text.autoconfig.all_the_fan_made_discs.option.stuff.Max_Y": "最大Y值",
+  "text.autoconfig.all_the_fan_made_discs.option.stuff.Min_Y": "最小Y值"
 }

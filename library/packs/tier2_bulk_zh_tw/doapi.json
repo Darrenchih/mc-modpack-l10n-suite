@@ -1,0 +1,23 @@
+{
+  "block.doapi.standard": "全物品收集者旗幟",
+  "block.doapi.wall_standard": "牆上的全物品收集者旗幟",
+  "pack.source.builtinMod": "內建：%s",
+  "sound.doapi.beer_elemental_ambient": "啤酒人：呼吸",
+  "sound.doapi.beer_elemental_attack": "啤酒人：攻擊",
+  "sound.doapi.beer_elemental_death": "啤酒人：死亡",
+  "sound.doapi.beer_elemental_hurt": "啤酒人：受傷",
+  "sound.doapi.breath": "吹氣聲",
+  "sound.doapi.brewstation_ambient": "釀造檯：嗡鳴",
+  "sound.doapi.brewstation_kettle": "氣泡：破裂",
+  "sound.doapi.brewstation_oven": "烤爐：噼啪作響",
+  "sound.doapi.brewstation_timer": "計時器：滴答作響",
+  "sound.doapi.brewstation_whistle": "哨子：鳴響",
+  "sound.doapi.cabinet_close": "櫥櫃：關閉",
+  "sound.doapi.cabinet_open": "櫥櫃：開啟",
+  "sound.doapi.cake_cut": "切蛋糕",
+  "sound.doapi.dinner_bell": "餐鈴：響起",
+  "sound.doapi.drawer_close": "抽屜：關閉",
+  "sound.doapi.drawer_open": "抽屜：開啟",
+  "sound.doapi.timer_ticking": "計時器：滴答作響",
+  "sound.doapi.typewriter": "打字機：敲擊聲"
+}

@@ -1,0 +1,21 @@
+{
+  "somnia.config.fatigue": "疲勞值",
+  "somnia.config.logic": "邏輯",
+  "somnia.config.options": "選項",
+  "somnia.config.performance": "效能",
+  "somnia.config.sideEffects": "負面影響",
+  "somnia.config.sideEffects.tooltip": "罹患各個負面影響所要求的疲勞值：藥水效果ID、等級以及以 tick 計的持續時間",
+  "somnia.config.timings": "計時",
+  "somnia.config.title": "夢醒時分 - 設定",
+  "somnia.side_effect.0": "精力旺盛",
+  "somnia.side_effect.1": "睏倦",
+  "somnia.side_effect.2": "疲憊不堪",
+  "somnia.side_effect.3": "失眠",
+  "somnia.side_effect.4": "衰弱",
+  "somnia.status.armor": "這件盔甲穿著硌得慌",
+  "somnia.status.cooldown": "你還沒累",
+  "somnia.status.expired": "賴床可要不得",
+  "somnia.status.not_now": "某些東西正阻止你安睡",
+  "somnia.status.waiting": "正在等待伺服器端響應",
+  "somnia.status.waiting_players": "正在等待其它玩家睡眠"
+}

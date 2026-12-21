@@ -1,0 +1,8 @@
+{
+  "item.Induction_RF_EU.name": "銅製EM-RF感應線圈",
+  "item.MV_Induction_RF_EU.name": "銅製EM（M）-RF感應線圈",
+  "tile.Hig_Energy_Converter.name": "高壓（512eu/t）RF 轉換器",
+  "tile.Low_Energy_Converter.name": "低壓（32eu/t）RF 轉換器",
+  "tile.Med_Energy_Converter.name": "中壓（128eu/t）RF 轉換器",
+  "tile.Rf_Energy_Converter.name": "RF能量（8000RF/t）EU 轉換器"
+}

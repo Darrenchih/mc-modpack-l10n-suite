@@ -1,0 +1,12 @@
+{
+  "chat.no_sky": "飛行員看不到你的位置！",
+  "chat.run_away": "你發出的訊號被敵方截獲了！快逃！！",
+  "item.air_support.circuit_board.name": "通訊電路板",
+  "item.air_support.crate_drop_remote.name": "通訊發信器【請求生命體資源】",
+  "item.air_support.medical_crate_drop_remote.name": "通訊發信器【請求醫療用品資源】",
+  "item.air_support.utility_crate_drop_remote.name": "通訊發信器【請求實用品資源】",
+  "itemGroup.air_support": "空投支援",
+  "tile.air_support.livestock_crate.name": "生命體資源補給箱",
+  "tile.air_support.medical_crate.name": "醫療用品資源補給箱",
+  "tile.air_support.utility_crate.name": "實用品資源補給箱"
+}

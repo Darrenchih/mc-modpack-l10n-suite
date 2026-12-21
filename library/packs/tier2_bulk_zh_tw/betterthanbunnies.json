@@ -1,0 +1,16 @@
+{
+  "config.betterthanbunnies.cat.general.desc": "不適合任何其他類別的常規設定。",
+  "config.betterthanbunnies.cat.general.name": "常規設定",
+  "config.betterthanbunnies.cat.outfit.desc": "關於穿著兔子的衣服。",
+  "config.betterthanbunnies.cat.outfit.name": "衣服設定",
+  "config.betterthanbunnies.prop.fancyChance.desc": "兔子穿著衣服的機率（0%-100%）",
+  "config.betterthanbunnies.prop.fancyChance.name": "帶服裝機率",
+  "config.betterthanbunnies.prop.hatChance.desc": "兔子戴帽子的機率（0%-100%）",
+  "config.betterthanbunnies.prop.hatChance.name": "帶帽子的機率",
+  "config.betterthanbunnies.prop.monocleChance.desc": "兔子佩戴單片眼鏡的機率（0%-100%）",
+  "config.betterthanbunnies.prop.monocleChance.name": "帶單片眼鏡的機率",
+  "config.betterthanbunnies.prop.pipeChance.desc": "兔子有菸斗的機率（0%-100%）",
+  "config.betterthanbunnies.prop.pipeChance.name": "帶菸斗的機率",
+  "config.betterthanbunnies.prop.suitChance.desc": "兔子穿西裝的機率（0%-100%）",
+  "config.betterthanbunnies.prop.suitChance.name": "穿西裝的機率"
+}

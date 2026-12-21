@@ -741,12 +741,12 @@ class VerifiedModRegistry:
                 for k, src in target_items:
                     cand = reg_dict.get(k)
                     if not cand and can_adapt_builtin_cn and tw_conv is not None and k in builtin_cn:
-                        cand = tw_conv.convert(builtin_cn[k])
+                        cand = tw_conv.convert_with_en(src, builtin_cn[k], key=k)
                         adapted_from_builtin_cn += 1
                     if not cand and tmpl_matcher is not None:
                         dyn_cn = tmpl_matcher.match_dynamic(k, src)
                         if dyn_cn:
-                            cand = tw_conv.convert(dyn_cn) if (loc == "zh_tw" and tw_conv is not None) else dyn_cn
+                            cand = tw_conv.convert_with_en(src, dyn_cn, key=k) if (loc == "zh_tw" and tw_conv is not None) else dyn_cn
                             template_matched_keys += 1
                     if not cand:
                         continue
@@ -819,7 +819,7 @@ class VerifiedModRegistry:
                         if loc == "zh_tw" and tw_conv is not None:
                             if out_rel.lower().endswith(".json"):
                                 raw = tw_conv.convert_json_bytes(raw)
-                            elif out_rel.lower().endswith((".txt", ".md")):
+                            elif out_rel.lower().endswith((".txt", ".md", ".json5", ".lang")):
                                 raw = tw_conv.convert(raw.decode("utf-8-sig", errors="replace")).encode("utf-8")
                         matched_books[out_rel] = raw
 

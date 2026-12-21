@@ -1,0 +1,14 @@
+{
+  "item.dynamictreestbl:hearthgroveseed.name": "火樹胎生苗",
+  "item.dynamictreestbl:nibbletwigseed.name": "奇趣球果",
+  "item.dynamictreestbl:rubberseed.name": "橡膠莢果",
+  "item.dynamictreestbl:sapseed.name": "凝膠種子",
+  "tile.dynamictreestbl:hearthgrovebranch.name": "火樹",
+  "tile.dynamictreestbl:leaves0.name": "樹葉",
+  "tile.dynamictreestbl:nibbletwigbranch.name": "奇趣樹",
+  "tile.dynamictreestbl:rootywater.name": "火樹根",
+  "tile.dynamictreestbl:rootywaterstagnant.name": "火樹根",
+  "tile.dynamictreestbl:rootywaterswamp.name": "火樹根",
+  "tile.dynamictreestbl:rubberbranch.name": "橡膠樹",
+  "tile.dynamictreestbl:sapbranch.name": "凝膠樹"
+}

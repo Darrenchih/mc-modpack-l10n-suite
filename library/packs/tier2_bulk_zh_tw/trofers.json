@@ -1,0 +1,14 @@
+{
+  "block.trofers.trophy": "獎盃",
+  "button.trofers.cancel": "取消",
+  "config.trofers.trophy_chance": "獎盃掉落機率",
+  "itemGroup.trofers": "Trofers",
+  "message.trofers.reward_cooldown": "距離下次獎勵還有%s",
+  "time.trofers.hour": "1小時",
+  "time.trofers.hours": "%s小時",
+  "time.trofers.minute": "1分鐘",
+  "time.trofers.minutes": "%s分鐘",
+  "time.trofers.second": "1秒",
+  "time.trofers.seconds": "%s秒",
+  "trophy.trofers.composed": "%s獎盃"
+}

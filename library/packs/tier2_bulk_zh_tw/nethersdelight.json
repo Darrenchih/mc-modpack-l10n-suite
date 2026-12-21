@@ -44,10 +44,10 @@
   "nethersdelight.container.nether_brick_smoker": "地獄磚煙燻爐",
   "nethersdelight.itemGroup.main": "地獄樂事",
   "nethersdelight.jei.composition": "堆肥",
-  "nethersdelight.jei.composition.accelerators": "能來加速 (見下文)",
+  "nethersdelight.jei.composition.accelerators": "周圍有以下催化物時加快",
   "nethersdelight.jei.composition.fluid": "周圍有熔岩時加快",
   "nethersdelight.jei.composition.light": "周圍有以下火焰時加快",
   "nethersdelight.jei.composition.nether": "只能在地獄堆肥",
   "nethersdelight.rei.decomposition": "成分",
-  "nethersdelight.rei.decomposition.accelerators": "能來加速 (見下文)"
+  "nethersdelight.rei.decomposition.accelerators": "周圍有以下催化物時加快"
 }

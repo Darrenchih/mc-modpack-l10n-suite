@@ -1,0 +1,10 @@
+{
+  "endercompass.configgui.checkInventory": "物品欄檢測",
+  "endercompass.configgui.checkInventory.tooltip": "設為 true 則玩家需在物品欄中保有終界羅盤方可使其正常工作",
+  "endercompass.configgui.title": "終界羅盤｜設定",
+  "endercompass.found.text": "要塞已找到",
+  "endercompass.not_found.text": "要塞未找到",
+  "item.compassEnd.name": "終界指南針",
+  "item.ender_compass.name": "終界羅盤",
+  "item.endercompass.ender_compass": "終界指南針"
+}

@@ -1,0 +1,10 @@
+{
+  "container.craftingcraft.inventory_crafting": "物品欄合成",
+  "container.craftingcraft.portable_crafting": "便攜合成",
+  "item.craftingcraft.inventory_crafting": "物品欄工作檯",
+  "item.craftingcraft.portable_crafting": "便攜工作檯",
+  "itemGroup.craftingcraft": "CraftingCraft",
+  "key.categories.craftingcraft": "CraftingCraft",
+  "key.craftingcraft.back_to_inventory": "返回物品欄",
+  "key.craftingcraft.portable_crafting": "開啟便攜合成介面"
+}

@@ -1,0 +1,13 @@
+{
+  "item.raw_plastic.name": "生塑膠",
+  "item.raw_rubber.name": "生橡膠",
+  "item.rubber_bar.name": "橡膠條",
+  "tile.rubber_leaves.dry.name": "乾枯橡膠樹葉",
+  "tile.rubber_leaves.normal.name": "橡膠樹葉",
+  "tile.rubber_sapling.massive.name": "附魔神聖橡膠樹苗",
+  "tile.rubber_sapling.mega.name": "宏偉橡膠樹苗",
+  "tile.rubber_sapling.normal.name": "橡膠樹苗",
+  "tile.rubber_sapling.sacred.name": "神聖橡膠樹苗",
+  "tile.rubber_wood_log.name": "橡膠木",
+  "tip.info.tile.rubber_sapling.massive": "警告：他個兒挺高"
+}

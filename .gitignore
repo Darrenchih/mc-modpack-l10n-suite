@@ -2030,3 +2030,19 @@ library/packs/tier2_bulk_zh_tw/zycraft.json
 
 # Batch 13 newly created local-only restricted/ARR files (never publish)
 library/packs/tier2_bulk_zh_cn/bibliobiomes.json
+
+# Wave 1-2 newly created local-only restricted/ARR tier2_bulk_zh_tw files (never publish)
+library/packs/tier2_bulk_zh_tw/ae2importexportcard.json
+library/packs/tier2_bulk_zh_tw/corpse.json
+library/packs/tier2_bulk_zh_tw/enhancedai.json
+library/packs/tier2_bulk_zh_tw/flashback.json
+library/packs/tier2_bulk_zh_tw/geckolib3.json
+library/packs/tier2_bulk_zh_tw/itemfilters.json
+library/packs/tier2_bulk_zh_tw/moreoverlays.json
+library/packs/tier2_bulk_zh_tw/mospells.json
+library/packs/tier2_bulk_zh_tw/pmmo.json
+library/packs/tier2_bulk_zh_tw/sounds.json
+library/packs/tier2_bulk_zh_tw/special_drops.json
+library/packs/tier2_bulk_zh_tw/structurecontrol.json
+library/packs/tier2_bulk_zh_tw/the_aether.json
+library/packs/tier2_bulk_zh_tw/usefulbackpacks.json

@@ -1,0 +1,12 @@
+{
+  "hexcasting.action.hexshadowing:shadow_item": "影子物品",
+  "hexcasting.mishap.hexshadowing:shadowing_fail": "堆疊未滿或物品類型不匹配",
+  "hexshadowing.page.shadow_item.1": "在兩個物品實體間建立$(thing)影子連結$()。消耗大約 5 個$(l:items/amethyst)$(item)充能紫水晶/$。",
+  "hexshadowing.page.shadow_item.2": "自然似乎會拒絕在種類不同或未滿的物品實體間建立連線。$(br)連結建立後，連結兩端就將表現為同一個實體。向其中一方加入物品或從中取出物品，另一方也會發生同樣的變化。其他屬性變化也將在兩端同步。$(br2)然而，$(thing)影子連結$()本身極為脆弱。連結斷裂可能會導致物品丟失。",
+  "hexshadowing.page.shadow_item.3": "古代的文獻中提到，做出如下行為時，$(thing)影子連結$()仍能保持穩定：$(li)使用快捷鍵將物品換至副手或快捷列（$(thing)$(k:swapOffhand)/$和$(thing)$(k:hotbar.1)$(k:hotbar.2)$(k:hotbar.3)$(k:hotbar.4)$(k:hotbar.5)$(k:hotbar.6)$(k:hotbar.7)$(k:hotbar.8)$(k:hotbar.9)/$）$(li)向堆疊中加入物品或從中取出物品，但不允許一次性拿起整個堆疊$(li)將物品換入或換出容器$(li)透過使用磨損物品，或是進行修補",
+  "hexshadowing.page.shadow_item.4": "$(li)進入主世界、地獄，以及其他存在位面$(br2)神奇的是，死亡似乎不會導致連結斷裂，即便是物品因此掉落出來也一樣。$(br2)我還發現，如下舉動必定會斷開$(thing)影子連結$()：$(li)手動在物品欄中移動經過連結的物品",
+  "hexshadowing.page.shadow_item.5": "$(li)撿起經過連結的物品堆疊實體$(li)丟下或用盡整個物品堆疊$(li)將此類物品存入物品形式的容器，如物品形式的界伏盒$(li)堆疊暫時性消失，無論是由區塊載入之神秘力量所致，還是由玩家離開所致",
+  "hexshadowing.page.shadow_item.6": "我試製的$(thing)影子連結$()物品很不好用。我不能直接撿起它們，不過大概可以用其他物理或者魔法手段拿起。這麼一來，就可以把此類物品放到我的手中，也就更好使用了。$(br2)要是沒想到它們有什麼用途，可以參考$(l:https://youtube.com/watch?v=i8_FPyn20ns)前人設計出的各色裝置$()。",
+  "hexshadowing.page.shadow_item.7": "他們還$(l:https://youtube.com/watch?v=mTeYwq7HaEA)深入研究了影子連結的原理$()，並詳細記錄了相關表現，成果遠多於我。$(br2)不過，他們建立$(thing)影子連結$()似乎依靠的是某種大型機械構造，而不是直接使用$(media)媒質$()。也許他們是利用了自然法則中的漏洞，但如今，世界中已完全找不到這些漏洞了。",
+  "hexshadowing.page.shadow_item.creative": "還有一則傳說提到，$(italic)以創造性方式開啟物品欄/$也會摧毀所有連結。如欲保持連結，建議把有關物品放到容器中去。"
+}

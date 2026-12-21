@@ -1,0 +1,12 @@
+{
+  "trickster-math-tricks.math_trick.caster_quaternion": "旋向之錯覺",
+  "trickster-math-tricks.math_trick.entity_quaternion": "旋向之輯流",
+  "trickster-math-tricks.math_trick.quat_euler": "四元角之曲變",
+  "trickster-math-tricks.math_trick.quat_from_axis": "旋轉之曲變",
+  "trickster-math-tricks.math_trick.quat_from_comp": "四元吸收之曲變",
+  "trickster.fragment.trickster-math-tricks.quaternion": "四元數",
+  "trickster.revision.trickster-math-tricks.main_revision": "計算之修訂",
+  "trickster.trick.trickster-math-tricks.extract_w": "丁元之曲變",
+  "trickster.trick.trickster-math-tricks.math_lib": "計算之謀略",
+  "trickster.trick.trickster-math-tricks.squared_magnitude": "模方之曲變"
+}

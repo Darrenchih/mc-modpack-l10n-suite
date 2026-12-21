@@ -1,0 +1,8 @@
+{
+  "chat.ladder.noplace": "前方有物體阻擋。",
+  "entity.glen.name": "格倫·G.",
+  "item.sev_tweaks_npc.golden_ladder_of_ascension.name": "昇天金梯",
+  "tooltip.golden_ladder_of_ascension_1": "在能看見天空的地面上使用。",
+  "tooltip.golden_ladder_of_ascension_2": "需要在 Y 100 以下擁有 5x5 的無阻擋區域。",
+  "tooltip.golden_ladder_of_ascension_3": "請至少向後退 3 格站立。"
+}

@@ -20,5 +20,6 @@
   "entity.minecraft.villager.villagersplus.horticulturist": "園藝師",
   "entity.minecraft.villager.villagersplus.occultist": "神秘學家",
   "entity.minecraft.villager.villagersplus.oceanographer": "海洋學家",
+  "itemGroup.group": "VillagersPlus",
   "itemGroup.villagersplus.group": "VillagersPlus"
 }

@@ -1,0 +1,6 @@
+{
+  "config.uniq.fluid.equivalentFluids": "\"列出你想要統一的任意流體。格式為：模組ID:父流體ID<->子流體ID,子流體ID,子流體ID⋯⋯，例如：minecraft:water<->crude_oil,black_gold,light_oil。\"",
+  "config.uniq.fluid.fluidColourCustomizations": "\"列出你想要變更顏色的任意流體。格式為：流體ID<->RGB顏色程式碼。此處的RGB顏色程式碼必須為整型，例如：water<->5778175。\"",
+  "config.uniq.fluid.fluidPriorities": "\"列出你想要賦予高優先順序的任意流體。格式為：模組ID:流體ID，例如：thermalfoundation:cryotheum。\"",
+  "config.uniq.fluid_block.fluidBlockIDs": "\"為流體分配對應的流體方塊。若流體已有所屬流體方塊，則該設定項目將對其進行覆蓋。格式為：流體ID<->方塊ID。\""
+}

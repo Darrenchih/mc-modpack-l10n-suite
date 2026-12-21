@@ -1,0 +1,23 @@
+{
+  "category.accessiblestep.title": "無障礙上坡",
+  "key.accessiblestep.mode": "上坡輔助",
+  "key.category.accessible-step.title": "無障礙上坡",
+  "options.accessiblestep.autojump.tooltip": "接近方塊時自動跳躍。",
+  "options.accessiblestep.default.mod": "預設",
+  "options.accessiblestep.default.vanilla": "原版",
+  "options.accessiblestep.fullrange": "全範圍取值",
+  "options.accessiblestep.fullrange.tooltip": "允許上坡高度滑桿達到最大取值範圍，這可能會導致難以選擇特定值\n警告：過高的上坡高度可能在伺服器中出現問題，請謹慎使用。",
+  "options.accessiblestep.height": "行走上坡高度",
+  "options.accessiblestep.height.tooltip": "行走時觸發自動上坡的高度（格）。",
+  "options.accessiblestep.mode": "上坡輔助",
+  "options.accessiblestep.off.tooltip": "無輔助",
+  "options.accessiblestep.perworld": "設定隔離",
+  "options.accessiblestep.perworld.tooltip": "在當前存檔或伺服器上使用獨立設定\n未啟用此選項則使用預設設定。",
+  "options.accessiblestep.sneakheight": "潛行上坡高度",
+  "options.accessiblestep.sneakheight.tooltip": "潛行時觸發自動上坡的高度（格）\n最大有效值受行走上坡高度限制。",
+  "options.accessiblestep.sprintheight": "疾跑上坡高度",
+  "options.accessiblestep.sprintheight.tooltip": "疾跑時觸發自動上坡的高度（格）\n最小有效值受行走上坡高度限制。",
+  "options.accessiblestep.step": "自動上坡",
+  "options.accessiblestep.step.tooltip": "接近方塊時自動上坡。",
+  "options.accessiblestep.title": "無障礙上坡"
+}

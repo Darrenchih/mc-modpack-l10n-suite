@@ -1,0 +1,18 @@
+{
+  "display.simpledivegear.airempty": "氧氣為空",
+  "display.simpledivegear.airleft": "氧氣量",
+  "display.simpledivegear.coolantempty": "冷卻劑為空",
+  "display.simpledivegear.coolantleft": "冷卻劑量",
+  "item.simpledivegear.diveboots": "潛水靴子",
+  "item.simpledivegear.divechest": "氧氣罐",
+  "item.simpledivegear.divehelmet": "潛水頭盔",
+  "item.simpledivegear.divehelmetcore": "潛水頭盔核心",
+  "item.simpledivegear.divehelmetlighted": "潛水頭盔（前照燈）",
+  "item.simpledivegear.divelegs": "潛水護腿",
+  "item.simpledivegear.netherdiveboots": "熔岩靴子",
+  "item.simpledivegear.netherdivechest": "冷卻劑罐",
+  "item.simpledivegear.netherdivehelmet": "熔岩潛水頭盔",
+  "item.simpledivegear.netherdivehelmetlighted": "熔岩潛水頭盔（前照燈）",
+  "item.simpledivegear.netherdivelegs": "熔岩護腿",
+  "itemGroup.diveGearTab": "簡單的潛水裝備"
+}

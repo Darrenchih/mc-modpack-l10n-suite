@@ -1,0 +1,3 @@
+{
+  "neruina.ticking.player_killed": "捕獲到導致異常刻的玩家，已擊殺 %s。（若需改為踢出而非擊殺，請在設定中停用 'kill_players_instead'）"
+}

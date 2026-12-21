@@ -1,0 +1,9 @@
+{
+  "item.ban_modifier.name": "封禁錘強化",
+  "item.kick_modifier.name": "踢出錘強化",
+  "itemGroup.banhammer": "封禁錘",
+  "modifier.banhammer.ban.desc": "追著玩家去封禁他的快樂就在這裡！",
+  "modifier.banhammer.ban.name": "封禁錘",
+  "modifier.banhammer.kick.desc": "擊中玩家以踢出他 :)",
+  "modifier.banhammer.kick.name": "踢出錘"
+}

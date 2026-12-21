@@ -1,0 +1,9 @@
+{
+  "item.levelhearts.heart_container": "心之容器",
+  "item.levelhearts.heart_piece": "心之碎片",
+  "text.levelhearts.disabled": "此物品已被停用。如有疑問，請聯絡系統管理員。",
+  "text.levelhearts.hardcore": "哎呀！你的進展歸零了。最大生命值已重置為預設值。",
+  "text.levelhearts.heartadded": "你的最大生命值提升 1，同時生命值已完全回覆！",
+  "text.levelhearts.punish": "死亡帶來了懲罰，你喪失了 %d 顆心的最大生命值！",
+  "text.levelhearts.replenished": "你的生命值已完全回覆！"
+}

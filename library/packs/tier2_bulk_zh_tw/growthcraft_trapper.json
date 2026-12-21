@@ -1,0 +1,11 @@
+{
+  "block.growthcraft_trapper.fishtrap_acacia": "相思木漁柵",
+  "block.growthcraft_trapper.fishtrap_birch": "樺木漁柵",
+  "block.growthcraft_trapper.fishtrap_dark_oak": "黑橡木漁柵",
+  "block.growthcraft_trapper.fishtrap_jungle": "叢林木漁柵",
+  "block.growthcraft_trapper.fishtrap_oak": "橡木漁柵",
+  "block.growthcraft_trapper.fishtrap_spruce": "杉木漁柵",
+  "container.growthcraft_trapper.fishtrap": "漁柵",
+  "itemGroup.growthcraft_trapper": "生長工藝丨陷阱",
+  "subtitle.fishtrap_open": "漁柵已開啟"
+}

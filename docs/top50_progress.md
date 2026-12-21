@@ -1,4 +1,4 @@
-# Minecraft Top-50 热门整合包双语精校汉化进度（Batch 13 终检 Checkpoint）
+# Minecraft Top-50 热门整合包双语精校汉化进度（Wave 1–2 全库对齐与非 Lang 探针 Checkpoint）
 
 - **最后更新**：`2026-12-20T18:11:13`（榜单抓取日期：`2026-12-19`）
 - **最新已完成并验证批次**：`Batch 12 (Final 50-Pack Verification, N=300 Sample Audit & ARR Compliance Audit)`
@@ -19,14 +19,14 @@
 | CurseForge Low-2,126 (1–2 包)（`1349` ns / `191,844` Key）— `zh_cn` | `158,439 / 191,844` (`82.59%`) | **`167,770 / 191,844` (`87.45%`)** | 缺 `24,074` |
 | CurseForge Low-2,126 (1–2 包)（`1349` ns / `191,844` Key）— `zh_tw` | `19,118 / 191,844` (`9.97%`) | **`167,462 / 191,844` (`87.29%`)** | 缺 `24,382` |
 | **FTB Quests 跨包记忆库（17/17 任务包已扫）** | `tm_zh_cn`: **`8,329`** 条；`tm_zh_tw`: **`8,333`** 条 | ATM10 实机双语覆盖 **`91.76%`** (`tm_reusable=367`) | ATM9 跨包复用 `49.19%`、ATM8 `19.46%` |
-| **四层翻译库全盘 QA（全 0 错）** | `tier1_curated`: `1078` / `92,496`；`tier1_curated_zh_tw`: `113` / `2,618` | `tier2_bulk_zh_cn`: `633` / `45,433`；`tier2_bulk_zh_tw`: `2141` / `376,726` | `tier2_cfpa_verified`: `3,669` / `703,887`；`books`: `4,232` |
+| **四层翻译库全盘 QA（全 0 错）** | `tier1_curated`: `1078` / `92,496`；`tier1_curated_zh_tw`: `113` / `2,618` | `tier2_bulk_zh_cn`: `633` / `45,433`；`tier2_bulk_zh_tw`: **`4,772`** / **`933,239`**（全库 `4,817` 模组 `zh_cn→zh_tw` 对齐 **`99.9987%`**） | `tier2_cfpa_verified`: `3,669` / `703,887`；`books`: `4,232` |
 
 ## 2. 合规与 Git 推送边界核对
 
 - 逐模组授权核对完成：共标注 **`2540`** 个 `redistributable: false`（ARR / 非商用 / 未知受限）文件，严格保留为本机索引并写入 `.gitignore`，**绝不提交或推送至 GitHub 公开仓库**。
 - 可安全再分发文件数：**`1425`** 个（MIT / LGPL / GPL / MPL / Apache / BSD / CurseForge 允许分发）。
 
-## 3. 已完成批次台账（Batch 1–13）
+## 3. 已完成批次台账（Batch 1–13 + Wave 1–2）
 
 | 批次 | 状态 | 说明 |
 | --- | --- | --- |
@@ -44,3 +44,4 @@
 | **Batch 11** | `VERIFIED_PASS` | CurseForge low-freq 1-2 pack mods (2126 targets -> 2,805/2,805 CF projects audited! meta_ok=2031, jar_ok=1923, no_lang=535, blockers=203, 1349 ns / 191844 keys) |
 | **Batch 12** | `VERIFIED_PASS` | Final 50-pack per-pack coverage proof (100% Modrinth 1,670 + 100% CurseForge 2,805 audited; 2456 unique namespaces / 535251 translatable keys), fresh N=300 rand |
 | **Batch 13** | VERIFIED_PASS | Residual Gap Triage + Combinatorial sweep (+29,810 zh_cn & +29,810 Taiwan zh_tw across roguelike 22,560, conquest 3,539, 14 Cartesian mods 3,711) + 19 OSS mods (+568 cn/tw in Tier-1) + ATM10 FTB Quests (+250 -> 94.53% live) + conquest reduplication polish (96 cn / 437 tw). Union crossed 91.00% zh_cn / 90.16% zh_tw (0 QA issues, 39/39 PASS). Not committed/pushed pending approval. |
+| **Wave 1–2** | `VERIFIED_PASS` | 全库 4,817 模组 5 层简繁双向 QA（0 错）+ 修复 `zh_tw.py` 目录词表自动加载/URL 吞字/手册 JSON 递归转换 + 全库繁中对齐至 **99.9987%**（`830,752` 简中 / `935,810` 繁中，升级 `90,648` 台湾官译）+ 5,135 手册繁化校验（`0` 宏错）+ 50/50 整合包非 lang 盲区探针 + 双关语/谚语实盘抽样证明台账。 |

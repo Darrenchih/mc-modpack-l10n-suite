@@ -1,0 +1,5 @@
+{
+  "key.categories.durabilityshow": "耐久值顯示",
+  "key.hudtoggle": "HUD開關",
+  "tooltip.durabilitytooltip": "耐久值：%s / %s"
+}

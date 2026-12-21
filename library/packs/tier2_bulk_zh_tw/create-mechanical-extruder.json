@@ -1,0 +1,9 @@
+{
+  "block.create_mechanical_extruder.mechanical_extruder": "動力造石機",
+  "create.recipe.extruding": "造石配方",
+  "create_mechanical_extruder.ponder.extruder.header": "方塊生成",
+  "create_mechanical_extruder.ponder.extruder.text_1": "造石機使用應力生產方塊。",
+  "create_mechanical_extruder.ponder.extruder.text_2": "配方取決於側邊和下方流體或方塊。",
+  "create_mechanical_extruder.ponder.extruder.text_3": "此過程完成後，可右擊獲取產物",
+  "create_mechanical_extruder.ponder.extruder.text_4": "也可以透過物流系統（傳送帶等）來匯出產出。"
+}

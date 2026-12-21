@@ -1,0 +1,9 @@
+{
+  "effect.horde_hoard.thinking": "思考中",
+  "gamerule.hordeMultiplying": "屍潮增殖",
+  "gamerule.hordeMultiplying.description": "屍潮生物會挖出更多生物",
+  "gamerule.hordeStacking": "屍潮堆疊",
+  "gamerule.hordeStacking.description": "屍潮會互相攀爬堆疊",
+  "gamerule.ironGolemRegenPower": "鐵魔像生命恢復等級",
+  "gamerule.ironGolemRegenPower.description": "鐵魔像在沒有危險時獲得的生命恢復效果等級。"
+}

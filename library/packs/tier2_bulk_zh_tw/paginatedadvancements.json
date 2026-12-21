@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.PaginatedAdvancements.option.FadeOutBackgroundOnAdvancementHover": "懸停在進度上時將背景略微淡化為灰色",
+  "text.autoconfig.PaginatedAdvancements.option.LastSelectedTab": "上次開啟的分頁識別符號",
+  "text.autoconfig.PaginatedAdvancements.option.MaxCriterionEntries": "最多顯示的進度條件條目數",
+  "text.autoconfig.PaginatedAdvancements.option.PinnedTabs": "已固定分頁清單（根進度識別符號）",
+  "text.autoconfig.PaginatedAdvancements.option.SaveLastSelectedTab": "儲存並恢復上次選擇的分頁",
+  "text.autoconfig.PaginatedAdvancements.option.ShowDebugInfo": "懸停在進度上時顯示除錯資訊",
+  "text.autoconfig.PaginatedAdvancements.option.SpacingBetweenHorizontalTabs": "水平分頁之間的間距",
+  "text.autoconfig.PaginatedAdvancements.option.SpacingBetweenPinnedTabs": "已固定分頁之間的間距",
+  "text.autoconfig.PaginatedAdvancements.title": "分頁進度設定",
+  "text.paginated_advancements.copied_to_clipboard": "已將進度 ID 複製到剪貼簿",
+  "text.paginated_advancements.copy_to_clipboard": "（按 Ctrl+C 複製）",
+  "text.paginated_advancements.expand_debug": "[Shift] 檢視更多...",
+  "text.paginated_advancements.group": "分組：",
+  "text.paginated_advancements.scroll_debug": "[滾輪] 檢視更多..."
+}

@@ -1,0 +1,19 @@
+{
+  "splashfox.gui.blobfox_size": "Blobfox大小",
+  "splashfox.gui.cancel": "取消",
+  "splashfox.gui.choose": "選擇⋯⋯",
+  "splashfox.gui.choose_img": "選擇圖片",
+  "splashfox.gui.config_title": "SplashFox設定",
+  "splashfox.gui.discard_config": "取消設定",
+  "splashfox.gui.drop_height": "下落高度",
+  "splashfox.gui.flipped": "翻轉",
+  "splashfox.gui.position": "位置",
+  "splashfox.gui.position.ABOVE_MOJANG": "Mojang徽標上方",
+  "splashfox.gui.position.FOLLOW_MOUSE": "跟隨滑鼠",
+  "splashfox.gui.position.LEFT_TO_MOJANG": "Mojang徽標左側",
+  "splashfox.gui.position.REPLACE_MOJANG": "替換Mojang徽標",
+  "splashfox.gui.position.RIGHT_TO_MOJANG": "Mojang徽標右側",
+  "splashfox.gui.save_config": "儲存設定",
+  "splashfox.gui.speed": "速度",
+  "splashfox.gui.wobbly": "搖晃"
+}

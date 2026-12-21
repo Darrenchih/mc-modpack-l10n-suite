@@ -1,0 +1,12 @@
+{
+  "block.create_ae_generator.kinetic_acceptor": "動能接收器",
+  "create_ae_generator.configuration.section.kinetic_acceptor.common.toml": "動能接收器設定",
+  "create_ae_generator.configuration.section.kinetic_acceptor.common.toml.title": "動能接收器設定",
+  "create_ae_generator.configuration.title": "Create: AE Generator設定器",
+  "create_ae_generator.tooltip.kinetic_acceptor.energy_production": "能源產出：",
+  "create_ae_generator.tooltip.kinetic_acceptor.generator_stats": "應力發生器狀態：",
+  "create_ae_generator.tooltip.kinetic_acceptor.kinetic_stress_impact": "應力影響：",
+  "item.create_ae_generator.copper_coil": "銅線圈",
+  "item.create_ae_generator.stator": "定子",
+  "item_group.create_ae_generator.tabs": "Create: AE Generator"
+}

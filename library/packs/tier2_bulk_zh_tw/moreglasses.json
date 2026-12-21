@@ -1,0 +1,23 @@
+{
+  "block.moreglasses.black_clear_glass": "黑色通透玻璃",
+  "block.moreglasses.blue_clear_glass": "藍色通透玻璃",
+  "block.moreglasses.brown_clear_glass": "棕色通透玻璃",
+  "block.moreglasses.clear_glass": "通透玻璃",
+  "block.moreglasses.crystal_geode": "水晶礦石",
+  "block.moreglasses.cyan_clear_glass": "青色通透玻璃",
+  "block.moreglasses.gray_clear_glass": "灰色通透玻璃",
+  "block.moreglasses.green_clear_glass": "綠色通透玻璃",
+  "block.moreglasses.light_blue_clear_glass": "淺藍色通透玻璃",
+  "block.moreglasses.light_gray_clear_glass": "淺灰色通透玻璃",
+  "block.moreglasses.lime_clear_glass": "淺綠色通透玻璃",
+  "block.moreglasses.magenta_clear_glass": "洋紅色通透玻璃",
+  "block.moreglasses.orange_clear_glass": "橙色通透玻璃",
+  "block.moreglasses.pink_clear_glass": "粉紅色通透玻璃",
+  "block.moreglasses.purple_clear_glass": "紫色通透玻璃",
+  "block.moreglasses.red_clear_glass": "紅色通透玻璃",
+  "block.moreglasses.sandy_crystals": "水晶砂",
+  "block.moreglasses.white_clear_glass": "白色通透玻璃",
+  "block.moreglasses.yellow_clear_glass": "黃色通透玻璃",
+  "item.moreglasses.crystal": "水晶",
+  "itemGroup.moreglassestab": "更多玻璃"
+}

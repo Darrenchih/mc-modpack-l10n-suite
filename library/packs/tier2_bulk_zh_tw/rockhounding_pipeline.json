@@ -1,0 +1,19 @@
+{
+  "container.fluidpedia": "通用流體資訊方塊",
+  "container.pipeline_pump": "管道泵",
+  "container.pipeline_valve": "管道閥門",
+  "item.rockhounding_pipeline:pump_compressor.name": "壓氣機",
+  "item.rockhounding_pipeline:sampling_ampoule.name": "取樣安瓿",
+  "itemGroup.rockhoundingPipeline": "地質探秘丨管道",
+  "label.rockhounding_pipeline:descr.activation": "啟動",
+  "label.rockhounding_pipeline:descr.casing": "套管升級",
+  "label.rockhounding_pipeline:descr.insulation": "絕緣升級",
+  "label.rockhounding_pipeline:descr.refractory": "耐火升級",
+  "label.rockhounding_pipeline:descr.speed": "速度升級",
+  "label.rockhounding_pipeline:descr.void": "清空（內容物將會丟失）",
+  "tile.rockhounding_pipeline:machines.fluidpedia.name": "流體介質",
+  "tile.rockhounding_pipeline:pipeline_duct.name": "管道",
+  "tile.rockhounding_pipeline:pipeline_halt.name": "阻塞管道",
+  "tile.rockhounding_pipeline:pipeline_pump.name": "管道泵",
+  "tile.rockhounding_pipeline:pipeline_valve.name": "管道閥門"
+}

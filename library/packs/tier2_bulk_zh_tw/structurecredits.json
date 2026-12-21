@@ -1,0 +1,20 @@
+{
+  "key.structurecredits.toggle_active": "切換結構訊息",
+  "key.structurecredits.toggle_chat_message": "切換聊天訊息模式",
+  "key.structurecredits.toggle_continuous_display": "切換持續顯示",
+  "key.structurecredits.toggle_only_one_time": "切換僅顯示一次",
+  "key.structurecredits.toggle_require_different": "切換需要不同結構",
+  "key.structurecredits.toggle_show_creator": "切換顯示建立者",
+  "text.structurecredits.chat_message_disabled": "§7結構訊息將以螢幕疊加層形式顯示。",
+  "text.structurecredits.chat_message_enabled": "§7結構訊息將在聊天欄中顯示。",
+  "text.structurecredits.continuous_display_disabled": "§7訊息將在持續時間結束後淡出。",
+  "text.structurecredits.continuous_display_enabled": "§7處於結構內時訊息將保持可見。",
+  "text.structurecredits.only_one_time_disabled": "§7每次進入都將顯示結構訊息。",
+  "text.structurecredits.only_one_time_enabled": "§7每個結構僅顯示一次訊息。",
+  "text.structurecredits.overlay.by": "- 作者：",
+  "text.structurecredits.overlay.welcome": "歡迎來到：",
+  "text.structurecredits.require_different_disabled": "§7重新進入結構時可立即再次看到訊息。",
+  "text.structurecredits.require_different_enabled": "§7必須先訪問其他結構才能再次看到訊息。",
+  "text.structurecredits.show_creator_disabled": "§7建立者名稱將被隱藏。",
+  "text.structurecredits.show_creator_enabled": "§7建立者名稱將被顯示。"
+}

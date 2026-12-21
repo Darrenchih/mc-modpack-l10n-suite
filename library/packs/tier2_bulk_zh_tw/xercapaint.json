@@ -1,7 +1,7 @@
 {
-  "canvas.byAuthor": "作者：%1$s",
+  "canvas.byAuthor": "屬於 %1$s",
   "canvas.generation.0": "原版",
-  "canvas.generation.1": "原版的複製品",
+  "canvas.generation.1": "原件的副本",
   "canvas.signButton": "告示牌",
   "item.xercapaint.item_canvas": "畫布",
   "item.xercapaint.item_canvas_large": "畫布（大）",

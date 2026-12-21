@@ -7,6 +7,6 @@
   "yacl3.config.stfu:config.category.basic.group.rendering": "算繪",
   "yacl3.config.stfu:config.compactChat.all": "始終",
   "yacl3.config.stfu:config.compactChat.never": "從不",
-  "yacl3.config.stfu:config.disableParticles": "停用粒子效果",
-  "yacl3.config.stfu:config.recipeToasts": "配方彈出提示框"
+  "yacl3.config.stfu:config.disableParticles": "停用粒子",
+  "yacl3.config.stfu:config.recipeToasts": "配方彈窗提示"
 }

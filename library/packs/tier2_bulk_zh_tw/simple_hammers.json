@@ -1,0 +1,13 @@
+{
+  "item.simple_hammers.diamond_hammer": "鑽石錘",
+  "item.simple_hammers.diamond_hammer.name": "鑽石錘",
+  "item.simple_hammers.golden_hammer": "金錘",
+  "item.simple_hammers.golden_hammer.name": "金錘",
+  "item.simple_hammers.iron_hammer": "鐵錘",
+  "item.simple_hammers.iron_hammer.name": "鐵錘",
+  "item.simple_hammers.netherite_hammer": "獄髓錘",
+  "item.simple_hammers.stone_hammer": "石錘",
+  "item.simple_hammers.stone_hammer.name": "石錘",
+  "item.simple_hammers.wooden_hammer": "木錘",
+  "item.simple_hammers.wooden_hammer.name": "木錘"
+}

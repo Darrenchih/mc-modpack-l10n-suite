@@ -1,0 +1,16 @@
+{
+  "block.furnacemk2.furnacemk2": "熔爐 Mk2",
+  "item.furnacemk2.crystal_gem_item": "調諧水晶",
+  "item.furnacemk2.experience_core": "經驗澄清升級",
+  "item.furnacemk2.insulation_core": "隔熱增益升級",
+  "item.furnacemk2.thermal_core": "熱力放大升級",
+  "message.crystal_gem_item": "經驗值：",
+  "message.furnace_core.efficiency": "熔爐 Mk2 升級：燃料效率",
+  "message.furnace_core.experience": "熔爐 Mk2 升級：經驗產量",
+  "message.furnace_core.speed": "熔爐 Mk2 升級：處理速度",
+  "message.furnacemk2.experienceslot": "調諧水晶槽",
+  "message.furnacemk2.fuelslot": "燃料槽",
+  "message.furnacemk2.ingredientslot": "熔鍊槽",
+  "message.furnacemk2.upgradeslot": "升級槽",
+  "screen.furnacemk2.furnacemk2": "熔爐 Mk2 螢幕"
+}

@@ -18,8 +18,8 @@
   "worldeditcui.options.color.title": "顯示顏色",
   "worldeditcui.options.compat.spammy": "混雜模式(始終傳送/we cui命令)",
   "worldeditcui.options.compat.title": "相容性選項",
-  "worldeditcui.options.debugMode": "測試模式",
+  "worldeditcui.options.debugMode": "除錯模式",
   "worldeditcui.options.done": "完成",
-  "worldeditcui.options.extra.title": "進階選項",
+  "worldeditcui.options.extra.title": "進階設定",
   "worldeditcui.options.title": "WorldEditCUI選項"
 }

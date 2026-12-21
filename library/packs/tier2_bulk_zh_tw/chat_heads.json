@@ -1,0 +1,4 @@
+{
+  "text.autoconfig.chat_heads.option.threeDeeNess": "3D 立體度",
+  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "將帽子圖層算繪得稍大一些，\n使聊天頭像看起來不那麼扁平。\n這可能會引發一些算繪問題。\n進入世界即可檢視預覽！"
+}

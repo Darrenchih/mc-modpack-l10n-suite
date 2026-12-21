@@ -1,0 +1,10 @@
+{
+  "block.weathergate.snow_catcher": "除雪器",
+  "block.weathergate.sun_in_a_box": "永晝魔盒",
+  "block.weathergate.terrain_controller": "地貌調控器",
+  "block.weathergate.terrain_controller.no_data": "未找到資料！請替換方塊後重試！",
+  "weathergate.sun_in_a_box.tooltip": "使太陽始終處於正午狀態（僅用戶端）",
+  "weathergate.type.foliage": "樹葉",
+  "weathergate.type.grass": "草",
+  "weathergate.type.water": "水"
+}

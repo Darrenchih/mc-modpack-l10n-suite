@@ -1,0 +1,22 @@
+{
+  "block.vanity.styling_table": "造型臺",
+  "container.vanity.styling_table": "造型臺",
+  "entity.minecraft.villager.stylist": "造型師",
+  "entity.minecraft.villager.vanity.stylist": "造型師",
+  "gamerule.vanityLockDesignStorage": "鎖定設計藝術倉庫",
+  "gamerule.vanityUnlockableDesigns": "設計藝術可解鎖",
+  "item.vanity.concept_art": "概念設計",
+  "item.vanity.design": "設計藝術",
+  "itemGroup.vanity.concept_art_tab": "Vanity丨概念設計",
+  "itemGroup.vanity.designs": "Vanity丨設計藝術",
+  "jei.vanity.designs": "設計藝術",
+  "jei.vanity.designs.always_available": "一直可用",
+  "screen.vanity.styling_table.auto_rotate": "自動旋轉",
+  "screen.vanity.styling_table.design": "設計藝術倉庫",
+  "screen.vanity.styling_table.original": "移除造型",
+  "screen.vanity.styling_table.storage.tooltip": "此倉庫只接受設計藝術",
+  "screen.vanity.styling_table.styling": "為物品造型",
+  "subtitles.item.vanity.design.open": "設計藝術：開啟",
+  "subtitles.ui.vanity.styling_table.take_result": "造型臺：使用",
+  "text.vanity.design.fail": "你已經擁有了此設計藝術"
+}

@@ -1,0 +1,8 @@
+{
+  "config.jade.plugin_llamapalooza.cooldown": "吐唾沫冷卻：%s",
+  "config.jade.plugin_llamapalooza.stats": "統計：%s/%s/%s",
+  "entity.llamapalooza.item_spit": "物品唾沫",
+  "entity.llamapalooza.loot_llama": "戰利品駱馬",
+  "item.llamapalooza.loot_llama_spawn_egg": "戰利品駱馬生怪蛋",
+  "itemGroup.llamapalooza": "LlamaPalooza"
+}

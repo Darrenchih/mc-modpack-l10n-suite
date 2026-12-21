@@ -1,0 +1,17 @@
+{
+  "structure.structory.abandoned_camp": "廢棄營地",
+  "structure.structory.abandoned_chapel": "廢棄禮拜堂",
+  "structure.structory.boat": "船隻",
+  "structure.structory.dense_forest_ruin": "密林遺蹟",
+  "structure.structory.firetower": "防火瞭望塔",
+  "structure.structory.graveyard": "墓地",
+  "structure.structory.jungle_ruin": "叢林遺蹟",
+  "structure.structory.northern_ruin": "北方遺蹟",
+  "structure.structory.old_manor": "古老莊園",
+  "structure.structory.outcast_villager_desert": "沙漠流放村民",
+  "structure.structory.outcast_villager_grassy": "草地流放村民",
+  "structure.structory.ruin_grassy": "草地遺蹟",
+  "structure.structory.swamp_ruin": "沼澤遺蹟",
+  "structure.structory.taiga_ruin_surface": "地表針葉林遺蹟",
+  "structure.structory.taiga_ruin_underground": "地下針葉林遺蹟"
+}

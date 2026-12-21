@@ -1,0 +1,17 @@
+{
+  "item.per_aspera.jet_suit_flash_card": "噴氣式宇航服快閃記憶體卡",
+  "item.per_aspera.thruster_boots": "火箭靴",
+  "per_aspera.gui.jet_suit_customization.bubble": "泡泡",
+  "per_aspera.gui.jet_suit_customization.end_rod": "終界燭",
+  "per_aspera.gui.jet_suit_customization.soul_fire_flame": "靈魂火",
+  "per_aspera.gui.jet_suit_customization.title": "為你的噴氣式宇航服挑選心儀的粒子款式",
+  "per_aspera.hud.thruster_boots_charge": "當前火箭靴燃料剩餘%d%%",
+  "per_aspera.key.toggle_jet_suit": "將噴氣式宇航服或火箭靴開啟/關閉",
+  "per_aspera.key.toggle_jet_suit_hover": "將盤旋模式開啟/關閉",
+  "per_aspera.key_category": "Per Aspera",
+  "per_aspera.msg.jet_suit_off": "關閉",
+  "per_aspera.msg.jet_suit_on": "開啟",
+  "per_aspera.msg.jet_suit_toggle": "噴氣式宇航服的推進系統已",
+  "per_aspera.msg.jet_suit_toggle_hover": "噴氣式宇航服的盤旋模式已",
+  "per_aspera.msg.thruster_boots_toggle": "火箭靴的推進系統已"
+}

@@ -1,5 +1,8 @@
 {
   "Use /locate structure betterfortresses:fortress instead!": "改用/locate structure betterfortresses:fortress！",
+  "text.autoconfig.betterfortresses-fabric-1_19.option.general.disableVanillaFortresses": "停用原版地獄要塞",
+  "text.autoconfig.betterfortresses-fabric-1_19.option.general.disableVanillaFortresses.@Tooltip": "是否停用原版地獄要塞。",
+  "text.autoconfig.betterfortresses-fabric-1_19.title": "YUNG的地獄要塞最佳化",
   "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses": "停用原版地獄要塞",
   "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses.@Tooltip": "是否停用原版地獄要塞。",
   "text.autoconfig.betterfortresses-fabric-1_20.title": "YUNG 的更好的地獄要塞",

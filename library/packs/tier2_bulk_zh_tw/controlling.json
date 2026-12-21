@@ -1,0 +1,15 @@
+{
+  "options.availableKeys": "可用按鍵",
+  "options.category": "類別",
+  "options.confirmReset": "確認？",
+  "options.key": "按鍵",
+  "options.search": "查詢",
+  "options.showAll": "顯示全部",
+  "options.showConflicts": "顯示衝突按鍵",
+  "options.showNone": "顯示未繫結按鍵",
+  "options.sort": "排序",
+  "options.sortAZ": "A->Z",
+  "options.sortNone": "預設",
+  "options.sortZA": "Z->A",
+  "options.toggleFree": "顯示未使用按鍵"
+}

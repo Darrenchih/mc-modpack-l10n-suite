@@ -1,0 +1,16 @@
+{
+  "item.greater_eye.greater_eye": "進階終界之眼",
+  "item.greater_eye.greater_eye.jei.line1": "進階終界之眼是終界之眼的升級版！",
+  "item.greater_eye.greater_eye.jei.line2": "你可以透過按住Shift+右擊來選擇要定位的原版結構。",
+  "item.greater_eye.greater_eye.jei.line3": "揹包裡的一隻進階終界之眼將朝著目的地的方向飛去。",
+  "item.greater_eye.greater_eye.jei.line4": "與普通的終界之眼之眼一樣，進階終界之眼可能在落地前破碎，無法取回。",
+  "item.greater_eye.greater_eye.jei.line5": "進階終界之眼會顯示要查詢的原版結構。",
+  "item.greater_eye.greater_eye.line1": "可以定位多種原版結構",
+  "item.greater_eye.greater_eye.line2": "潛行時右擊更改目標結構",
+  "item.greater_eye.greater_eye.message1": "進階終界之眼的查詢目標：%s",
+  "item.greater_eye.greater_eye.message2": "查詢目標：%s",
+  "item.greater_eye.greater_eye.message3": "最近的 %s 距離此地有 %s 格遠",
+  "item.greater_eye.greater_eye_end": "終界進階終界之眼",
+  "item.greater_eye.greater_eye_nether": "地獄進階終界之眼",
+  "itemGroup.greater_eye": "進階終界之眼"
+}

@@ -1,0 +1,15 @@
+{
+  "block.extrasponges.diamond_sponge": "鑽石海綿",
+  "block.extrasponges.emerald_sponge": "綠寶石海綿",
+  "block.extrasponges.gold_sponge": "金海綿",
+  "block.extrasponges.iron_sponge": "鐵海綿",
+  "block.extrasponges.lava_sponge": "熔岩海綿",
+  "block.extrasponges.netherite_sponge": "獄髓海綿",
+  "block.extrasponges.wet_diamond_sponge": "溼鑽石海綿",
+  "block.extrasponges.wet_emerald_sponge": "溼綠寶石海綿",
+  "block.extrasponges.wet_gold_sponge": "溼金海綿",
+  "block.extrasponges.wet_iron_sponge": "溼鐵海綿",
+  "block.extrasponges.wet_lava_sponge": "熔融熔岩海綿",
+  "block.extrasponges.wet_netherite_sponge": "溼獄髓海綿",
+  "itemGroup.extrasponges.items": "更多海綿"
+}

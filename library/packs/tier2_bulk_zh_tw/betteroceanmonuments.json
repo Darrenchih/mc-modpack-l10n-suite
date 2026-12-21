@@ -1,5 +1,5 @@
 {
   "text.autoconfig.betteroceanmonuments-fabric-26_1.option.general.disableVanillaMonuments": "停用原版海底神殿",
-  "text.autoconfig.betteroceanmonuments-fabric-26_1.option.general.disableVanillaMonuments.@Tooltip": "是否停用原版海底神殿的生成。",
-  "text.autoconfig.betteroceanmonuments-fabric-26_1.title": "YUNG 的海底神殿重製"
+  "text.autoconfig.betteroceanmonuments-fabric-26_1.option.general.disableVanillaMonuments.@Tooltip": "是否停用原版海底神殿。",
+  "text.autoconfig.betteroceanmonuments-fabric-26_1.title": "YUNG 的更好海底神殿"
 }

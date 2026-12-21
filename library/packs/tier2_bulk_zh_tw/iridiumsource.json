@@ -1,0 +1,11 @@
+{
+  "item.complex_compound_iridium.name": "銥絡合物",
+  "item.iridium_191.name": "銥-191",
+  "item.iridium_193.name": "銥-193",
+  "item.platina_190.name": "鉑-190",
+  "item.prill_platina.name": "鉑顆粒",
+  "itemGroup.iridiumtab": "銥礦源",
+  "tile.ore_end_platina.name": "終界鉑礦石",
+  "tile.ore_nether_platina.name": "地獄鉑礦石",
+  "tile.ore_overworld_platina.name": "鉑礦石"
+}

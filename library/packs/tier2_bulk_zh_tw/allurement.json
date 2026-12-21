@@ -1,5 +1,7 @@
 {
-  "death.attack.allurement.shockwave.player": "%1$s被%2$s踐踏了。",
+  "death.attack.allurement.shockwave": "%1$s被%2$s重重跺死了",
+  "death.attack.allurement.shockwave.item": "%1$s被%2$s用%3$s重重跺死了",
+  "death.attack.allurement.shockwave.player": "%1$s被%2$s踩死了",
   "death.attack.allurement.shockwave.player.item": "%1$s被%2$s用%3$s踩死了",
   "enchantment.allurement.alleviating": "經驗癒合",
   "enchantment.allurement.alleviating.desc": "獲得經驗後治療玩家",

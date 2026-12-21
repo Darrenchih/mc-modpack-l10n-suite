@@ -1,0 +1,12 @@
+{
+  "bq_msi.gui.created": "已建造！",
+  "bq_msi.gui.found": "已找到！",
+  "bq_msi.gui.noncreated": "尚未建造！",
+  "bq_msi.gui.structure": "結構：%s",
+  "bq_msi.gui.undiscovered": "未被發現",
+  "bq_msi.task.multiblock": "任務：建造多方塊結構",
+  "bq_msi.task.rc_locate": "任務：定位結構",
+  "command.clearMultiblockCache.usage": "/clearMultiblockCache",
+  "command.getMultiblockCache.usage": "/getMultiblockCache",
+  "command.getStructureName.usage": "/getStructureName\t可選：<維度> <X座標> <Z座標>"
+}

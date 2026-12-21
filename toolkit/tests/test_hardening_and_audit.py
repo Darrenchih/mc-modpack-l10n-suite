@@ -327,6 +327,42 @@ class TestHardeningAndAudit(unittest.TestCase):
             self.assertEqual(resolved["item.demo_bulk.curated_key"], "精校專屬繁中譯文")
             self.assertEqual(resolved["item.demo_bulk.netherite_chest"], "§6獄髓儲物箱 (%s)")
 
+    def test_wave2_zh_tw_dir_autoload_url_shield_key_disambig_and_book_json(self) -> None:
+        from mcl10n.zh_tw import TaiwanTraditionalConverter, has_simplified_chinese
+
+        real_lib = os.path.join(os.path.dirname(ROOT), "library")
+        # 1. Passing library directory auto-resolves glossaries/zh_tw_taiwan_mc_overrides.json
+        conv = TaiwanTraditionalConverter(real_lib)
+        self.assertGreaterEqual(len(conv.pre_phrases), 200)
+        self.assertEqual(conv.convert("下界合金潜影盒"), "獄髓界伏盒")
+
+        # 2. URL shield must NOT swallow adjacent Chinese characters after URL
+        url_sample = conv.convert("打开浏览器访问§bhttp://localhost%1$s§f。（游戏内地图不可用）")
+        self.assertIn("http://localhost%1$s§f", url_sample)
+        self.assertIn("遊戲內地圖不可用", url_sample)
+        self.assertFalse(has_simplified_chinese(url_sample))
+
+        # 3. Key-aware slab/stairs/shovel + Taiwan idiom polish even without en_us
+        self.assertEqual(conv.convert_with_en("", "平滑魔源石台阶", key="block.demo.smooth_slab"), "平滑魔源石半磚")
+        self.assertEqual(conv.convert_with_en("", "水星圆石楼梯", key="block.demo.mercury_stairs"), "水星鵝卵石階梯")
+        self.assertEqual(conv.convert_with_en("", "水晶锹", key="item.demo.crystal_shovel"), "水晶鏟")
+        self.assertEqual(conv.convert("木头类型与魔力回复，宇航员"), "木頭類型與魔力回復，太空人")
+
+        # 4. Recursive book JSON conversion covers list strings, value/blurb, and preserves resource IDs
+        book_payload = json.dumps(
+            {
+                "icon": "minecraft:netherite_ingot",
+                "value": "下界合金与生物群系",
+                "pages": ["进入末地击败末影龙", {"blurb": "使用潜影盒与刷怪笼"}],
+            },
+            ensure_ascii=False,
+        ).encode("utf-8")
+        converted_book = json.loads(conv.convert_json_bytes(book_payload).decode("utf-8"))
+        self.assertEqual(converted_book["icon"], "minecraft:netherite_ingot")
+        self.assertEqual(converted_book["value"], "獄髓與生態域")
+        self.assertEqual(converted_book["pages"][0], "進入終界擊敗終界龍")
+        self.assertEqual(converted_book["pages"][1]["blurb"], "使用界伏盒與生怪磚")
+
 
 if __name__ == "__main__":
     unittest.main()

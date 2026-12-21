@@ -5,6 +5,7 @@
   "sst.category.bug_fixes.desc": "修復 §6Simply Swords§f 中的各類漏洞。",
   "sst.category.compatibility": "相容性",
   "sst.category.compatibility.desc": "與其他模組的聯動及平衡性調整。",
+  "sst.config_screen.op_required": "§4§l警告：§f §c你必須是伺服器管理員才能編輯此項。§f",
   "sst.config_screen.title": "Simply Swords 調整設定",
   "sst.group.abyssal_standard": "深淵戰旗（先驅）",
   "sst.group.banner_general": "常規旗幟設定",

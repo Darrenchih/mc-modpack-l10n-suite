@@ -1,0 +1,14 @@
+{
+  "block.applecrates.acacia_crate": "相思木貨架",
+  "block.applecrates.birch_crate": "樺木貨架",
+  "block.applecrates.crimson_crate": "緋紅木貨架",
+  "block.applecrates.dark_oak_crate": "黑橡木貨架",
+  "block.applecrates.jungle_crate": "叢林木貨架",
+  "block.applecrates.oak_crate": "橡木貨架",
+  "block.applecrates.spruce_crate": "杉木貨架",
+  "block.applecrates.warped_crate": "扭曲木貨架",
+  "cannot.switch.trade": "要切換支付用物品，你的綠色交易槽必須為空",
+  "container.crate": "貨架",
+  "container.crate.owner": "我的貨架商店",
+  "crate.set.creative": "貨架已設定為創造商店"
+}

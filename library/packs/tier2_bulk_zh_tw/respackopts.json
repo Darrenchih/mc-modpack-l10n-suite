@@ -4,6 +4,7 @@
   "respackopts.dumpSucceeded": "已成功將資源轉儲至 %s",
   "respackopts.invalid": "無效值",
   "respackopts.invalidId": "無效的識別符號",
+  "respackopts.jfconfig.dashloaderCompat": "Dashloader 相容性",
   "respackopts.jfconfig.debugCommands": "除錯命令",
   "respackopts.jfconfig.debugLogs": "除錯日誌",
   "respackopts.jfconfig.debugLogs.tooltip": "記錄一些有助於除錯資源包或本模組自身的資訊。（需要重啟）",

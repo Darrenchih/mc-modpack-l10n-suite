@@ -1,6 +1,12 @@
 {
   "config.ding.cat.ding.desc": "與ding工作方式相關的設定",
+  "config.ding.cat.ding.load.desc": "遊戲載入完成時觸發提示音的設定",
+  "config.ding.cat.ding.load.name": "Minecraft 載入相關設定",
   "config.ding.cat.ding.name": "Ding相關設定",
+  "config.ding.cat.ding.resourcesReload.desc": "資源過載完成時觸發提示音的設定",
+  "config.ding.cat.ding.resourcesReload.name": "資源過載相關設定",
+  "config.ding.cat.ding.world.desc": "連線伺服器並載入世界完成時觸發提示音的設定",
+  "config.ding.cat.ding.world.name": "世界載入相關設定",
   "config.ding.prop.category.desc": "Minecraft完成載入時播放的聲音分類。例如：「ambient」或「music」。若Ding無法找到你的音樂分類，則預設為「master」。",
   "config.ding.prop.category.name": "（遊戲載入）聲音分類",
   "config.ding.prop.categoryResourcesReload.desc": "資源完全過載時播放的聲音分類。例如：「ambient」或「music」。若Ding無法找到你的音樂分類，則預設為「master」",

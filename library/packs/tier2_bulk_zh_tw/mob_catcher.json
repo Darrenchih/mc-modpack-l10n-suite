@@ -1,0 +1,17 @@
+{
+  "item.mob_catcher.diamond_mob_catcher": "鑽石生物抓捕繩",
+  "item.mob_catcher.diamond_mob_catcher.line1": "抓捕並儲存所有被動生物",
+  "item.mob_catcher.diamond_mob_catcher.line2": "不對玩家生效",
+  "item.mob_catcher.diamond_mob_catcher.line3": "裝有：空",
+  "item.mob_catcher.diamond_mob_catcher.line4": "裝有：%s",
+  "item.mob_catcher.diamond_mob_catcher.line5": "左擊抓捕",
+  "item.mob_catcher.diamond_mob_catcher.line6": "右擊釋放",
+  "item.mob_catcher.netherite_mob_catcher": "地獄生物抓捕繩",
+  "item.mob_catcher.netherite_mob_catcher.line1": "抓捕並儲存所有被動和敵對生物",
+  "item.mob_catcher.netherite_mob_catcher.line2": "不對玩家和凋零怪生效",
+  "item.mob_catcher.netherite_mob_catcher.line3": "裝有：空",
+  "item.mob_catcher.netherite_mob_catcher.line4": "裝有：%s",
+  "item.mob_catcher.netherite_mob_catcher.line5": "左擊抓捕",
+  "item.mob_catcher.netherite_mob_catcher.line6": "右擊釋放",
+  "itemGroup.mob_catcher": "生物抓捕繩"
+}

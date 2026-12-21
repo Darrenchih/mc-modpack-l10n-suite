@@ -1,0 +1,13 @@
+{
+  "block.integrated_proxy.access_proxy": "訪問代理器",
+  "integrated_proxy.gui.access_proxy.absolute_mode": "絕對座標",
+  "integrated_proxy.gui.access_proxy.display_pos": "X:%d, Y:%d, Z:%d",
+  "integrated_proxy.gui.access_proxy.display_value": "顯示",
+  "integrated_proxy.gui.access_proxy.invalid_pos": "無效",
+  "integrated_proxy.gui.access_proxy.relative_mode": "相對座標",
+  "integrated_proxy.gui.access_proxy.x": "X",
+  "integrated_proxy.gui.access_proxy.y": "Y",
+  "integrated_proxy.gui.access_proxy.z": "Z",
+  "itemGroup.integrated_proxy": "聯合代理器",
+  "tile.blocks.integrated_proxy.access_proxy.name": "訪問代理器"
+}

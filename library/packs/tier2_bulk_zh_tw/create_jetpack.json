@@ -7,7 +7,7 @@
   "item.create_jetpack.jetpack.tooltip.action3": "開啟/關閉引擎",
   "item.create_jetpack.jetpack.tooltip.action4": "開啟/關閉懸浮模式",
   "item.create_jetpack.jetpack.tooltip.control1": "按住 [空格鍵]",
-  "item.create_jetpack.jetpack.tooltip.control2": "按住[SHIFT]鍵查看詳情",
+  "item.create_jetpack.jetpack.tooltip.control2": "按住[SHIFT]",
   "item.create_jetpack.jetpack.tooltip.control3": "按下 [G]",
   "item.create_jetpack.jetpack.tooltip.control4": "按下 [H]",
   "item.create_jetpack.jetpack.tooltip.summary": "允許使用壓縮空氣進行飛行",

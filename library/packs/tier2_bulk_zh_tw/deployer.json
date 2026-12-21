@@ -1,0 +1,17 @@
+{
+  "deployer.factory_panel.no_connection_available": "對應面板間沒有可用連線",
+  "deployer.factory_panel.transferring": "正在傳輸%s",
+  "deployer.factory_panel.transferring_switch": "現改為傳輸%s",
+  "deployer.gui.factory_panel.not_affecting_recipe_tip_0": "此儀表不會",
+  "deployer.gui.factory_panel.not_affecting_recipe_tip_1": "影響配方",
+  "deployer.panel.panels_connected": "面板已連線",
+  "panel_connection.deployer.display": "顯示資料",
+  "panel_connection.deployer.numbers": "數值",
+  "panel_connection.deployer.redstone": "紅石訊號",
+  "panel_connection.deployer.stock_connection": "訂單",
+  "panel_connection.deployer.string": "字串",
+  "stock_inventory_type.items": "物品",
+  "stock_inventory_type.unfinished_order": "未完成的訂單",
+  "stock_inventory_type.unfinished_order_line_1": "點選傳送時，所有未完成的",
+  "stock_inventory_type.unfinished_order_line_2": "訂單會在同一時刻全部傳送"
+}

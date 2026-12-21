@@ -1,0 +1,22 @@
+{
+  "item.airPlacer.name": "浮空石頭放置器",
+  "item.breaker.name": "上帝破壞者",
+  "item.circleWand.name": "圓形手杖",
+  "item.floodFill.name": "填補手杖",
+  "item.flyingRing.name": "飛行戒指",
+  "item.flyingSpeed.name": "飛行速度調節器",
+  "item.godRing.name": "無敵戒指",
+  "item.godSword.name": "上帝之劍",
+  "item.instaPick.name": "上帝之鎬",
+  "item.noiseFill.name": "噪音手杖",
+  "item.pointWand.name": "線形手杖",
+  "item.spawnerMinecart.name": "生怪磚礦車",
+  "item.superBonemeal.name": "即時骨粉",
+  "item.walkSpeed.name": "行走速度調節器",
+  "itemGroup.creativePlus": "Creative+|工具",
+  "itemGroup.missingBlocks": "缺失的物品和方塊",
+  "tile.air.name": "空氣",
+  "tile.end_portal.name": "終界門",
+  "tile.stone.name": "石頭",
+  "tile.stoneSlab2.name": "石頭臺階"
+}

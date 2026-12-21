@@ -1,0 +1,15 @@
+{
+  "block.travel_anchors.travel_anchor": "旅行錨",
+  "enchantment.travel_anchors.range": "範圍",
+  "enchantment.travel_anchors.teleportation": "傳送",
+  "item.travel_anchors.travel_staff": "旅行權杖",
+  "itemGroup.travel_anchors": "旅行錨",
+  "screen.travel_anchors.nameless": "需設定名稱來使用",
+  "screen.travel_anchors.search": "搜尋",
+  "screen.travel_anchors.travel_anchor": "旅行錨",
+  "tooltip.travel_anchors.travel_anchor_block": "手持旅行權杖或有傳送附魔的物品右擊此方塊進行傳送。",
+  "tooltip.travel_anchors.travel_staff": "潛行右擊可進行短距離傳送。右擊旅行錨可進行傳送。",
+  "travel_anchors.hop.fail": "目的地被阻擋。",
+  "travel_anchors.tp.fail": "未找到旅行錨。",
+  "travel_anchors.tp.success": "傳送到%s。"
+}

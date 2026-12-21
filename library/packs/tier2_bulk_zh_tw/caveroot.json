@@ -1,0 +1,19 @@
+{
+  "config.caveroot.category.caveroot": "洞穴根莖",
+  "config.caveroot.category.driedroot": "乾燥根莖",
+  "config.caveroot.category.torchfungi": "火炬根莖",
+  "config.caveroot.dimensions": "維度ID",
+  "config.caveroot.disabled": "關閉世界生成",
+  "config.caveroot.foodValue": "食用洞穴植物根莖給予的",
+  "config.caveroot.hasteDuration": "給予的急迫效果的持續時間",
+  "config.caveroot.hasteLevel": "給予急迫效果的等級",
+  "config.caveroot.hasteProbability": "給予急迫效果的機率",
+  "config.caveroot.isHasteEnabled": "食用洞穴植物根莖時獲得急迫效果",
+  "config.caveroot.isWolfFood": "是否作為狼的食物",
+  "config.caveroot.saturationValue": "食用洞穴根莖給予的飢餓值",
+  "config.caveroot.spawnProbability": "生成洞穴根莖的機率",
+  "config.caveroot.tile": "洞穴植物根莖",
+  "item.cave_root.name": "洞穴植物根莖",
+  "item.torch_spore.name": "火種孢子",
+  "itemGroup.caveroot": "洞穴根莖"
+}

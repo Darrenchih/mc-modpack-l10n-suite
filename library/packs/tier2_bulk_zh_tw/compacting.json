@@ -1,5 +1,5 @@
 {
   "compacting.enable": "啟用",
-  "compacting.seconds": "§6§l%s§r秒",
+  "compacting.seconds": "%s秒",
   "compacting.title": "壓塊塑形"
 }

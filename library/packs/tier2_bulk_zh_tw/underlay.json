@@ -1,5 +1,6 @@
 {
   "block.underlay.overlay": "（覆蓋層）",
+  "commands.underlay.config.edit.success": "將 %s 設為 %s",
   "config.jade.plugin_underlay.overlay": "覆蓋層",
   "config.jade.plugin_underlay.overlay.tooltip": "顯示 Underlay 覆蓋層提示資訊"
 }

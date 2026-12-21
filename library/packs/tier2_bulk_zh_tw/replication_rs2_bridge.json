@@ -1,0 +1,7 @@
+{
+  "block.replication_rs2_bridge.rep_rs2_bridge": "Replication RS2橋接器",
+  "block.replication_rs2_bridge.rep_rs2_bridge.priority": "樣板優先順序",
+  "block.replication_rs2_bridge.rep_rs2_bridge.priority.help": "自動合成時會優先使用高優先順序的樣板。可用此設定讓系統首選使用物質複製，而非普通配方。",
+  "block.replication_rs2_bridge.rep_rs2_bridge.tooltip": "將Replication的物質網路連線至精緻儲存2。複製配方公開為RS2的自動合成配方。右擊以設定樣板優先順序。",
+  "itemGroup.replication_rs2_bridge": "Replication RS2橋接器"
+}

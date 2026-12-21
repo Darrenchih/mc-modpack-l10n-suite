@@ -1,0 +1,15 @@
+{
+  "container.skills": "技能",
+  "item.rereskillablerereforked.skill_fragment": "技能碎片",
+  "key.skills": "開啟技能清單",
+  "overlay.message": "你還不能使用這個物品！",
+  "skill.agility": "敏捷",
+  "skill.attack": "攻擊",
+  "skill.building": "建造",
+  "skill.defence": "防禦",
+  "skill.farming": "農業",
+  "skill.gathering": "採集",
+  "skill.magic": "魔法",
+  "skill.mining": "挖掘",
+  "tooltip.requirements": "需要"
+}

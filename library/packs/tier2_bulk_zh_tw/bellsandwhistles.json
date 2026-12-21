@@ -34,5 +34,8 @@
   "block.bellsandwhistles.polished_scoria_pilot": "磨製熔渣排障器",
   "block.bellsandwhistles.polished_tuff_pilot": "磨製凝灰岩排障器",
   "block.bellsandwhistles.polished_veridium_pilot": "磨製輝綠岩排障器",
-  "block.bellsandwhistles.station_platform": "月臺"
+  "block.bellsandwhistles.station_platform": "月臺",
+  "creativetab.bellsandwhistlestab": "Bells & Whistles",
+  "itemGroup.bellsandwhistles.bellsandwhistlestab": "Bells & Whistles",
+  "itemGroup.bellsandwhistlestab": "Bells & Whistles"
 }

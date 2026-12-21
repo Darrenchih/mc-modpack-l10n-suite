@@ -1,0 +1,13 @@
+{
+  "smoothswapping.config.general": "通用",
+  "smoothswapping.config.menu": "Smooth Swapping 設定選單",
+  "smoothswapping.config.option.animationspeed": "動畫速度",
+  "smoothswapping.config.option.animationspeed.speed": "速度",
+  "smoothswapping.config.option.ease": "緩速動畫樣式",
+  "smoothswapping.config.option.ease.ease-in": "緩速（漸入）",
+  "smoothswapping.config.option.ease.ease-in-out": "緩速（漸入/漸出）",
+  "smoothswapping.config.option.ease.ease-out": "緩速（漸出）",
+  "smoothswapping.config.option.ease.linear": "線性",
+  "smoothswapping.config.option.easespeed": "緩速動畫速度",
+  "smoothswapping.config.option.easespeed.speed": "速度"
+}

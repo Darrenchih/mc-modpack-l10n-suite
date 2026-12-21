@@ -1,0 +1,15 @@
+{
+  "tile.aluminum_gravel_ore.name": "鋁沙礫礦石",
+  "tile.coal_gravel_ore.name": "煤沙礫礦石",
+  "tile.copper_gravel_ore.name": "銅沙礫礦石",
+  "tile.diamond_gravel_ore.name": "鑽石沙礫礦石",
+  "tile.emerald_gravel_ore.name": "綠寶石沙礫礦石",
+  "tile.gold_gravel_ore.name": "金沙礫礦石",
+  "tile.iron_gravel_ore.name": "鐵沙礫礦石",
+  "tile.lapis_gravel_ore.name": "青金石沙礫礦石",
+  "tile.lead_gravel_ore.name": "鉛沙礫礦石",
+  "tile.nickel_gravel_ore.name": "鎳沙礫礦石",
+  "tile.redstone_gravel_ore.name": "紅石沙礫礦石",
+  "tile.silver_gravel_ore.name": "銀沙礫礦石",
+  "tile.tin_gravel_ore.name": "錫沙礫礦石"
+}

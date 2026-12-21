@@ -1,0 +1,7 @@
+{
+  "block.tieredreforge.reforge_station": "重鑄站",
+  "item.tieredreforge.fucdu": "華貴寶石",
+  "item.tieredreforge.fucdu_hard": "臻品寶石",
+  "tooltip.tieredreforge.fucdu": "此寶石能用於重鑄物品，但會使其失去魔咒。",
+  "tooltip.tieredreforge.fucdu_hard": "此寶石能用於重鑄物品，並會保留其魔咒。"
+}

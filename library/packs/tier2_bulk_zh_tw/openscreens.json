@@ -1,0 +1,19 @@
+{
+  "itemGroup.openscreens": "開放式螢幕",
+  "tile.openscreens.backflatscreen1.name": "平面螢幕（後）（等級1）",
+  "tile.openscreens.backflatscreen2.name": "§e平面螢幕（後）（等級2）",
+  "tile.openscreens.backflatscreen3.name": "§b平面螢幕（後）（等級3）",
+  "tile.openscreens.frontflatscreen1.name": "平面螢幕（前）（等級1）",
+  "tile.openscreens.frontflatscreen2.name": "§e平面螢幕（前）（等級2）",
+  "tile.openscreens.frontflatscreen3.name": "§b平面螢幕（前）（等級3）",
+  "tile.openscreens.holoscreen1.name": "全息螢幕（等級1）",
+  "tile.openscreens.holoscreen2.name": "§e全息螢幕（等級2）",
+  "tile.openscreens.holoscreen3.name": "§b全息螢幕（等級3）",
+  "tooltip.openscreens.holoscreen.dyeable": "§7使用染料為背景著色",
+  "tooltip.openscreens.holoscreen.front": "§7前->減少高度",
+  "tooltip.openscreens.holoscreen.info": "§7用空手，§l潛行/SHIFT+右鍵§r§7邊以調整尺寸",
+  "tooltip.openscreens.holoscreen.left": "§7左->減少寬度",
+  "tooltip.openscreens.holoscreen.moreinfo": "§f按住SHIFT以檢視更多資訊",
+  "tooltip.openscreens.holoscreen.right": "§7右->增加寬度",
+  "tooltip.openscreens.holoscreen.top": "§7上->增加高度"
+}

@@ -1,0 +1,14 @@
+{
+  "block.honeyexpansion.chiseled_honey_bricks": "鏨製蘸蜜磚",
+  "block.honeyexpansion.honey_brick_slab": "蘸蜜磚半磚",
+  "block.honeyexpansion.honey_brick_stairs": "蘸蜜磚階梯",
+  "block.honeyexpansion.honey_brick_wall": "蘸蜜磚牆",
+  "block.honeyexpansion.honey_bricks": "蘸蜜磚",
+  "block.honeyexpansion.honey_cake": "蜂蜜蛋糕",
+  "item.honeyexpansion.honey_berries": "蜂蜜包層漿果",
+  "item.honeyexpansion.honey_cookie_sausage": "蜂蜜餅乾",
+  "item.honeyexpansion.honey_pancake": "蜂蜜煎餅",
+  "item.honeyexpansion.pancake": "煎餅",
+  "item.honeyexpansion.slice_of_honey_cake": "蜂蜜蛋糕切片",
+  "itemGroup.honeyexpansion": "蜂蜜拓展"
+}

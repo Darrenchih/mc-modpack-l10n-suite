@@ -1,12 +1,13 @@
 {
   "betterzoom.config.autosensitivity.label": "自動調整",
   "betterzoom.config.autosensitivity.tooltip": "根據縮放倍率調整滑鼠靈敏度",
+  "betterzoom.config.cinematic.label": "電影視角",
   "betterzoom.config.cinematic.tooltip": "縮放時啟用平滑電影視角移動",
   "betterzoom.config.cinematicbars.label": "電影黑邊",
   "betterzoom.config.cinematicbars.tooltip": "縮放時在螢幕上下方顯示黑邊",
   "betterzoom.config.disablebobbing.label": "停用視角搖晃",
   "betterzoom.config.disablebobbing.tooltip": "縮放時停用視角搖晃以防止畫面晃動",
-  "betterzoom.config.hidegui.label": "隱藏介面",
+  "betterzoom.config.hidegui.label": "隱藏 GUI",
   "betterzoom.config.hidegui.tooltip": "縮放時隱藏介面",
   "betterzoom.config.hidehand.label": "隱藏手部",
   "betterzoom.config.hidehand.tooltip": "縮放時隱藏你的手部",
@@ -45,5 +46,6 @@
   "key.betterzoom.config": "開啟設定",
   "key.betterzoom.zoom": "縮放",
   "key.betterzoom.zoom_in": "放大",
-  "key.betterzoom.zoom_out": "縮小"
+  "key.betterzoom.zoom_out": "縮小",
+  "key.categories.betterzoom": "Better Zoom"
 }

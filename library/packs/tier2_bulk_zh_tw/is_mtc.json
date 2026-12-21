@@ -1,0 +1,20 @@
+{
+  "entity.Villager.card_master": "集卡大師",
+  "item.item_binder.name": "集卡冊",
+  "item.item_card_ancient.name": "遠古卡片",
+  "item.item_card_common.name": "普通卡片",
+  "item.item_card_legendary.name": "傳說卡片",
+  "item.item_card_rare.name": "珍稀卡片",
+  "item.item_card_uncommon.name": "罕見卡片",
+  "item.item_pack_ancient.name": "遠古卡包",
+  "item.item_pack_common.name": "普通卡包",
+  "item.item_pack_custom.name": "自訂卡包",
+  "item.item_pack_edition.name": "版本限制卡包",
+  "item.item_pack_legendary.name": "傳說卡包",
+  "item.item_pack_rare.name": "珍稀卡包",
+  "item.item_pack_standard.name": "無限制卡包",
+  "item.item_pack_uncommon.name": "罕見卡包",
+  "itemGroup.tab_mtc": "我的集換卡",
+  "tile.block_displayer.name": "卡片展示臺",
+  "tile.block_monodisplayer.name": "卡片展示臺"
+}

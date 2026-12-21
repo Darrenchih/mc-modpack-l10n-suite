@@ -1,0 +1,18 @@
+{
+  "buttontext.buy": "購買",
+  "error.buy.storeFormat": "至少一件售出物的指定格式存在問題。請及時修復以避免崩潰！",
+  "error.sell.storeFormat": "至少一件購入物的指定格式存在問題。請及時修復以避免崩潰！",
+  "isFluid": "流體",
+  "isItem": "物品",
+  "item.check.name": "支票",
+  "item.ingot_copper.name": "銅錠",
+  "itemGroup.adminshop": "官方商店",
+  "rateMin": "間隔1分鐘",
+  "rateSec": "間隔1秒",
+  "rateTick": "間隔1 Tick",
+  "tile.atm.name": "自動取款機",
+  "tile.buyer.name": "自動訂購終端",
+  "tile.ore_copper.name": "銅礦石",
+  "tile.seller.name": "出售終端",
+  "tile.shop.name": "商店"
+}

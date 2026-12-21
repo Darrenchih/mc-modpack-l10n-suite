@@ -1,0 +1,20 @@
+{
+  "currency.account.waila": "帳戶餘額：",
+  "currency.linked.waila": "已連線至：",
+  "currency.name.waila": "名稱：",
+  "currency.nameshop.waila": "商鋪名稱：",
+  "currency.ownername.waila": "店主名稱：",
+  "item.dime.name": "10分硬幣",
+  "item.dollar_bill.name": "1元紙幣",
+  "item.fifty_dollar_bill.name": "50元紙幣",
+  "item.five_dollar_bill.name": "5元紙幣",
+  "item.hundred_dollar_bill.name": "100元紙幣",
+  "item.nickel.name": "5分硬幣",
+  "item.penny.name": "1分硬幣",
+  "item.quarter.name": "25分硬幣",
+  "item.ten_dollar_bill.name": "10元紙幣",
+  "item.twenty_dollar_bill.name": "20元紙幣",
+  "item.wallet.name": "錢包",
+  "itemGroup.currency": "NEC通貨模組",
+  "tile.atm.name": "自動取款機"
+}

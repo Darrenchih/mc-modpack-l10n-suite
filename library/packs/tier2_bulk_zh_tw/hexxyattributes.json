@@ -1,0 +1,16 @@
+{
+  "hexcasting.action.hexxyattributes:domain_reflection": "界域之精思",
+  "hexcasting.action.hexxyattributes:media_reflection": "媒質之精思",
+  "hexcasting.action.hexxyattributes:mind_purification": "意識之精思",
+  "hexcasting.action.hexxyattributes:sentinel_domain_reflection": "哨衛界域之精思",
+  "hexcasting.spell.book.hexxyattributes:domain_reflection": "界域之精思",
+  "hexcasting.spell.book.hexxyattributes:media_reflection": "媒質之精思",
+  "hexcasting.spell.book.hexxyattributes:mind_purification": "意識之精思",
+  "hexcasting.spell.book.hexxyattributes:sentinel_domain_reflection": "哨衛界域之精思",
+  "hexxyattributes.entry.attributes": "屬性",
+  "hexxyattributes.entry.attributes.entry": "我的研究表明，並非所有此派精妙魔藝的研習者都有同樣的能力。換句話說，世上的學者具有不同的$(italic)屬性$(clear)。$(br2)我一直都以為$(italic)天賦$(clear)只是個假說。好吧⋯⋯",
+  "hexxyattributes.page.domain_reflection": "將我的影響範圍入棧。",
+  "hexxyattributes.page.media_reflection": "將我的媒質消耗速率入棧。我認為基礎值應當等於 1。很適合收住我對自身能力的過度高估！",
+  "hexxyattributes.page.mind_purification": "將棧中的玩家轉變為布林值。此圖案會向目標的大腦送入一小股媒質。如果他有研習咒法學的潛能，返回 True；否則返回 False。",
+  "hexxyattributes.page.sentinel_domain_reflection": "將我哨衛的影響範圍入棧。"
+}

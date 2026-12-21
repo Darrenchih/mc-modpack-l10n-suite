@@ -1,0 +1,8 @@
+{
+  "item.endercrystal.name": "終界碎片",
+  "text.teleporters.crystalinfo": "水晶已連線至",
+  "text.teleporters.howtolink": "潛行右擊方塊以連線。",
+  "text.teleporters.linked": "已連線",
+  "text.teleporters.unlinked": "已解除連線",
+  "tile.teleporter.name": "傳送器"
+}

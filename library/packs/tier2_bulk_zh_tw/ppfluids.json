@@ -1,0 +1,17 @@
+{
+  "block.ppfluids.fluid_pipe": "流體管線",
+  "info.ppfluids.fluid_item.usage": "用我右擊流體儲罐，來把我裡面的流體輸入進去！",
+  "info.prettypipes.fluid_extraction_module": "從相鄰容器中提取流體\n篩選和提取的速度取決於等級\n高等級的模組可以防止過量傳送物品",
+  "info.prettypipes.fluid_filter_module": "限制管道進入相鄰儲罐的流量\n篩選量因等級而異",
+  "info.prettypipes.fluid_retrieval_module": "從網路中的其他儲罐中提取流體\n篩選和提取的速度取決於等級\n高等級的模組可以防止過量傳送物品",
+  "item.ppfluids.fluid_item": "流體容器",
+  "item.ppfluids.high_fluid_extraction_module": "進階流體提取模組",
+  "item.ppfluids.high_fluid_filter_module": "進階流體篩選模組",
+  "item.ppfluids.high_fluid_retrieval_module": "進階流體檢索模組",
+  "item.ppfluids.low_fluid_extraction_module": "低階流體提取模組",
+  "item.ppfluids.low_fluid_filter_module": "低階流體篩選模組",
+  "item.ppfluids.low_fluid_retrieval_module": "低階流體檢索模組",
+  "item.ppfluids.medium_fluid_extraction_module": "中級流體提取模組",
+  "item.ppfluids.medium_fluid_filter_module": "中級流體篩選模組",
+  "item.ppfluids.medium_fluid_retrieval_module": "中級流體檢索模組"
+}

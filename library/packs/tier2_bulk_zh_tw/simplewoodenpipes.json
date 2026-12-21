@@ -1,0 +1,18 @@
+{
+  "block.simplewoodenpipes.acacia_pipe": "相思木管道",
+  "block.simplewoodenpipes.birch_pipe": "樺木管道",
+  "block.simplewoodenpipes.crimson_pipe": "緋紅木管道",
+  "block.simplewoodenpipes.dark_oak_pipe": "黑橡木管道",
+  "block.simplewoodenpipes.jungle_pipe": "叢林木管道",
+  "block.simplewoodenpipes.oak_pipe": "橡木管道",
+  "block.simplewoodenpipes.pump": "泵",
+  "block.simplewoodenpipes.spruce_pipe": "杉木管道",
+  "block.simplewoodenpipes.warped_pipe": "扭曲木管道",
+  "simplewoodenpipes.config.transferRate": "管道的傳輸速率",
+  "simplewoodenpipes.tooltip.pipe.add_piston": "用活塞右擊以啟用流體提取",
+  "simplewoodenpipes.tooltip.pipe.add_upgrade": "用%s右擊以啟用流體提取",
+  "simplewoodenpipes.tooltip.pipe.also_high_temp": "適用於高溫流體！",
+  "simplewoodenpipes.tooltip.pipe.low_temp_only": "不適用於高溫流體！",
+  "tile.simplewoodenpipes.pipe.name": "管道",
+  "tile.simplewoodenpipes.pump.name": "泵"
+}

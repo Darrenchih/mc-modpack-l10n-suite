@@ -1,11 +1,18 @@
 {
+  "inventorysorter.commands.inventorysorter.badtype": "§c{0}§f不是有效的容器型別，忽略",
   "inventorysorter.commands.inventorysorter.bladd.message": "已將%1$s§f加入黑名單",
   "inventorysorter.commands.inventorysorter.blremove.message": "已將%1$s§f從黑名單移除",
   "inventorysorter.commands.inventorysorter.list.empty": "黑名單空白",
   "inventorysorter.commands.inventorysorter.list.message": "當前黑名單%1$s",
   "inventorysorter.commands.inventorysorter.noop": "§c最後一個命令沒有效果（可以試試對容器排序？）",
   "inventorysorter.commands.inventorysorter.show.message": "最後一個被排序的容器是%1$s",
+  "inventorysorter.commands.inventorysorter.showblacklist.empty": "黑名單空白",
+  "inventorysorter.commands.inventorysorter.showblacklist.message": "當前黑名單§e{0}§f",
+  "inventorysorter.commands.inventorysorter.showlast.message": "最後排序的容器：§e{0}§f",
+  "inventorysorter.commands.inventorysorter.showlast.nosort": "您尚未對容器進行分類。試著分類一個！",
   "inventorysorter.commands.inventorysorter.usage": "/inventorysorter §ebladd§f|§eblrem§f|§eshow§f|§elist§f （新增/移除最後一個沒排序的到黑名單，顯示最後一個容器，列出黑名單）",
+  "inventorysorter.config.containerblacklist": "儲存黑名單",
+  "inventorysorter.config.slotblacklist": "種類黑名單",
   "inventorysorter.gui.allMoving": "移動所有物品",
   "inventorysorter.gui.allMoving.tooltip": "空格鍵移動所有物品功能是否啟用？",
   "inventorysorter.gui.containerDebug": "Debug 容器排序",
@@ -66,5 +73,7 @@
   "key.inventorysorter.toast.error": "下載錯誤",
   "key.inventorysorter.toast.error2": "檢視日誌瞭解詳情",
   "key.inventorysorter.toast.pass": "成功下載",
+  "key.mouse.100": "滑鼠向上",
+  "key.mouse.102": "滾輪向下",
   "keygroup.inventorysorter": "物品欄整理器"
 }

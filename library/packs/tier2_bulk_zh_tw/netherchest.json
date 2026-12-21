@@ -1,0 +1,7 @@
+{
+  "block.netherchest.nether_chest": "地獄箱子",
+  "block.netherchest.nether_chest.description": "允許在單格記憶體儲8倍的物品",
+  "container.nether_chest": "地獄箱子",
+  "container.netherchest.nether_chest": "地獄箱",
+  "tile.netherchest.nether_chest.name": "地獄箱"
+}

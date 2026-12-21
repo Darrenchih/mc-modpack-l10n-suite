@@ -1,0 +1,8 @@
+{
+  "worldplaytimereborn.config.category.general": "通用",
+  "worldplaytimereborn.config.serverPlayTimePosition.left": "左",
+  "worldplaytimereborn.config.serverPlayTimePosition.right": "右",
+  "worldplaytimereborn.config.worldPlayTimePosition.left": "左",
+  "worldplaytimereborn.config.worldPlayTimePosition.right": "右",
+  "worldplaytimereborn.config.worldPlayTimePosition.top_right": "右上"
+}

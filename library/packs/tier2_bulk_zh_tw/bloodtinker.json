@@ -1,0 +1,11 @@
+{
+  "fluid.bloodbronze": "熔融血青銅",
+  "item.bloodtinker.blood_bronze_ingot.name": "血青銅錠",
+  "item.bloodtinker.bloody_thorn_ring.name": "血玫瑰戒指",
+  "material.bloodbronze.name": "血青銅",
+  "modifier.bloodstained_armor.desc": "§o血淋淋！§r\\n用敵人流出的鮮血掩護自己，為你的靈魂網路提供動力。",
+  "modifier.bloodstained_armor.name": "血汙",
+  "modifier.soulstealer.desc": "§o可笑的邪惡！§r\\n偷走敵人的靈魂，並將其結晶成惡魔意志。",
+  "modifier.soulstealer.name": "靈魂竊取者",
+  "tile.bloodtinker.blood_bronze_block.name": "血青銅塊"
+}

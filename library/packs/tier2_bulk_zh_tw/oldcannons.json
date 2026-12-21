@@ -1,0 +1,10 @@
+{
+  "entity.oldcannons.cannon": "加農炮",
+  "item.oldcannons.cannonball": "實心金屬炮彈",
+  "item.oldcannons.cannonitem": "加農炮",
+  "item.oldcannons.incendiary_cannonball": "燃燒炮彈",
+  "item.oldcannons.stone_cannonball": "石質炮彈",
+  "key.categories.oldcannons": "老式加農炮",
+  "key.oldcannons.reload": "裝填",
+  "key.oldcannons.shoot": "射擊"
+}

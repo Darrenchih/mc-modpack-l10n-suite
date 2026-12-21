@@ -1,0 +1,8 @@
+{
+  "hexcasting.action.book.lessertp:lesser_tp": "次級傳送",
+  "hexcasting.action.lessertp:lessertp": "次級傳送",
+  "lessertp.page.lessertp.introduction": "我還無法施放卓越傳送這個卓越法術，因為我還沒能參考到那幫丟三落四的老傢伙們留下的卷軸（但法術就在那，可惡啊！）。這件事惹得我心神不寧，所以我嘗試自己創造一個圖案，用來製造一種新的傳送方式⸺和閃現不一樣的方式。即便比我想象中要弱些也無妨。",
+  "lessertp.page.lessertp.introduction2": "最終的結果效能嚴重不足，但也同時非常便宜。似乎，自然不喜歡我隨意擺弄的行為。我也許是被貪婪蒙了眼吧。在再嘗試新創獨屬於自己的卓越法術之前，還是要多加練習。",
+  "lessertp.page.lessertp.summary": "傳入一個實體（在影響範圍內）和一個向量，並將實體位置的小數部分變為所給向量（有上下限截斷）。若傳入數，則代表所有分量均為該數的向量。消耗極少量媒質，效果也是少得可憐。",
+  "lessertp.page.lessertp.title": "次級傳送"
+}

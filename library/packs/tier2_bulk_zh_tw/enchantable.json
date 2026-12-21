@@ -1,0 +1,15 @@
+{
+  "enchantment.enchantable.cultivator": "勤耕農",
+  "enchantment.enchantable.cultivator.desc": "耕耘土地與收割作物的範圍擴大為 3x3。",
+  "enchantment.enchantable.excavator": "採掘工",
+  "enchantment.enchantable.excavator.desc": "允許工具一次性對 3x3 或 5x5 的區域進行採掘。",
+  "enchantment.enchantable.iron_skull": "鐵頭娃",
+  "enchantment.enchantable.iron_skull.desc": "防止因鞘翅飛行撞牆而受到的傷害。",
+  "enchantment.enchantable.ore_eater": "噬礦獸",
+  "enchantment.enchantable.ore_eater.desc": "一次性採掘多個方塊，藉此提高採礦速度。附魔等級越高，單次採掘塊數越多",
+  "enchantment.enchantable.replanting": "播種者",
+  "enchantment.enchantable.replanting.desc": "收割作物後立即重新播種。",
+  "enchantment.enchantable.stomping": "重跺",
+  "enchantment.enchantable.stomping.desc": "將一部分摔落傷害重定向至半徑 5 格內的其它生物。",
+  "subtitle.enchantable.player.stomp": "重跺"
+}

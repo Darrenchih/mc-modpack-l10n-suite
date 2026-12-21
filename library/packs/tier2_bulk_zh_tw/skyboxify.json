@@ -1,0 +1,20 @@
+{
+  "options.reset": "重置",
+  "options.skyboxify.debug": "除錯模式",
+  "options.skyboxify.debug.tooltip": "啟用除錯日誌及其他除錯功能。",
+  "options.skyboxify.enabled": "已啟用",
+  "options.skyboxify.enabled.tooltip": "啟用/停用自訂天空盒算繪。",
+  "options.skyboxify.filteringMode": "篩選模式",
+  "options.skyboxify.filteringMode.tooltip": "更改天空盒算繪時使用的篩選模式。",
+  "options.skyboxify.preloadTextures": "[實驗性] 預載入紋理",
+  "options.skyboxify.preloadTextures.tooltip": "在載入資源包時預先載入天空盒圖層紋理，而非按需延遲載入。\n\n注意：目前在 Vulkan 算繪下可能導致崩潰！",
+  "options.skyboxify.renderSky": "算繪天空",
+  "options.skyboxify.renderSky.tooltip": "啟用/停用天空算繪。",
+  "options.skyboxify.renderStars": "算繪星星",
+  "options.skyboxify.renderStars.tooltip": "當天空盒資源包啟用並生效時，強制啟用星星算繪。",
+  "options.skyboxify.renderSunMoon": "算繪太陽與月亮",
+  "options.skyboxify.renderSunMoon.tooltip": "啟用/停用太陽和月亮的算繪。",
+  "options.skyboxify.showOverworldForUnknownDimension": "在未知維度顯示主世界天空盒",
+  "options.skyboxify.showOverworldForUnknownDimension.tooltip": "將在未知維度中顯示主世界天空盒。除非天空盒另有定義，否則不會在地獄或終界顯示。",
+  "options.skyboxify.title": "Skyboxify 設定"
+}

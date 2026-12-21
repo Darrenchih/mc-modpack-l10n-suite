@@ -1,0 +1,6 @@
+{
+  "item.feederhelmet.feeder_helmet_module": "自動進食頭盔模組",
+  "item.feederhelmet:feeder_helmet_module.desc": "將此物品與任意頭盔合成後即可進行自動進食。",
+  "item.feederhelmet:feeder_helmet_module_installed.text": "自動進食模式",
+  "itemGroup.feederhelmet": "自動進食頭盔"
+}

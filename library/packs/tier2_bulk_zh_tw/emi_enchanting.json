@@ -11,5 +11,6 @@
   "emi_enchanting.treasure": "寶藏：%s",
   "emi_enchanting.valid_items": "有效物品",
   "emi_enchanting.yes_bad": "§4是",
-  "emi_enchanting.yes_good": "§0是"
+  "emi_enchanting.yes_good": "§0是",
+  "enchantment.emi_enchanting.unknown.desc": "未知魔咒"
 }

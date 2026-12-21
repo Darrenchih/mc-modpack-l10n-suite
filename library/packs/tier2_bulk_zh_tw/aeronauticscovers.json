@@ -1,0 +1,13 @@
+{
+  "aeronauticscovers.cover.empty": "蓋板 - 空白",
+  "aeronauticscovers.cover.name_prefix": "蓋板 - ",
+  "aeronauticscovers.cover.tooltip.line1": "可隨動態結構或物理飛船一同組裝。",
+  "aeronauticscovers.cover.tooltip.line2": "普通線纜偽裝板則會脫落。",
+  "aeronauticscovers.creative_tab": "機械動力：航空學 - 蓋板",
+  "aeronauticscovers.directional_cover.empty": "定向蓋板 - 空白",
+  "aeronauticscovers.directional_cover.name_prefix": "定向蓋板 - ",
+  "aeronauticscovers.jei.cover_empty": "蓋板 - 任意方塊",
+  "aeronauticscovers.jei.empty": "任意方塊",
+  "item.aeronauticscovers.cover": "蓋板",
+  "item.aeronauticscovers.directional_cover": "定向蓋板"
+}

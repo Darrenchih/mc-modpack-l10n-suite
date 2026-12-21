@@ -1,0 +1,17 @@
+{
+  "fl.key.charge": "充能",
+  "fl.key.mode": "模式",
+  "fl.pedestal.tooltip1": "手持時間懷錶右擊",
+  "fl.pedestal.tooltip2": "左擊取出懷錶",
+  "fl.timewatch.ff": "快進",
+  "fl.timewatch.mode": "時間控制模式：%s",
+  "fl.timewatch.mode_switch": "時間控制模式已設定為：%s",
+  "fl.timewatch.off": "關閉",
+  "fl.timewatch.pedestal1": "每時間刻為附近的方塊額外提供 %d 個時間刻",
+  "fl.timewatch.rw": "回溯",
+  "fl.timewatch.tooltip1": "成為時間的主人",
+  "fl.timewatch.tooltip2": "右擊更改模式",
+  "item.flowingtime:timewatch.name": "時間懷錶",
+  "itemGroup.flowingtime": "時間洪流",
+  "tile.flowingtime:flpedestal.name": "基座"
+}

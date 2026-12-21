@@ -1,0 +1,15 @@
+{
+  "block.createchunkloading.brass_pressure_plate": "黃銅壓力板",
+  "block.createchunkloading.chunk_loader": "區塊載入器",
+  "block.createchunkloading.copper_pressure_plate": "銅壓力板",
+  "block.createchunkloading.dynamo": "應力發電機",
+  "block.createchunkloading.ender_crate": "可移動終界板條箱",
+  "block.createchunkloading.motor": "應力馬達",
+  "block.createchunkloading.rolling_machine": "卷板機",
+  "block.createchunkloading.zinc_pressure_plate": "鋅壓力板",
+  "createchunkloading.category.rolling": "卷板",
+  "createchunkloading.generic.ender_id": "終界 ID",
+  "death.attack.createchunkloading.dynamo": "%1$s被應力發電機電死了",
+  "death.attack.createchunkloading.motor": "%1$s被應力馬達電死了",
+  "itemGroup.createchunkloading": "機械動力：區塊載入器"
+}

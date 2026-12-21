@@ -1,0 +1,4 @@
+{
+  "block.rainshield.rain_shield": "驅雨盾",
+  "rainshield.networking.sync_shields.failed": "無法同步驅雨盾資料：%s"
+}

@@ -11,6 +11,8 @@
   "config.mapdistancefix.option.showDistanceInsideBoundaries.tooltip": "當玩家位於地圖邊界內時也顯示距離",
   "config.mapdistancefix.option.showDistanceWhenOffMap": "超出地圖時顯示距離",
   "config.mapdistancefix.option.showDistanceWhenOffMap.tooltip": "當玩家位於地圖邊界外時顯示距離",
+  "config.mapdistancefix.option.showStructureDistances": "顯示到最近結構的距離",
+  "config.mapdistancefix.option.showStructureDistances.tooltip": "在玩家箭頭下方顯示到最近結構（府邸、神殿、村莊等）的距離，而非到地圖中心的距離",
   "config.mapdistancefix.option.useShortUnits": "使用簡短單位",
   "config.mapdistancefix.option.useShortUnits.tooltip": "對於較遠的距離使用縮寫單位（例如用「1.5k」代替「1500m」）",
   "config.mapdistancefix.title": "地圖距離修復設定"

@@ -1,0 +1,21 @@
+{
+  "advancements.husbandry.gildednetherite.obtain_gilded_netherite_hoe.description": "好吧, 當你能做到的時候！？",
+  "advancements.husbandry.gildednetherite.obtain_gilded_netherite_hoe.title": "頂級奉獻",
+  "advancements.nether.gildednetherite.gilded_netherite_armor.description": "獲得一套完整的鑲金獄髓護甲",
+  "advancements.nether.gildednetherite.gilded_netherite_armor.title": "新朋友！",
+  "advancements.nether.gildednetherite.obtain_golden_core.description": "獲得黃金核心",
+  "advancements.nether.gildednetherite.obtain_golden_core.title": "也許他們喜歡我盔甲上的紋飾？",
+  "item.gildednetherite.gilded_netherite_axe": "鑲金獄髓斧",
+  "item.gildednetherite.gilded_netherite_boots": "鑲金獄髓靴子",
+  "item.gildednetherite.gilded_netherite_chestplate": "鑲金獄髓胸甲",
+  "item.gildednetherite.gilded_netherite_helmet": "鑲金獄髓頭盔",
+  "item.gildednetherite.gilded_netherite_hoe": "鑲金獄髓鋤",
+  "item.gildednetherite.gilded_netherite_leggings": "鑲金獄髓護腿",
+  "item.gildednetherite.gilded_netherite_pickaxe": "鑲金獄髓鎬",
+  "item.gildednetherite.gilded_netherite_shovel": "鑲金獄髓鏟",
+  "item.gildednetherite.gilded_netherite_sword": "鑲金獄髓劍",
+  "item.gildednetherite.golden_core": "黃金核心",
+  "tooltip.gildednetherite.gilded_netherite_armor": "豬布林將不會主動攻擊你",
+  "tooltip.gildednetherite.golden_core_from_nether_chests": "從地獄箱子中獲得它",
+  "tooltip.gildednetherite.golden_core_from_piglin": "與豬布林交易來獲得它"
+}

@@ -1,0 +1,7 @@
+{
+  "dwmh.currently_tracking": "當前追蹤物件：%s.",
+  "dwmh.no_target": "當前追蹤物件：未知實體",
+  "dwmh.uuid_target": "UUID: %s",
+  "item.dwmh.ocarina": "陶笛",
+  "itemGroup.dwmh": "嘿！我馬呢？"
+}

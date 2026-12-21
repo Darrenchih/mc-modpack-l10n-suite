@@ -17,5 +17,6 @@
   "prometheus.ui.prev": "上一頁",
   "prometheus.ui.remove": "移除",
   "prometheus.ui.save": "儲存",
-  "prometheus.ui.undo": "復原"
+  "prometheus.ui.undo": "復原",
+  "rei.prometheus.prometheus.tooltip": "歸家"
 }

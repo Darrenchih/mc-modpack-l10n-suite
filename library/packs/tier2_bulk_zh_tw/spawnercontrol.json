@@ -1,0 +1,10 @@
+{
+  "itemGroup.spawnercontrol": "Spawner Control",
+  "spawnercontrol.general.altervanillaspawner": "修改原版刷怪箱",
+  "spawnercontrol.general.custom_spawners": "自訂刷怪箱設定",
+  "spawnercontrol.general.custom_spawners.tooltip": "包含透過自訂刷怪箱新增的每個刷怪箱的設定屬性",
+  "spawnercontrol.general.customspawners": "自訂刷怪箱清單",
+  "spawnercontrol.general.makecreativetab": "建立創造模式分頁",
+  "spawnercontrol.general.vanillaspawnerconfig": "原版刷怪箱設定",
+  "tile.msc.controlled_spawner.name": "%s 刷怪箱"
+}

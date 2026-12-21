@@ -1,0 +1,15 @@
+{
+  "block.enchantingbooks.diamond_bookshelf": "鑽石書架",
+  "block.enchantingbooks.golden_bookshelf": "金書架",
+  "block.enchantingbooks.iron_bookshelf": "鐵書架",
+  "block.enchantingbooks.netherite_bookshelf": "獄髓書架",
+  "item.enchantingbooks.diamond_book": "鑽石書",
+  "item.enchantingbooks.enchanted_diamond_book": "附魔鑽石書",
+  "item.enchantingbooks.enchanted_golden_book": "附魔金書",
+  "item.enchantingbooks.enchanted_iron_book": "附魔鐵書",
+  "item.enchantingbooks.enchanted_netherite_book": "附魔獄髓書",
+  "item.enchantingbooks.golden_book": "金書",
+  "item.enchantingbooks.iron_book": "鐵書",
+  "item.enchantingbooks.netherite_book": "獄髓書",
+  "itemGroup.enchanting_books": "附魔書"
+}

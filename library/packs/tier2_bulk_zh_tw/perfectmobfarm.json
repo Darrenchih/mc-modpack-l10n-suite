@@ -1,0 +1,10 @@
+{
+  "block.perfectmobfarm.diamond_mob_farm": "鑽石生物農場",
+  "block.perfectmobfarm.emerald_mob_farm": "綠寶石生物農場",
+  "block.perfectmobfarm.gold_mob_farm": "金生物農場",
+  "block.perfectmobfarm.iron_mob_farm": "鐵生物農場",
+  "block.perfectmobfarm.netherite_mob_farm": "獄髓生物農場",
+  "item.perfectmobfarm.advanced_mob_shard": "進階生物碎片",
+  "item.perfectmobfarm.mob_shard": "生物碎片",
+  "itemGroup.perfectmobfarmtab": "Perfect Mob Farm"
+}

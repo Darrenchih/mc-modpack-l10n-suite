@@ -1,0 +1,8 @@
+{
+  "hexcasting.action.hexpats:check_fire": "摸摸之純化",
+  "hexcasting.action.hexpats:headpat": "摸摸之策略",
+  "hexpats.entry.patterns.comfort": "安撫圖案",
+  "hexpats.page.comfort.check_fire": "此圖案會檢驗所給實體是否需要拍滅身上的火焰。",
+  "hexpats.page.comfort.headpat": "此圖案會在某個實體頭頂構築出施法者的手的投影。如果目標未著火，則不消耗媒質；否則消耗 1 個紫水晶粉。",
+  "hexpats.page.comfort_desc": "我好像發現了可用來安撫他人的圖案？但我沒有使用這些圖案的必要，它們的用處也不算大。"
+}

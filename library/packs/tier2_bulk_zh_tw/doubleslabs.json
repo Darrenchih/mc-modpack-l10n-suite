@@ -1,0 +1,17 @@
+{
+  "doubleslabs.configgui.disableVerticalSlabPlacement": "停用豎直臺階放置",
+  "doubleslabs.configgui.lazyVerticalSlabModels": "懶載入豎直臺階模型",
+  "doubleslabs.configgui.replaceSameSlab": "替換相同的水平臺階",
+  "doubleslabs.configgui.slabBlacklist": "水平半磚黑名單",
+  "doubleslabs.configgui.slabCullBlacklist": "半磚剔除黑名單",
+  "doubleslabs.configgui.useDoubleSlabModelBlacklist": "雙臺階模型模型黑名單",
+  "doubleslabs.configgui.uvlockModels": "UVLock 模型",
+  "doubleslabs.configgui.verticalSlabBlacklist": "豎直臺階黑名單",
+  "doubleslabs.configgui.verticalSlabCraftingBlacklist": "豎直臺階製作黑名單",
+  "doubleslabs.configgui.verticalSlabPlacementMethod": "豎直臺階放置方式",
+  "doubleslabs.key.toggleVerticalSlabPlacement": "切換豎直臺階放置",
+  "doubleslabs.keycategory": "Double Slabs",
+  "item.vertical_slab.prefix": "豎直%s",
+  "item.vertical_slab.tooltip": "半磚來源 ",
+  "itemGroup.verticalslabs": "豎直臺階"
+}

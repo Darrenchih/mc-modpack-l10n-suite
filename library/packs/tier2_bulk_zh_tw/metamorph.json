@@ -1,0 +1,8 @@
+{
+  "entity.metamorph.Morph.name": "變形",
+  "key.metamorph": "變形",
+  "key.metamorph.action": "使用動作",
+  "key.metamorph.creative_menu": "開啟創造模式偽裝選單",
+  "key.metamorph.selector_menu": "開啟實體選擇器選單",
+  "key.metamorph.survival_menu": "開啟生存模式偽裝選單"
+}

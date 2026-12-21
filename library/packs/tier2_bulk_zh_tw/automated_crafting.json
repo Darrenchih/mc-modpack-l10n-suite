@@ -1,0 +1,17 @@
+{
+  "block.automated_crafting.auto_crafter": "自動化工作檯",
+  "item.automated_crafting.auto_crafter": "自動化工作檯",
+  "label.automated_crafting.input": "輸入",
+  "label.automated_crafting.template": "模板",
+  "text.autoconfig.automated_crafting.option.comparatorReadsOutput": "當輸出槽不為空時，紅石比較器將會輸出強度為15的訊號",
+  "text.autoconfig.automated_crafting.option.comparatorReadsOutput.@Tooltip": "當自動化工作檯中有任何物品時比較器將輸出強度15的紅石訊號",
+  "text.autoconfig.automated_crafting.option.craftContinuously": "被充能時無間歇合成",
+  "text.autoconfig.automated_crafting.option.craftContinuously.@Tooltip": "自動化工作檯被充能，且包含一個有效的配方時，會立即合成那個配方",
+  "text.autoconfig.automated_crafting.option.quasiConnectivity": "啟用半連線",
+  "text.autoconfig.automated_crafting.option.quasiConnectivity.@Tooltip": "如果在自動化工作檯上方的方塊被充能，那麼自動化工作檯將會被充能（而不是更新）",
+  "text.autoconfig.automated_crafting.option.redirectsRedstone": "啟用紅石粉重定向",
+  "text.autoconfig.automated_crafting.option.redirectsRedstone.@Tooltip": "在自動化工作檯旁的紅石粉將會指向自動化工作檯",
+  "text.autoconfig.automated_crafting.option.simpleMode": "啟用簡單模式",
+  "text.autoconfig.automated_crafting.option.simpleMode.@Tooltip": "在簡單模式中，你可以設定一個配方模版",
+  "text.autoconfig.automated_crafting.title": "自動化合成設定"
+}

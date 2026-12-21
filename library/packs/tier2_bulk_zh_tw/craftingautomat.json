@@ -1,0 +1,7 @@
+{
+  "block.craftingautomat.autocrafter": "自動合成器",
+  "container.craftingautomat:autocrafter": "正在合成",
+  "container.craftingautomat:autocrafter.flag.invalid": "不支援自動合成",
+  "container.craftingautomat:autocrafter.flag.missing": "缺少輸入物品",
+  "container.craftingautomat:autocrafter.flag.ready": "自動合成已就緒"
+}

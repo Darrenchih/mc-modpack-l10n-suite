@@ -1,0 +1,9 @@
+{
+  "block.enchantinginfuser.advanced_enchanting_infuser": "進階進階附魔檯",
+  "block.enchantinginfuser.enchanting_infuser": "進階附魔檯",
+  "gui.enchantinginfuser.tooltip.enchanting_power": "%s 書架",
+  "gui.enchantinginfuser.tooltip.incompatible": "該魔咒與%s不相容",
+  "gui.enchantinginfuser.tooltip.low_power": "你需要更多的書架才能解鎖此魔咒。",
+  "gui.enchantinginfuser.tooltip.required_enchanting_power": "當前書架：%s / %s",
+  "gui.enchantinginfuser.tooltip.unknown_enchantment": "你需要更多的書架才能附魔"
+}

@@ -56,7 +56,7 @@
   "vivecraft.messages.steamvrrunningflatpak": "你似乎在使用Flatpak來執行Minecraft。 由於Flatpak的隔離特性，Vivecraft無法與SteamVR通訊。請使用非Flatpak版本的啟動器來遊玩。",
   "vivecraft.messages.vriniterror": "VR 初始化失敗",
   "vivecraft.messages.vrrendererror": "VR 算繪失敗",
-  "vivecraft.messages.vulkanrestarttitle": "需要重新啟動遊戲",
+  "vivecraft.messages.vulkanrestarttitle": "需要重啟",
   "vivecraft.options.ALLOW_BREAKING_CLIMBABLE": "潛行時破壞方塊",
   "vivecraft.options.ALLOW_BREAKING_CLIMBABLE.tooltip": "啟用後，可以在潛行時揮舞手臂來破壞可攀爬的方塊。",
   "vivecraft.options.APPLY_PLAYER_WORLDSCALE": "玩家大小隨世界大小變化",

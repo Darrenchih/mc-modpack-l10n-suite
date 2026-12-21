@@ -1,0 +1,15 @@
+{
+  "advancements.adventure.arbalistic.description": "用弩一發擊殺五隻不同的生物",
+  "advancements.adventure.arbalistic.title": "勁弩手",
+  "advancements.adventure.ol_betsy.description": "用弩進行一次射擊",
+  "advancements.adventure.ol_betsy.title": "扣下懸刀",
+  "death.attack.crossbows.fireworks.player": "%1$s 在與 %2$s 戰鬥時隨著一聲巨響消失了",
+  "enchantment.crossbows.multishot": "分裂箭矢",
+  "enchantment.crossbows.piercing": "穿透",
+  "enchantment.crossbows.quickcharge": "快速上弦",
+  "item.crossbows.Crossbow.name": "弩",
+  "item.crossbows.crossbow.projectile": "彈射物：",
+  "subtitles.crossbows.item.crossbow.charge": "弩：蓄力",
+  "subtitles.crossbows.item.crossbow.load": "弩：裝填",
+  "subtitles.crossbows.item.crossbow.shoot": "弩：發射"
+}

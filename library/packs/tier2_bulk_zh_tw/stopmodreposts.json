@@ -1,0 +1,13 @@
+{
+  "stopmodreposts.close": "儲存設定並關閉",
+  "stopmodreposts.close_notice": "你可以隨時在Mod Menu的設定介面中再次啟用該按鈕。注意：目前提示也將不會顯示",
+  "stopmodreposts.discard": "放棄更改並關閉",
+  "stopmodreposts.dismiss_button": "不再顯示按鈕",
+  "stopmodreposts.dismiss_toast": "不再顯示提示",
+  "stopmodreposts.learn_more": "瞭解更多",
+  "stopmodreposts.screen": "§6你的模組是從模組作者認可的站點下載到的嗎？不是？§r\n\n這種行為後患無窮。許多站點轉載的模組資源未經作者許可，而其中的部分檔案內甚至包含惡意程式。\n\n若想今後在此類風險面前保自身無虞，請僅在Modrinth及GitHub這類清晰透明的開源平臺，或CurseForge等值得信賴的平臺中下載模組資源，並確保它們是由作者本人進行上傳的。\n\n點選左側按鈕來了解更多相關資訊，加強防範意識。我們為你提供了一款瀏覽器外掛，它將幫助你避免在此類有害站點中意外下載到模組資源。",
+  "stopmodreposts.show_button": "在邊角處顯示按鈕",
+  "stopmodreposts.show_toast": "啟動時顯示提示",
+  "stopmodreposts.stopmodreposts": "別再轉載模組",
+  "stopmodreposts.toast": "§6你的模組是從哪裡下載到的？§f點選左側按鈕瞭解更多資訊"
+}

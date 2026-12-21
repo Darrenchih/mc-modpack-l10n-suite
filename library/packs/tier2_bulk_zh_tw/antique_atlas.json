@@ -1,3 +1,7 @@
 {
-  "item.antique_atlas.atlas": "復刻版地圖"
+  "gui.antique_atlas.marker.death.euphemisms.verb.6": "已取消",
+  "item.antique_atlas.atlas": "古式地圖",
+  "structure.start.minecraft.bastion_remnant": "堡壘遺跡",
+  "structure.type.minecraft.end_city": "終界城",
+  "structure.type.minecraft.woodland_mansion": "林地府邸"
 }

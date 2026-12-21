@@ -1,0 +1,13 @@
+{
+  "commands.ngt.invalid_command": "命令字元不正確",
+  "commands.ngt.usage": "/ngt 啟用碼",
+  "gui.warning": "請輸入啟用碼！",
+  "item.protection_key.name": "保護鍵",
+  "message.regKey.0": "網址錯誤",
+  "message.regKey.1": "無法連線到伺服器",
+  "message.regKey.2": "您不可以啟用",
+  "message.regKey.3": "您可以啟用",
+  "message.regKey.4": "產品啟用成功",
+  "message.regKey.5": "啟用碼錯誤",
+  "message.version": "發現%s的新版本"
+}

@@ -1,0 +1,16 @@
+{
+  "item.aether_protect_your_moa.diamond_moa_armor": "鑽石恐鳥盔甲",
+  "item.aether_protect_your_moa.golden_moa_armor": "金恐鳥盔甲",
+  "item.aether_protect_your_moa.gravitite_moa_armor": "重力恐鳥盔甲",
+  "item.aether_protect_your_moa.iron_moa_armor": "鐵恐鳥盔甲",
+  "item.aether_protect_your_moa.leather_moa_armor": "皮革恐鳥盔甲",
+  "item.aether_protect_your_moa.zanite_moa_armor": "紫晶恐鳥盔甲",
+  "lore.item.aether_protect_your_moa.diamond_moa_armor": "一件供你的恐鳥穿戴的鐵製盔甲，可提供強力的防護。",
+  "lore.item.aether_protect_your_moa.golden_moa_armor": "一件供你的恐鳥穿戴的金制盔甲，可提供不錯的防護。",
+  "lore.item.aether_protect_your_moa.gravitite_moa_armor": "一件供你的恐鳥穿戴的重力盔甲，可提供強力的防護並增加其跳躍次數。",
+  "lore.item.aether_protect_your_moa.iron_moa_armor": "一件供你的恐鳥穿戴的鐵製盔甲，可提供一定的防護。",
+  "lore.item.aether_protect_your_moa.leather_moa_armor": "一件供你的恐鳥穿戴的可染色皮革盔甲，可提供少量的防護。",
+  "lore.item.aether_protect_your_moa.zanite_moa_armor": "一件供你的恐鳥穿戴的紫晶盔甲，可提供一定的防護。",
+  "pack.aether_protect_your_moa.mod.description": "天境：保護你的恐鳥資源",
+  "subtitles.aether_protect_your_moa.entity.moa.chest": "恐鳥箱子：裝備"
+}

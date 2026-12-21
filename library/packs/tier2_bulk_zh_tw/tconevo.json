@@ -1,0 +1,8 @@
+{
+  "material.polyethylene.name": "高密度聚乙烯",
+  "modifier.tconevo.bulwark_armor.desc": "§o我擋！§r\\n這件盔甲會將外來傷害降低一顆心，最低保留一顆心的傷害。",
+  "modifier.tconevo.grounding.desc": "§o給我停下！§r\\n這把武器充滿電後擊中敵人會短暫地使之無法閃避。",
+  "modifier.tconevo.grounding.name": "接地",
+  "modifier.tconevo.weightless_armor.desc": "§o你感覺自己很空靈。§r\\n這件盔甲更輕，所以不會阻礙閃避。",
+  "modifier.tconevo.weightless_armor.name": "失重"
+}

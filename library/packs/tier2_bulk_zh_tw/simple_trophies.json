@@ -1,0 +1,9 @@
+{
+  "itemGroup.simple_trophies": "簡單獎盃",
+  "simple_trophies.misc.copied": "已複製到剪貼簿！",
+  "simple_trophies.misc.earnedAt": "在 %s 時獲取",
+  "simple_trophies.misc.modelBy": "%s 的獎盃模型",
+  "simple_trophies.misc.modelName": "模型：「%s」",
+  "simple_trophies.misc.tooltip.displaying": "正在展示：%s",
+  "tile.simple_trophies.trophy.name": "獎盃"
+}

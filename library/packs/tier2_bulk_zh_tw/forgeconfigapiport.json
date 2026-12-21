@@ -1,0 +1,5 @@
+{
+  "neoforge.configuration.uitext.breadcrumb.order": "%1$s %2$s %3$s",
+  "neoforge.configuration.uitext.breadcrumb.separator": ">",
+  "neoforge.configuration.uitext.longstring": "此值過長，無法在介面中編輯。請在設定檔中進行編輯。"
+}

@@ -1,0 +1,19 @@
+{
+  "block.ravageandcabbage.cabbage_crop": "捲心菜作物",
+  "entity.ravageandcabbage.cabbage": "扔出的捲心菜",
+  "entity.ravageandcabbage.cabbager": "捲心菜射手",
+  "entity.ravageandcabbage.ravager": "劫毀獸",
+  "item.ravageandcabbage.cabbage": "捲心菜",
+  "item.ravageandcabbage.cabbage_seeds": "捲心菜種子",
+  "item.ravageandcabbage.cabbager_spawn_egg": "捲心菜射手生怪蛋",
+  "item.ravageandcabbage.diamond_horn_armor": "鑽石護角",
+  "item.ravageandcabbage.golden_horn_armor": "金護角",
+  "item.ravageandcabbage.iron_horn_armor": "鐵護角",
+  "item.ravageandcabbage.leather_horn_armor": "皮革護角",
+  "item.ravageandcabbage.netherite_horn_armor": "獄髓護角",
+  "item.ravageandcabbage.ravager_milk": "劫毀獸奶桶",
+  "item.ravageandcabbage.ravager_spawn_egg": "劫毀獸生怪蛋",
+  "itemGroup.ravageandcabbage_item_group": "Ravage & Cabbage",
+  "key.category.ravageandcabbage": "Ravage and Cabbage",
+  "key.ravageandcabbage.attack_key": "攻擊"
+}

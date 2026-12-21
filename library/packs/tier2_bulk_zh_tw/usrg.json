@@ -1,0 +1,21 @@
+{
+  "_comment": "創造模式分頁",
+  "block.usrg.claygenerator": "黏土產生器",
+  "block.usrg.cobblegenerator": "鵝卵石產生器",
+  "block.usrg.dirtgenerator": "泥土產生器",
+  "block.usrg.endgenerator": "終界石產生器",
+  "block.usrg.fungusgenerator": "菌絲產生器",
+  "block.usrg.glowstonegenerator": "熒石產生器",
+  "block.usrg.grassgenerator": "草產生器",
+  "block.usrg.gravelgenerator": "沙礫產生器",
+  "block.usrg.icegenerator": "冰產生器",
+  "block.usrg.nethergenerator": "地獄石產生器",
+  "block.usrg.obsidiangenerator": "黑曜石產生器",
+  "block.usrg.oregenerator": "礦石產生器",
+  "block.usrg.quartzgenerator": "石英產生器",
+  "block.usrg.redstonegenerator": "紅石產生器",
+  "block.usrg.sandgenerator": "沙子產生器",
+  "block.usrg.snowgenerator": "雪產生器",
+  "block.usrg.soulgenerator": "靈魂砂產生器",
+  "itemGroup.usrg": "超級空島資源產生器"
+}

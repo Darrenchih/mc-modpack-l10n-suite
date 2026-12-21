@@ -1,0 +1,13 @@
+{
+  "block.hardcore_torches.burnt_torch": "燃盡的火把",
+  "block.hardcore_torches.lit_lantern": "燈籠",
+  "block.hardcore_torches.lit_soul_lantern": "靈魂燈籠",
+  "block.hardcore_torches.lit_torch": "火把",
+  "block.hardcore_torches.smoldering_torch": "悶燃的火把",
+  "block.hardcore_torches.unlit_lantern": "熄滅的燈籠",
+  "block.hardcore_torches.unlit_soul_lantern": "熄滅的靈魂燈籠",
+  "block.hardcore_torches.unlit_torch": "熄滅的火把",
+  "item.hardcore_torches.animal_fat": "動物油脂",
+  "item.hardcore_torches.fire_starter": "引火棍",
+  "item.hardcore_torches.oil_can": "燈油壺"
+}

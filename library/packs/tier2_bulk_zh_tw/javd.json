@@ -1,0 +1,8 @@
+{
+  "biome.javd.void": "虛空維度",
+  "block.javd.portal_block": "虛空傳送門",
+  "block.javd.void_portal_block": "虛空傳送門",
+  "block.javd.void_portal_block.name": "虛空傳送門",
+  "block.portal.linked": "傳送門已連線到 %s",
+  "block.portal.noLink": "傳送門未連線 右鍵點選"
+}

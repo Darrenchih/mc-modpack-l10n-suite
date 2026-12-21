@@ -1,0 +1,11 @@
+{
+  "entity.photo.name": "照片",
+  "item.camera.name": "相機",
+  "item.memorycard.name": "儲存卡",
+  "item.photoitem.name": "照片",
+  "itemGroup.ShootIt": "ShootIt",
+  "key.categories.shootit": "ShootIt",
+  "key.filters": "相機設定",
+  "tile.painter.name": "著色器",
+  "tile.printer.name": "印表機"
+}

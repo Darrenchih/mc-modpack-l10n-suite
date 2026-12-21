@@ -16,6 +16,7 @@
   "block.mcwtrpdoors.acacia_swamp_trapdoor": "相思木沼澤活板門",
   "block.mcwtrpdoors.acacia_tropical_trapdoor": "相思木熱帶活板門",
   "block.mcwtrpdoors.acacia_whispering_trapdoor": "相思木低語活板門",
+  "block.mcwtrpdoors.bamboo_bamboo_trapdoor": "竹竹編活板門",
   "block.mcwtrpdoors.bamboo_bark_trapdoor": "竹皮活板門",
   "block.mcwtrpdoors.bamboo_barn_trapdoor": "竹穀倉活板門",
   "block.mcwtrpdoors.bamboo_barred_trapdoor": "竹柵紋活板門",
@@ -28,6 +29,7 @@
   "block.mcwtrpdoors.bamboo_glass_trapdoor": "竹玻璃活板門",
   "block.mcwtrpdoors.bamboo_mystic_trapdoor": "竹神秘活板門",
   "block.mcwtrpdoors.bamboo_paper_trapdoor": "竹紙窗活板門",
+  "block.mcwtrpdoors.bamboo_ranch_trapdoor": "竹農場活板門",
   "block.mcwtrpdoors.bamboo_swamp_trapdoor": "竹沼澤活板門",
   "block.mcwtrpdoors.bamboo_trapdoor": "竹活板門",
   "block.mcwtrpdoors.bamboo_tropical_trapdoor": "竹熱帶活板門",
@@ -55,6 +57,7 @@
   "block.mcwtrpdoors.cherry_barred_trapdoor": "櫻花木柵紋活板門",
   "block.mcwtrpdoors.cherry_barrel_trapdoor": "櫻花木桶式活板門",
   "block.mcwtrpdoors.cherry_beach_trapdoor": "櫻花木海灘活板門",
+  "block.mcwtrpdoors.cherry_blossom_trapdoor": "櫻花木花格活板門",
   "block.mcwtrpdoors.cherry_classic_trapdoor": "櫻花木經典活板門",
   "block.mcwtrpdoors.cherry_cottage_trapdoor": "櫻花木農舍活板門",
   "block.mcwtrpdoors.cherry_four_panel_trapdoor": "櫻花木四格活板門",
@@ -130,6 +133,7 @@
   "block.mcwtrpdoors.mangrove_mystic_trapdoor": "紅樹林木神秘活板門",
   "block.mcwtrpdoors.mangrove_paper_trapdoor": "紅樹林木紙窗活板門",
   "block.mcwtrpdoors.mangrove_ranch_trapdoor": "紅樹林木農場活板門",
+  "block.mcwtrpdoors.mangrove_swamp_trapdoor": "紅樹林木沼澤活板門",
   "block.mcwtrpdoors.mangrove_tropical_trapdoor": "紅樹林木熱帶活板門",
   "block.mcwtrpdoors.mangrove_whispering_trapdoor": "紅樹林木低語活板門",
   "block.mcwtrpdoors.metal_full_trapdoor": "金屬活板門",
@@ -199,5 +203,6 @@
   "item.mcwtrpdoors.print_tropical": "熱帶活板門樣布",
   "item.mcwtrpdoors.print_whispering": "低語活板門樣布",
   "itemGroup.mcwtrpdoors": "Macaw的活板門",
+  "itemGroup.mcwtrpdoors.trapdoorsgroup": "Macaw的活板門",
   "mcwtrpdoors.crafting.desc": "合成原料"
 }

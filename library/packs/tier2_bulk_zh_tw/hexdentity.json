@@ -1,0 +1,8 @@
+{
+  "hexcasting.action.hexdentity:shapeshifters_gambit": "變形者之策略",
+  "hexcasting.action.hexdentity:shapeshifters_reflection": "變形者之精思",
+  "hexdentity.entry.interop.identity": "化身",
+  "hexdentity.page.interop.identity.1": "我發現了將施法者變為任意實體的方法，以及判斷施法者是哪種實體的方法。",
+  "hexdentity.page.interop.shapeshifters_gambit": "將施法者變形為所給實體，消耗大約 1 個$(item)紫水晶粉/$。",
+  "hexdentity.page.interop.shapeshifters_reflection": "獲取施法者透過變形變成的實體，消耗極少量$(media)媒質$()。"
+}

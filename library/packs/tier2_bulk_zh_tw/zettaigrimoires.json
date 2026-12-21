@@ -1,0 +1,11 @@
+{
+  "item.empty_grimoire.name": "空魔法書",
+  "item.grimoire_earth.name": "自然之魔法書",
+  "item.grimoire_flame.name": "焰燼之魔法書",
+  "item.grimoire_holy.name": "耀光之魔法書",
+  "item.grimoire_ice.name": "寒冬之魔法書",
+  "item.grimoire_lightning.name": "暴風之魔法書",
+  "item.grimoire_necromancy.name": "暗影之魔法書",
+  "item.grimoire_sorcery.name": "現實之魔法書",
+  "itemGroup.grimorium": "Zettai Grimoires"
+}

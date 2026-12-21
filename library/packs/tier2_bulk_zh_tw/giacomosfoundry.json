@@ -1,0 +1,10 @@
+{
+  "container.foundry": "重鑄機",
+  "container.tooltip.empty": "無",
+  "container.tooltip.title": "材料殘餘：",
+  "container.tooltip.total": "總量",
+  "item.foundry.name": "重鑄機",
+  "tile.foundry.name": "重鑄機",
+  "tile.foundry_lit.name": "重鑄機-處理中",
+  "tile.foundry_res.name": "重鑄機"
+}

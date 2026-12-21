@@ -1,0 +1,11 @@
+{
+  "command.timecore.genobj.not_living": "你填寫的實體並不是活體。",
+  "command.timecore.genobj.unknown": "你填寫了未知的實體。使用TAB自動完成實體名稱。",
+  "command.timecore.genobj.usage": "/timecore genobj <實體代號>-給指定實體生成obj檔案。",
+  "command.timecore.help.msg": "可用命令:",
+  "command.timecore.help.usage": "/timecore help-列印可用命令及其用法",
+  "command.timecore.main.usage": "使用\"/timecore help\" 檢視可用的命令。",
+  "timecore.genobj.cantcreatefile": "§c無法建立輸出檔案。Obj檔案將不會被建立。",
+  "timecore.genobj.cantcreatefolder": "§c無法建立輸出資料夾。Obj檔案將不會被建立。",
+  "timecore.genobj.successgen": "§aObj檔案生成成功。"
+}

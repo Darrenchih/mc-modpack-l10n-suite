@@ -1,0 +1,22 @@
+{
+  "key.category.simple_utilities.hud": "HUD 簡單實用元件",
+  "key.simple_utilities.toggle_hud": "開關 HUD",
+  "key.simple_utilities.toggle_hud.chat_message.off": "關閉 HUD 簡單實用元件",
+  "key.simple_utilities.toggle_hud.chat_message.on": "開啟 HUD 簡單實用元件",
+  "text.autoconfig.simple_utilities.option.statusElements": "HUD 元素",
+  "text.autoconfig.simple_utilities.option.statusElements.textColor": "文字顏色",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleBiomeStatus": "生態域資訊狀態",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleCoordinatesStatus": "座標狀態",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleDirectionStatus": "方位狀態",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleEquipmentStatus": "盔甲欄與手持物品狀態",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleFpsStatus": "FPS 狀態",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleGameTimeStatus": "遊戲內時間狀態",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleSimpleUtilitiesHUD": "顯示 HUD",
+  "text.autoconfig.simple_utilities.option.statusElements.toggleSprintStatus": "衝刺狀態",
+  "text.autoconfig.simple_utilities.title": "HUD 簡單實用元件設定",
+  "text.direction.simple_utilities.east": "東",
+  "text.direction.simple_utilities.north": "北",
+  "text.direction.simple_utilities.south": "南",
+  "text.direction.simple_utilities.west": "西",
+  "text.hud.simple_utilities.biome": "生態域：%s"
+}

@@ -1,0 +1,20 @@
+{
+  "block.phantomfaces.block_phantom_booster": "幻靈增幅器",
+  "block.phantomfaces.phantom_energyface": "幻靈能量介面",
+  "block.phantomfaces.phantom_itemface": "幻靈介面",
+  "block.phantomfaces.phantom_liquiface": "幻靈流體介面",
+  "block.phantomfaces.phantom_redstoneface": "幻靈紅石介面",
+  "container.phantomfaces.phantomBooster": "幻靈增幅器",
+  "item.phantomfaces.item_phantom_connector": "幻靈聯結器",
+  "itemGroup.phantomfaces": "幻靈介面",
+  "tooltip.phantomfaces.booster": "放置於幻靈介面上方以擴大其範圍，可起效的增幅器最大數量為 3 個",
+  "tooltip.phantomfaces.boundTo.desc": "繫結至",
+  "tooltip.phantomfaces.clearStorage.desc": "在合成欄中清除儲存！",
+  "tooltip.phantomfaces.phantom.blockInfo.desc": "連線方塊座標：%s, %s, %s；距離 %s",
+  "tooltip.phantomfaces.phantom.connected.desc": "<方塊已連線！>",
+  "tooltip.phantomfaces.phantom.connectedNoRange.desc": "連線受阻：請檢查連線是否超出範圍、連線方塊的區塊是否未載入及連線方塊的型別是否不正確。",
+  "tooltip.phantomfaces.phantom.connectedRange.desc": "連線運作正常。",
+  "tooltip.phantomfaces.phantom.notConnected.desc": "目標未建立任何連線！",
+  "tooltip.phantomfaces.phantom.stored.desc": "<方塊已儲存至聯結器！>",
+  "tooltip.phantomfaces.phantom.unbound.desc": "連線已清除！"
+}

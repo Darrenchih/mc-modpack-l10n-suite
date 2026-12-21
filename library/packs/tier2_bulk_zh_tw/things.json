@@ -60,6 +60,7 @@
   "enchantment.things.retribution.desc": "賜予用此附魔過的盾阻擋攻擊的人力量",
   "gui.things.displacement_tome.create": "製造",
   "gui.things.displacement_tome.delete": "刪除",
+  "gui.things.displacement_tome.edit_hint": "✎",
   "gui.things.displacement_tome.rename": "重新命名",
   "item.things.agglomeration": "聚合體",
   "item.things.arm_extender": "機械臂延伸器",

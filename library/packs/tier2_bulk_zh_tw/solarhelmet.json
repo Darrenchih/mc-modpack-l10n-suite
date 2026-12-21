@@ -1,0 +1,7 @@
+{
+  "item.solarhelmet.solar_helmet_module": "太陽能頭盔模組",
+  "item.solarhelmet:solar_helmet_energy.text": "儲存能量：%dFE/%dFE",
+  "item.solarhelmet:solar_helmet_module.desc": "把它和任意頭盔放在一起合成，你就能在陽光下產生能量。",
+  "item.solarhelmet:solar_helmet_module_installed.text": "太陽能模式",
+  "itemGroup.solarhelmet": "太陽能頭盔"
+}

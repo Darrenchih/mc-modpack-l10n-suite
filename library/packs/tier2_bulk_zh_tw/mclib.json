@@ -1,0 +1,23 @@
+{
+  "key.mclib.category": "McLib",
+  "key.mclib.dashboard": "儀表盤",
+  "mclib.gui.cancel": "取消",
+  "mclib.gui.config.reload_tooltip": "正在從檔案還原設定⋯⋯",
+  "mclib.gui.config.title": "設定",
+  "mclib.gui.config.tooltip": "模組設定",
+  "mclib.gui.dashboard.category": "儀表盤",
+  "mclib.gui.dashboard.open_panel": "開啟",
+  "mclib.gui.keys.list": "按鍵綁定表",
+  "mclib.gui.multi_skin": "多重皮膚",
+  "mclib.gui.no_data": "無可用資料⋯⋯",
+  "mclib.gui.none": "（無）",
+  "mclib.gui.ok": "確定",
+  "mclib.gui.open_folder": "開啟資料夾",
+  "mclib.gui.pick_texture": "選擇材質",
+  "mclib.gui.transforms.rotate": "旋轉",
+  "mclib.gui.transforms.scale": "比例",
+  "mclib.gui.transforms.translate": "變換",
+  "mclib.gui.transforms.x": "X",
+  "mclib.gui.transforms.y": "Y",
+  "mclib.gui.transforms.z": "Z"
+}

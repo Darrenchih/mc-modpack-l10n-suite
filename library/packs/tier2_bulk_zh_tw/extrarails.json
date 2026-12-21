@@ -1,0 +1,12 @@
+{
+  "tile.extrarails.comparatorRail.name": "比較器軌道",
+  "tile.extrarails.directionRail.name": "定向軌道",
+  "tile.extrarails.lockingRail.name": "鎖定軌道",
+  "tile.extrarails.teleportingRail.name": "傳送軌道",
+  "tile.extrarails.woodenRail.name": "木質軌道",
+  "tile.extrarails:comparator_rail.name": "比較鐵軌",
+  "tile.extrarails:direction_rail.name": "定向鐵軌",
+  "tile.extrarails:locking_rail.name": "鎖定鐵軌",
+  "tile.extrarails:teleporting_rail.name": "傳送鐵軌",
+  "tile.extrarails:wooden_rail.name": "木軌"
+}

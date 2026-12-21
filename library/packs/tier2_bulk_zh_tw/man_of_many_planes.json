@@ -1,0 +1,8 @@
+{
+  "entity.man_of_many_planes.economy_plane": "經濟型飛機",
+  "entity.man_of_many_planes.scarlet_biplane": "猩紅雙翼飛機",
+  "item.man_of_many_planes.economy_plane": "經濟型飛機",
+  "item.man_of_many_planes.economy_plane.description": "該飛機採用廉價輕質的材料製造，以降低油耗為目標，但犧牲了一定的舒適性。",
+  "item.man_of_many_planes.scarlet_biplane": "猩紅雙翼飛機",
+  "item.man_of_many_planes.scarlet_biplane.description": "一架鮮紅色的雙翼飛機，讓你在Minecraft中輕鬆愜意的航行。"
+}

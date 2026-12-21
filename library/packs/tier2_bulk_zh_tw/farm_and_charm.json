@@ -1,6 +1,8 @@
 {
   "advancement.farm_and_charm.use_cutting_board": "伐伐伐伐木工",
+  "block.farm_and_charm.chicken_nest": "雞窩",
   "block.farm_and_charm.cutting_board": "砧板",
+  "block.farm_and_charm.rope": "繩索",
   "category.farm_and_charm.cutting_board": "砧板",
   "category.farm_and_charm.log_stripping": "原木去皮",
   "farm_and_charm.configuration.Animals": "動物",
@@ -16,6 +18,7 @@
   "farm_and_charm.configuration.feedingTroughRange": "飼養槽餵食範圍",
   "farm_and_charm.configuration.satiationEffectInterval": "間隔",
   "farm_and_charm.configuration.sustenanceEffectInterval": "間隔",
+  "gui.farm_and_charm.text_edit.done": "完成",
   "hud.farm_and_charm.add": "新增",
   "hud.farm_and_charm.assembly_ready": "就緒",
   "hud.farm_and_charm.grill_done": "就緒",
@@ -23,8 +26,12 @@
   "hud.farm_and_charm.scarecrow_mode.windy": "風",
   "hud.farm_and_charm.silo_drying": "烘乾",
   "hud.farm_and_charm.sprinkler_pressure.high": "高壓",
-  "item.farm_and_charm.cooked_bacon": "烤培根",
+  "item.farm_and_charm.compost": "堆肥",
+  "item.farm_and_charm.cooked_bacon": "熟培根",
   "text.autoconfig.farm_and_charm.option.animals": "動物",
+  "text.autoconfig.farm_and_charm.option.effects": "效果",
+  "text.autoconfig.farm_and_charm.option.effects.feastEffect.feastEffectSatiationInterval": "修復間隔",
+  "text.autoconfig.farm_and_charm.option.effects.satiationEffect.satiationEffectInterval": "修復間隔",
   "text.autoconfig.farm_and_charm.option.farming": "種植",
   "text.autoconfig.farm_and_charm.option.infoTooltips.showCraftingBowlInfo": "料理碗",
   "text.autoconfig.farm_and_charm.option.infoTooltips.showCuttingBoardInfo": "砧板",
@@ -33,5 +40,9 @@
   "text.autoconfig.farm_and_charm.option.misc": "雜項",
   "text.autoconfig.farm_and_charm.option.misc.animations": "動畫",
   "text.autoconfig.farm_and_charm.option.water": "水",
-  "tooltip.farm_and_charm.hold_shift": "按住%s以檢視更多資訊"
+  "tooltip.farm_and_charm.hold_shift": "按住%s以檢視更多資訊",
+  "tooltip.farm_and_charm.plow_cart.title": "開墾",
+  "tooltip.farm_and_charm.recipe_unlocker.recipe_suffix": "配方",
+  "tooltip.farm_and_charm.recipe_unlocker.unlocks": "解鎖：",
+  "tooltip.farm_and_charm.tooltip_information.hold": "按住%s以檢視更多資訊"
 }

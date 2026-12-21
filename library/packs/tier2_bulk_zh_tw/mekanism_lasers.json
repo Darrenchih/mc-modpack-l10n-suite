@@ -1,0 +1,22 @@
+{
+  "block.mekanism_lasers.advanced_laser": "進階雷射",
+  "block.mekanism_lasers.advanced_toggleable_laser": "進階可開關雷射",
+  "block.mekanism_lasers.basic_laser": "基礎雷射",
+  "block.mekanism_lasers.basic_toggleable_laser": "基礎可開關雷射",
+  "block.mekanism_lasers.creative_laser": "創造雷射",
+  "block.mekanism_lasers.creative_toggleable_laser": "創造可開關雷射",
+  "block.mekanism_lasers.elite_laser": "精英雷射",
+  "block.mekanism_lasers.elite_toggleable_laser": "精英可開關雷射",
+  "block.mekanism_lasers.laser_stopper": "雷射阻擋器",
+  "block.mekanism_lasers.ore_generator": "礦石生成器",
+  "block.mekanism_lasers.ultimate_laser": "終極雷射",
+  "block.mekanism_lasers.ultimate_toggleable_laser": "終極可開關雷射",
+  "container.mekanism_lasers.ore_generator": "礦石生成器",
+  "description.mekanism.laser": "高濃度的光 :D",
+  "description.mekanism.laser_stopper": "可以偽裝成任意方塊並阻擋雷射的方塊",
+  "description.mekanism.laser_toggleable": "高濃度的光；但可以開關 :D",
+  "description.mekanism.ore_generator": "利用光將能量轉化為礦石",
+  "gui.ore_generator.energy_per_ore": "每生成一個礦石消耗能量 ",
+  "item.mekanism_lasers.remote_control": "遙控器",
+  "item_group.mekanism_lasers": "通用機械：雷射"
+}

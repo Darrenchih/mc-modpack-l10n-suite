@@ -1,0 +1,21 @@
+{
+  "seamless_loading_screen.config.archive_screenshots.desc": "將以前的截圖存檔到archive資料夾",
+  "seamless_loading_screen.config.archive_screenshots.title": "存檔截圖",
+  "seamless_loading_screen.config.disable_camera.desc": "在漸顯完成前禁止鏡頭移動",
+  "seamless_loading_screen.config.disable_camera.title": "禁止鏡頭",
+  "seamless_loading_screen.config.fade_time.desc": "漸顯的持續時間",
+  "seamless_loading_screen.config.fade_time.title": "漸顯時間",
+  "seamless_loading_screen.config.hold_time.desc": "在漸顯前區塊載入的延遲",
+  "seamless_loading_screen.config.hold_time.title": "保持時間",
+  "seamless_loading_screen.config.hold_time.tooltip": "在開始漸顯前的等待時間，用於載入區塊",
+  "seamless_loading_screen.config.resolution.desc": "截圖的解析度",
+  "seamless_loading_screen.config.resolution.title": "截圖解析度",
+  "seamless_loading_screen.config.resolution.tooltip0": "以視窗解析度儲存圖片",
+  "seamless_loading_screen.config.resolution.tooltip1": "以4000x1600解析度儲存圖片",
+  "seamless_loading_screen.config.resolution.tooltip2": "以4000x2600解析度儲存圖片",
+  "seamless_loading_screen.config.resolution.tooltip3": "以7900x4320解析度儲存圖片",
+  "seamless_loading_screen.config.title": "無縫載入介面選項",
+  "seamless_loading_screen.config.update_world_icon.desc": "定期更新世界圖示",
+  "seamless_loading_screen.config.update_world_icon.title": "更新世界圖示",
+  "seamless_loading_screen.server.allow_custom_screenshot": "使用自訂截圖"
+}

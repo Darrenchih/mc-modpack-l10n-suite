@@ -1,0 +1,17 @@
+{
+  "item.fallout_sign.name": "輻射標誌",
+  "item.fried_nugget.name": "炸雞塊",
+  "item.megelium_ingot.name": "高防護材料錠",
+  "item.megelium_pickaxe.name": "高防護材料工具",
+  "item.megelium_rod.name": "高防護材料棒",
+  "itemGroup.bunkerbuildingblocks": "高防護材料方塊丨建築方塊",
+  "itemGroup.bunkersupplies": "高防護材料方塊丨物品",
+  "tile.megelium_block.name": "高防護材料塊",
+  "tile.megelium_fence.name": "高防護材料柵欄",
+  "tile.megelium_glass.name": "高防護材料玻璃",
+  "tile.megelium_glass_pane.name": "高防護材料玻璃板",
+  "tile.megelium_polished.name": "磨製高防護材料塊",
+  "tile.megelium_slab_half.name": "高防護材料半磚",
+  "tile.megelium_stairs.name": "高防護材料階梯",
+  "tile.megelium_stone.name": "高防護材料石頭"
+}

@@ -1,0 +1,14 @@
+{
+  "hexcasting.spell.hexiron:angelwings": "白陽巡天",
+  "hexcasting.spell.hexiron:charged": "藍陽巡天",
+  "hexcasting.spell.hexiron:oakskin": "綠陽巡天",
+  "hexcasting.spell.hexiron:planarsight": "紅陽巡天",
+  "hexcasting.spell.hexiron:trueinvis": "黑陽巡天",
+  "hexiron.entry.ironspells": "Iron's Spells 'n Spellbooks",
+  "hexiron.pages.ironspells.1": "多元宇宙中似乎存在著千萬種不同的魔法，發現它們只是需要合適的視角。記載在此的法術即是源自其中一種魔法體系，實際的效應則類似老朋友$(l:patterns/great_spells/zeniths)天頂法術$(/l)。",
+  "hexiron.pages.ironspells.2": "接受一個活體和一個數，並給予其天使之翼，令其能在空中滑翔，如同佩有鞘翅。每 2 秒消耗 1 個紫水晶粉。",
+  "hexiron.pages.ironspells.3": "接受一個活體和一個數，使用奧術雷電令其超負荷，增強目標的能力。每 1 秒消耗 1 個紫水晶粉。",
+  "hexiron.pages.ironspells.4": "接受一個活體和一個數，令其完全真實地隱身，連手中和身上的裝備都消隱不見。每 1 秒消耗 1 個紫水晶粉。",
+  "hexiron.pages.ironspells.5": "接受一個活體和一個數，並給予其位面視覺，令其能透過障礙感知實體。每 1 秒消耗 2 個紫水晶粉。",
+  "hexiron.pages.ironspells.6": "接受一個活體和兩個數（持續時間、效果強度），並給予其樹皮，減輕其受到的傷害。每 1 秒基礎消耗 1 個紫水晶粉，乘以效果強度的立方計算。"
+}

@@ -1,0 +1,9 @@
+{
+  "connect.bind.open": "開啟伺服器清單",
+  "connect.ui.button.add": "新增伺服器",
+  "connect.ui.button.join": "加入伺服器",
+  "connect.ui.button.random": "感覺幸運嗎？",
+  "connect.ui.button.servers": "伺服器",
+  "connect.ui.suggestions.title": "建議伺服器 #促銷",
+  "connect.ui.suggestions.tooltip": "想要你的伺服器出現在這裡？\\n點選我申請！"
+}

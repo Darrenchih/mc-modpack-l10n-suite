@@ -1,0 +1,21 @@
+{
+  "text.autoconfig.rrls.category.global": "全域性",
+  "text.autoconfig.rrls.category.other": "其他",
+  "text.autoconfig.rrls.category.platform": "平臺專屬",
+  "text.autoconfig.rrls.category.splash": "載入畫面疊加層",
+  "text.autoconfig.rrls.option.animationSpeed": "載入動畫速度",
+  "text.autoconfig.rrls.option.animationSpeed.@Tooltip": "單位為毫秒",
+  "text.autoconfig.rrls.option.blockOverlay": "完全螢幕蔽疊加層",
+  "text.autoconfig.rrls.option.blockOverlay.@Tooltip": "使用風險自負！",
+  "text.autoconfig.rrls.option.doubleLoad": "發生錯誤時重新載入資源",
+  "text.autoconfig.rrls.option.earlyPackStatusSend": "提前傳送伺服器端資源包狀態",
+  "text.autoconfig.rrls.option.earlyPackStatusSend.@Tooltip[0]": "部分伺服器會專門等待玩家載入資源，因此可能導致遊戲畫面顯示異常",
+  "text.autoconfig.rrls.option.earlyPackStatusSend.@Tooltip[1]": "例如：你在重新載入資源時身處地下",
+  "text.autoconfig.rrls.option.forceClose": "即使後方沒有內容也隱藏疊加層",
+  "text.autoconfig.rrls.option.forceClose.@Tooltip": "其實目前已經有內容了——我早就計劃做一個變通方案，但現在 Minecraft 原版已經自帶了 :)",
+  "text.autoconfig.rrls.option.reloadText": "上方選擇 TEXT 時顯示的文字",
+  "text.autoconfig.rrls.option.removeOverlayAtEnd": "載入結束後隱藏疊加層",
+  "text.autoconfig.rrls.option.removeOverlayAtEnd.@Tooltip": "無限（重新）載入？",
+  "text.autoconfig.rrls.option.skipForgeOverlay": "將 (Neo)Forge 載入疊加層替換為原版樣式",
+  "text.autoconfig.rrls.option.type": "重新載入時顯示的內容"
+}

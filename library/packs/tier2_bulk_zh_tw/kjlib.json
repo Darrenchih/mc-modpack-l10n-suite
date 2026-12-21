@@ -1,0 +1,8 @@
+{
+  "info.kjlib.holdShiftForDetails": "按住§e§oShift§r§7以獲得詳細資訊§r",
+  "info.kjlib.tutorial.fluxRequired": "需要RF才能工作。",
+  "info.kjlib.tutorial.tabAugment": "\"增強\" 分頁允許模組化新增。",
+  "info.kjlib.tutorial.tabConfiguration": "\"設定\" 分頁確定此方塊的輸入和輸出引數。",
+  "info.kjlib.tutorial.tabRedstone": "「紅石控制」分頁設定此方塊如何對紅石訊號做出反應。",
+  "info.kjlib.tutorial.tabSecurity": "\"安全\" 分頁允許所有者控制誰可以訪問此方塊。"
+}

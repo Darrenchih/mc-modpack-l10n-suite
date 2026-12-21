@@ -1,0 +1,9 @@
+{
+  "_comment": "常規",
+  "block.flopper.flopper": "流體漏斗",
+  "block.flopper.flopper.info": "一個可以轉移流體的漏斗",
+  "general.flopper.description": "一個可以轉移流體的漏斗",
+  "itemGroup.flopper": "流體漏斗",
+  "tile.blocks.flopper.flopper.info": "用於轉移流體的漏斗",
+  "tile.blocks.flopper.flopper.name": "流體漏斗"
+}

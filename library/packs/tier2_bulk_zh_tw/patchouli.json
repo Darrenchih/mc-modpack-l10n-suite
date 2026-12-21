@@ -1,0 +1,8 @@
+{
+  "item.patchouli:guide_book.name": "指南書",
+  "patchouli.gui.lexicon.button.resize.verybig.container": "%s？",
+  "patchouli.gui.lexicon.sad": ":(",
+  "patchouli.gui.lexicon.seconds": "%s秒",
+  "patchouli.gui.lexicon.visualize_letter": "V",
+  "patchouli.networking.reload_contents.invalid": "過載內容%S失敗"
+}

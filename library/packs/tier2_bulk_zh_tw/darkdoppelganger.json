@@ -1,0 +1,22 @@
+{
+  "advancement.kill_dark_doppelganger.description": "擊敗了暗黑二重身。一份獎勵正等待著你！",
+  "advancement.kill_dark_doppelganger.title": "暗黑二重身獵手",
+  "advancement.summon_dark_doppelganger.description": "使用召喚卷軸喚出暗黑二重身。",
+  "advancement.summon_dark_doppelganger.title": "喚醒暗黑二重身",
+  "item.darkdoppelganger.doppelganger_ring": "二重身戒指",
+  "item.darkdoppelganger.elder_necklace": "長老項鍊",
+  "item.darkdoppelganger.shadow_orb": "暗影寶珠",
+  "item.darkdoppelganger.summon_scroll": "召喚卷軸",
+  "item.darkdoppelganger.summon_scroll.tooltip": "使用此卷軸來召喚暗黑二重身！",
+  "item.darkdoppelganger.summons_necklace": "召喚師項鍊",
+  "itemGroup.darkdoppelganger.doppelganger_tab": "暗黑二重身",
+  "itemGroup.darkdoppelganger.example_tab": "暗黑二重身分頁",
+  "orb.tooltip1": "讓它墜落吧……",
+  "orb.tooltip2": "在終界之中，它不會就此消逝。",
+  "spell.darkdoppelganger.doppel_portal": "傳送門躍遷",
+  "spell.darkdoppelganger.summon_doppel_minion": "召喚僕從",
+  "spell.irons_spellbooks.doppel_portal": "傳送門躍遷",
+  "spell.irons_spellbooks.doppel_portal.guide": "步入前方召喚出的傳送門，從數個方塊外的另一道傳送門現身。",
+  "spell.irons_spellbooks.summon_doppel_minion": "召喚僕從",
+  "spell.irons_spellbooks.summon_doppel_minion.guide": "可從暗黑二重身維度召喚 1 名僕從為你並肩作戰。"
+}

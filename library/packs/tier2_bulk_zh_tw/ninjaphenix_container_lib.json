@@ -1,0 +1,16 @@
+{
+  "chat.ninjaphenix_container_lib.cannot_display_screen": "無法在「%s」展示型別下開啟容器介面，請另做選擇。",
+  "generic.ninjaphenix_container_lib.label": "[NCL]",
+  "key.expandedstorage.config": "[NCL]開啟展示型別選擇介面",
+  "screen.expandedstorage.page_screen": "分頁式",
+  "screen.expandedstorage.scroll_screen": "滾動式",
+  "screen.expandedstorage.single_screen": "單頁式",
+  "screen.ninjaphenix_container_lib.change_screen_button": "變更展示型別",
+  "screen.ninjaphenix_container_lib.current_option_notice": "當前型別",
+  "screen.ninjaphenix_container_lib.next_page": "下一頁",
+  "screen.ninjaphenix_container_lib.off_screen_warning_1": "若選擇該型別",
+  "screen.ninjaphenix_container_lib.off_screen_warning_2": "則部分介面或將超出螢幕。",
+  "screen.ninjaphenix_container_lib.page_x_y": "%d/%d",
+  "screen.ninjaphenix_container_lib.prev_page": "上一頁",
+  "screen.ninjaphenix_container_lib.screen_picker_title": "選擇展示型別"
+}

@@ -16,6 +16,6 @@
   "blueprint.screen.slabfish_settings.title": "板魚帽子設定",
   "blueprint.screen.slabfish_settings.tooltip": "為Team Abnormals的贊助者提供的板魚帽子的相關設定。你可以在%s成為贊助者。",
   "entity.blueprint.boat": "船",
-  "entity.blueprint.chest_boat": "儲物箱船",
+  "entity.blueprint.chest_boat": "運輸船",
   "entity.blueprint.falling_block": "下落的方塊"
 }

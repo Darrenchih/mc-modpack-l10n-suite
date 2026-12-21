@@ -1,0 +1,21 @@
+{
+  "item.vanilla_claws.black_opal_claws": "黑蛋白石爪",
+  "item.vanilla_claws.citrine_claws": "黃水晶爪",
+  "item.vanilla_claws.copper_claws": "銅爪",
+  "item.vanilla_claws.cryomarble_claws": "冰晶石爪",
+  "item.vanilla_claws.diamond_claws": "鑽石爪",
+  "item.vanilla_claws.emerald_claws": "綠寶石爪",
+  "item.vanilla_claws.gobber2_claws": "戈伯爪",
+  "item.vanilla_claws.gobber2_end_claws": "終界戈伯爪",
+  "item.vanilla_claws.gobber2_nether_claws": "地獄戈伯爪",
+  "item.vanilla_claws.gold_claws": "金爪",
+  "item.vanilla_claws.golden_claws": "金爪",
+  "item.vanilla_claws.iron_claws": "鐵爪",
+  "item.vanilla_claws.netherite_claws": "獄髓爪",
+  "item.vanilla_claws.soapy_claws": "肥皂爪",
+  "item.vanilla_claws.stone_claws": "石爪",
+  "item.vanilla_claws.tanzanite_claws": "坦桑石爪",
+  "item.vanilla_claws.wooden_claws": "木爪",
+  "item.vanilla_claws.zircon_claws": "鋯石爪",
+  "tooltip.vanilla_claws.requires_mod": "這個物品需要安裝模組%才可獲得"
+}

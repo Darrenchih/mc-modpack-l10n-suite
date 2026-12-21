@@ -2,7 +2,7 @@
   "command.questz.status.available": "可接受",
   "command.questz.status.completed": "已完成",
   "command.questz.status.locked": "已上鎖",
-  "command.questz.team.info.owner": "隊長：%s",
+  "command.questz.team.info.owner": "所有者：%s",
   "gui.questz": "任務",
   "gui.questz.complete": "裝滿",
   "gui.questz.editor.auto_claim": "自動領取",
@@ -29,7 +29,7 @@
   "gui.questz.editor.task_mode": "裝滿",
   "gui.questz.editor.title": "標題",
   "gui.questz.editor.type": "型別",
-  "gui.questz.editor.type_value": "類型: %s",
+  "gui.questz.editor.type_value": "型別：%s",
   "gui.questz.editor.visibility": "可見性",
   "gui.questz.rewards": "獎勵",
   "gui.questz.status.available": "可接受",
@@ -63,7 +63,7 @@
   "gui.questz.type.questz.xp": "經驗",
   "task.questz.any_block": "任意方塊",
   "task.questz.checkmark": "確認",
-  "task.questz.place": "Place %s",
+  "task.questz.place": "放置%s",
   "task.questz.use": "使用 %s",
-  "toast.questz.completed": "任務已完成！"
+  "toast.questz.completed": "任務完成！"
 }

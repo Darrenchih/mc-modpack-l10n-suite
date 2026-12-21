@@ -1,0 +1,21 @@
+{
+  "itemGroup.gardenTrees": "園林樹木",
+  "tile.ivy.name": "綠蘿",
+  "tile.sapling.pine.name": "松樹樹苗",
+  "tile.sapling.swamp.name": "沼澤樹苗",
+  "tile.sapling.tallbirch.name": "高大樺樹苗",
+  "tile.thinLog.acacia.name": "相思木柱",
+  "tile.thinLog.big_oak.name": "黑橡木柱",
+  "tile.thinLog.birch.name": "樺木柱",
+  "tile.thinLog.jungle.name": "叢林木柱",
+  "tile.thinLog.name": "柱",
+  "tile.thinLog.oak.name": "橡木柱",
+  "tile.thinLog.spruce.name": "杉木柱",
+  "tile.thinLogFence.acacia.name": "相思木柵欄柱",
+  "tile.thinLogFence.big_oak.name": "黑橡木柵欄柱",
+  "tile.thinLogFence.birch.name": "樺木柵欄柱",
+  "tile.thinLogFence.jungle.name": "叢林木柵欄柱",
+  "tile.thinLogFence.name": "柵欄柱",
+  "tile.thinLogFence.oak.name": "橡木柵欄柱",
+  "tile.thinLogFence.spruce.name": "杉木柵欄柱"
+}

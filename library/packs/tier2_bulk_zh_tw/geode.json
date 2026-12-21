@@ -1,0 +1,20 @@
+{
+  "entity.geode.coalgeode": "煤炭晶簇殭屍",
+  "entity.geode.diamondgeode": "鑽石晶簇殭屍",
+  "entity.geode.emeraldgeode": "綠寶石晶簇殭屍",
+  "entity.geode.glowstonegeode": "熒石晶簇殭屍",
+  "entity.geode.goldgeode": "金晶簇殭屍",
+  "entity.geode.irongeode": "鐵晶簇殭屍",
+  "entity.geode.lapisgeode": "青金石晶簇殭屍",
+  "entity.geode.quartzgeode": "石英晶簇殭屍",
+  "entity.geode.redstonegeode": "紅石晶簇殭屍",
+  "item.geode.coalgeode_spawn_egg": "煤炭晶簇殭屍生怪蛋",
+  "item.geode.diamondgeode_spawn_egg": "鑽石晶簇殭屍生怪蛋",
+  "item.geode.emeraldgeode_spawn_egg": "綠寶石晶簇殭屍生怪蛋",
+  "item.geode.glowstonegeode_spawn_egg": "熒石晶簇殭屍生怪蛋",
+  "item.geode.goldgeode_spawn_egg": "金晶簇殭屍生怪蛋",
+  "item.geode.irongeode_spawn_egg": "鐵晶簇殭屍生怪蛋",
+  "item.geode.lapisgeode_spawn_egg": "青金石晶簇殭屍生怪蛋",
+  "item.geode.quartzgeode_spawn_egg": "石英晶簇殭屍生怪蛋",
+  "item.geode.redstonegeode_spawn_egg": "紅石晶簇殭屍生怪蛋"
+}

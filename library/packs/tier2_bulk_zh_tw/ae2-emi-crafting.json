@@ -1,8 +1,8 @@
 {
   "ae2-emi-crafting.category_attunement": "P2P通道調諧",
   "ae2-emi-crafting.category_charger": "充能器",
-  "ae2-emi-crafting.category_condenser": "物質冷凝器",
-  "ae2-emi-crafting.category_entropy_manipulator": "熵變機械手臂",
+  "ae2-emi-crafting.category_condenser": "物質聚合器",
+  "ae2-emi-crafting.category_entropy_manipulator": "熵變機械臂",
   "ae2-emi-crafting.category_inscriber": "壓印器",
   "ae2-emi-crafting.category_transform": "世界互動",
   "ae2-emi-crafting.error.crafting.storage_terminal": "無法使用 ME 儲存終端進行合成",

@@ -4,5 +4,14 @@
   "key.backslot.switch_beltslot": "切換皮帶武器",
   "text.autoconfig.backslot.category.advanced_settings": "進階設定",
   "text.autoconfig.backslot.category.default": "預設設定",
+  "text.autoconfig.backslot.option.backSlot_x": "背用武器X",
+  "text.autoconfig.backslot.option.backSlot_y": "背用武器Y",
+  "text.autoconfig.backslot.option.backslot_scale": "背用武器物品大小",
+  "text.autoconfig.backslot.option.backslot_sounds": "背用武器聲音",
+  "text.autoconfig.backslot.option.beltSlot_x": "皮帶武器X",
+  "text.autoconfig.backslot.option.beltSlot_y": "皮帶武器Y",
+  "text.autoconfig.backslot.option.beltslot_scale": "皮帶武器物品大小",
+  "text.autoconfig.backslot.option.change_slot_arrangement": "改變空位排序",
+  "text.autoconfig.backslot.option.disable_backslot_hud": "關閉背用武器HUD",
   "text.autoconfig.backslot.title": "背用武器設定"
 }

@@ -1,6 +1,6 @@
 {
   "alpinewhispers.configuration.food": "食物",
-  "alpinewhispers.configuration.startPercent": "迷霧起始倍數",
+  "alpinewhispers.configuration.startPercent": "迷霧起始點",
   "alpinewhispers.configuration.steam": "蒸汽",
   "block.alpinewhispers.fairy_lights": "聖誕彩燈",
   "block.alpinewhispers.frozen_dirt": "霜凍泥土",
@@ -12,6 +12,6 @@
   "item.alpinewhispers.reindeer": "馴鹿",
   "item.alpinewhispers.winter_magic_music_disc": "音樂唱片",
   "text.autoconfig.alpinewhispers.option.bathtub.steam": "蒸汽",
-  "text.autoconfig.alpinewhispers.option.fog.startPercent": "迷霧起始倍數",
+  "text.autoconfig.alpinewhispers.option.fog.startPercent": "迷霧起始點",
   "text.autoconfig.alpinewhispers.option.food": "食物"
 }

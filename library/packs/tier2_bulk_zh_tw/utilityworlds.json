@@ -1,0 +1,7 @@
+{
+  "block.utilityworlds.portal_garden": "花園傳送門",
+  "block.utilityworlds.portal_mining": "挖礦維度傳送門",
+  "block.utilityworlds.portal_return": "返回傳送門",
+  "block.utilityworlds.portal_void": "虛空傳送門",
+  "itemGroup.portal_blocks": "實用世界"
+}

@@ -1,0 +1,16 @@
+{
+  "category.spyglass-improvements": "望遠鏡改進",
+  "key.spyglass-improvements.use": "使用望遠鏡",
+  "options.spyglass-improvements.hideSettingsButton": "隱藏設定按鈕：%s",
+  "options.spyglass-improvements.hideSettingsButton.tooltip": "在Minecraft中的設定介面隱藏模組設定。你依然可以在模組選單中開啟模組設定",
+  "options.spyglass-improvements.reset": "恢復預設",
+  "options.spyglass-improvements.showCrosshair": "顯示準星：%s",
+  "options.spyglass-improvements.smoothCamera": "平滑鏡頭：%s",
+  "options.spyglass-improvements.spyglassOverlay": "望遠鏡遮罩：%s",
+  "options.spyglass-improvements.spyglassOverlay.0": "預設",
+  "options.spyglass-improvements.spyglassOverlay.1": "乾淨",
+  "options.spyglass-improvements.spyglassOverlay.2": "圓形",
+  "options.spyglass-improvements.spyglassOverlay.3": "無",
+  "options.spyglass-improvements.title": "望遠鏡改進設定",
+  "options.spyglass-improvements.zoomQuantity": "縮放增量：%s級"
+}

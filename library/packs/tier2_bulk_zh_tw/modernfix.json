@@ -1,0 +1,13 @@
+{
+  "modernfix.option.mixin.bugfix.restore_old_dragon_movement": "修復 MC-272431，該問題導致終界龍無法像 1.13 及更早版本那樣俯衝至傳送門。這會使終界龍的飛行方式與現代玩家習慣的有所不同，同時也會修復一輪秒殺（one-cycling）機制，因此預設不啟用。感謝 Jukitsu 在原版程式碼中定位到此迴歸問題。",
+  "modernfix.option.mixin.perf.architectury_event_dispatch": "大幅降低基於 Architectury 構建的模組事件的執行開銷；如果模組包中有此類模組會每刻（tick）響應所有生物，開啟此項可顯著減少卡頓。如果某個依賴 Architectury 的模組不再響應其正常處理的事件，請嘗試停用此選項。",
+  "modernfix.option.mixin.perf.background_system_info": "透過在後臺僅收集一次用於崩潰報告的硬體資訊，加快遊戲與伺服器端的啟動速度。在部分系統上可節省一秒以上時間。如果啟動卡死或崩潰報告缺少硬體詳情，請嘗試停用此選項。",
+  "modernfix.option.mixin.perf.climate_column_cache": "在生態域生成期間，對溫度和植被等不隨高度變化的氣候數值改為每列僅計算一次，而不是在每個高度重複計算。生成的生態域與原版完全一致。",
+  "modernfix.option.mixin.perf.compact_entity_models": "透過在生物及其他實體模型之間共享相同部件來減少記憶體佔用。如果某個修改實體模型的模組導致其他實體外觀異常，請嘗試停用此選項。",
+  "modernfix.option.mixin.perf.faster_biome_lookups": "加快伺服器端的生態域查詢速度，從而減少生物生成、天氣系統及頻繁查詢生態域的模組造成的卡頓。如果已載入區域的生態域表現異常（例如生成了錯誤的生物或出現錯誤的天氣），請嘗試停用此選項。",
+  "modernfix.option.mixin.perf.faster_capabilities": "加快模組查詢其附加到物品、實體、方塊實體和世界上的特性與資料（「能力」系統，即 Capability）的速度。",
+  "modernfix.option.mixin.perf.faster_capabilities.bytecode_analysis": "透過提前分析哪些模組能夠響應對應請求，進一步加快 Capability（能力）查詢速度。如果其他模組的某項功能失效（例如揹包功能失靈，或管道與漏斗無法再訪問物品欄），請嘗試停用此選項。",
+  "modernfix.option.mixin.perf.faster_loot_loading": "加快進入世界或執行 /reload 時戰利品表的載入速度，在包含大量模組與資料包的大型模組包中效果尤為明顯。",
+  "modernfix.option.mixin.perf.flat_climate_search": "在世界生成期間，透過搜尋氣候引數樹的扁平化副本來加快生態域查詢速度。返回的生態域結果與原版完全一致。",
+  "modernfix.option.mixin.perf.ingredient_item_deduplication": "在包含大量配方的模組包中，透過共享相同的配方材料而非為每個配方單獨儲存一份副本來減少記憶體佔用。如果配方開始要求錯誤的物品或數量，請嘗試停用此選項。"
+}

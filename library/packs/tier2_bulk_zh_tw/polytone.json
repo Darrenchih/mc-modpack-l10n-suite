@@ -66,7 +66,7 @@
   "config.test_pack_beta.header": "測試包 Beta",
   "config.test_pack_beta.section.beta_misc": "Beta 雜項",
   "gui.polytone.color_pick": "選擇",
-  "gui.polytone.color_picker": "選色器",
+  "gui.polytone.color_picker": "顏色選擇器",
   "pack.polytone.needs_opengl": "需要 OpenGL %s，當前裝置為 %s",
   "pack.polytone.needs_opengl.confirm": "此資源包需要 OpenGL %s，但當前裝置僅支援 %s。部分效果將無法顯示。仍要載入嗎？",
   "pack.polytone.needs_opengl.confirm.vulkan": "此資源包需要 OpenGL %s，但遊戲當前正在 Vulkan 上執行。彩色光照等部分效果將無法顯示。仍要載入嗎？",
@@ -90,6 +90,7 @@
   "screen.polytone.pack_info.tooltip": "資源包資訊",
   "screen.polytone.support.discord": "Discord",
   "screen.polytone.support.discord.desc": "加入社群獲取幫助與更新",
+  "screen.polytone.support.kofi": "Ko-fi",
   "screen.polytone.support.kofi.desc": "透過一次性捐贈請我喝杯咖啡",
   "screen.polytone.support.patreon": "Patreon",
   "screen.polytone.support.patreon.desc": "成為按月支援者",
@@ -99,6 +100,9 @@
   "screen.polytone.support.tooltip": "支援 Polytone",
   "screen.polytone.support.wiki": "Wiki",
   "screen.polytone.support.wiki.desc": "文件、指南與格式參考",
+  "toast.polytone.early_load_fail": "Polytone 早期資源過載失敗",
+  "toast.polytone.lazy_load_fail": "Polytone 延遲資源過載失敗",
   "toast.polytone.lenient_load": "資源包已以寬鬆模式載入",
-  "toast.polytone.lenient_load_desc": "已忽略潛在錯誤"
+  "toast.polytone.lenient_load_desc": "已忽略潛在錯誤",
+  "toast.polytone.load_fail": "資源包存在錯誤。請檢查 logs/polytone.log"
 }

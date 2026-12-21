@@ -1,0 +1,13 @@
+{
+  "block.refinedstorage_rei_integration.controller.fully_charged": "已充滿電的控制器",
+  "gui.refinedstorage_rei_integration.grid.synchronizer": "REI",
+  "gui.refinedstorage_rei_integration.grid.synchronizer.help": "同步REI搜尋框文字。",
+  "gui.refinedstorage_rei_integration.grid.synchronizer.two_way": "REI雙向同步",
+  "gui.refinedstorage_rei_integration.grid.synchronizer.two_way.help": "搜尋框文字同步REI，REI同步搜尋框文字。",
+  "gui.refinedstorage_rei_integration.transfer.all_autocraftable": "所有均可自動合成",
+  "gui.refinedstorage_rei_integration.transfer.ctrl_click_to_autocraft": "CTRL點選以自動合成",
+  "gui.refinedstorage_rei_integration.transfer.missing": "缺失物品",
+  "gui.refinedstorage_rei_integration.transfer.missing_but_all_autocraftable": "缺失物品，所有物品可自動合成",
+  "gui.refinedstorage_rei_integration.transfer.missing_but_some_autocraftable": "缺失物品，部分物品可自動合成",
+  "gui.refinedstorage_rei_integration.transfer.some_autocraftable": "部分可自動合成"
+}

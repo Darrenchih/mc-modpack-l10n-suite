@@ -1,0 +1,14 @@
+{
+  "nbtac.options.field.default_quotation_mark": "預設引號",
+  "nbtac.options.field.default_quotation_mark.desc": "定義預設使用的引號型別。\nsingle - [']\ndouble - [\"]\n如果你使用的是1.21.4或更早版本，請注意此設定不適用於JSON文字元件。",
+  "nbtac.options.field.json_string_suggestion.desc": "定義JSON文字元件的簡單字串開頭補全建議。\nnone - 無\nrecommended - 在1.20.4及更新版本中與\"default_for_strings\"相同，在更早版本中與\"legacy_separated\"相同。\ndefault_for_strings - 使用「預設引號型別」設定中的引號型別。\nlegacy_separated - [' \"]\nlegacy_merged - ['\"] - 與legacy_separated類似，但沒有空格。\nlegacy_backslash - [\"\\\"]。",
+  "nbtac.options.field.json_string_suggestion.recommended": "推薦",
+  "nbtac.options.field.placing_of_irrelevant.desc": "指定不相關建議的放置位置。\n可選值：normal、at_the_bottom、hidden\n除\"normal\"以外的值都需要啟用自訂排序。",
+  "nbtac.options.field.unknown_item_components": "未知物品元件",
+  "nbtac.options.field.unknown_item_components.desc": "指定未知物品資料元件的預設相關性。\n這主要適用於模組元件。\n如果你在原版（僅安裝NBTac）中看到未知物品元件，請將其作為問題反饋。\nrelevant_by_default - 未知物品元件預設標記為相關。\nrelevant_within_namespace - 僅當未知物品元件的ID與物品ID處於同一名稱空間時，才標記為相關。\nirrelevant_by_default - 未知物品元件預設標記為不相關。",
+  "nbtac.options.field.unknown_item_components.irrelevant_by_default": "預設不相關",
+  "nbtac.options.field.unknown_item_components.relevant_by_default": "預設相關",
+  "nbtac.options.field.unknown_item_components.relevant_within_namespace": "名稱空間內相關",
+  "nbtac.options.field.update_on_cursor_movement": "游標移動時更新",
+  "nbtac.options.field.update_on_cursor_movement.desc": "在游標移動時更新補全建議。\n這適用於所有命令建議，而不僅限於NBT Autocomplete提供的建議。\n此設定會恢復Minecraft 26.1之前的行為，在更早版本中將其設為false不會產生任何變化。"
+}

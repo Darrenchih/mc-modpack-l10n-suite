@@ -1,0 +1,21 @@
+{
+  "block.linkingbooks.link_translator": "連線釋義樞紐",
+  "block.linkingbooks.linking_lectern": "連線講臺",
+  "block.linkingbooks.linking_portal": "連線之門",
+  "block.linkingbooks.marker_switch": "標記開關",
+  "block.linkingbooks.nara": "納拉金屬",
+  "fluid.linkingbooks.ink": "墨水",
+  "item.linkingbooks.blank_linking_book": "連線之書 - 空白",
+  "item.linkingbooks.ink_bucket": "墨水桶",
+  "item.linkingbooks.linking_panel": "連線記錄板",
+  "item.linkingbooks.written_linking_book": "連線之書 - 已記錄",
+  "itemGroup.linkingbooks": "連線之書",
+  "linkingbooks.configgui.linkingcost_levels.tooltip": "使用連線之書記錄位置需耗費的經驗值。可選擇以經驗點數計算。",
+  "linkingbooks.configgui.linkingcost_points.tooltip": "使用連線之書記錄位置需耗費的經驗值。可選擇以經驗等級計算。",
+  "linkingbooks.configgui.panel_chunk_load_radius.tooltip": "連線記錄板介面算繪預覽圖時載入的區塊半徑。",
+  "linkingbooks.configgui.panel_chunk_render_distance.tooltip": "連線記錄板介面預覽圖的最大算繪距離（以區塊計）。",
+  "linkingbooks.configgui.use_immersive_portals_for_linking_panels.tooltip": "若安裝了Immersive Portals（沉浸式傳送門）模組，換用之來算繪連線記錄板預覽圖。",
+  "linkingbooks.configgui.use_immersive_portals_for_linking_portals.tooltip": "若安裝了Immersive Portals（沉浸式傳送門）模組，換用之來算繪連線傳送門。",
+  "message.linkingbooks.insufficient_experience": "經驗值不足，無法建立連線。",
+  "message.linkingbooks.no_intraage_linking": "無法在同一維度內建立連線。"
+}

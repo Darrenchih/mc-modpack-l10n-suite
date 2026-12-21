@@ -1,0 +1,16 @@
+{
+  "hexcasted.entry.cbc": "戰爭之召",
+  "hexcasted.entry.cbc_basics": "戰爭即地獄",
+  "hexcasted.entry.cbc_spell": "分裂咒術",
+  "hexcasted.page.cbc": "炮兵聯合會徵召我為武器製造師。我雖然百般遲疑，最終還是接受了。$(br)$(br)咒術炮彈計劃的最終產物即是$(thing)咒術彈$()，它是蝕刻有兩個咒術的媒質灌注炮彈。$(thing)炮兵咒術$()會在炮彈發射後立即施放，自然有多快，此咒術的施放起始就有多快；$(thing)爆破師咒術$()會在炮彈爆炸時施放。$(br)$(br)我都做了些什麼⋯⋯",
+  "hexcasted.page.cbc_basics.shell_get_on_detonate": "此圖案會從$(thing)咒術彈$()中讀取$(thing)爆破師咒術$()。",
+  "hexcasted.page.cbc_basics.shell_get_on_tick": "此圖案會從$(thing)咒術彈$()中讀取$(thing)炮兵咒術$()。",
+  "hexcasted.page.cbc_basics.shell_set_on_detonate": "此圖案會向$(thing)咒術彈$()蝕刻$(thing)爆破師咒術$()，其會在炮彈爆炸時施放。$(br)$(br)實驗 11b：以某個「末日鎮」為目標。失敗，軌道計算失誤，擊中附近村莊。347 人失能。",
+  "hexcasted.page.cbc_basics.shell_set_on_tick": "此圖案會向$(thing)咒術彈$()蝕刻$(thing)炮兵咒術$()，其會在發射後以最快速度施放。$(br)$(br)實驗 10a：以某個潛水艇為目標。失敗，媒質耗盡，擊中民用遊輪。2 人傷亡。",
+  "hexcasted.page.cbc_spell.create_shell": "此圖案接受一定量媒質，並強迫自然製造一個$(thing)咒術彈$()。但願這些筆記不會落入壞人之手⋯⋯",
+  "hexcasting.action.hexcasted:create_shell": "製造炮彈",
+  "hexcasting.action.hexcasted:shell_get_on_detonate": "爆破師之純化",
+  "hexcasting.action.hexcasted:shell_get_on_tick": "炮兵之純化",
+  "hexcasting.action.hexcasted:shell_set_on_detonate": "爆破師之策略",
+  "hexcasting.action.hexcasted:shell_set_on_tick": "炮兵之策略"
+}

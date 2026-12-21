@@ -1,0 +1,16 @@
+{
+  "container.embersconstruct.kiln": "方鎂礬窯",
+  "embersconstruct.config.section.general": "通用設定",
+  "embersconstruct.config.showNewVersionMessage": "顯示新版本更新資訊",
+  "embersconstruct.outdated": "餘燼匠師已推出新版本 %1$s",
+  "embersconstruct.outdated.hover": "點選以開啟下載連結",
+  "gui.embersconstruct.stamptable.name": "沖模加工桌",
+  "gui.jei.category.kiln": "高溫加工",
+  "gui.jei.category.stamptable": "沖模加工桌",
+  "item.embersconstruct.stamp.name": "%1$s沖模",
+  "item.embersconstruct.stamp_raw.name": "未燒製的%1$s沖模",
+  "itemGroup.tabEmbersConstruct": "餘燼匠師",
+  "oredict.name.gem": "寶石",
+  "tile.embersconstruct.kiln.name": "方鎂礬窯",
+  "tile.embersconstruct.stamptable.name": "沖模加工桌"
+}

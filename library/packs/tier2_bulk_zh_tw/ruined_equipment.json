@@ -1,0 +1,21 @@
+{
+  "item.ruined_equipment.ruined_prefix": "殘損的",
+  "item.ruined_equipment.ruined_shield.banner": "具有旗幟圖案",
+  "item.ruined_equipment.ruined_upgrading": "賦能",
+  "itemGroup.ruined_equipment.ruined_items": "殘損裝備",
+  "text.autoconfig.ruined_equipment.option.empowermentSmithingItem": "鍛造檯殘存裝備賦能",
+  "text.autoconfig.ruined_equipment.option.empowermentSmithingItem.@Tooltip": "用以在鍛造檯中為殘損裝備「賦能」的物品。",
+  "text.autoconfig.ruined_equipment.option.enableAnvilRuinedRepair": "鐵砧殘損修復",
+  "text.autoconfig.ruined_equipment.option.enableAnvilRuinedRepair.@Tooltip": "若為「true」，則啟用鐵砧殘損修復功能。",
+  "text.autoconfig.ruined_equipment.option.enableCraftingGridRuinedRepair": "合成欄殘損修復",
+  "text.autoconfig.ruined_equipment.option.enableCraftingGridRuinedRepair.@Tooltip": "若為「true」，則啟用合成欄殘損修復功能。",
+  "text.autoconfig.ruined_equipment.option.enableCreativeInventoryTab": "顯示「殘損裝備」創造模式物品標籤",
+  "text.autoconfig.ruined_equipment.option.enableCreativeInventoryTab.@Tooltip": "若為「true」，則在創造物品欄中顯示「殘損裝備」標籤及其內容。",
+  "text.autoconfig.ruined_equipment.option.enableRuinedMendingRepair": "殘損裝備修補",
+  "text.autoconfig.ruined_equipment.option.enableRuinedMendingRepair.@Tooltip": "若為「true」，則帶有「修補」附魔的殘損裝備會被吸取的經驗球修復。",
+  "text.autoconfig.ruined_equipment.option.enableSetRuinedItemInHand": "殘損裝備移至主手",
+  "text.autoconfig.ruined_equipment.option.enableSetRuinedItemInHand.@Tooltip": "若為「true」，則裝備變為殘損狀態時將切換至主手中，而非移至物品欄。",
+  "text.autoconfig.ruined_equipment.option.enableSmithingRuinedEmpowered": "鐵砧殘損修復",
+  "text.autoconfig.ruined_equipment.option.enableSmithingRuinedEmpowered.@Tooltip": "若為「true」，則啟用鍛造檯殘存裝備「賦能」功能。",
+  "text.autoconfig.ruined_equipment.title": "殘損裝備設定"
+}

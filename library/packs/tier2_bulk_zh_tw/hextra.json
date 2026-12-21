@@ -1,0 +1,9 @@
+{
+  "categories.hextra.hextra": "Hextra",
+  "categories.hextra.hextra.desc": "greattext",
+  "categories.hextra.hextra.spells": "額外法術",
+  "categories.hextra.hextra.spells.desc": "新添的額外法術",
+  "hexcasting.action.hextra:hextra_conjurearrow": "構築箭",
+  "hextra.page.1": "終於可以發射出一支真正的箭了，不過它無法被拾取。",
+  "hextra.pattern.hextra_conjurearrow": "構築一支箭，不使用速度向量（預設向量為 (0, 0, 0)）。這支箭會在約 5 秒後消失。$(br)消耗大約 100 個$(l:items/amethyst)$(item)紫水晶粉/$。"
+}

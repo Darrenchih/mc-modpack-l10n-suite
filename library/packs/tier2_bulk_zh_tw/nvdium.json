@@ -1,0 +1,13 @@
+{
+  "modmenu.modmenu.descriptionTranslation.modmenu.nvidium": "替代Sodium的算繪引擎",
+  "nvidium.options.automatic_memory_limit.name": "自動限制顯示記憶體佔用",
+  "nvidium.options.automatic_memory_limit.tooltip": "根據系統可用的顯示記憶體量自動確定要設定的顯示記憶體限制",
+  "nvidium.options.enable_temporal_coherence.name": "啟用時間相干算繪",
+  "nvidium.options.enable_temporal_coherence.tooltip": "消除轉動視角時的影象偽影",
+  "nvidium.options.max_gpu_memory.name": "最大顯示記憶體大小",
+  "nvidium.options.max_gpu_memory.tooltip": "可使用的最大顯示記憶體，達到後將卸載已載入的區塊",
+  "nvidium.options.mb": "%s Mb",
+  "nvidium.options.pages.nvidium": "Nvidium設定",
+  "nvidium.options.region_keep_distance.name": "區塊算繪距離",
+  "nvidium.options.region_keep_distance.tooltip": "載入的距離"
+}

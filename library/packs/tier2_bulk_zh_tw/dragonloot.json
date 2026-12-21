@@ -34,5 +34,9 @@
   "text.autoconfig.dragonloot.option.dragon_item_base_damage": "龍物品基礎傷害",
   "text.autoconfig.dragonloot.option.dragon_item_durability_multiplier": "龍物品耐久度倍數",
   "text.autoconfig.dragonloot.option.scale_minimum_drop_amount": "龍鱗最低掉落數量",
-  "text.autoconfig.dragonloot.title": "龍戰利品設定"
+  "text.autoconfig.dragonloot.title": "龍戰利品設定",
+  "tooltip.dragonloot.armor.enderman_passive": "終界使者會無視你的注視",
+  "tooltip.dragonloot.armor.phantom_passive": "除非遭到攻擊，否則夜魅會避開你",
+  "tooltip.dragonloot.armor.piglin_passive": "豬布林會將此盔甲視為金質裝備",
+  "tooltip.dragonloot.armor.press_shift_key": "按住 %s 檢視盔甲加成"
 }

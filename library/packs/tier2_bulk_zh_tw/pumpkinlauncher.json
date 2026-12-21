@@ -1,0 +1,23 @@
+{
+  "enchantment.ammosaving": "節約",
+  "enchantment.blastshield": "抗自爆",
+  "enchantment.launching": "強化發射",
+  "enchantment.pumpkinlauncher.ammosaving.desc": "降低南瓜大炮彈藥被消耗的機率。",
+  "enchantment.pumpkinlauncher.blastshield.desc": "極大程度降低南瓜大炮彈藥爆炸對使用者的傷害。",
+  "enchantment.pumpkinlauncher.launching.desc": "增加南瓜大炮所發射的彈射物的初速度。",
+  "enchantment.pumpkinlauncher.reloadingspeed.desc": "降低南瓜大炮的冷卻時間。",
+  "enchantment.reloadingspeed": "速填",
+  "entity.pumpkinprojectile.name": "南瓜大炮彈射物",
+  "item.pumpkinammo.arrows": "箭矢：",
+  "item.pumpkinammo.bonemeal": "富肥",
+  "item.pumpkinammo.bounce": "彈跳力：",
+  "item.pumpkinammo.enderpearl": "傳送",
+  "item.pumpkinammo.extradamage": "彈片",
+  "item.pumpkinammo.isfiery": "燃燒",
+  "item.pumpkinammo.lingering": "滯留",
+  "item.pumpkinammo.name": "南瓜大炮彈藥",
+  "item.pumpkinammo.nogriefing": "抑爆",
+  "item.pumpkinammo.power": "爆炸威力：",
+  "item.pumpkinammo.spectral": "靈光：",
+  "item.pumpkinlauncher.name": "南瓜大炮"
+}

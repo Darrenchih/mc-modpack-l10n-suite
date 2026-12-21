@@ -1,0 +1,23 @@
+{
+  "block.belts.chute": "傳送帶物品溜槽",
+  "block.belts.chute.tooltip": "需附著容器方塊放置。傳送帶需連線至溜槽。",
+  "block.belts.chute.tooltip.1": "使用物品對其按下[右鍵]可設定篩選器。",
+  "block.belts.chute.tooltip.ftbfilters": "支援「FTB Filters」模組的智慧篩選器。",
+  "block.belts.conveyor_support": "傳送帶支架",
+  "block.belts.conveyor_support.tooltip": "用作傳送帶的導向架。",
+  "item.belts.belt": "傳送帶",
+  "item.belts.belt.tooltip.0": "可用此建立任意形狀和尺寸的傳送帶。會自動在起終點放置物品溜槽（不必持有溜槽）。",
+  "item.belts.belt.tooltip.1": "點選已放置的溜槽以將其設為起點或終點。點選傳送帶支架以加入可選的途經點。",
+  "item.belts.belt.tooltip.2": "未注視方塊時按下[Shift]+[右鍵]以重置設定。",
+  "item.belts.belt.tooltip.3": "可使用物品點選已放置的溜槽，以為其設定篩選器。",
+  "itemgroup.belts.items": "便捷傳送帶",
+  "message.belts.belt_created": "傳送帶已鋪設！",
+  "message.belts.chute_used": "溜槽被佔用！",
+  "message.belts.filter_reset": "物品篩選器已重置",
+  "message.belts.filter_set": "物品篩選器已設定",
+  "message.belts.midpoint_added": "途經點已儲存！",
+  "message.belts.midpoint_duplicate": "此途經點已被儲存過。",
+  "message.belts.reset": "傳送帶已重置！",
+  "message.belts.show_extra": "按住[Ctrl]檢視更多資訊。",
+  "message.belts.started": "起點已儲存！"
+}

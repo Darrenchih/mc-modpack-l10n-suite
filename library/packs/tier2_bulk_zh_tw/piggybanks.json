@@ -1,0 +1,13 @@
+{
+  "block.piggybanks.coal_pb": "煤炭儲存罐",
+  "block.piggybanks.diamond_pb": "鑽石儲存罐",
+  "block.piggybanks.emerald_pb": "綠寶石儲存罐",
+  "block.piggybanks.gold_pb": "金儲存罐",
+  "block.piggybanks.iron_pb": "鐵儲存罐",
+  "block.piggybanks.lapis_pb": "青金石儲存罐",
+  "block.piggybanks.netherite_pb": "獄髓儲存罐",
+  "block.piggybanks.redstone_pb": "紅石儲存罐",
+  "gui.piggybanks.balance": "存量：",
+  "gui.piggybanks.rate": "比率：",
+  "itemGroup.piggybanks": "小豬儲存罐"
+}

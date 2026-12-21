@@ -1,0 +1,21 @@
+{
+  "block.etched.album_jukebox": "專輯唱片機",
+  "block.etched.etching_table": "唱片蝕刻臺",
+  "container.etched.album_jukebox": "專輯唱片機",
+  "container.etched.etching_table": "唱片蝕刻臺",
+  "entity.minecraft.villager.bard": "吟遊詩人",
+  "entity.minecraft.villager.etched.bard": "吟遊詩人",
+  "item.etched.blank_music_disc": "空白唱片",
+  "item.etched.etched_music_disc": "刻制唱片",
+  "item.etched.etched_music_disc.sound_cloud": "SoundCloud提供",
+  "item.etched.jukebox_minecart": "唱片機礦車",
+  "item.etched.music_label": "音樂標籤",
+  "record.etched.downloadFail": "%s下載失敗",
+  "record.etched.downloadProgress": "正在下載(%s MB / %s MB)：%s",
+  "record.etched.loading": "%s載入中",
+  "screen.etched.etching_table.error.invalid_url": "不予蝕刻非法URL",
+  "screen.etched.etching_table.error.missing_disc": "需要空白唱片",
+  "screen.etched.etching_table.error.missing_label": "需要音樂標籤",
+  "sound_cloud.requesting": "請求SoundCloud中⋯⋯",
+  "subtitles.etched.ui.etching_table.take_result": "唱片蝕刻臺：使用"
+}

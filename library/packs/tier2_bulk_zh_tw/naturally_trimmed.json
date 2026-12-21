@@ -1,5 +1,6 @@
 {
   "naturally_trimmed.config.filtering.missingTextureFiltering.none": "無",
   "naturally_trimmed.config.general": "通用",
-  "naturally_trimmed.config.utils.openWiki": "打開維基百科"
+  "naturally_trimmed.config.utils.openFile": "開啟設定檔",
+  "naturally_trimmed.config.utils.openWiki": "開啟 Wiki"
 }

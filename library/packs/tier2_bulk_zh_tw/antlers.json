@@ -1,0 +1,21 @@
+{
+  "advancements.jerkeyadvance.descr": "留到以後⋯⋯",
+  "advancements.jerkeyadvance.title": "肉乾？",
+  "block.antlers.bloody_cow": "牛的屍體",
+  "block.antlers.bloody_fox": "狐狸的屍體",
+  "block.antlers.bloody_pig": "豬的屍體",
+  "block.antlers.sheep_corpse": "綿羊的屍體",
+  "effect.antlers.scarred": "傷痕累累",
+  "entity.antlers.wendigo": "溫迪戈",
+  "entity.antlers.wendigo_flute": "溫迪戈",
+  "entity.antlers.wendigomad": "溫迪戈",
+  "gamerule.wendigoSpawns": "溫迪戈生成",
+  "gamerule.wendigoSpawns.description": "允許敵對溫迪戈生成",
+  "item.antlers.jerkey": "肉乾",
+  "item.antlers.tomahawkitem": "印第安戰斧",
+  "item.antlers.wendigo_flute_spawn_egg": "溫迪戈生怪蛋",
+  "item.antlers.wendigo_spawn_egg": "溫迪戈生怪蛋",
+  "item.antlers.wendigomad_spawn_egg": "溫迪戈生怪蛋",
+  "subtitles.fly": "蒼蠅：嗡嗡",
+  "subtitles.wendigo_scream": "溫迪戈：尖叫"
+}

@@ -1,0 +1,10 @@
+{
+  "entity.theorcs.orc_boss": "獸人首領",
+  "entity.theorcs.orc_grunt": "獸人步兵",
+  "entity.theorcs.orc_ranger": "獸人遊俠",
+  "entity.theorcs.orc_shaman": "獸人薩滿",
+  "item.theorcs.orc_boss_spawn_egg": "獸人首領生怪蛋",
+  "item.theorcs.orc_grunt_spawn_egg": "獸人步兵生怪蛋",
+  "item.theorcs.orc_ranger_spawn_egg": "獸人遊俠生怪蛋",
+  "item.theorcs.orc_shaman_spawn_egg": "獸人薩滿生怪蛋"
+}

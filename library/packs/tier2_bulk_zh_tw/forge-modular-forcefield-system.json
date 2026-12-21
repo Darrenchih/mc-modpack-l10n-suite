@@ -1,0 +1,6 @@
+{
+  "commands.forge.tps.summary": "%s：平均tick時間：%d毫秒。平均TPS：%d",
+  "commands.forge.tracking.te.enabled": "已啟用時長為%d秒的方塊實體（Tile Entity）追蹤記錄。",
+  "commands.forge.usage": "使用 /forge <子命令>。子命令有 tps 與 track",
+  "commands.forge.usage.tracking": "使用 /forge track <型別> <持續時長>。可用的型別有 te ，持續時間必須小於60。"
+}

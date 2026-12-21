@@ -58,7 +58,8 @@
   "item.alloyed.steel_pickaxe": "鋼鎬",
   "item.alloyed.steel_shears": "鋼剪刀",
   "item.alloyed.steel_sheet": "鋼板",
-  "item.alloyed.steel_shovel": "鋼鍬",
+  "item.alloyed.steel_shovel": "鋼鏟",
   "item.alloyed.steel_sword": "鋼劍",
-  "itemGroup.alloyed.main_group": "機械動力：合金"
+  "itemGroup.alloyed.main_group": "機械動力：合金",
+  "itemGroup.main_group": "機械動力：合金"
 }

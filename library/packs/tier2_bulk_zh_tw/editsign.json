@@ -1,0 +1,11 @@
+{
+  "editsign.action.not_editable": "這個告示牌不可編輯",
+  "text.autoconfig.editsign.category.default": "常規",
+  "text.autoconfig.editsign.error.invalidItemResourceLocation": "提供了無效物品，必須擁有以下格式：'mod_id:item_id'",
+  "text.autoconfig.editsign.option.requiredItemId": "需要物品ID",
+  "text.autoconfig.editsign.option.requiredItemId.@Tooltip[0]": "使用者要編輯一個告示牌",
+  "text.autoconfig.editsign.option.requiredItemId.@Tooltip[1]": "需要手持的物品的ID。",
+  "text.autoconfig.editsign.option.requiredItemId.@Tooltip[2]": "如果沒有設定任何值的話",
+  "text.autoconfig.editsign.option.requiredItemId.@Tooltip[3]": "任何物品都是可以的。",
+  "text.autoconfig.editsign.title": "告示牌編輯設定"
+}

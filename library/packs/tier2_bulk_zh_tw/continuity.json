@@ -7,7 +7,7 @@
   "options.continuity.emissive_textures.tooltip": "啟用或停用方塊和物品模型的發光紋理.",
   "options.continuity.title": "Continuity 設定",
   "resourcePack.continuity.default.description": "玻璃、砂岩、書架",
-  "resourcePack.continuity.default.name": "預設連接紋理",
+  "resourcePack.continuity.default.name": "預設連線紋理",
   "resourcePack.continuity.glass_pane_culling_fix.description": "剔除玻璃板之間的相鄰面",
   "resourcePack.continuity.glass_pane_culling_fix.name": "玻璃板面剔除修復"
 }

@@ -1,0 +1,11 @@
+{
+  "block.portabletanks.advanced_portable_tank": "進階便攜儲罐",
+  "block.portabletanks.basic_portable_tank": "基礎便攜儲罐",
+  "block.portabletanks.expert_portable_tank": "專業便攜儲罐",
+  "block.portabletanks.ultimate_portable_tank": "終極便攜儲罐",
+  "itemGroup.portabletanks": "便攜儲罐",
+  "portabletanks.portable_tank.info.capacity": "容量：%d mB",
+  "portabletanks.portable_tank.info.output_off": "§7輸出：§6停用",
+  "portabletanks.portable_tank.info.output_on": "§7輸出：§6啟用",
+  "portabletanks.portable_tank.info.stored": "已儲存：%1$s %2$d / %3$d mB"
+}

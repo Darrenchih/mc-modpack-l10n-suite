@@ -1,0 +1,15 @@
+{
+  "config.entity_texture_features.optifine.prevent_base.title": "阻止覆蓋基礎紋理",
+  "config.entity_texture_features.optifine.prevent_base.tooltip": "若 optifine/etf 目錄中存在「基礎（base）」紋理的覆蓋檔案，此設定將阻止 ETF 載入它們。\n例如，optifine/random/entity/chicken.png 將不會作為原版紋理的覆蓋替換生效。\n開啟為 OptiFine 的預設行為。",
+  "config.entity_texture_features.property_explanation.biome_tag": "生態域標籤 \n選擇實體生成所在生態域必須擁有的生態域標籤\n示例：biomeTag.1=is_river magic_mod:magical_biomes\n§abiomeTag.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_above": "上方方塊 \n根據實體上方首個非空氣方塊（無論距離遠近）進行變化\n示例：blockAbove.1=oak_leaves\n§ablockAbove.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_above_solid": "上方固體方塊 \n根據實體上方首個非空氣固體方塊（無論距離遠近）進行變化，僅對找到的第一個固體方塊觸發。\n示例：blockAboveSolid.1=stone\n§ablockAboveSolid.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_below": "下方方塊 \n根據實體下方首個非空氣方塊（無論距離遠近）進行變化\n示例：blockBelow.1=oak_leaves\n§ablockBelow.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_below_solid": "下方固體方塊 \n根據實體下方首個非空氣固體方塊（無論距離遠近）進行變化，僅對找到的第一個固體方塊觸發。\n示例：blockBelowSolid.1=oak_leaves\n§ablockBelowSolid.<n>=<list>",
+  "config.entity_texture_features.property_explanation.mc_version": "Minecraft 版本 \n選擇必須匹配的 Minecraft 版本\n示例：minecraftVersion.1=1.18.2 1.17 1.20-1.99\n§aminecraftVersion.<n>=<list>",
+  "config.entity_texture_features.property_explanation.nbt_client": "用戶端 NBT \n選擇用戶端玩家是否必須擁有匹配的 NBT 資料值\n用法與 NBT 屬性完全相同，但針對用戶端玩家的 NBT\n§anbtClient.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+  "config.entity_texture_features.property_explanation.nbt_vehicle": "騎乘載具 NBT \n選擇生物所騎乘的實體是否必須擁有匹配的 NBT 資料值\n用法與 NBT 屬性完全相同，但針對被騎乘的實體；若不存在則為 false\n§anbtVehicle.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+  "config.entity_texture_features.property_explanation.temperature": "溫度 \n選擇實體生成位置必須滿足的溫度；該溫度由生態域設定與世界高度共同決定，例如若生態域存在降水且該位置溫度低於 0.15，則會降雪\n示例：temperature.1=0.2-0.15\n§atemperature.<n>=<list>",
+  "config.entity_texture_features.settings_button_loc.title": "設定按鈕位置",
+  "config.entity_texture_features.settings_button_loc.tooltip": "設定 ETF 設定按鈕在資源包選單中的顯示位置，\n或徹底停用該按鈕。"
+}

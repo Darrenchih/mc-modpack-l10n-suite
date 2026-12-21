@@ -1,0 +1,20 @@
+{
+  "alert.ars_oscura.no_lp": "你的靈魂過於虛弱⋯⋯",
+  "ars_nouveau.school.bloodmagic": "血魔法",
+  "ars_oscura.glyph_desc.glyph_sentient_harm": "一個高階法術，可使用收集到的惡魔意志提高傷害。",
+  "ars_oscura.glyph_name.glyph_sentient_harm": "感知傷害",
+  "effect.ars_oscura.serene": "寧靜",
+  "enchantment.ars_oscura.sunder": "斷斬",
+  "enchantment.ars_oscura.torrent": "渦流",
+  "enchantment.ars_oscura.zealous": "忠心",
+  "entity.ars_oscura.horsie": "馬",
+  "item.ars_oscura.apprentice_tome_of_blood": "學徒血之寶典",
+  "item.ars_oscura.archmage_tome_of_blood": "大法師血之寶典",
+  "item.ars_oscura.mint_tea": "薄荷茶",
+  "item.ars_oscura.novice_tome_of_blood": "初學者血之寶典",
+  "itemGroup.ars_oscura": "Ars Oscura",
+  "living_upgrade.ars_oscura.mana_bonus": "魔力調諧",
+  "name.ars_oscura.arcane_fusion": "奧術融注",
+  "tooltip.ars_oscura.sigil_empty": "未存有實體",
+  "tooltip.ars_oscura.sigil_with_entity": "存有實體：%s"
+}

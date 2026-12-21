@@ -1,0 +1,15 @@
+{
+  "block.createutilities.gearcube": "六面齒輪箱",
+  "block.createutilities.void_casing": "虛空機殼",
+  "block.createutilities.void_chest": "虛空箱子",
+  "block.createutilities.void_motor": "虛空馬達",
+  "block.createutilities.void_tank": "虛空流體儲罐",
+  "createutilities.logistics.owner": "所有者",
+  "createutilities.logistics.void.click_to_remove_owner": "點選放棄所有權",
+  "createutilities.logistics.void.click_to_set_owner": "點選將自己設為所有者",
+  "item.createutilities.graviton_tube": "引力子管",
+  "item.createutilities.polished_amethyst": "磨製紫水晶",
+  "item.createutilities.void_steel_ingot": "虛空合金錠",
+  "item.createutilities.void_steel_sheet": "虛空合金板",
+  "itemGroup.createutilities.base": "機械動力：更多工具"
+}

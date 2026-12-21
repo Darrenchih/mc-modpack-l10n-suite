@@ -1,0 +1,9 @@
+{
+  "block.refined_avaritia:extreme_pattern_encoder.name": "終極合成模板編碼器",
+  "block.refined_avaritia:extreme_pattern_encoder.tooltip": "僅用於無盡貪婪合成配方。",
+  "item.refined_avaritia:extreme_pattern.name": "終極合成模板",
+  "misc.refined_avaritia:avaritia": "無盡貪婪",
+  "misc.refined_avaritia:clear_tooltip": "清除",
+  "misc.refined_avaritia:create_pattern_tooltip": "建立",
+  "misc.refined_avaritia:oredict": "礦物詞典"
+}

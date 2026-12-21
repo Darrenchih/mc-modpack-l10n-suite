@@ -1,0 +1,21 @@
+{
+  "config.crossbow.allowBowEnchantments": "接受弓的魔咒",
+  "config.crossbow.allowBowEnchantments.tooltip": "弓的魔咒也可以應用於弩。§r注意：只有原版弓的魔咒（火矢、無限、力量、衝擊）才有內建支援。因此，一些模組提供的弓魔咒在需要相同處理方式時可能無法正常工作。",
+  "config.crossbow.replaceFireworkDispenseBehavior": "替換煙花發射行為",
+  "config.crossbow.replaceFireworkDispenseBehavior.tooltip": "應用快照19w36a改進的煙花發射器行為。",
+  "enchantment.crossbow.multishot": "分裂箭矢",
+  "enchantment.crossbow.multishot.desc": "向目標方向同時發射多支箭矢。",
+  "enchantment.crossbow.piercing": "穿透",
+  "enchantment.crossbow.piercing.desc": "使彈射物能夠穿透生物。",
+  "enchantment.crossbow.quick_charge": "快速上弦",
+  "enchantment.crossbow.quick_charge.desc": "提高弩的裝填速度。",
+  "item.crossbow.crossbow.name": "弩",
+  "itemGroup.crossbow.tab": "弩",
+  "mod.crossbow.credits": "\\n- jbredwards：建立者和維護者\\n- CleanroomMC：建立了TemplateDevEnv",
+  "mod.crossbow.description": "將來自村莊與掠奪更新的弩帶回低版本的模組！",
+  "subtitles.crossbow.item.crossbow.charge": "弩：蓄力",
+  "subtitles.crossbow.item.crossbow.hit": "箭：擊中",
+  "subtitles.crossbow.item.crossbow.load": "弩：裝填",
+  "subtitles.crossbow.item.crossbow.shoot": "弩：發射",
+  "tooltip.crossbow.crossbow.projectile": "彈射物：%s"
+}

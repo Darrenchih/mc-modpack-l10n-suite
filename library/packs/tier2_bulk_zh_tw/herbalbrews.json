@@ -167,7 +167,7 @@
   "tooltip.herbalbrews.damage_reduction": "穿戴時：使 %s 減少 %s",
   "tooltip.herbalbrews.description.jug_1": "你可以往大壺中裝入最多三種不同的§6[茶飲]§r。",
   "tooltip.herbalbrews.description.jug_2": "§e[右鍵點選]§r從大壺中飲用。你將獲得所有注入§6[茶飲]§r的§6[效果]§r。",
-  "tooltip.herbalbrews.description.title": "用量：",
+  "tooltip.herbalbrews.description.title": "用法：",
   "tooltip.herbalbrews.hat.damagereduction": "穿戴時：使 %s 減少 40%",
   "tooltip.herbalbrews.hat.damagetype": "[魔法傷害]",
   "tooltip.herbalbrews.jug_1": "此物品目前沒有實際用途。",

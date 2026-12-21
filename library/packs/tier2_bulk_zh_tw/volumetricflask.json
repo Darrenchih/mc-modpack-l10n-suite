@@ -1,0 +1,8 @@
+{
+  "item.volumetricflask.part_o_interface.name": "容量介面",
+  "item.volumetricflask.volumetric_flask.name": "量瓶",
+  "itemGroup.volumetricflask": "量瓶",
+  "tile.volumetricflask.buffer.name": "緩衝器",
+  "tile.volumetricflask.filler.name": "填充器",
+  "tile.volumetricflask.o_interface.name": "容量介面"
+}

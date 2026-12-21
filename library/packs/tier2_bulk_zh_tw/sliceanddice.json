@@ -13,5 +13,7 @@
   "sliceanddice.ponder.sprinkler/intro.text_1": "將噴灌器安裝於流體管線下方",
   "sliceanddice.ponder.sprinkler/uses.header": "噴灌型別",
   "sliceanddice.ponder.sprinkler/uses.text_1": "不同流體會對生物產生不同影響",
+  "sliceanddice.recipe.assembly.slicer": "使用切片機切割",
+  "sliceanddice.recipe.slicer": "切片",
   "sliceanddice.tooltip.rotationDirection": "旋轉方向"
 }

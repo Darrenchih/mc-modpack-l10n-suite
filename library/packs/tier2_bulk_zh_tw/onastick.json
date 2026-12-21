@@ -1,0 +1,11 @@
+{
+  "item.onastick.anvil_on_a_stick": "手持鐵砧",
+  "item.onastick.cartography_table_on_a_stick": "手持製圖檯",
+  "item.onastick.crafting_table_on_a_stick": "手持工作檯",
+  "item.onastick.grindstone_on_a_stick": "手持砂輪",
+  "item.onastick.loom_on_a_stick": "手持紡織機",
+  "item.onastick.smithing_table_on_a_stick": "手持鍛造檯",
+  "item.onastick.stonecutter_on_a_stick": "手持切石機",
+  "itemGroup.onastick.item_group": "便攜工具",
+  "mod.onastick.name": "便攜工具"
+}

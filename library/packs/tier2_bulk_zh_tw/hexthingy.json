@@ -1,0 +1,15 @@
+{
+  "hexcasting.action.hexthingy:allaycreation": "悅靈製造",
+  "hexcasting.action.hexthingy:smite": "懲戒",
+  "hexcasting.action.hexthingy:things/cleaneffect": "清除效果",
+  "hexcasting.action.hexthingy:things/pasteurpurification": "巴斯德之純化",
+  "hexcasting.mishap.notalive.single": "無法向非活體實體施放",
+  "hexthingy.entry.allaycreation": "悅靈製造",
+  "hexthingy.entry.patternthings": "HexThingy 圖案",
+  "hexthingy.entry.smite": "懲戒",
+  "hexthingy.entry.spellthings": "HexThingy 法術",
+  "hexthingy.page.allaycreation": "向惱鬼融注媒質，便可以創造悅靈。消耗大約 15 個$(l:items/amethyst)$(item)充能紫水晶/$。",
+  "hexthingy.page.smite": "對實體造成傷害。每造成 1 點 $(thing)HP/$ 的傷害消耗大約 1.5 個$(l:items/amethyst)$(item)紫水晶碎片/$。",
+  "hexthingy.page.things.cleaneffect": "接受一個實體，並移除其身上所有效果（不會移除無限持續時間的效果）。每效果每等級每秒持續時間消耗大約 1 個$(l:items/amethyst)$(item)紫水晶粉/$。",
+  "hexthingy.page.things.pasteurpurification": "接受一個實體，返回其生命值。"
+}

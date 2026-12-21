@@ -1,0 +1,18 @@
+{
+  "advancements.adventure.hidden_books.description": "獲得生物附魔書",
+  "advancements.adventure.hidden_books.title": "潛藏之書",
+  "enchantwithmob.config.enchantYourSelf": "自我附魔",
+  "enchantwithmob.config.enchantedBoss": "附魔Boss（更困難）",
+  "enchantwithmob.config.naturalSpawnEnchantedMob": "附魔生物自然生成",
+  "enchantwithmob.config.spawnEnchantedAnimal": "生成附魔動物",
+  "entity.enchantwithmob.enchanter": "附魔師",
+  "item.enchantwithmob.enchanter_spawn_egg": "附魔師生怪蛋",
+  "item.enchantwithmob.mob_enchant_book": "生物附魔書",
+  "item.enchantwithmob.mob_unenchant_book": "生物祛魔書",
+  "mobenchant.enchantwithmob.when_ehcnanted": "附魔時",
+  "subtitles.entity.enchanter.ambient": "附魔師：呢喃",
+  "subtitles.entity.enchanter.attack": "附魔師：攻擊",
+  "subtitles.entity.enchanter.death": "附魔師：死亡",
+  "subtitles.entity.enchanter.hurt": "附魔師：受傷",
+  "subtitles.entity.enchanter.spell": "附魔師：施咒"
+}

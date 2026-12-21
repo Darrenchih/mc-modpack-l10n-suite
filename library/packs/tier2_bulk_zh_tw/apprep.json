@@ -1,0 +1,20 @@
+{
+  "block.apprep.replication_connector": "ME複製器聯結器",
+  "block.apprep.sky_replica_block": "隕石複製物質塊",
+  "gui.apprep.creative_tab": "應用複製學",
+  "gui.apprep.matter": "物質",
+  "gui.apprep.matter_network_storage": "物質網路儲存",
+  "item.apprep.matter_cell_16k": "16k ME物質儲存元件",
+  "item.apprep.matter_cell_16m": "16M ME物質儲存元件",
+  "item.apprep.matter_cell_1k": "1k ME物質儲存元件",
+  "item.apprep.matter_cell_1m": "1M MEGA物質儲存元件",
+  "item.apprep.matter_cell_256k": "256k ME物質儲存元件",
+  "item.apprep.matter_cell_256m": "256M MEGA物質儲存元件",
+  "item.apprep.matter_cell_4k": "4k ME物質儲存元件",
+  "item.apprep.matter_cell_4m": "4M MEGA物質儲存元件",
+  "item.apprep.matter_cell_64k": "64k ME物質儲存元件",
+  "item.apprep.matter_cell_64m": "64M MEGA物質儲存元件",
+  "item.apprep.matter_cell_housing": "ME物質儲存元件外殼",
+  "item.apprep.mega_matter_cell_housing": "MEGA物質儲存元件外殼",
+  "item.apprep.sky_replica_ingot": "隕石複製物質錠"
+}

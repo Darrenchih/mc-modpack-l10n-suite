@@ -1,0 +1,11 @@
+{
+  "zenscroll.config.enabled": "啟用",
+  "zenscroll.config.modifierKey": "修飾鍵",
+  "zenscroll.config.reversed": "逆轉",
+  "zenscroll.jei.creativeOnly": "%s-創造模式下滾動以迴圈",
+  "zenscroll.jei.notBound": "未繫結ZenScroll修飾鍵",
+  "zenscroll.jei.scroll.title": "滾動",
+  "zenscroll.kick.uCheatin": "無效的滾動資料包，你在作弊？",
+  "zenscroll.options.modifier_key": "滾動修飾鍵",
+  "zenscroll.tooltip": "%s-滾動以迴圈"
+}

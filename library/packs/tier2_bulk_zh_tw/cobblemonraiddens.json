@@ -18,7 +18,7 @@
   "advancement.cobblemonraiddens.tier_four.description": "戰勝一次四星團體戰。",
   "advancement.cobblemonraiddens.tier_four.title": "團體戰老手",
   "advancement.cobblemonraiddens.tier_one.description": "戰勝一次一星團體戰。",
-  "advancement.cobblemonraiddens.tier_one.title": "踏出第一步",
+  "advancement.cobblemonraiddens.tier_one.title": "邁出第一步",
   "advancement.cobblemonraiddens.tier_seven.description": "戰勝一次七星團體戰。",
   "advancement.cobblemonraiddens.tier_seven.title": "最強之證",
   "advancement.cobblemonraiddens.tier_six.description": "戰勝一次六星團體戰。",
@@ -46,6 +46,7 @@
   "cobblemonraiddens.status.shield.apply": "能量開始在%1$s周圍聚集！",
   "cobblemonraiddens.status.shield.cure": "%1$s抵擋不住猛攻，架勢被打破了！",
   "config.jade.plugin_cobblemonraiddens.raid_crystal": "團體戰巢穴",
+  "dimension.cobblemonraiddens.raid_dimension": "???",
   "error.cobblemonraiddens.command_blacklist": "你無法在團體戰中使用該命令。",
   "error.cobblemonraiddens.dimension_exist": "你已在主持另一場團體戰。若此提示有誤，請使用 /crd refresh 或聯絡管理員。",
   "error.cobblemonraiddens.invalid_dimension": "無效的維度。",
@@ -180,5 +181,6 @@
   "text.autoconfig.cobblemonraiddens/client.option.show_legacy_beacon": "算繪舊版烽火台效果",
   "text.autoconfig.cobblemonraiddens/client.option.show_particles": "算繪團體戰水晶粒子效果",
   "text.autoconfig.cobblemonraiddens/client.title": "Cobblemon 團體戰巢穴設定",
+  "travelerstitles.cobblemonraiddens.raid_dimensions": "???",
   "xei.cobblemonraiddens.raid_shard": "揹包中攜帶此物品通關團體戰可緩慢積攢團體戰能量。當團體戰碎片充能完畢後，右鍵點選即可將其轉化為可放置於世界中的團體戰巢穴水晶。"
 }

@@ -1,0 +1,18 @@
+{
+  "filcabref.container.filing_cabinet.advanced": "文件櫃（進階）",
+  "filcabref.container.filing_cabinet.basic": "文件櫃",
+  "filcabref.misc.notif.capacity_upgrade.maxed": "文件櫃已達到最進階！",
+  "filcabref.misc.notif.capacity_upgrade.success": "容量升級已安裝。",
+  "filcabref.misc.tooltip.cabinet_info.item_use": "已使用容量：%d/%d (%s)",
+  "filcabref.misc.tooltip.cabinet_info.slot_use": "已使用欄位： %d/%d (%s)",
+  "filcabref.misc.tooltip.capacity_upgrade": "可提升文件櫃容量。",
+  "filcabref.misc.tooltip.filing_cabinet.advanced": "儲存不可堆疊物品。",
+  "filcabref.misc.tooltip.filing_cabinet.basic": "可以儲存同ID的方塊/物品。",
+  "filcabref.misc.tooltip.item_count": "（%d 已儲存）",
+  "item.filcabref:material0.name": "鐵鑲框",
+  "item.filcabref:material1.name": "金鑲框",
+  "item.filcabref:material2.name": "容量升級",
+  "itemGroup.filcabref": "文件櫃重置版",
+  "tile.filcabref:filing_cabinet0.name": "文件櫃",
+  "tile.filcabref:filing_cabinet1.name": "文件櫃（進階）"
+}

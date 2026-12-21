@@ -1,0 +1,5 @@
+{
+  "block.echochest.echo_chest": "迴響箱子",
+  "block.echochest.echo_chest.description": "收集周圍8格內的生物掉落物與經驗",
+  "container.echo_chest": "迴響箱子"
+}

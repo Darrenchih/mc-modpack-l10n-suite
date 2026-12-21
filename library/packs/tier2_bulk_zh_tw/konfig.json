@@ -1,6 +1,9 @@
 {
-  "konfig.config.konfig.konfig.debug.enabled": "啟用偵錯紀錄",
-  "konfig.config.konfig.konfig.debug.mode": "測試模式",
+  "konfig.config.konfig.konfig.debug.enabled": "啟用除錯日誌",
+  "konfig.config.konfig.konfig.debug.mode": "除錯模式",
+  "konfig.screen.color.blue": "藍：%s",
+  "konfig.screen.color.green": "綠：%s",
+  "konfig.screen.color.red": "紅：%s",
   "konfig.screen.done": "完成",
   "konfig.screen.list.add": "新增",
   "konfig.screen.list.count": "%sç‰©å「�",

@@ -1,0 +1,12 @@
+{
+  "item.makersmark.stamp": "製造師印章",
+  "item.makersmark.stamp_blank": "空白的製造師印章",
+  "item.stamp.expanded_tooltip": "另一隻手持有裝備時，使用此印章以更改其提示文字。",
+  "item.stamp.primary": "主色",
+  "item.stamp.secondary": "輔色",
+  "item.stamp.tooltip_expand": "§7[§8Shift§7] §8+",
+  "item.stamp.tooltip_expanded": "§8[§fShift§8] §f+",
+  "itemGroup.makersmark": "Maker's Mark",
+  "makersmark.toggle": "按鈕：撥動",
+  "makersmark.tooltip.made_by": "由%s製作於%s"
+}

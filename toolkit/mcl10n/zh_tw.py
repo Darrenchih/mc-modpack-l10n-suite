@@ -24,7 +24,7 @@ SHIELD_RE = re.compile(
     r"|(?<!\d)%(?:\d+\$)?[-+#0,]*\d*(?:\.\d+)?[sdifoxXegGaAbhHcCn%]"
     r"|\$?\{[A-Za-z0-9_.\-:]+\}"
     r"|<\/?[a-zA-Z][a-zA-Z0-9_:#\- ]*>"
-    r"|https?://\S+"
+    r"|https?://[A-Za-z0-9\-._~:/?#\[\]@!$&'()*+,;=%]+"
     r"|[&§][0-9a-fk-orxyz])",
     re.IGNORECASE,
 )
@@ -323,8 +323,13 @@ class TaiwanTraditionalConverter:
         except Exception:
             self._cc = None
 
-        if overrides_path and os.path.isfile(overrides_path):
-            self.load_overrides(overrides_path)
+        if overrides_path:
+            if os.path.isdir(overrides_path):
+                cand = os.path.join(overrides_path, "glossaries", "zh_tw_taiwan_mc_overrides.json")
+                if os.path.isfile(cand):
+                    overrides_path = cand
+            if os.path.isfile(overrides_path):
+                self.load_overrides(overrides_path)
 
     def load_overrides(self, path: str) -> None:
         with open(path, "r", encoding="utf-8") as f:
@@ -379,13 +384,15 @@ class TaiwanTraditionalConverter:
 
         return converted
 
-    def convert_with_en(self, en_us: str, zh_cn: str) -> str:
-        """en_us-guided Taiwan localization: uses English source context to disambiguate Minecraft/mod terms
-        (e.g. Chest -> 儲物箱 vs Chestplate -> 胸甲, Texture Pack -> 材質包 vs Resource Pack -> 資源包,
-        Silk Touch -> 絲綢之觸, Block -> 方塊) on top of official Taiwan MC lexicon + OpenCC s2twp."""
+    def convert_with_en(self, en_us: str, zh_cn: str, key: str = "") -> str:
+        """en_us- and key-guided Taiwan localization: uses English source and key suffix context
+        to disambiguate Minecraft/mod terms (e.g. Chest -> 儲物箱 vs Chestplate -> 胸甲,
+        Slab -> 半磚, Stairs -> 階梯, Shovel -> 鏟, Silk Touch -> 絲綢之觸) on top of official
+        Taiwan MC lexicon + OpenCC s2twp."""
         if not isinstance(zh_cn, str) or not zh_cn:
             return zh_cn
         en_low = (en_us or "").lower()
+        key_low = (key or "").lower()
         pre_cn = zh_cn
 
         # Context-aware disambiguation BEFORE phrase & OpenCC pass
@@ -394,13 +401,15 @@ class TaiwanTraditionalConverter:
         if ("chest" in en_low and "chestplate" not in en_low and "mimic" not in en_low
                 and "treasure" not in en_low and "箱子" in pre_cn):
             pre_cn = pre_cn.replace("箱子", "儲物箱")
-        if "slab" in en_low and "台阶" in pre_cn:
+        if ("slab" in en_low or "_slab" in key_low or ".slab" in key_low) and "台阶" in pre_cn:
             pre_cn = pre_cn.replace("台阶", "半磚")
-        if "stairs" in en_low:
+        if "stairs" in en_low or "_stairs" in key_low or ".stairs" in key_low:
             if "台阶" in pre_cn:
                 pre_cn = pre_cn.replace("台阶", "階梯")
             if "楼梯" in pre_cn:
                 pre_cn = pre_cn.replace("楼梯", "階梯")
+        if ("shovel" in en_low or "spade" in en_low or "_shovel" in key_low or ".shovel" in key_low) and "锹" in pre_cn:
+            pre_cn = pre_cn.replace("锹", "鏟")
         if "silk touch" in en_low and "精准采集" in pre_cn:
             pre_cn = pre_cn.replace("精准采集", "絲綢之觸")
         if "ender chest" in en_low and "末影箱" in pre_cn:
@@ -424,25 +433,22 @@ class TaiwanTraditionalConverter:
         return {k: self.convert(v) if isinstance(v, str) else v for k, v in mapping.items()}
 
     def convert_json_bytes(self, raw: bytes) -> bytes:
-        """Convert a Patchouli/book JSON file's string values to zh_tw while keeping all keys & IDs untouched."""
+        """Convert a Patchouli/book/override JSON file's Chinese string values to zh_tw while keeping all keys & IDs untouched."""
         try:
             obj = json.loads(raw.decode("utf-8-sig", errors="replace"))
         except Exception:
             return raw
 
-        TEXT_KEYS = {"name", "title", "subtitle", "text", "landing_text", "header", "description", "link_text"}
+        _id_re = re.compile(r"^[a-z0-9_.-]+:[a-z0-9_./-]+$")
+        _cjk_re = re.compile(r"[\u4e00-\u9fff]")
 
         def _walk(node: Any) -> Any:
             if isinstance(node, dict):
-                out = {}
-                for k, v in node.items():
-                    if k in TEXT_KEYS and isinstance(v, str) and not re.match(r"^[a-z0-9_.-]+:[a-z0-9_./-]+$", v.strip()):
-                        out[k] = self.convert(v)
-                    else:
-                        out[k] = _walk(v)
-                return out
+                return {k: _walk(v) for k, v in node.items()}
             if isinstance(node, list):
                 return [_walk(x) for x in node]
+            if isinstance(node, str) and _cjk_re.search(node) and not _id_re.match(node.strip()):
+                return self.convert(node)
             return node
 
         return json.dumps(_walk(obj), ensure_ascii=False, indent=2).encode("utf-8")

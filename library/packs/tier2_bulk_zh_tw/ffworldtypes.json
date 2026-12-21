@@ -1,0 +1,12 @@
+{
+  "biome.ffworldtypes.cold_river": "冷河",
+  "biome.ffworldtypes.frozen_forest": "冰封森林",
+  "biome.ffworldtypes.frozen_valley": "冰封峽谷",
+  "biome.ffworldtypes.geothermal_valley": "地熱峽谷",
+  "biome.ffworldtypes.glacier": "冰川",
+  "biome.ffworldtypes.icy_caves": "結冰洞穴",
+  "biome.ffworldtypes.mountain_springs": "山地溫泉",
+  "biome.ffworldtypes.snowy_old_growth_pine_taiga": "積雪的原始松木針葉林",
+  "biome.ffworldtypes.snowy_old_growth_spruce_taiga": "積雪的原始杉木針葉林",
+  "generator.ffworldtypes.snowlands": "雪域"
+}

@@ -1,0 +1,21 @@
+{
+  "item.coal_plant_seed.name": "煤炭礦石種子",
+  "item.coal_shard_seed.name": "煤礦植物種子",
+  "item.diamond_plant_seed.name": "鑽石礦石種子",
+  "item.diamond_shard.name": "鑽石碎片",
+  "item.diamond_shard_seed.name": "鑽石礦植物種子",
+  "item.emerald_plant_seed.name": "綠寶石礦石種子",
+  "item.emerald_shard.name": "綠寶石碎片",
+  "item.emerald_shard_seed.name": "綠寶石礦植物種子",
+  "item.gold_plant_seed.name": "金礦石種子",
+  "item.gold_shard_seed.name": "金礦植物種子",
+  "item.iron_plant_seed.name": "鐵礦石種子",
+  "item.iron_shard_seed.name": "鐵礦植物種子",
+  "item.lapis_plant_seed.name": "青金石礦石種子",
+  "item.lapis_shard_seed.name": "青金石礦物植物種子",
+  "item.poor_diamond.name": "劣質鑽石",
+  "item.redstone_plant_seed.name": "紅石礦石種子",
+  "item.redstone_shard_seed.name": "紅石礦物植物種子",
+  "itemGroup.orefarmtab": "礦石農場",
+  "tile.poor_diamond_ore.name": "劣質鑽石礦石"
+}

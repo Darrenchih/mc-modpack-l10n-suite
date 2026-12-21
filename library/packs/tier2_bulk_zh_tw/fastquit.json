@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.fastquit.category.compat": "模組相容性",
+  "text.autoconfig.fastquit.category.default": "常規",
+  "text.autoconfig.fastquit.category.performance": "效能",
+  "text.autoconfig.fastquit.option.allowMultipleServers": "允許同時執行多個世界",
+  "text.autoconfig.fastquit.option.allowMultipleServers.@Tooltip": "啟用此選項後，你可以在舊世界仍在儲存時加入新世界。\n這在原版 Minecraft 中是安全的，但部分模組在同時執行兩個伺服器端時可能會出現問題。",
+  "text.autoconfig.fastquit.option.backgroundPriority": "後臺執行緒優先順序",
+  "text.autoconfig.fastquit.option.backgroundPriority.@Tooltip": "設定後臺儲存世界時伺服器端執行緒的優先順序。\n降低優先順序可提升儲存期間的用戶端效能，但總體儲存時間會變長。",
+  "text.autoconfig.fastquit.option.renderSavingScreen": "算繪「正在儲存世界」介面",
+  "text.autoconfig.fastquit.option.renderSavingScreen.@Tooltip": "在高算繪距離下游玩時，退出世界仍需一定時間，因為必須清理用戶端的區塊儲存。\n啟用此設定將會算繪「正在儲存世界」介面。",
+  "text.autoconfig.fastquit.option.showSavingTime": "顯示儲存耗時",
+  "text.autoconfig.fastquit.option.showSavingTime.@Tooltip": "決定是否在提示彈窗和世界清單中顯示儲存世界所花費的時間。",
+  "text.autoconfig.fastquit.option.showToasts": "顯示提示彈窗",
+  "text.autoconfig.fastquit.option.showToasts.@Tooltip": "決定世界儲存完成時是否顯示提示彈窗。",
+  "text.autoconfig.fastquit.title": "FastQuit"
+}

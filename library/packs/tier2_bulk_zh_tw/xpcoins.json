@@ -1,0 +1,19 @@
+{
+  "entity.xpcoins.gamebot": "遊戲機器人",
+  "item.xpcoins.card_draw": "撲克比大小",
+  "item.xpcoins.coin_press": "鑄幣模具",
+  "item.xpcoins.copper_coin": "銅幣",
+  "item.xpcoins.double_or_nothing": "血賺血虧",
+  "item.xpcoins.fortune_cookie": "籤語餅",
+  "item.xpcoins.gamebot_spawn_egg": "遊戲機器人生怪蛋",
+  "item.xpcoins.golden_coin": "金幣",
+  "item.xpcoins.high_low_cards": "撲克猜大小",
+  "item.xpcoins.high_low_dice": "骰子猜大小",
+  "item.xpcoins.lucky_dice": "幸運骰子",
+  "item.xpcoins.one_hundred": "百分贏大獎",
+  "item.xpcoins.platinum_coin": "鉑幣",
+  "item.xpcoins.silver_coin": "銀幣",
+  "item.xpcoins.twenty_one_or_nine": "21 或 9",
+  "item.xpcoins.uncured_coin_press": "未燒製的鑄幣模具",
+  "itemGroup.xpcoinsTAB": "經驗幣與小遊戲"
+}

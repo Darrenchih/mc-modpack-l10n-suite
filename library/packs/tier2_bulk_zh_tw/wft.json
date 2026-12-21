@@ -1,0 +1,6 @@
+{
+  "item.wft:wft.name": "無線流體終端",
+  "item.wft:wft_creative.name": "創造模式無線流體終端",
+  "jei.wft.desc": "無線版流體終端。需要透過安全終端連結到 ME 網路。可以在控制中設定按鍵綁定以開啟 GUI。",
+  "key.open_wft.desc": "開啟無線流體終端"
+}

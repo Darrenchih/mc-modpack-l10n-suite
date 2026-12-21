@@ -1,0 +1,12 @@
+{
+  "entity.realmrpg_wyrms.ender_wyrm": "終界飛龍",
+  "entity.realmrpg_wyrms.red_wyrm": "紅色飛龍",
+  "item.realmrpg_wyrms.ender_wyrm_fireball": "終界飛龍火球",
+  "item.realmrpg_wyrms.ender_wyrm_spawn_egg": "終界飛龍生怪蛋",
+  "item.realmrpg_wyrms.red_wyrm_spawn_egg": "紅色飛龍生怪蛋",
+  "item.realmrpg_wyrms.wyrm_fireball": "飛龍火球",
+  "itemGroup.tabrealm_rpg_wyrms_tab": "Realm RPG: Dragon Wyrms",
+  "subtitles.wyrm_ambient": "飛龍：低吼",
+  "subtitles.wyrm_death": "飛龍：死亡",
+  "subtitles.wyrm_hurt": "飛龍：受傷"
+}

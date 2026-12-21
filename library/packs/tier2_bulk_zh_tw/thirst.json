@@ -1,0 +1,17 @@
+{
+  "block.create.sand_filter": "砂濾器",
+  "death.attack.dehydrate": "%1$s死於脫水",
+  "death.attack.dehydrate.player": "%1$s在與%2$s戰鬥時死於脫水",
+  "item.thirst.clay_bowl": "黏土碗",
+  "item.thirst.terracotta_bowl": "陶土碗",
+  "item.thirst.terracotta_water_bowl": "陶土水碗",
+  "item.thirst.wooden_water_bowl": "木質水碗",
+  "itemGroup.thirst": "口渴",
+  "thirst.container.kettle.has_many_water": "裝有%1$s杯%2$s水",
+  "thirst.container.kettle.has_single_water": "裝有1杯%s水",
+  "thirst.container.kettle.no_water": "未裝水",
+  "thirst.purity.acceptable": "能接受的",
+  "thirst.purity.dirty": "髒",
+  "thirst.purity.purified": "純淨",
+  "thirst.purity.slightly_dirty": "有點髒的"
+}

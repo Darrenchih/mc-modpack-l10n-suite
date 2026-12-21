@@ -1,0 +1,8 @@
+{
+  "enchantment.natural_absorption.absorb": "吸收",
+  "item.absorption_book.name": "傷害吸收之書",
+  "item.absorption_book.tooltip.canuse": "右鍵單擊使用",
+  "item.absorption_book.tooltip.cost": "需要花費：%d等級經驗",
+  "item.absorption_book.tooltip.gain": "使用時：",
+  "item.absorption_book.tooltip.info": "當前吸收：%s"
+}

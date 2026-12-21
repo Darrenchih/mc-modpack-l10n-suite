@@ -1,3 +1,6 @@
 {
+  "midnightconfig.color_chooser.brightness": "亮度：%s",
+  "midnightconfig.color_chooser.hue": "色相：%s",
+  "midnightconfig.color_chooser.saturation": "飽和度：%s",
   "midnightlib.wiki": "Wiki"
 }

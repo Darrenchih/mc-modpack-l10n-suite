@@ -1,0 +1,11 @@
+{
+  "block.ls_spooky_music.block_trader_spooky_music": "驚悚音樂方塊",
+  "entity.minecraft.villager.ls_spooky_music.spooky_music_trader": "驚悚音樂商人",
+  "gui.ls_spooky_music.screen_album_kurzel_covenant.label_jed_kurzel_alien_covenant": "Jed Kurzel - 異形：契約",
+  "item.ls_spooky_music.album_kurzel_covenant": "Jed Kurzel - 異形：契約",
+  "item.ls_spooky_music.disc_eleven_fixed": "音樂唱片",
+  "item.ls_spooky_music.disc_eleven_fixed.desc": "Jed Kurzel - 異形：契約（修復版）",
+  "painting.ls_spooky_music.painting_alien.author": "Taknax",
+  "painting.ls_spooky_music.painting_alien.title": "異形",
+  "subtitles.eleven_fixed": "Jed Kuzel - 異形：契約"
+}

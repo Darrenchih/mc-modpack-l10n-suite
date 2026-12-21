@@ -1,0 +1,23 @@
+{
+  "Hops.name": "啤酒花",
+  "fluid.fluid_booze_hopale_extended": "麥芽酒",
+  "fluid.fluid_booze_hopale_hyperextended": "麥芽酒",
+  "fluid.fluid_booze_hopale_intoxicated": "麥芽酒",
+  "fluid.fluid_booze_hopale_lager": "麥芽酒",
+  "fluid.fluid_booze_hopale_normal": "麥芽酒",
+  "fluid.fluid_booze_hopale_poisoned": "麥芽酒",
+  "fluid.fluid_booze_hopale_potent": "麥芽酒",
+  "fluid.fluid_booze_hopale_unhopped": "麥芽酒",
+  "fluid.fluid_booze_hopale_young": "麥芽酒",
+  "fluid.fluid_booze_lager_extended": "拉格啤酒",
+  "fluid.fluid_booze_lager_hyperextended": "拉格啤酒",
+  "fluid.fluid_booze_lager_intoxicated": "拉格啤酒",
+  "fluid.fluid_booze_lager_normal": "拉格啤酒",
+  "fluid.fluid_booze_lager_poisoned": "拉格啤酒",
+  "fluid.fluid_booze_lager_potent": "拉格啤酒",
+  "fluid.fluid_booze_lager_young": "拉格啤酒",
+  "item.hop_seeds.name": "啤酒花種子",
+  "item.hops.name": "啤酒花",
+  "tile.hops_bush.name": "啤酒花",
+  "tile.hops_vine": "啤酒花"
+}

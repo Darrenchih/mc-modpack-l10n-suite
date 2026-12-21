@@ -1,0 +1,22 @@
+{
+  "block.hamsters.hamster_wheel": "倉鼠跑輪",
+  "block.hamsters.tunnel": "倉鼠隧道",
+  "entity.hamsters.hamster": "倉鼠",
+  "hamsters.subtitles.hamster.ambient": "倉鼠：吱吱叫",
+  "hamsters.subtitles.hamster.beg": "倉鼠：乞求",
+  "hamsters.subtitles.hamster.death": "倉鼠：死亡",
+  "hamsters.subtitles.hamster.hurt": "倉鼠：受傷",
+  "item.hamsters.hamster": "倉鼠",
+  "item.hamsters.hamster_spawn_egg": "倉鼠生怪蛋",
+  "item.hamsters.hamsters": "倉鼠",
+  "itemGroup.hamsters.tab": "萌萌倉鼠",
+  "tooltip.hamsters.baby": "幼年",
+  "tooltip.hamsters.black": "黑色",
+  "tooltip.hamsters.black_white": "黑白相間",
+  "tooltip.hamsters.brown": "棕色",
+  "tooltip.hamsters.grey_white": "灰白色",
+  "tooltip.hamsters.orange": "橙色",
+  "tooltip.hamsters.peaches_and_cream": "白桃奶油色",
+  "tooltip.hamsters.tamed": "已馴服",
+  "tooltip.hamsters.white": "白色"
+}

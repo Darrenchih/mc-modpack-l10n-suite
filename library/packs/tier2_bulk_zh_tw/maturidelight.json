@@ -1,0 +1,21 @@
+{
+  "advancements.maturidelight.extra_topping.description": "將醬油淋在章魚燒或什錦燒上",
+  "advancements.maturidelight.extra_topping.title": "新增蘸料",
+  "advancements.maturidelight.making_food.description": "用鐵板和章魚燒盤做些什麼",
+  "advancements.maturidelight.making_food.title": "製作美食",
+  "advancements.maturidelight.root.description": "來一起了解祭典上的食物吧！",
+  "advancements.maturidelight.root.title": "祭典樂事",
+  "advancements.maturidelight.you_got_poison_me.description": "吃下由有毒花朵製成的食物",
+  "advancements.maturidelight.you_got_poison_me.title": "也算是中大獎了⋯⋯",
+  "block.maturidelight.plate": "鐵板",
+  "block.maturidelight.takoyaki_maker": "章魚燒盤",
+  "item.maturidelight.dough_raw": "生麵糰",
+  "item.maturidelight.okonomiyaki": "什錦燒",
+  "item.maturidelight.okonomiyaki_raw": "生什錦燒",
+  "item.maturidelight.okonomiyaki_soysauce": "淋有醬油的什錦燒",
+  "item.maturidelight.suspicious_item": "這個章魚燒裡貌似加了什麼東西⋯⋯",
+  "item.maturidelight.takoyaki": "章魚燒",
+  "item.maturidelight.takoyaki_raw": "生章魚燒",
+  "item.maturidelight.takoyaki_soysauce": "淋有醬油的章魚燒",
+  "itemGroup.maturidelight": "祭典樂事"
+}

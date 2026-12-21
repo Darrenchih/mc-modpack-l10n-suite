@@ -1,0 +1,8 @@
+{
+  "block.totemmod.tooltip_1": "一個完整建造的圖騰",
+  "block.totemmod.tooltip_2": "會給你搶奪的效果，",
+  "block.totemmod.tooltip_3": "但是也會強化附近的怪物。",
+  "block.totemmod.totem_base": "圖騰柱腳",
+  "block.totemmod.totem_top": "凋零骷髏圖騰",
+  "effect.totemmod.looting": "搶奪"
+}

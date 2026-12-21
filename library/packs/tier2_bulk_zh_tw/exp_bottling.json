@@ -1,0 +1,6 @@
+{
+  "block.exp_bottling.exp_bottling_machine": "經驗裝瓶機",
+  "container.exp_bottling.exp_bottling_machine": "經驗裝瓶機",
+  "item.exp_bottling.bottled_exp": "瓶裝經驗",
+  "item.exp_bottling.bottled_exp.tooltip.0": "經驗值: %,d"
+}

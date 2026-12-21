@@ -1,0 +1,9 @@
+{
+  "container.fuel_crafter": "燃料合成器",
+  "container.tiny_compactor": "小組裝機",
+  "itemGroup.nuclear_helper": "核電助手",
+  "tile.fuel_crafter.name": "燃料合成器",
+  "tile.tiny_compactor.name": "小組裝機",
+  "tooltip.fuel_crafter": "將核原料合成為核燃料。",
+  "tooltip.tiny_compactor": "將小撮核原料合成為普通的核原料。"
+}

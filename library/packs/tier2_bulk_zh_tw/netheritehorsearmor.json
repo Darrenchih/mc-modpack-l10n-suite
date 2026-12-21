@@ -1,0 +1,14 @@
+{
+  "advancements.husbandry.netheritehorsearmor.obtain_enderite_horse_armor.description": "獲得一件終界合金馬鎧",
+  "advancements.husbandry.netheritehorsearmor.obtain_enderite_horse_armor.title": "確實是真愛！！",
+  "advancements.husbandry.netheritehorsearmor.obtain_netherite_horse_armor.description": "獲得一件獄髓馬鎧",
+  "advancements.husbandry.netheritehorsearmor.obtain_netherite_horse_armor.title": "是真愛！",
+  "item.netheritehorsearmor.chain_horse_armor": "鎖鏈馬鎧",
+  "item.netheritehorsearmor.copper_horse_armor": "銅馬鎧",
+  "item.netheritehorsearmor.emerald_horse_armor": "綠寶石馬鎧",
+  "item.netheritehorsearmor.enderite_horse_armor": "終界合金馬鎧",
+  "item.netheritehorsearmor.gilded_enderite_horse_armor": "鍍金終界合金馬鎧",
+  "item.netheritehorsearmor.gilded_netherite_horse_armor": "鍍金獄髓馬鎧",
+  "item.netheritehorsearmor.netherite_horse_armor": "獄髓馬鎧",
+  "tooltip.netheritehorsearmor.protection": "馬匹保護"
+}

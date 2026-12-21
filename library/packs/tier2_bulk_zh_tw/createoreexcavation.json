@@ -89,7 +89,7 @@
   "itemGroup.createoreexcavation": "機械動力：礦石開掘",
   "itemGroup.createoreexcavation.create_ore_excavation": "機械動力：礦石開掘",
   "jei.coe.recipe.drilling": "礦物開採",
-  "jei.coe.recipe.extracting": "液體提取器",
+  "jei.coe.recipe.extracting": "流體開採",
   "jei.coe.recipe.veins": "礦脈",
   "jm.coe.veinsOverlayToggle": "機械動力：礦石開掘-礦脈疊加層",
   "ore.coe.hardenedDiamond": "硬化鑽石",
@@ -106,7 +106,7 @@
   "tooltip.coe.finiteVeins": "礦脈尺寸限制：%s-%s",
   "tooltip.coe.infiniteVeins": "目標礦脈的儲量是無限的",
   "tooltip.coe.page": "%s/%s頁",
-  "tooltip.coe.processTime": "刻數：%s",
+  "tooltip.coe.processTime": "花費%s刻",
   "tooltip.coe.variableImpact": "該倍率是變化的",
   "tooltip.coe.vein_finder.filtered": "使用圖鑑篩選的探礦杖",
   "upgrade.createoreexcavation.vein_finder.adjective": "礦脈勘測器"

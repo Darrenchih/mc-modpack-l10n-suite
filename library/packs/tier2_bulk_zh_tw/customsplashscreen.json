@@ -25,7 +25,7 @@
   "customsplashscreen.midnightconfig.enum.ProgressBarMode.Linear": "線性",
   "customsplashscreen.midnightconfig.enum.ProgressBarMode.Slide": "滑動",
   "customsplashscreen.midnightconfig.enum.ProgressBarMode.Stretch": "自適應",
-  "customsplashscreen.midnightconfig.enum.ProgressBarType.BossBar": "老闆酒吧",
+  "customsplashscreen.midnightconfig.enum.ProgressBarType.BossBar": "Boss形血條",
   "customsplashscreen.midnightconfig.enum.ProgressBarType.Custom": "自訂",
   "customsplashscreen.midnightconfig.enum.ProgressBarType.Hidden": "隱藏",
   "customsplashscreen.midnightconfig.enum.ProgressBarType.SpinningCircle": "旋轉圓環",

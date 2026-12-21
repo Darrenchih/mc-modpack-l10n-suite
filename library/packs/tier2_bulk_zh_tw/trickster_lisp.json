@@ -1,0 +1,13 @@
+{
+  "item.trickster_lisp.paper_and_pencil": "紙與鉛筆",
+  "item.trickster_lisp.tome_of_lispfoolery": "LISP把戲秘典",
+  "item.trickster_lisp.transpiler": "法術-LISP轉譯器",
+  "trickster_lisp.item_group": "戲法師：LISP",
+  "trickster_lisp.screen.paper_and_pencil": "紙與鉛筆",
+  "trickster_lisp.screen.transpiler": "法術-LISP轉譯器",
+  "trickster_lisp.screen.transpiler.load": "載入",
+  "trickster_lisp.screen.transpiler.store": "儲存",
+  "trickster_lisp.screen.transpiler.validate": "校驗",
+  "trickster_lisp.tooltip.code": "存有的程式碼：",
+  "trickster_lisp.tooltip.macros": "存有的LISP宏：%d個宏"
+}

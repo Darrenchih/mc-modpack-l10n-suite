@@ -1,0 +1,12 @@
+{
+  "alias.refinedstorage_jei_integration.refinedstorage1_disk_manipulator": "磁碟操縱器",
+  "gui.refinedstorage_jei_integration.grid.synchronizer": "JEI",
+  "gui.refinedstorage_jei_integration.grid.synchronizer.help": "同步JEI搜尋框文字。",
+  "gui.refinedstorage_jei_integration.grid.synchronizer.two_way": "JEI雙向同步",
+  "gui.refinedstorage_jei_integration.grid.synchronizer.two_way.help": "搜尋框文字同步JEI，JEI同步搜尋框文字。",
+  "gui.refinedstorage_jei_integration.transfer.all_autocraftable": "物品均可自動合成",
+  "gui.refinedstorage_jei_integration.transfer.ctrl_click_to_autocraft": "CTRL點選以自動合成",
+  "gui.refinedstorage_jei_integration.transfer.missing_but_all_autocraftable": "缺失物品，所有物品可自動合成",
+  "gui.refinedstorage_jei_integration.transfer.missing_but_some_autocraftable": "缺失物品，部分物品可自動合成",
+  "gui.refinedstorage_jei_integration.transfer.some_autocraftable": "物品可自動合成"
+}

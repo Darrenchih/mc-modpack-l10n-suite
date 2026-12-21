@@ -1,0 +1,6 @@
+{
+  "commands.wizardryfates\\:setdiscipline.updated": "將 %1$s 的學派從 %2$s 更新至 %3$s",
+  "commands.wizardryfates\\:setdiscipline.usage": "/setdiscipline [player] <ICE/FIRE/EARTH/LIGHTNING/NECROMANCY/SORCERY/HEALING>",
+  "gui.wizardryfates\\:failed_other_element": "你不能施放不屬於你當前學派的法術！",
+  "gui.wizardryfates\\:unknown_other_element": "你似乎並不親和於這一法術，非卷軸施放該法術將會失敗。"
+}

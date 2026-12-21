@@ -30,5 +30,9 @@
   "subtitle.takesapillage.entity.legioner.ambient": "重灌軍：低語",
   "subtitle.takesapillage.entity.legioner.celebrate": "重灌軍：歡呼",
   "subtitle.takesapillage.entity.legioner.death": "重灌軍：死亡",
-  "subtitle.takesapillage.entity.legioner.hurt": "重灌軍：受傷"
+  "subtitle.takesapillage.entity.legioner.hurt": "重灌軍：受傷",
+  "yacl3.config.takesapillage:takesapillage.category.general": "通用",
+  "yacl3.config.takesapillage:takesapillage.category.mobs": "生物",
+  "yacl3.config.takesapillage:takesapillage.category.mobs.group.archer": "弓箭手",
+  "yacl3.config.takesapillage:takesapillage.category.mobs.group.clay_golem": "粘土傀儡"
 }

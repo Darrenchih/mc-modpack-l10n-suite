@@ -1,0 +1,16 @@
+{
+  "block.luxore.luxore_block": "拉克索爾塊",
+  "block.luxore.luxore_ore": "拉克索爾礦石",
+  "item.luxore.luxore_axe": "拉克索爾斧",
+  "item.luxore.luxore_boots": "拉克索爾靴子",
+  "item.luxore.luxore_chestplate": "拉克索爾胸甲",
+  "item.luxore.luxore_helmet": "拉克索爾頭盔",
+  "item.luxore.luxore_hoe": "拉克索爾鋤",
+  "item.luxore.luxore_ingot": "拉克索爾錠",
+  "item.luxore.luxore_leggings": "拉克索爾護腿",
+  "item.luxore.luxore_pickaxe": "拉克索爾鎬",
+  "item.luxore.luxore_shovel": "拉克索爾鏟",
+  "item.luxore.luxore_sword": "拉克索爾劍",
+  "itemGroup.luxore.general": "拉克索爾",
+  "luxore.ingot.on_use": "%s，你很神奇⋯⋯"
+}

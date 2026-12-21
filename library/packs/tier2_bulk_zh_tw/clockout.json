@@ -1,0 +1,6 @@
+{
+  "block.clockout.clockout_block": "離線方塊",
+  "block.clockout.clockout_block.anonymous_owner": "該離線方塊是屬於別人",
+  "block.clockout.clockout_block.known_owner": "該離線方塊屬於%s",
+  "block.clockout.clockout_block.owned": "該離線方塊屬於你"
+}

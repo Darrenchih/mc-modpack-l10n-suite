@@ -1,0 +1,12 @@
+{
+  "item.exnihilosequentia.doll_basalz": "粉碎人偶",
+  "item.exnihilosequentia.doll_blitz": "勁風人偶",
+  "item.exnihilosequentia.doll_blizz": "凍結人偶",
+  "item.exnihilosequentia.dust_obsidian": "黑曜石塵土",
+  "item.exnihilothermal.basalz_doll": "岩石人偶",
+  "item.exnihilothermal.blitz_doll": "狂風人偶",
+  "item.exnihilothermal.blizz_doll": "暴雪人偶",
+  "tooltip.doll.basalz": "新增到裝有熔岩的桶，可生成岩石人",
+  "tooltip.doll.blitz": "新增到裝有熔岩的桶，可生成狂風人",
+  "tooltip.doll.blizz": "新增到裝有水的桶，可生成暴雪人"
+}

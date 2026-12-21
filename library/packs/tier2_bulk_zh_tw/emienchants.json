@@ -39,7 +39,7 @@
   "emienchants.property.rarity.rare": "稀有",
   "emienchants.property.rarity.uncommon": "不普通",
   "emienchants.property.rarity.very_rare": "極稀有",
-  "emienchants.property.rarity_weight": "重量：%s",
+  "emienchants.property.rarity_weight": "權重：%s",
   "emienchants.property.tradeable": "村民交易：%s",
   "emienchants.property.tradeable.false": "無法從村民處購買",
   "emienchants.property.tradeable.true": "可從村民處購買",

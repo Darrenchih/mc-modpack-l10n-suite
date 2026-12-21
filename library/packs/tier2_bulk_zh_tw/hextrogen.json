@@ -1,0 +1,10 @@
+{
+  "hexcasting.action.hextrogen:dash": "衝刺",
+  "hexcasting.action.hextrogen:refresh_dashes": "過載",
+  "hexcasting.mishap.hextrogen:no_estrogen": "本應存在雌激素。",
+  "hextrogen.page.dash.summary": "接受一個向量，進行歸一化，並令我的意識向該方向$(#ac3232)衝刺$()。如果傳入零向量則讓速度歸零。無需消耗$(media)媒質$()。如果我當前不能$(#ac3232)衝刺$()，則無效果。需要$(item)雌激素$()。",
+  "hextrogen.page.estrogen.0": "藉助$(item)雌激素$()，我似乎學會了一項新能力⸺按下$(thing)$(k:estrogen.dash)$()就可$(#ac3232)衝刺$()。$(br2)$(#ac3232)衝刺$()會給予持續一段時間的動量爆發，期間我無法調整速度。$(media)媒質$()是思維的能量，因此可藉助$(hex)咒法學$()刺激大腦中掌管此能力的區域，還保留了相當程度的方向控制。",
+  "hextrogen.page.estrogen.1": "$(#ac3232)衝刺$()次數會在觸碰到地面時「重置」。不過，我相信更強效的$(item)雌激素$()可以在著陸前支援更多次連續的$(#ac3232)衝刺$()。而且，我還可以用$(hex)咒法學$()手段來重新整理$(#ac3232)衝刺$()次數。$(br2)我找到了若干記錄，稱恰到好處的$(#ac3232)衝刺$()能極大地增加機動性，但這門技藝似乎已經隨時間遠去了。",
+  "hextrogen.page.estrogen.title": "衝刺",
+  "hextrogen.page.refresh_dashes.summary": "立即恢復所有$(#ac3232)衝刺$()次數。消耗大約 1 個$(l:items/amethyst)$(item)充能紫水晶$()。自然大概$(o)真的很$()不想讓我一直衝刺。需要$(item)雌激素$()。"
+}

@@ -1,0 +1,4 @@
+{
+  "sodium-extra.option.more_hud_overlays": "更多 HUD 疊加層……",
+  "sodium-extra.option.more_hud_overlays.tooltip": "開啟原版除錯選項介面（F3+F6），可在 F3 介面上顯示更多除錯標籤或將其設為常駐疊加層。"
+}

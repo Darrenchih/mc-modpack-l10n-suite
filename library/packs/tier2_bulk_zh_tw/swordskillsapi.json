@@ -1,0 +1,16 @@
+{
+  "commands.swordskillsapi.action.unknown": "有效值是 \"allow\"、 \"forbid\" 和 \"is\"",
+  "commands.swordskillsapi.allow.fail": "無法註冊 %s 為 %s",
+  "commands.swordskillsapi.allow.success": "成功註冊 %s 為 %s",
+  "commands.swordskillsapi.allow.unchanged": "%s 已經是 %s 了",
+  "commands.swordskillsapi.forbid.fail": "%s 沒有註冊為 %s",
+  "commands.swordskillsapi.forbid.success": "%s 不再是 %s 了",
+  "commands.swordskillsapi.forbid.unchanged": "%s 現在還不是 %s",
+  "commands.swordskillsapi.is.false": "%s 不是 %s",
+  "commands.swordskillsapi.is.true": "%s 是 %s",
+  "commands.swordskillsapi.item.unknown": "找不到物品 %s",
+  "commands.swordskillsapi.sword": "劍",
+  "commands.swordskillsapi.type.unknown": "有效值是 \"sword\" 和 \"weapon\"",
+  "commands.swordskillsapi.usage": "/swordskillsapi <allow|forbid|is> <sword|weapon> 物品ID",
+  "commands.swordskillsapi.weapon": "武器"
+}

@@ -1,0 +1,7 @@
+{
+  "health.statskeeper.death_remove": "糟糕，你失去了 %s 顆心的血量！",
+  "health.statskeeper.item_add": "你獲得了 %s 顆心的血量！",
+  "health.statskeeper.item_lose": "你失去了 %s 顆心的血量！」",
+  "health.statskeeper.threshold": "你的最低生命值已設定為 %s 顆心的血量！",
+  "potion.stats_keeper.appetite": "沒有胃口"
+}

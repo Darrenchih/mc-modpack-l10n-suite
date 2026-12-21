@@ -1,0 +1,9 @@
+{
+  "lm.command.none": "找不到領地'%s'",
+  "lm.command.noplayer": "找不到玩家 %s",
+  "message.create.invalid": "領地無效！",
+  "message.error.noPlayer": "找不到玩家",
+  "message.home.notMember": "你不是這個區域的成員！",
+  "message.protection.break": "不可以在這個區域破壞方塊！",
+  "message.protection.place": "不可以在這個區域放置方塊！"
+}

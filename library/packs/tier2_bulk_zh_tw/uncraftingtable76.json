@@ -1,0 +1,11 @@
+{
+  "$_comment1": "do not translate here",
+  "$_comment2": "translate here",
+  "block.uncraftingtable76.uncraftingtable": "拆解臺",
+  "category.uncraftingtable76.general": "常規",
+  "container.uncraftingtable76.uncrafting": "拆解臺",
+  "message.uncraftingtable76.not_enough_xp": "§7[拆解臺] §c經驗不足",
+  "option.uncraftingtable76.consume_xp": "消耗經驗值",
+  "option.uncraftingtable76.uncraft_damaged_item": "可以拆解已損耗耐久的物品",
+  "title.uncraftingtable76.config": "拆解臺設定選項"
+}

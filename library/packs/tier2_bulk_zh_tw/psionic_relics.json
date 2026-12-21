@@ -1,0 +1,13 @@
+{
+  "curios.identifier.psionic_relic": "Psi能遺珍",
+  "item.psionic_relics.basic_relic": "秘術師遺珍",
+  "item.psionic_relics.charge_relic": "魔術師遺珍",
+  "item.psionic_relics.circle_relic": "抄書員遺珍",
+  "item.psionic_relics.grenade_relic": "不穩定遺珍",
+  "item.psionic_relics.loopcast_relic": "計時員遺珍",
+  "item.psionic_relics.mine_relic": "策略師遺珍",
+  "item.psionic_relics.projectile_relic": "弓箭手遺珍",
+  "itemGroup.psionic_relics": "Psi能遺珍",
+  "key.categories.psionic_relics": "Psi能遺珍",
+  "key.psionic_relics.cast": "施放遺珍術式"
+}

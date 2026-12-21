@@ -1,0 +1,11 @@
+{
+  "appendhextome.entry.appendix": "闌尾附錄",
+  "appendhextome.page.readwrite.1": "我在我的身體裡發現了一個奇怪的器官；從它的位置看來，它可能會參與到消化過程中。我稱其為「闌尾」，因為它只是附在大腸末端的一個小掛件⋯⋯後頁的圖案可向其讀寫任意 iota，但仍要多加小心。要是生物體記憶體了過多的 iota 資訊，闌尾大概會出現嚴重的炎症。甚至可能致死。",
+  "appendhextome.page.readwrite.2": "從我的考察看來，闌尾中 iota 的大小和深度的乘積大於 20 時會開始出現炎症症狀，每次跨越此界限時炎症會加深。由於該 iota 儲存位置就在我的體內，我認為當這幅軀體被損壞到無法修復的時候，其中的 iota 就會隨之消失。",
+  "appendhextome.page.readwrite.read": "複製闌尾中的 iota，並壓入棧頂。",
+  "appendhextome.page.readwrite.write": "移除棧頂 iota，並存入我的闌尾。所存 iota 的大小與深度的乘積每有 1 點消耗 1/10 個$(l:items/amethyst)$(item)紫水晶粉/$。",
+  "death.attack.appendicitis": "%s的闌尾漲裂了",
+  "death.attack.appendicitisInstant": "%s的闌尾不足以容納%s的靈魂",
+  "hexcasting.action.appendhextome:read": "葛瑞克之精思",
+  "hexcasting.action.appendhextome:write": "葛瑞克之策略"
+}

@@ -1,0 +1,9 @@
+{
+  "block.wards.ward": "哨衛魔碑",
+  "effect.wards.slayer": "屠戮",
+  "effect.wards.ticking_explosion": "自爆",
+  "item.wards.broken_ward_core": "破損的哨衛核心",
+  "item.wards.enchanted_paper": "附魔紙",
+  "item.wards.ward_core": "哨衛核心",
+  "itemGroup.wards": "哨衛魔碑"
+}

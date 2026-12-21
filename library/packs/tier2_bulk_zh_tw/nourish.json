@@ -1,0 +1,23 @@
+{
+  "nourish.command.invalid_group": "組名無效",
+  "nourish.command.invalid_profile": "檔案名無效",
+  "nourish.command.profile.set": "營養組別檔案已設為 %d",
+  "nourish.command.set": "營養組別「%s」的值已被設定為 %d",
+  "nourish.command.value": "營養組別「%s」的值為 %d",
+  "nourish.effect.cause.multiple.above": "%d的平均數值高於 %d%%",
+  "nourish.effect.cause.multiple.above_and_below": "%d的平均數值高於 %d%% 且低於 %d%%",
+  "nourish.effect.cause.multiple.below": "%d的平均數值低於 %d%%",
+  "nourish.effect.cause.single.above": "%d的數值高於 %d%%",
+  "nourish.effect.cause.single.above_and_below": "%d的數值高於 %d%% 且低於 %d%%",
+  "nourish.effect.cause.single.below": "%d的數值低於 %d%%",
+  "nourish.effect.caused": "成因：",
+  "nourish.group.carbohydrates": "碳水",
+  "nourish.group.description.sweets": "糖分過量，有害健康！",
+  "nourish.group.fats": "脂肪",
+  "nourish.group.fruit": "水果",
+  "nourish.group.protein": "蛋白質",
+  "nourish.group.sweets": "糖分",
+  "nourish.group.vegetables": "蔬菜",
+  "nourish.gui.nourishment": "營養",
+  "nourish.gui.secondary": "次要"
+}

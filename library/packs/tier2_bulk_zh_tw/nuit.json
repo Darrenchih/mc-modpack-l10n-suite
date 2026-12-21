@@ -1,0 +1,8 @@
+{
+  "category.nuit": "Nuit",
+  "key.nuit.toggle": "切換 Nuit",
+  "key.nuit.toggle.debug_hud": "切換除錯 HUD",
+  "key.nuit.toggle.debug_screen": "切換除錯螢幕",
+  "nuit.message.disabled": "已停用 Nuit！",
+  "nuit.message.enabled": "已啟用 Nuit！"
+}

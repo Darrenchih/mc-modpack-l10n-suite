@@ -1,0 +1,9 @@
+{
+  "item.wpt:wpt.name": "無線樣板終端",
+  "item.wpt:wpt_creative.name": "創造模式無線樣板終端",
+  "jei.crafting.desc": "合成樣板",
+  "jei.errormsg.desc": "你必須把樣板終端設定為%s模式",
+  "jei.processing.desc": "處理樣板",
+  "jei.wpt.desc": "無線版的樣板終端。需要透過安全終端連結到 ME 網路。可以在控制中設定按鍵綁定以開啟 GUI。",
+  "key.open_wpt.desc": "開啟無線樣板終端"
+}

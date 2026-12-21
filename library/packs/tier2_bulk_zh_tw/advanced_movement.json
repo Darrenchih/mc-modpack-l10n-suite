@@ -1,0 +1,16 @@
+{
+  "block.advanced_movement.bunnyhop_platform": "兔子跳平臺方塊",
+  "item.advanced_movement.speedometer": "速度表",
+  "itemGroup.advanced_movement.main": "Advanced Movement",
+  "text.autoconfig.advanced_movement.option.accelerate": "平地速度或每次跳躍加速度（受最大移動速度限制）",
+  "text.autoconfig.advanced_movement.option.airaccelerate": "空速（受最大空速限制）",
+  "text.autoconfig.advanced_movement.option.airspeedcutoff": "空速截斷",
+  "text.autoconfig.advanced_movement.option.compatibilityMode": "相容模式",
+  "text.autoconfig.advanced_movement.option.enableStrafing": "啟用兔子跳",
+  "text.autoconfig.advanced_movement.option.friction": "摩擦力",
+  "text.autoconfig.advanced_movement.option.manualJump": "手動跳躍",
+  "text.autoconfig.advanced_movement.option.maxSpeedMul": "最大移動速度（兩倍）",
+  "text.autoconfig.advanced_movement.option.maxairspeed": "最大空速（兩倍）",
+  "text.autoconfig.advanced_movement.option.maxvelocity": "最大速度",
+  "text.autoconfig.advanced_movement.title": "Advanced Movement"
+}

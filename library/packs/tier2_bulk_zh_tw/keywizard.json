@@ -1,0 +1,13 @@
+{
+  "categories.all": "所有設定",
+  "categories.conflicts": "衝突",
+  "categories.unbound": "未繫結",
+  "gui.activeModifier": "主動修飾語",
+  "gui.bindingCategories": "繫結類別",
+  "gui.clearBinding": "清除繫結",
+  "gui.mouse": "滑鼠",
+  "gui.openKeyWiz": "按鍵嚮導",
+  "gui.page": "頁數",
+  "gui.resetBinding": "重置繫結",
+  "keywizard.keybind.openKeyboardWizard": "開啟按鍵嚮導"
+}

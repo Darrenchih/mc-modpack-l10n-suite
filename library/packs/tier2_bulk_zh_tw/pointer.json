@@ -1,0 +1,14 @@
+{
+  "item.pointer.name": "指標",
+  "pointer.config.damage_mode": "如果指標可損壞，選定其損壞的模式",
+  "pointer.config.item_max_durability": "指標的最大耐久度，設定為 0 則為不可破壞",
+  "pointer.message.acquire": "從%s獲得的指標資料",
+  "pointer.message.cooldown": "指標處於冷卻狀態",
+  "pointer.message.removal": "指標資料已清除",
+  "pointer.message.reset": "潛行+右擊以重置連線",
+  "pointer.tooltip.dimension": "維度：%s",
+  "pointer.tooltip.facing": "朝向：%s",
+  "pointer.tooltip.hit_vector": "點選角度：%s",
+  "pointer.tooltip.position": "座標：%s",
+  "tile.remote_control_station.name": "遠端控制站"
+}

@@ -1,0 +1,10 @@
+{
+  "tile.notenoughrtgs:rtg_americium_compact.name": "壓縮鋂放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_americium_dense.name": "緻密鋂放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_californium_compact.name": "壓縮鉲放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_californium_dense.name": "緻密鉲放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_plutonium_compact.name": "壓縮鈽放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_plutonium_dense.name": "緻密鈽放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_uranium_compact.name": "壓縮鈾放射性熱電發電機",
+  "tile.notenoughrtgs:rtg_uranium_dense.name": "緻密鈾放射性熱電發電機"
+}

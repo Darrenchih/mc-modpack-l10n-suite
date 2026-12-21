@@ -1,0 +1,7 @@
+{
+  "block.simplecoloredblocks.glass": "紅色：%s，綠色：%s，藍色：%s的玻璃",
+  "block.simplecoloredblocks.glowing": "紅色：%s，綠色：%s，藍色：%s的發光方塊",
+  "block.simplecoloredblocks.glowing_glass": "紅色：%s，綠色：%s，藍色：%s的發光玻璃",
+  "block.simplecoloredblocks.simple": "紅色：%s，綠色：%s，藍色：%s的方塊",
+  "itemGroup.simplecoloredblocks": "簡易彩色方塊"
+}

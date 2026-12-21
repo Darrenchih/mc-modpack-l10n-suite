@@ -1,0 +1,17 @@
+{
+  "effect.realmrpg_demons.lords_influence": "領主之威",
+  "entity.realmrpg_demons.ancient_demon_lord": "遠古惡魔領主",
+  "entity.realmrpg_demons.chort": "惡鬼",
+  "entity.realmrpg_demons.demon": "惡魔",
+  "entity.realmrpg_demons.demon_lord": "惡魔領主",
+  "entity.realmrpg_demons.demon_minion": "惡魔僕從",
+  "entity.realmrpg_demons.imp": "小鬼",
+  "entity.realmrpg_demons.imp_guard": "小鬼守衛",
+  "item.realmrpg_demons.ancient_demon_lord_spawn_egg": "遠古惡魔生怪蛋",
+  "item.realmrpg_demons.chort_spawn_egg": "惡鬼生怪蛋",
+  "item.realmrpg_demons.demon_lord_spawn_egg": "惡魔領主生怪蛋",
+  "item.realmrpg_demons.demon_minion_spawn_egg": "惡魔僕從生怪蛋",
+  "item.realmrpg_demons.demon_spawn_egg": "惡魔生怪蛋",
+  "item.realmrpg_demons.imp_guard_spawn_egg": "小鬼守衛生怪蛋",
+  "item.realmrpg_demons.imp_spawn_egg": "小鬼生怪蛋"
+}

@@ -1,0 +1,9 @@
+{
+  "config.jade.plugin_enigmaticgraves.grave": "Enigmatic墳墓外掛",
+  "enigmaticgraves.grave.not_found": "沒有繫結的墳墓",
+  "entity.enigmaticgraves.grave": "墳墓",
+  "grave.locate": "你的墳墓位於%s",
+  "info.grave.not_found": "沒有找到墳墓的位置！",
+  "info.grave.remove_grave": "墳墓位置不存在。可在創造模式下右鍵以取回該墳墓！",
+  "item.enigmaticgraves.grave_finder": "墳墓定位器"
+}

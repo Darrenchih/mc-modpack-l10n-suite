@@ -1,0 +1,10 @@
+{
+  "arstechnic.glyph_name.glyph_bulldozer": "鏟運",
+  "arstechnic.glyph_name.glyph_generator": "產能",
+  "at.bulldozer.deck": "能夠破壞任意方塊（基岩不可）並送入物品欄。",
+  "at.generator.deck": "可為需要RF能量的物品充能，支援「強化」修飾。",
+  "block.arstechnic.mana_fabricator": "魔力編織器",
+  "block.arstechnic.mana_generator": "魔力產能器",
+  "item.arstechnic.mach_essence": "機械之精華",
+  "itemGroup.arstechnic": "Ars Technic"
+}

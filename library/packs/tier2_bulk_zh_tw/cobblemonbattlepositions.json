@@ -1,0 +1,11 @@
+{
+  "block.cobblemonbattlepositions.player_pokemon_position": "玩家寶可夢位置",
+  "block.cobblemonbattlepositions.player_stand_position": "玩家站立位置",
+  "block.cobblemonbattlepositions.trainer_pokemon_position": "訓練家寶可夢位置",
+  "block.cobblemonbattlepositions.trainer_stand_position": "訓練家站立位置",
+  "itemGroup.cobblemonbattlepositions": "對戰位置",
+  "tooltip.cobblemonbattlepositions.player_pokemon_position": "§7對戰期間玩家寶可夢的生成位置",
+  "tooltip.cobblemonbattlepositions.player_stand_position": "§7對戰期間玩家的傳送位置（可選）",
+  "tooltip.cobblemonbattlepositions.trainer_pokemon_position": "§7對戰期間訓練家寶可夢的生成位置",
+  "tooltip.cobblemonbattlepositions.trainer_stand_position": "§7對戰期間訓練家的傳送位置（可選）"
+}

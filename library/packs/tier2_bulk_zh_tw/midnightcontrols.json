@@ -1,6 +1,19 @@
 {
+  "midnightcontrols.action.emi_page_left": "上一頁",
+  "midnightcontrols.action.emi_page_right": "下一頁",
+  "midnightcontrols.action.page_back": "上一頁",
+  "midnightcontrols.action.page_next": "下一頁",
+  "midnightcontrols.category.emi": "EMI",
   "midnightcontrols.menu.camera_mode": "相機模式",
+  "midnightcontrols.midnightconfig.category.controller": "控制器",
+  "midnightcontrols.midnightconfig.category.gameplay": "遊戲玩法",
+  "midnightcontrols.midnightconfig.category.misc": "雜項",
   "midnightcontrols.midnightconfig.category.touch": "觸控",
+  "midnightcontrols.midnightconfig.category.visual": "視覺",
   "midnightcontrols.midnightconfig.enum.CameraMode.ADAPTIVE": "自適應",
-  "midnightcontrols.midnightconfig.enum.CameraMode.FLAT": "地平說"
+  "midnightcontrols.midnightconfig.enum.CameraMode.FLAT": "地平說",
+  "midnightcontrols.midnightconfig.enum.ControllerType.DEFAULT": "預設",
+  "midnightcontrols.midnightconfig.enum.ControlsMode.CONTROLLER": "控制器",
+  "midnightcontrols.midnightconfig.enum.HudSide.LEFT": "左",
+  "midnightcontrols.midnightconfig.enum.HudSide.RIGHT": "右"
 }

@@ -1,3 +1,5 @@
 {
+  "config.citresewn.citenchantment_scroll_multiplier.title": "CIT 附魔：滾動倍率",
+  "config.citresewn.citenchantment_scroll_multiplier.tooltip": "由附魔 CIT 新增的光澤紋理滾動速度的通用倍率。",
   "config.citresewn.citsEnabled.title": "啟用"
 }

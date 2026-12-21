@@ -1,0 +1,7 @@
+{
+  "betterhurttimer.particle": "%s",
+  "command.betterhurttimer.export.created": "匯出檔案已建立",
+  "command.betterhurttimer.export.overwritten": "匯出檔案已覆蓋",
+  "command.betterhurttimer.export.successful": "匯出成功",
+  "command.betterhurttimer.export.unsuccessful": "匯出檔案失敗"
+}

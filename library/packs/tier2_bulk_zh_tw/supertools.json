@@ -1,0 +1,13 @@
+{
+  "item.supertools.hammerDIAMOND.name": "大鑽石錘",
+  "item.supertools.hammerGOLD.name": "大金錘",
+  "item.supertools.hammerIRON.name": "大鐵錘",
+  "item.supertools.hammerSTONE.name": "大石錘",
+  "item.supertools.hammerWOOD.name": "大木錘",
+  "item.supertools.shovelDIAMOND.name": "大鑽石鏟",
+  "item.supertools.shovelGOLD.name": "大金鏟",
+  "item.supertools.shovelIRON.name": "大鐵鏟",
+  "item.supertools.shovelSTONE.name": "大石鏟",
+  "item.supertools.shovelWOOD.name": "大木鏟",
+  "itemGroup.supertools": "Vanilla+ Tools"
+}

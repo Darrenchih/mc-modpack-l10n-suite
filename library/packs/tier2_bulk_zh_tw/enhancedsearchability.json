@@ -1,0 +1,13 @@
+{
+  "enhanced-searchability.clearButton": "X",
+  "enhanced-searchability.searchBox": "搜尋⋯⋯",
+  "enhancedsearchability.clearbutton": "X",
+  "enhancedsearchability.searchbox": "搜尋⋯⋯",
+  "text.autoconfig.enhanced-searchability.option.resourcePacksEnabled": "啟用資源包搜尋欄？",
+  "text.autoconfig.enhanced-searchability.option.serversEnabled": "啟用伺服器搜尋欄？",
+  "text.autoconfig.enhanced-searchability.option.statsEnabled": "啟用統計搜尋欄？",
+  "text.autoconfig.enhanced-searchability.title": "搜尋增強",
+  "text.autoconfig.enhancedsearchability.option.resourcePacksEnabled": "啟用資源包搜尋欄？",
+  "text.autoconfig.enhancedsearchability.option.serversEnabled": "啟用伺服器搜尋欄？",
+  "text.autoconfig.enhancedsearchability.title": "搜尋增強"
+}

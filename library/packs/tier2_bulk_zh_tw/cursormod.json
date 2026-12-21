@@ -1,0 +1,18 @@
+{
+  "cursormod.config.clickAnim": "點選動畫",
+  "cursormod.config.dynCursor": "動態游標",
+  "cursormod.config.location": "圖案檔案位置",
+  "cursormod.config.no": "關閉",
+  "cursormod.config.xhotspot": "基準點X軸座標",
+  "cursormod.config.yes": "開啟",
+  "cursormod.config.yhotspot": "基準點Y軸座標",
+  "cursormod.cursor.beam": "輸入框指標",
+  "cursormod.cursor.cross": "十字指標",
+  "cursormod.cursor.hand": "手型指標",
+  "cursormod.cursor.hand_grab": "抓握指標",
+  "cursormod.cursor.pointer": "常規指標",
+  "cursormod.gui.animate": "動畫",
+  "cursormod.gui.cancel": "取消",
+  "cursormod.gui.default": "恢復預設設定",
+  "cursormod.gui.error": "游標載入錯誤"
+}

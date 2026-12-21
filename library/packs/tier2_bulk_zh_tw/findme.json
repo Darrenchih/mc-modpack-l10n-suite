@@ -1,3 +1,6 @@
 {
+  "key.findme.category": "Find Me",
+  "key.findme.pull_one": "從附近物品欄提取 1 個物品",
+  "key.findme.pull_stack": "從附近物品欄提取 1 組物品",
   "key.findme.search": "在附近的儲存空間裡搜尋物品"
 }

@@ -1,0 +1,20 @@
+{
+  "advancements.guarding.nether.on_guard": "保持戒備！",
+  "advancements.guarding.nether.on_guard.desc": "使用獄髓錠升級盾牌。",
+  "advancements.guarding.story.parry_this_you_casual": "看你擋不擋得下這一擊！",
+  "advancements.guarding.story.parry_this_you_casual.desc": "招架反彈敵人射出的箭矢以擊殺它。",
+  "advancements.guarding.story.symbolic_shield": "儀仗盾牌",
+  "advancements.guarding.story.symbolic_shield.desc": "用旗幟裝飾盾牌。",
+  "enchantment.guarding.barbed": "盾刺",
+  "enchantment.guarding.barbed.desc": "舉盾防禦時對攻擊你的敵人造成傷害。",
+  "enchantment.guarding.pummeling": "衝盾",
+  "enchantment.guarding.pummeling.desc": "增加招架的擊退力度。",
+  "item.guarding.netherite_shield": "獄髓盾牌",
+  "stat.guarding.attacks_blocked_by_shield": "盾牌防禦的攻擊數",
+  "stat.guarding.attacks_parried_by_shield": "盾牌招架的攻擊數",
+  "subtitle.guarding.item.netherite_shield.block": "盾牌：格擋",
+  "subtitle.guarding.item.netherite_shield.break": "盾牌：損壞",
+  "subtitle.guarding.item.netherite_shield.equip": "盾牌：裝備",
+  "subtitle.guarding.item.netherite_shield.parry": "盾牌：招架",
+  "subtitle.guarding.item.shield.parry": "盾牌：招架"
+}

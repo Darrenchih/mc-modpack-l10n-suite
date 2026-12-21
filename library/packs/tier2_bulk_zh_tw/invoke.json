@@ -114,7 +114,7 @@
   "spell.invoke.snare.description": "對敵人造成 {damage} 點傷害並將其移動速度降至 0。",
   "spell.invoke.snare.name": "誘捕",
   "spell.invoke.sonicboom.description": "朝目標方向發射一道音爆，對命中的第一個敵人造成 {damage} 點奧術法術傷害。",
-  "spell.invoke.sonicboom.name": "音波",
+  "spell.invoke.sonicboom.name": "音爆",
   "spell.invoke.supernova.description": "在自身周圍大範圍內劇烈爆炸，對半徑 12 格內的敵人造成 {damage} 點火焰法術傷害。",
   "spell.invoke.supernova.name": "超新星",
   "spell.invoke.threearcane.description": "祈喚秘術之力，增加 3 點祈喚之力",

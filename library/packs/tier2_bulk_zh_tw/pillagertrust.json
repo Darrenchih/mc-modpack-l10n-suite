@@ -1,0 +1,10 @@
+{
+  "advancements.pillagertrust.adventure.traitor_of_the_village.description": "不是說好了你會打敗他們嗎？！你居然反咬一口！",
+  "advancements.pillagertrust.adventure.traitor_of_the_village.title": "村莊叛徒",
+  "block.pillagertrust.heavy_workbench": "重型製造臺",
+  "container.pillagertrust.heavy_workbench": "重型製造臺",
+  "container.pillagertrust.heavy_workbench.cost": "花費：%s",
+  "effect.pillagertrust.raid_hero": "災厄英雄",
+  "item.pillagertrust.ravager_horn": "災厄號角",
+  "itemGroup.pillagertrust": "窳民的信賴"
+}

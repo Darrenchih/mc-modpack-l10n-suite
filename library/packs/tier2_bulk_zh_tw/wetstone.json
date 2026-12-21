@@ -1,0 +1,9 @@
+{
+  "block.wetstone.wet_nether_bricks": "溼磚",
+  "block.wetstone.wet_nether_bricks.lore": "地獄磚",
+  "block.wetstone.wet_sandstone": "溼磚",
+  "block.wetstone.wet_sandstone.lore": "砂岩",
+  "block.wetstone.wet_stone_bricks": "溼磚",
+  "block.wetstone.wet_stone_bricks.lore": "石磚",
+  "tile.wetstone.name": "溼磚"
+}

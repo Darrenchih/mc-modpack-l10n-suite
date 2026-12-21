@@ -139,6 +139,7 @@
   "text.fogoverrides.setting.blocks": "%s 格方塊",
   "text.fogoverrides.setting.disabled": "已停用",
   "text.fogoverrides.setting.enabled": "已啟用",
+  "text.fogoverrides.setting.percent": "%s%%",
   "text.fogoverrides.subcat._settings": "%s 設定",
   "text.fogoverrides.subcat.creative": "創造模式",
   "text.fogoverrides.subcat.lava_settings": "熔岩設定",

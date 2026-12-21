@@ -1,0 +1,15 @@
+{
+  "interactio.jei.block_anvil_smashing": "鐵砧碾壓方塊",
+  "interactio.jei.block_explode": "方塊爆破",
+  "interactio.jei.consume_chance": "消耗機率：%s",
+  "interactio.jei.fluid_fluid_transform": "流體-流體轉化",
+  "interactio.jei.item_anvil_smashing": "鐵砧碾壓物品",
+  "interactio.jei.item_explode": "物品爆破",
+  "interactio.jei.item_fluid_transform": "流體-物品轉化",
+  "interactio.jei.item_lightning": "雷擊物品",
+  "interactio.jei.return_chance": "返還機率：%s",
+  "interactio.jei.weighted_output_chance": "輸出機率：%s",
+  "interactio.jei.weighted_output_empty": "無！",
+  "interactio.jei.weighted_output_roll_count": "（%s個）",
+  "interactio.jei.weighted_output_roll_unique": "%s個"
+}

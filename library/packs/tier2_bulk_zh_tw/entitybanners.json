@@ -1,0 +1,11 @@
+{
+  "chat.entitybanners.killed_n_entities": "%s擊敗了第 %s 個%s！",
+  "effect.entitybanners.entity_banner_status_effect": "實體旗幟",
+  "item.entitybanners.entity_banner": "%s旗幟",
+  "itemGroup.entitybanners.creative_tab": "實體旗幟",
+  "tooltip.entitybanners.nearby_banner": "附近的旗幟",
+  "tooltip.entitybanners.nearby_players1": "附近的玩家將在攻擊",
+  "tooltip.entitybanners.nearby_players2": "%s時獲得增益",
+  "tooltip.entitybanners.status_effect1": "在同以下實體戰鬥時獲得",
+  "tooltip.entitybanners.status_effect2": "傷害與抗性加成："
+}

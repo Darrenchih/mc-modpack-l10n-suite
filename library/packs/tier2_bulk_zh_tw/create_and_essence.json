@@ -1,0 +1,13 @@
+{
+  "data_tablet.pages.andesite_alloying.name": "安山岩的合金鑄造",
+  "data_tablet.pages.andesite_alloying.stage0.text": "古代人的記錄裡提到過其他工程師⸺他們使用的不是汐流，而是旋轉力。從某種角度來說，他們的工作與你的研究一樣耀眼。安山合金是他們工程體系的基石⸺這種材料由石頭和鐵在汐能加速的壓縮下合金而來，看似普通，但卻極為強韌。\n\n開始動能系統的研究之前，先往融合室裡放入**安山岩**和一顆**鐵粒**。而在你成功融合出這種合金之後，後續的應用就應當會顯現。",
+  "data_tablet.pages.andesite_alloying.unlocked.text": "成功了！安山合金確實極為強韌和實用。既然已經掌握了它的基礎製造方法，重複之前的步驟就應該不算難事。這一成果同樣揭示了精煉鋅的可能性，亦展示了與傳動杆構裝有關的基礎知識。",
+  "data_tablet.pages.brass_alloying.name": "黃銅的合金鑄造",
+  "data_tablet.pages.brass_alloying.page1.text": "黃銅由銅和鋅合金而來，擁有這兩種金屬原本不具備的性質，是高精度動能系統工程的血液。為融合室注入足量汐能，即可在原子層面上熔合鋅與銅，產出可加工性及其優良的合金。",
+  "data_tablet.pages.cogworks.name": "傳動杆的構裝",
+  "data_tablet.pages.cogworks.page1.text": "旋轉力經由傳動杆傳遞⸺簡單、優雅，使用得當便完全不會斷裂。使用安山合金和經過塑形的木材，即可在構裝器中製造傳動杆。它是所有動能機械最基礎的元件。",
+  "data_tablet.pages.cogworks.page2.text": "傳動杆的製造方法見下。",
+  "data_tablet.pages.zinc_refinement.name": "鋅的精煉",
+  "data_tablet.pages.zinc_refinement.page1.text": "在系合粉與汐流的沖刷下，鋅礦石的純化效率會得到提升，高於傳統的燒煉加工法。系合粉相當於助熔劑，汐流則是活化催化劑⸺如此操作會產出兩個金屬錠，在普通的熔爐中則只會產出一個。\n\n*提示：掌握鋅的精煉法是進一步發現黃銅合金鑄造的前提。*",
+  "data_tablet.tabs.kinetic_studies.name": "動能系統研究"
+}

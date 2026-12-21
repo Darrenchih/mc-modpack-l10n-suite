@@ -1,6 +1,6 @@
 {
   "entity.guardvillagers.guard": "警衛",
-  "guardinventory.armor": "盔甲值：%s",
+  "guardinventory.armor": "裝甲值：%s",
   "guardinventory.health": "生命值：%s",
   "guardvillagers.advancements.adventure.recruit_guard.description": "將一把劍交給無業村民，幫助保衛村莊",
   "guardvillagers.advancements.adventure.recruit_guard.title": "我們需要你，新兵！",

@@ -1,0 +1,11 @@
+{
+  "anointeditems.container.upgrade": "物品塗覆強化",
+  "block.anointeditems.anointing_table": "§e塗覆強化臺",
+  "item.anointeditems.acceleration_oil": "§e迅捷塗覆油",
+  "item.anointeditems.agility_oil": "§b疾速塗覆油",
+  "item.anointeditems.lightness_oil": "§1靈巧塗覆油",
+  "item.anointeditems.power_oil": "§c力量塗覆油",
+  "item.anointeditems.protection_oil": "§a保護塗覆油",
+  "item.anointeditems.tenacity_oil": "§d堅韌塗覆油",
+  "itemGroup.anointedGroup": "物品塗覆強化"
+}

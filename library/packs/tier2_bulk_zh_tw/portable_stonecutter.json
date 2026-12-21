@@ -1,0 +1,7 @@
+{
+  "container.portable_stonecutter": "行動式切石機",
+  "info.portable_stonecutter:portable_stonecutter": "把原料物品丟在地上，然後在它上方放置一個鐵砧，鐵砧砸下來後製作就完成了。",
+  "item.portable_stonecutter.portable_stonecutter": "行動式切石機",
+  "itemGroup.portableStonecutter": "行動式切石機",
+  "jei.portable_stonecutter:jei_anvil_flattening": "鐵砧壓平"
+}

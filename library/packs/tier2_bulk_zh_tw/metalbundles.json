@@ -1,0 +1,9 @@
+{
+  "item.metalbundles.copper_bundle": "銅收納袋",
+  "item.metalbundles.diamond_bundle": "鑽石收納袋",
+  "item.metalbundles.golden_bundle": "金收納袋",
+  "item.metalbundles.iron_bundle": "鐵收納袋",
+  "item.metalbundles.leather_bundle": "皮革收納袋",
+  "item.metalbundles.netherite_bundle": "獄髓收納袋",
+  "itemGroup.metalbundles.main": "金屬收納袋"
+}

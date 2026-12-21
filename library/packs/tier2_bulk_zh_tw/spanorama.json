@@ -1,0 +1,9 @@
+{
+  "key.categories.spanorama": "全景圖建立器",
+  "spanorama.key.createPanorama": "建立全景圖",
+  "spanorama.panorama.failed": "儲存全景圖失敗",
+  "spanorama.panorama.success": "已儲存全景圖在%s",
+  "spanorama.screenflash.check": "不再提示",
+  "spanorama.screenflash.header": "警告：螢幕快速閃爍",
+  "spanorama.screenflash.message": "警告：拍攝全景圖時螢幕會快速閃爍，這可能會給某些人帶來問題。"
+}

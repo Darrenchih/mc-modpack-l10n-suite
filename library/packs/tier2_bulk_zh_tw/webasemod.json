@@ -1,0 +1,23 @@
+{
+  "death.attack.ball": "%1$s 想不到很快就被 %2$s 打倒了",
+  "death.attack.ball.item": "%1$s 想不到很快就被 %2$s 使用 %3$s 打倒了",
+  "item.webasemod.baseball_core": "棒球球心",
+  "item.webasemod.baseball_half": "半個棒球",
+  "item.webasemod.basic_baseball": "普通棒球",
+  "item.webasemod.catcher_glove": "捕手的手套",
+  "item.webasemod.cork": "軟木塞",
+  "item.webasemod.corkball": "軟木球",
+  "item.webasemod.diamond_bat": "鑽石球棒",
+  "item.webasemod.dirtball": "土球",
+  "item.webasemod.golden_bat": "金制球棒",
+  "item.webasemod.iron_bat": "鐵製球棒",
+  "item.webasemod.netherite_bat": "獄髓球棒",
+  "item.webasemod.stone_bat": "石制球棒",
+  "item.webasemod.stoneball": "石球",
+  "item.webasemod.throwable": "可拋擲",
+  "item.webasemod.wooden_bat": "木製球棒",
+  "itemGroup.webasemod": "武器化棒球",
+  "key.category.webasemod": "武器化棒球",
+  "key.webasemod.throw": "投擲物品專用鍵",
+  "key.webasemod.throwuptoggle": "切換向上投擲"
+}

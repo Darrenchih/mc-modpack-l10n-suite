@@ -1,0 +1,21 @@
+{
+  "item.wit:wit.name": "無線介面終端",
+  "item.wit:wit_creative.name": "創造無線介面終端",
+  "jei.wit.desc": "無線版的介面終端。需要透過安全終端連結到ME網路。可以在控制中設定按鍵綁定以開啟GUI。",
+  "key.open_wit.desc": "開啟無線介面終端",
+  "wit:EntityHealth": "HP: %s / %s",
+  "wit:Food": "食物：%s",
+  "wit:HarvestLevel": "(等級 %d)",
+  "wit:HarvestWith": "挖掘：%s",
+  "wit:Harvestable": "可挖掘",
+  "wit:NotHarvestable": "不可挖掘",
+  "wit:OmittedInventoryItems": "再加上 %d⋯⋯",
+  "wit:RFStorage": "%,d / %,d RF",
+  "wit:TankStorage": "&,d / &,d mB",
+  "wit:Tool.axe": "斧",
+  "wit:Tool.pickaxe": "鎬",
+  "wit:Tool.scoop": "捕蟲網",
+  "wit:Tool.shovel": "鏟",
+  "wit:ToolMaxDamage": "最大傷害：%s",
+  "wit:ToolSpeed": "基礎挖掘速度：%s"
+}

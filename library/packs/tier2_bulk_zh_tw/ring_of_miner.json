@@ -1,0 +1,12 @@
+{
+  "item.ring_of_miner.ring_of_miner": "礦工戒指",
+  "item.ring_of_miner.ring_of_miner.cooldown": "冷卻時間 （刻）：%s",
+  "item.ring_of_miner.ring_of_miner.line1": "破壞玩家周圍的大多數原版方塊",
+  "item.ring_of_miner.ring_of_miner.line2": "右鍵破壞方塊，無掉落物",
+  "item.ring_of_miner.ring_of_miner.line3": "Shift+右鍵破壞方塊，有掉落物",
+  "item.ring_of_miner.ring_of_miner.line4": "生效範圍：11x5x11",
+  "item.ring_of_miner.ring_of_miner.line5": "右鍵破壞方塊，有掉落物",
+  "item.ring_of_miner.ring_of_miner.line6": "Shift+右鍵破壞方塊，無掉落物",
+  "item.ring_of_miner.ring_of_miner.mode": "方塊破壞模式： %s",
+  "itemGroup.ring_of_miner": "礦工戒指"
+}

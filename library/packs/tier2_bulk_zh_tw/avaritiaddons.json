@@ -1,0 +1,22 @@
+{
+  "avaritiaddons.clear.recipe": "Shift+右擊清除配方",
+  "avaritiaddons.compressor.clear.note": "提示：",
+  "avaritiaddons.compressor.clear.warning": "所有進度將丟失。",
+  "avaritiaddons.compressor.making": "製作：",
+  "avaritiaddons.compressor.no.recipe.set": "無配方設定。",
+  "avaritiaddons.compressor.to.set": "設定配方：",
+  "avaritiaddons.compressor.to.set.desc.1": "用某個配方所使用的",
+  "avaritiaddons.compressor.to.set.desc.2": "材料來點選「？」。",
+  "avaritiaddons.compressor.trashcan": "啟用垃圾桶模式？",
+  "avaritiaddons.compressor.usage.1": "這臺壓縮機只能透過",
+  "avaritiaddons.compressor.usage.2": "自動化輸入/輸出使用。",
+  "avaritiaddons.no.jei": "如果沒有安裝JEI，這個按鈕是無效的。",
+  "avaritiaddons.tooltip.empty": "空",
+  "avaritiaddons.tooltip.filling_range": "這是屬於%2$s的%1$s。",
+  "container.compressed_chest.name": "壓縮箱子",
+  "container.extreme_auto_crafter.name": "夢魘工作檯",
+  "container.infinity_chest.name": "無盡箱子",
+  "container.infinity_compressor.name": "無盡壓縮機",
+  "itemGroup.avaritiaddons": "無盡收容",
+  "tile.avaritiaddons.infinity.glass.name": "無盡玻璃"
+}

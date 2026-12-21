@@ -1,0 +1,9 @@
+{
+  "betterpipes.subtitle.wrench": "扳手：運作",
+  "betterpipes.tooltip.aepart1": "該物品僅用於阻止 AE2 線纜連線",
+  "betterpipes.tooltip.bcpart1": "該物品僅用於阻止 BC 線纜連線",
+  "betterpipes.tooltip.blocker2": "如果你在生存模式下獲得該物品，請向模組作者反饋",
+  "item.Blocker.name": "BC 虛擬元件",
+  "item.betterpipes.aepart.name": "AE2 虛擬元件",
+  "item.betterpipes.wrench.name": "扳手"
+}

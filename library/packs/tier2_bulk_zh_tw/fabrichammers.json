@@ -1,0 +1,22 @@
+{
+  "item.fabrichammers.diamond_excavator": "鑽石開掘鏟",
+  "item.fabrichammers.diamond_hammer": "鑽石錘",
+  "item.fabrichammers.emerald_axe": "綠寶石斧",
+  "item.fabrichammers.emerald_excavator": "綠寶石開掘鏟",
+  "item.fabrichammers.emerald_hammer": "綠寶石錘",
+  "item.fabrichammers.emerald_hoe": "綠寶石鋤",
+  "item.fabrichammers.emerald_pickaxe": "綠寶石鎬",
+  "item.fabrichammers.emerald_shovel": "綠寶石鏟",
+  "item.fabrichammers.emerald_sword": "綠寶石劍",
+  "item.fabrichammers.golden_excavator": "金開掘鏟",
+  "item.fabrichammers.golden_hammer": "金錘",
+  "item.fabrichammers.iron_excavator": "鐵開掘鏟",
+  "item.fabrichammers.iron_hammer": "鐵錘",
+  "item.fabrichammers.netherite_excavator": "獄髓開掘鏟",
+  "item.fabrichammers.netherite_hammer": "獄髓錘",
+  "item.fabrichammers.stone_excavator": "石開掘鏟",
+  "item.fabrichammers.stone_hammer": "石錘",
+  "item.fabrichammers.wooden_excavator": "木開掘鏟",
+  "item.fabrichammers.wooden_hammer": "木錘",
+  "itemgroup.fabrichammers": "Fabric Hammers"
+}

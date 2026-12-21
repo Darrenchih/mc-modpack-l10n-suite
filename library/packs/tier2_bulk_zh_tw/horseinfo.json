@@ -1,0 +1,7 @@
+{
+  "config.waila.plugin_horseinfo": "馬匹資訊",
+  "config.waila.plugin_horseinfo.enabled": "啟用",
+  "config.waila.plugin_horseinfo.ignore_mount": "忽略騎乘的馬匹",
+  "tooltip.horseinfo.jump": "跳躍：%s格",
+  "tooltip.horseinfo.speed": "速度：%s米/秒"
+}

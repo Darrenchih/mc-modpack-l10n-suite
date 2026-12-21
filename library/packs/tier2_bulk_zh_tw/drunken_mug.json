@@ -1,0 +1,21 @@
+{
+  "advancements.husbandry.drink_all_drinks.description": "嘗試所有的不同的酒",
+  "advancements.husbandry.drink_all_drinks.title": "酒鬼",
+  "advancements.husbandry.get_keg.description": "得到一個酒桶",
+  "advancements.husbandry.get_keg.title": "攪合起來！",
+  "advancements.husbandry.raise_glass.description": "與持有杯子的其他生物使用右鍵",
+  "advancements.husbandry.raise_glass.title": "乾杯！",
+  "block.drunken_mug.apple_cider_mug": "蘋果酒酒杯",
+  "block.drunken_mug.beer_mug": "啤酒酒杯",
+  "block.drunken_mug.chorus_brandy_mug": "歌萊果白蘭地酒杯",
+  "block.drunken_mug.empty_mug": "空酒杯",
+  "block.drunken_mug.keg": "酒桶",
+  "block.drunken_mug.mead_mug": "蜂蜜酒酒杯",
+  "block.drunken_mug.wine_mug": "果酒酒杯",
+  "container.keg": "酒桶",
+  "effect.drunken_mug.drunk": "醉意",
+  "entity.minecraft.villager.drunken_mug.bartender": "酒保",
+  "gui.jei.mixing": "混合",
+  "subtitles.mug.clink": "酒杯叮噹聲",
+  "title.drunken_mug.moderation": "請適量飲酒！"
+}

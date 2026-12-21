@@ -773,7 +773,7 @@
   "text.autoconfig.tide.option.server.items.bucketableFishItems.never": "從不",
   "text.autoconfig.tide.option.server.items.fishItemSizes.always": "總是",
   "text.autoconfig.tide.option.server.items.fishItemSizes.never": "從不",
-  "text.autoconfig.tide.option.server.journal.showToasts": "顯示彈出提示框",
+  "text.autoconfig.tide.option.server.journal.showToasts": "顯示提示",
   "text.tide.accessory_tooltip.prefix": "裝備時：",
   "text.tide.bait_tooltip.crate": "%s板條箱機率",
   "text.tide.bait_tooltip.lucky": "%s幸運值",

@@ -22,6 +22,7 @@
   "commands.pehkui.scale.get.fraction.factor.message": "縮放：%s（1/%s）|（%s）",
   "commands.pehkui.scale.get.fraction.message": "縮放：%s（1/%s）",
   "commands.pehkui.scale.get.message": "縮放：%s",
+  "commands.pehkui.scale.modifier.get.message": "%s",
   "commands.pehkui.scale.persist.default.false": "持久化：預設（false）",
   "commands.pehkui.scale.persist.default.true": "持久化：預設（true）",
   "commands.pehkui.scale.persist.false": "持久化：false",

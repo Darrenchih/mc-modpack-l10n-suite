@@ -1,0 +1,13 @@
+{
+  "cmd.gbook.guide.done": "重載入成功",
+  "item.gbook.guidebook": "指南書",
+  "item.gbook.guidebook.name": "指南",
+  "itemGroup.gbook": "指南書",
+  "text.copyToClipboard.line1": "這本書想要把文字複製進你的剪貼簿。",
+  "text.copyToClipboard.line2": "你確定要允許嗎？",
+  "text.copyToClipboard.success": "文字已成功複製。",
+  "text.gbook.actions.copy_to_clipboard.line1": "這本書想要複製內容至剪下板。",
+  "text.gbook.actions.copy_to_clipboard.line2": "你確定你要允許此事嗎？",
+  "text.gbook.actions.copy_to_clipboard.success": "文字已成功複製。",
+  "text.gbook.tooltip.book": "書：%s"
+}

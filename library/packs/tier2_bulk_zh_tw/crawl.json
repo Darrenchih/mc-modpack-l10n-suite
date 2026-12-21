@@ -1,3 +1,8 @@
 {
+  "crawlConfig.animationOnly": "僅顯示動畫",
+  "crawlConfig.keyActivationType": "爬行啟用方式",
+  "crawlConfig.keyActivationType.Hold": "長按爬行鍵",
+  "crawlConfig.keyActivationType.SneakAndSprint": "潛行+疾跑",
+  "crawlConfig.keyActivationType.Toggle": "點選爬行鍵",
   "key.crawl": "爬行"
 }

@@ -1,0 +1,11 @@
+{
+  "command.forgestory.st_not_found": "§c你輸入的故事並不存在！",
+  "command.forgestory.st_refresh": "§6§l已重新整理！",
+  "command.forgestory.success": "§a成功！",
+  "error": "§c",
+  "item.forgestory.npc_creator": "NPC生成器",
+  "item.forgestory.npc_deleter": "NPC刪除器",
+  "item.forgestory.story_refresher": "資料夾重新整理器",
+  "message.forgestory.noavailablestories": "[§6ForgeStory§r] 看起來你的§csaves/world/stories§r資料夾是空的，沒有任何故事⋯⋯那麼不如§c自己動手製作一些，或者從網際網路上下載現成的吧§r！",
+  "message.forgestory.storyunselected": "[§6ForgeStory§r] 歡迎！這個世界安裝有§6ForgeStory§r模組，若要開始遊玩/創造你的故事，請使用命令§c/fs set_story @p 'story_id'§r來選擇它。"
+}

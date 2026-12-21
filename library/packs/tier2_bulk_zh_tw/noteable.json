@@ -1,0 +1,21 @@
+{
+  "gui.noteable.buttons.config.enabled": "啟用",
+  "gui.noteable.buttons.config.update_checking": "檢查更新",
+  "gui.noteable.buttons.notes.add": "新建",
+  "gui.noteable.buttons.notes.delete": "刪除",
+  "gui.noteable.buttons.notes.edit": "編輯",
+  "gui.noteable.buttons.notes.move": "移動",
+  "gui.noteable.buttons.notes.pin": "固定",
+  "gui.noteable.text.modal.create": "建立新便籤",
+  "gui.noteable.text.modal.edit": "編輯便籤",
+  "gui.noteable.text.modal.input.content.header": "內容：",
+  "gui.noteable.text.modal.input.content.input": "內容⋯⋯",
+  "gui.noteable.text.modal.input.title.header": "標題：",
+  "gui.noteable.text.modal.input.title.input": "標題⋯⋯",
+  "gui.noteable.text.notes.delete": "刪除模式已啟用",
+  "gui.noteable.text.notes.edit": "編輯模式已啟用",
+  "gui.noteable.text.notes.move": "移動模式已啟用",
+  "gui.noteable.text.notes.pin": "固定模式已啟用",
+  "key.categories.noteable": "Noteable",
+  "key.noteable.open_editor": "開啟便籤編輯介面"
+}

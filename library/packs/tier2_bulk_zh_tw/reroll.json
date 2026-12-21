@@ -1,0 +1,9 @@
+{
+  "reroll.exp_amount": "%f 級",
+  "reroll.exp_prompt": "花費經驗：",
+  "reroll.lapis_amount": "%f 個",
+  "reroll.lapis_prompt": "花費青金石：",
+  "reroll.tooltip": "重新整理附魔清單。",
+  "text.autoconfig.reroll.option.lapisPerReroll": "每次重新整理花費青金石個數",
+  "text.autoconfig.reroll.option.levelsPerReroll": "每次重新整理花費經驗等級"
+}

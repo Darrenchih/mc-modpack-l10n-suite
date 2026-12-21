@@ -1,0 +1,13 @@
+{
+  "block.enchxchg.exchanger": "附魔交換器",
+  "enchantment.cost": "附魔花費：%d",
+  "item.enchxchg.mobile_exchanger": "行動式附魔交換器",
+  "item.enchxchg.mobile_exchanger.name": "行動式附魔交換器",
+  "itemGroup.enchxchg": "附魔交換器",
+  "itemGroup.enchxchg.exchanger": "附魔交換器",
+  "text.enchxchg.consume_experience_level": "消耗經驗級數",
+  "text.enchxchg.disable_unnatural_stacking": "停用非原生堆疊",
+  "text.enchxchg.increase_repair_cost": "提升維修花費",
+  "text.enchxchg.validate_compatibility": "禁止與目標不相容的附魔",
+  "tile.enchxchg.exchanger.name": "附魔交換器"
+}

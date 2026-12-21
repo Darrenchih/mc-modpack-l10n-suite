@@ -1,0 +1,8 @@
+{
+  "enchantment.level.20": "XX",
+  "item.coin_pouch.name": "硬幣袋",
+  "item.dinoutil.magic_bean.name": "魔豆",
+  "item.rainbow_axe.name": "彩虹斧",
+  "itemGroup.dinoutil": "DinoUtil",
+  "tile.dinoutil.bean_crop.name": "魔豆"
+}

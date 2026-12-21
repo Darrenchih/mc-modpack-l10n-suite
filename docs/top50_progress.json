@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-20T18:13:04",
+  "updated_at": "2026-12-21T18:19:06",
   "captured_date": "2026-12-19",
   "merge_policy": "CurseForge 与 Modrinth 下载量口径不可直接相加比较；分别抓取两平台下载榜前 50，去重合并为 50 个独立整合包（CurseForge 前 30 不重复包 + Modrinth 前 20 非重复热门包，双平台重合包同时标注双榜排名，不伪造单一总排名）。",
   "library_audit_post_batch1": {
@@ -1047,6 +1047,12 @@
         "unittest_passed": 39,
         "unittest_total": 39
       }
+    },
+    {
+      "batch": "Wave 1-2",
+      "status": "VERIFIED_PASS",
+      "completed_at": "2026-12-21T18:19:06",
+      "summary": "Full 50-pack HTTP Range non-lang surface probe (50/50 OK) + full 5-tier bilingual QA (1.22M keys, 0 syntax/placeholder/§/leak errors, fixed 2 Mainland terms in modernfix.json & 1 UI overflow in extended_industrialization.json) + zh_tw.py hardening (auto-resolve library dir overrides, fix URL shield regex swallowing CJK, key-aware _slab/_stairs/_shovel, recursive CJK convert_json_bytes) + full-library 4,817-mod Taiwan zh_tw parity rebuild (+556,513 net keys, 90,648 upgraded with 328 official Taiwan MC overrides -> 99.9987% parity, 830,752 zh_cn / 935,810 zh_tw) + 5,135-book live zh_tw QA (4,232/4,232 JSON OK, 0 Patchouli tag errors) + verifiable Pun/Idiom proof ledger."
     }
   ],
   "upcoming_batches": [
@@ -2636,7 +2642,7 @@
       "verified_books": 5135
     }
   },
-  "latest_verified_batch": "Batch 13 (Residual Gap Triage, Combinatorial Grammar Sweep, 19 OSS Mods Curated & ATM10 FTB Quests +250)",
+  "latest_verified_batch": "Wave 1-2 (Full-Library 4,817-Mod 99.9987% zh_tw Parity, zh_tw.py Bugfixes, 5,135-Book QA & 50-Pack Non-Lang Probe)",
   "library_current_verified": {
     "tier1_curated": {
       "files": 1052,
@@ -2966,5 +2972,34 @@
         "cause": "restricted_or_cf_pure_en"
       }
     ]
+  },
+  "full_library_wave2_summary": {
+    "unique_namespaces": 4817,
+    "zh_cn_unique_keys": 830752,
+    "zh_tw_unique_keys": 935810,
+    "cn_without_tw_keys": 11,
+    "zh_cn_to_zh_tw_parity_pct": 99.9987,
+    "wave1_zh_tw_added": 548269,
+    "wave2a_zh_tw_recovered": 8244,
+    "wave2a_taiwan_lexicon_upgraded": 90648,
+    "books_total_files": 5135,
+    "books_json_verified": 4232,
+    "books_text_verified": 894,
+    "books_patchouli_tag_errors": 0,
+    "nonlang_50pack_probe_ok": 50,
+    "nonlang_50pack_summary": {
+      "other_quests": 563,
+      "bundled_jars": 164,
+      "override_lang": 1137,
+      "npc_dialogue": 229,
+      "fancymenu": 325,
+      "ftbquests": 7636,
+      "kubejs": 2537,
+      "paxi_openloader": 4459,
+      "datapack_advancements": 88,
+      "origins_classes_skills": 254,
+      "other_books": 1,
+      "patchouli_books": 172
+    }
   }
 }

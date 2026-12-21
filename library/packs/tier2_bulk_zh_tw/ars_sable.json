@@ -1,0 +1,16 @@
+{
+  "ars_sable.command.miniature.entry": "%s，%s作 - 方塊數：%s，尺寸：%sx%sx%s，維度：%s",
+  "ars_sable.command.miniature.give": "已將微縮子維度%s給予%s",
+  "ars_sable.command.miniature.list": "已儲存的微縮子維度（%s）：",
+  "ars_sable.command.miniature.none": "未儲存微縮子維度。",
+  "ars_sable.command.miniature.not_found": "沒有儲存為該ID的微縮子維度。",
+  "ars_sable.command.miniature.unknown_owner": "未知",
+  "ars_sable.glyph_desc.glyph_miniaturize": "將目標子維度轉化為可放置在世界中的物品。",
+  "ars_sable.glyph_name.glyph_miniaturize": "微縮化",
+  "ars_sable.miniature_sublevel.blocks": "方塊數：%s",
+  "ars_sable.miniature_sublevel.size": "尺寸：%sx%sx%s",
+  "ars_sable.miniaturize.failed": "放置失敗。",
+  "ars_sable.miniaturize.missing": "該微縮子維度已不存在。",
+  "ars_sable.miniaturize.no_space": "沒有足夠的空間可供放置。",
+  "item.ars_sable.miniature_sublevel": "微縮子維度"
+}

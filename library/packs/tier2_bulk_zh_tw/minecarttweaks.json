@@ -1,0 +1,22 @@
+{
+  "block.minecarttweaks.crossed_rail": "十字鐵軌",
+  "death.attack.minecarttweaks.minecart": "%s沒有在跨越鐵路前注意左右兩邊",
+  "minecarttweaks.cant_link_to_engine": "不能連線不相鄰的礦車！",
+  "text.autoconfig.minecarttweaks.option.clientTweaks": "用戶端改進",
+  "text.autoconfig.minecarttweaks.option.clientTweaks.dontEatEnchantedItems": "是否阻止動力礦車燃燒附魔物品？",
+  "text.autoconfig.minecarttweaks.option.clientTweaks.maxViewAngle": "當玩家的視角被鎖定時的水平旋轉範圍",
+  "text.autoconfig.minecarttweaks.option.clientTweaks.playerViewIsLocked": "在礦車上時，玩家的視角是否被鎖定？",
+  "text.autoconfig.minecarttweaks.option.clientTweaks.useCampfireSmoke": "動力礦車燃燒時是否產生營火粒子？",
+  "text.autoconfig.minecarttweaks.option.serverTweaks": "伺服器端改進",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.canLinkMinecarts": "礦車能否被鐵鏈連結？",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.furnaceMaxBurnTime": "動力礦車的最大燃燒時間（刻）",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.furnaceMinecartSpeed": "動力礦車的速度（米/秒）",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.furnaceMinecartsLoadChunks": "動力礦車能否自動載入所在區塊？",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.furnacesCanUseAllFuels": "動力礦車能否燃燒任何燃料？",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.maxSpeedAroundTurns": "礦車轉彎的最大速度",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.minecartDamage": "礦車撞擊實體時產生的傷害",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.otherMinecartSpeed": "普通礦車的最大速度（米/秒）",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.shouldPoweredRailsStopFurnace": "未充能的充能鐵軌能否使經過的動力礦車停下？",
+  "text.autoconfig.minecarttweaks.option.serverTweaks.toolsHarvestBlockMinecarts": "使用工具破壞帶有方塊的礦車（如箱子礦車、漏斗礦車、動力礦車等）能否完整獲得它本身？",
+  "text.autoconfig.minecarttweaks.title": "Cammie的礦車改進"
+}

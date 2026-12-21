@@ -1,0 +1,21 @@
+{
+  "_comment": "------ On the Dynamics of Integration contents ------",
+  "block.integratedrest.http": "HTTP代理器",
+  "block.integratedrest.http.info": "讀取由外源HTTP POST請求提供的值。",
+  "http.integratedrest.error.http_invalid": "ID為%s的HTTP代理器沒有公開有效的變數。",
+  "http.integratedrest.error.http_invalid_type": "ID為%s的HTTP代理器應當公開型別為%s的變數，而實際型別為%s。",
+  "http.integratedrest.error.http_not_in_network": "當前網路內找不到ID為%d的HTTP代理器。",
+  "http.integratedrest.tooltip.delay_id": "§e§oHTTP代理器ID: §r§o%s",
+  "info_book.integratedrest.http": "HTTP代理器",
+  "info_book.integratedrest.http.text1": "HTTP代理器具有內部狀態值，該值可以被HTTP POST請求更新。",
+  "info_book.integratedrest.http.text2": "須在HTTP代理器內選擇值型別；其後，代理器只會接受具有該型別的請求。",
+  "info_book.integratedrest.http.text3": "更多資訊參見Github wiki",
+  "info_book.integratedrest.introduction": "導言",
+  "info_book.integratedrest.introduction.text1": "&lIntegrated REST&r模組允許透過REST API讀寫&l動態聯合&r網路。",
+  "info_book.integratedrest.introduction.text2": "藉此，可以透過網路協議讀取網路和世界的狀態，並透過向HTTP代理器傳送POST請求來與之互動。",
+  "info_book.integratedrest.introduction.text3": "在伺服器端控制檯中可以看到伺服器所在的地址，以及其他可能需要的資訊。（預設地址為&lhttp://localhost:3000/&r）",
+  "info_book.integratedrest.section.main": "REST",
+  "itemGroup.integratedrest": "Integrated REST",
+  "tile.blocks.integratedrest.http.info": "讀取由外部 HTTP POST 呼叫提供的值。",
+  "tile.blocks.integratedrest.http.name": "HTTP 代理"
+}

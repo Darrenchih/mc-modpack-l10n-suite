@@ -1,0 +1,21 @@
+{
+  "block.apple_pie.name": "蘋果派",
+  "block.carrot_cake.name": "胡蘿蔔蛋糕",
+  "item.apple_pie.name": "蘋果派",
+  "item.carrot_cake.name": "胡蘿蔔蛋糕",
+  "item.chocolate_bar.name": "巧克力棒",
+  "item.chocolate_cake.name": "巧克力蛋糕",
+  "item.chocolate_cake_dough.name": "巧克力蛋糕麵糰",
+  "item.chocolate_cookies.name": "曲奇餅",
+  "item.chocolate_muffin.name": "巧克力鬆餅",
+  "item.chocolate_muffin_dough.name": "巧克力鬆餅麵糰",
+  "item.cookie_dough.name": "曲奇餅麵糰",
+  "item.dough.name": "生麵糰",
+  "item.flour.name": "麵粉",
+  "item.iron_mortar.name": "鐵研缽",
+  "item.obsidian_mortar.name": "黑曜石研缽",
+  "item.potato_bread.name": "馬鈴薯麵包",
+  "item.potato_dough.name": "馬鈴薯麵糰",
+  "item.stone_mortar.name": "石研缽",
+  "itemGroup.Doug": "麵糰"
+}

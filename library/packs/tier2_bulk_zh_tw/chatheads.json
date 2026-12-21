@@ -1,0 +1,22 @@
+{
+  "text.autoconfig.chat_heads.option.explanation": "「UUID」？「啟發式方法」？",
+  "text.autoconfig.chat_heads.option.explanation.@Tooltip[0]": "通常，伺服器會告訴我們誰傳送了訊息，即傳送者的 UUID。",
+  "text.autoconfig.chat_heads.option.explanation.@Tooltip[1]": "但是，許多伺服器沒有這麼做，甚至會傳送假的 UUID。",
+  "text.autoconfig.chat_heads.option.explanation.@Tooltip[2]": "這時我們需要使用啟發式方法，即透過訊息內容去猜測。",
+  "text.autoconfig.chat_heads.option.explanation.@Tooltip[3]": "這種啟發式方法並不完美，因此它可能會弄錯頭像。",
+  "text.autoconfig.chat_heads.option.offsetNonPlayerText": "偏移非玩家聊天文字",
+  "text.autoconfig.chat_heads.option.offsetNonPlayerText.@Tooltip": "啟用後所有文字都將對齊",
+  "text.autoconfig.chat_heads.option.senderDetection": "傳送者檢測",
+  "text.autoconfig.chat_heads.option.senderDetection.@Tooltip[0]": "「UUID 和啟發式方法」對於大多數伺服器都能正常工作。",
+  "text.autoconfig.chat_heads.option.senderDetection.@Tooltip[1]": "如果伺服器傳送假的 UUID，必須使用「僅啟發式方法」。",
+  "text.autoconfig.chat_heads.option.senderDetection.HEURISTIC_ONLY": "僅啟發式方法",
+  "text.autoconfig.chat_heads.option.senderDetection.UUID_AND_HEURISTIC": "UUID 和啟發式方法",
+  "text.autoconfig.chat_heads.option.senderDetection.UUID_ONLY": "僅 UUID",
+  "text.autoconfig.chat_heads.option.smartHeuristics": "智慧啟發式方法",
+  "text.autoconfig.chat_heads.option.smartHeuristics.@Tooltip[0]": "得知伺服器傳送 UUID 後，自動關閉啟發式方法。",
+  "text.autoconfig.chat_heads.option.smartHeuristics.@Tooltip[1]": "（傳送者檢測設為「UUID 和啟發式方法」時適用）",
+  "text.autoconfig.chat_heads.title": "聊天頭像",
+  "text.chat_heads.config.error.cloth_config_link": "開啟 Cloth Config 的 CurseForge 頁面",
+  "text.chat_heads.config.error.no_cloth_config": "未安裝 Cloth Config！",
+  "text.chat_heads.config.error.title": "無法開啟設定選單"
+}

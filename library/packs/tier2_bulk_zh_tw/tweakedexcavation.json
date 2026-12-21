@@ -1,0 +1,13 @@
+{
+  "tweakedexcavation.hud.mineral.depleated": "礦床已耗盡",
+  "tweakedexcavation.hud.mineral.empty": "空礦床",
+  "tweakedexcavation.hud.mineral.missing_wheel": "挖掘機缺少鬥輪",
+  "tweakedexcavation.hud.mineral.name": "礦床名稱：",
+  "tweakedexcavation.hud.mineral.req_power": "挖掘機需要能量",
+  "tweakedexcavation.hud.mineral.unknown": "未知礦床",
+  "tweakedexcavation.hud.mineral.yield": "礦床產量",
+  "tweakedexcavation.jei.mineral.average": "礦床平均產量：",
+  "tweakedexcavation.jei.mineral.average.infinite": "礦床平均產量：無限",
+  "tweakedexcavation.jei.mineral.chance": "機率：",
+  "tweakedexcavation.jei.mineral.weight": "礦床生成權重："
+}

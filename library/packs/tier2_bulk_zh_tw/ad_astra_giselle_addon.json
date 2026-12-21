@@ -54,6 +54,7 @@
   "config.ad_astra_giselle_addon.enchantments.proof_durability_duration.comment": "消耗耐久時的防護持續時間 [刻，需為 10 的倍數]",
   "config.ad_astra_giselle_addon.enchantments.proof_durability_using": "耐久消耗",
   "config.ad_astra_giselle_addon.enchantments.proof_durability_using.comment": "用於防護的耐久消耗",
+  "config.ad_astra_giselle_addon.enchantments.proof_energy_using": "能量消耗",
   "config.ad_astra_giselle_addon.enchantments.proof_energy_using.comment": "用於防護的能量消耗 [每 10 刻]",
   "config.ad_astra_giselle_addon.enchantments.space_breathing": "太空呼吸",
   "config.ad_astra_giselle_addon.enchantments.space_breathing_durability_duration": "耐久呼吸持續時間",

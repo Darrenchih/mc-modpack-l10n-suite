@@ -1,0 +1,11 @@
+{
+  "config.anvil_fix.global_enchantment_level_limit": "最大附魔等級",
+  "config.anvil_fix.level_limit": "鐵砧等級限制",
+  "config.anvil_fix.remove_incremental_repair_cost": "取消遞增的修復花費",
+  "config.anvil_fix.stop_anvil_breaking": "阻止鐵砧損壞",
+  "text.autoconfig.anvil_fix.option.globalEnchantmentLevelLimit": "最大附魔等級",
+  "text.autoconfig.anvil_fix.option.levelLimit": "鐵砧等級限制",
+  "text.autoconfig.anvil_fix.option.removeIncrementalRepairCost": "停用遞增修復花費",
+  "text.autoconfig.anvil_fix.option.stopAnvilBreaking": "阻止鐵砧損壞",
+  "text.autoconfig.anvil_fix.title": "鐵砧"
+}

@@ -1,0 +1,10 @@
+{
+  "gui.steal.armor_slots": "護甲",
+  "gui.steal.mainhand_slot": "主手",
+  "gui.steal.offhand_slot": "副手",
+  "stealing.attempt.cooldown": "你得歇會兒再下手",
+  "stealing.attempt.inv_full": "先收拾收拾！你裝不下贓物了",
+  "stealing.attempt.not_hidden": "你還沒藏好自己",
+  "stealing.notify.player": "他發現自己少東西了！",
+  "stealing.notify.target": "有人摸走了你的東西！"
+}

@@ -1,0 +1,10 @@
+{
+  "trickster.trick.ram.alloc": "分配器之技巧",
+  "trickster.trick.ram.free": "看守者之技巧",
+  "trickster.trick.ram.glyph_from_spell_part": "禿根之曲變",
+  "trickster.trick.ram.pattern_as_int": "壓縮之曲變",
+  "trickster.trick.ram.pattern_from_int": "擴張之曲變",
+  "trickster.trick.ram.pattern_from_int_list": "組點之曲變",
+  "trickster.trick.ram.read": "取存之輯流",
+  "trickster.trick.ram.write": "快取之技巧"
+}

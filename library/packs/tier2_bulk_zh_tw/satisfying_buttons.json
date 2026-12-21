@@ -1,7 +1,7 @@
 {
   "satisfying_buttons.configuration.AnimationEnabled": "啟用動畫",
-  "satisfying_buttons.configuration.ButtonSoundPitch": "音效音調",
-  "satisfying_buttons.configuration.ButtonSoundVolume": "音效音量",
+  "satisfying_buttons.configuration.ButtonSoundPitch": "音調",
+  "satisfying_buttons.configuration.ButtonSoundVolume": "音量",
   "satisfying_buttons.configuration.ButtonUnhoverSoundEnabled": "啟用移出音效",
   "satisfying_buttons.configuration.DarkenButtonColor": "變暗顏色",
   "satisfying_buttons.configuration.DarkenButtonOnHover": "懸停時按鈕變暗",

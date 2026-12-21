@@ -1,0 +1,14 @@
+{
+  "block.naturesstarlight.crystal_generator": "晶化提取器",
+  "crystal.property.astralsorcery.constellation.naritis.name": "聚焦：靈棲座",
+  "item.naturesaura.effect_powder.naturesstarlight:starlight_increase": "星空粉末",
+  "naturesstarlight.constellation.naritis": "靈棲座",
+  "naturesstarlight.constellation.naritis.corruption": "區域內的靈氣將會被儀式吸收，同時，儀式範圍內的所有靈氣創造裝置工作效率會得到大幅提升。",
+  "naturesstarlight.constellation.naritis.description": "星座散逸著明亮的自然之光，靈氣的平衡因而不斷變化。",
+  "naturesstarlight.constellation.naritis.enchantments": "被附魔過後的工具在浸染靈氣的區域時，它的工具效率以及傷害會增加；盔甲則會保護穿戴者不受窒息效果的侵害。",
+  "naturesstarlight.constellation.naritis.mantle": "注入了此星座星能的披風，可以充當探天者套件。此外，穿戴者擁有的靈氣快取將會被緩慢填充，供以穿戴者使用。",
+  "naturesstarlight.constellation.naritis.ritual": "星座光芒照拂，區域內的靈氣濃度以一種緩慢卻穩健的速度增長。然而，這一增長無法突破靈氣等級，且環境之眼也無法檢視到由這一星座帶來的細微靈氣漲幅。",
+  "naturesstarlight.constellation.naritis.tag": "靈氣",
+  "perk.attribute.naturesstarlight.aura_protection.name": "窒息保護",
+  "perk.attribute.naturesstarlight.tool_increase.name": "力量（靈氣域內）"
+}

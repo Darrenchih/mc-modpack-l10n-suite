@@ -10,6 +10,6 @@
   "tooltip.toms_trading_network.side.left": "左",
   "tooltip.toms_trading_network.side.right": "右",
   "tooltip.toms_trading_network.side.top": "頂部",
-  "tooltip.toms_trading_network.side_config1": "只能存入",
-  "tooltip.toms_trading_network.side_config2": "只能取出"
+  "tooltip.toms_trading_network.side_config1": "僅存入",
+  "tooltip.toms_trading_network.side_config2": "僅取出"
 }

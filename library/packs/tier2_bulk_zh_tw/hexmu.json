@@ -1,0 +1,15 @@
+{
+  "death.attack.hexmu:pipe_bomb": "%s被§9盒裝炸彈§r炸死了",
+  "hexcasting.action.hexmu:annotation/get": "Iota 註解",
+  "hexcasting.action.hexmu:annotation/set": "註解之餾化",
+  "hexcasting.action.hexmu:box": "搬盒者之純化",
+  "hexcasting.action.hexmu:functor": "函子之餾化",
+  "hexcasting.action.hexmu:inscribe": "賦名之純化",
+  "hexcasting.action.hexmu:inscription": "Iota 賦名",
+  "hexcasting.action.hexmu:pipebomb": "§k盒彈§r之精思",
+  "hexcasting.action.hexmu:pocket/open": "空間口袋賦名",
+  "hexcasting.action.hexmu:substring": "製表之餾化",
+  "hexcasting.action.hexmu:unbox": "放盒者之純化",
+  "hexcasting.action.hexmu:uwuify": "UwU化",
+  "hexcasting.iota.hexmu:box": "盒子"
+}

@@ -1,0 +1,13 @@
+{
+  "gui.wikizoomer.close": "關閉",
+  "gui.wikizoomer.greenscreen": "開啟綠幕",
+  "gui.wikizoomer.zoom": "縮放",
+  "item.wikizoomer.entity_binder.desc": "右擊實體以繫結",
+  "item.wikizoomer.entity_binder.name": "實體記錄圖",
+  "tile.wikizoomer.entity_zoomer.desc0": "手持已繫結的實體記錄圖以設定算繪目標",
+  "tile.wikizoomer.entity_zoomer.desc1": "潛行右擊來開啟算繪介面",
+  "tile.wikizoomer.entity_zoomer.name": "實體算繪臺",
+  "tile.wikizoomer.item_zoomer.desc0": "手持物品或方塊右擊以設定算繪目標",
+  "tile.wikizoomer.item_zoomer.desc1": "潛行右擊來開啟算繪介面",
+  "tile.wikizoomer.item_zoomer.name": "物品算繪臺"
+}

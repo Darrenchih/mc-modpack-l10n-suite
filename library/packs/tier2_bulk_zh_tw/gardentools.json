@@ -1,0 +1,19 @@
+{
+  "block.gardentools.feeder": "家畜餵食器",
+  "block.gardentools.feeder.tooltip": "餵食器使用地上的物品進行餵食",
+  "block.gardentools.irrigation_core": "灌溉核心",
+  "block.gardentools.irrigation_core.tooltip": "溼潤附近的耕地",
+  "block.gardentools.magnet": "立式磁鐵",
+  "block.gardentools.magnet.tooltip": "放在容器上時，只吸引和容器內物品匹配的物品",
+  "block.gardentools.rancher": "家畜放牧器",
+  "block.gardentools.rancher.tooltip": "修剪羊毛；使用地上的空桶裝牛奶",
+  "item.gardentools.cultivator": "耕耘鏟",
+  "item.gardentools.cultivator.tooltip": "開墾一定範圍和一定高度內的土地",
+  "item.gardentools.fertilizer": "肥料",
+  "item.gardentools.fertilizer.tooltip": "濃縮的骨粉",
+  "item.gardentools.planter": "園藝播種鏟",
+  "item.gardentools.planter.tooltip": "使用你物品欄中的種子進行範圍播種",
+  "item.gardentools.watering": "灑水壺",
+  "item.gardentools.watering.tooltip": "緩慢催熟附近的農作物",
+  "itemGroup.gardentools": "園藝工具"
+}

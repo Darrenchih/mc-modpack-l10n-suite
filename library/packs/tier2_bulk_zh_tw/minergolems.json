@@ -1,0 +1,9 @@
+{
+  "entity.miner.name": "礦工傀儡",
+  "item.minergolems.golems_substance.name": "傀儡物質",
+  "tile.minergolems.golems_hut_large.name": "傀儡洞口（大）",
+  "tile.minergolems.golems_hut_medium.name": "傀儡洞口（中）",
+  "tile.minergolems.golems_hut_small.name": "傀儡洞口（小）",
+  "tile.minergolems.golems_rope.name": "傀儡繩索",
+  "tile.minergolems.golems_scaffold.name": "傀儡鷹架"
+}

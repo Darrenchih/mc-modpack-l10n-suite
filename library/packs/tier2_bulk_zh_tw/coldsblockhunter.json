@@ -1,0 +1,6 @@
+{
+  "effect.coldsblockhunter.static_effect": "靜電干擾",
+  "entity.coldsblockhunter.block_beacon": "方塊烽火台",
+  "item.coldsblockhunter.block_detector": "方塊探測器",
+  "item.coldsblockhunter.redstone_battery": "紅石電池"
+}

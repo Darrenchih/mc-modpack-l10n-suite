@@ -1,0 +1,17 @@
+{
+  "block.hostile_neural_industrialization.electric_simulation_chamber": "電動模擬室",
+  "block.hostile_neural_industrialization.large_loot_fabricator": "大型戰利品製造器",
+  "block.hostile_neural_industrialization.large_simulation_chamber": "大型模擬室",
+  "block.hostile_neural_industrialization.mono_loot_fabricator": "單方塊戰利品製造器",
+  "block.hostile_neural_industrialization.prediction_machine_casing": "預測機器外殼",
+  "item.hostile_neural_industrialization.guidebook": "HNI指南",
+  "itemGroup.hostile_neural_industrialization.hostile_neural_industrialization": "敵對神經工業化",
+  "rei_categories.hostile_neural_industrialization.electric_simulation_chamber": "電動模擬室",
+  "rei_categories.hostile_neural_industrialization.large_loot_fabricator": "大型戰利品製造器",
+  "rei_categories.hostile_neural_industrialization.large_simulation_chamber": "大型模擬室",
+  "rei_categories.hostile_neural_industrialization.mono_loot_fabricator": "單方塊戰利品製造器",
+  "text.hostile_neural_industrialization.guidebook_tooltip": "神經網路必須擴張。",
+  "text.hostile_neural_industrialization.loot_selector_description": "點選開啟戰利品選擇面板。",
+  "text.hostile_neural_industrialization.loot_selector_member_name": "%dx %s",
+  "text.hostile_neural_industrialization.loot_selector_title": "選擇戰利品輸出"
+}

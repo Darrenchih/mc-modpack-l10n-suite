@@ -1,0 +1,20 @@
+{
+  "command.simplyseasons.no_seasons_world": "本世界中，季節將不由 Simply Seasons 控制",
+  "command.simplyseasons.no_weather_world": "本世界中，天氣將不由 Simply Seasons 控制",
+  "command.simplyseasons.set_season.autumn": "將季節設定為秋季",
+  "command.simplyseasons.set_season.spring": "將季節設定為春季",
+  "command.simplyseasons.set_season.summer": "將季節設定為夏季",
+  "command.simplyseasons.set_season.winter": "將季節設定為冬季",
+  "command.simplyseasons.set_weather.clear": "將天氣設定為晴天",
+  "command.simplyseasons.set_weather.fog": "將天氣設定為大霧",
+  "command.simplyseasons.set_weather.rain": "將天氣設定為雨雪天",
+  "command.simplyseasons.set_weather.storm": "將天氣設定為暴雨/雪",
+  "command.simplyseasons.weather.disabled": "請改用 /simplyseasons weather 命令",
+  "simplyseasons.autumn": "秋 月",
+  "simplyseasons.dry": "旱 季",
+  "simplyseasons.hud": "%1$s 第 %2$s 日",
+  "simplyseasons.spring": "春 月",
+  "simplyseasons.summer": "夏 月",
+  "simplyseasons.wet": "雨 季",
+  "simplyseasons.winter": "冬 月"
+}

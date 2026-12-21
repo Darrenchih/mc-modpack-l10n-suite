@@ -1,0 +1,10 @@
+{
+  "item.create_peaceful.animal_essence": "動物精粹",
+  "item.create_peaceful.boss_essence": "Boss精粹",
+  "item.create_peaceful.monster_essence": "怪物精粹",
+  "item.create_peaceful.tier_1_essence": "怪物精粹（I階）",
+  "item.create_peaceful.tier_2_essence": "怪物精粹（II階）",
+  "item.create_peaceful.tier_3_essence": "怪物精粹（III階）",
+  "itemGroup.tabcreate_peaceful": "機械動力：和平模式",
+  "item_group.create_peaceful.create_peaceful": "機械動力：和平模式"
+}

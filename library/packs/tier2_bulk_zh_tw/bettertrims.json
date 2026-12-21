@@ -20,7 +20,7 @@
   "bettertrims.effect.lapis.tooltip": "更易附魔",
   "bettertrims.effect.leather.tooltip": "邁步更大",
   "bettertrims.effect.nether_brick.tooltip": "堡壘同盟",
-  "bettertrims.effect.netherite.tooltip": "防火",
+  "bettertrims.effect.netherite.tooltip": "抗火",
   "bettertrims.effect.platinum.tooltip": "窳民無視你",
   "bettertrims.effect.prismarine_shard.tooltip": "深海守衛無視你",
   "bettertrims.effect.quartz.tooltip": "獲得更多經驗",
@@ -198,7 +198,7 @@
   "bettertrims.yacl.option.trim.durability": "紋飾耐久度",
   "bettertrims.yacl.title.main": "Better Trims 設定",
   "bettertrims.yacl.tooltip.added_vanilla": "新增原版效果",
-  "bettertrims.yacl.tooltip.game": "一般設定",
+  "bettertrims.yacl.tooltip.game": "常規設定",
   "bettertrims.yacl.tooltip.modded": "模組效果",
   "bettertrims.yacl.tooltip.toggles": "開關效果",
   "bettertrims.yacl.tooltip.vanilla": "原版效果"

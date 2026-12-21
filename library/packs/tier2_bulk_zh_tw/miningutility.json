@@ -1,0 +1,20 @@
+{
+  "block.miningutility.inverted_rope_ladder": "上行繩梯",
+  "block.miningutility.inverted_rope_ladder.tooltip": "向上延伸的一次性梯子",
+  "block.miningutility.mini_torch": "迷你火把",
+  "block.miningutility.mini_torch.tooltip": "大火把的小兄弟。<3",
+  "block.miningutility.rope_ladder": "繩梯",
+  "block.miningutility.rope_ladder.tooltip": "向下延伸的一次性梯子",
+  "block.miningutility.rope_ladders.common.tooltip": "，最長延伸距離可設定。",
+  "item.miningutility.escape_rope": "逃生繩",
+  "item.miningutility.escape_rope.tooltip.1.coordinates": "%d, %d, %d",
+  "item.miningutility.escape_rope.tooltip.1.set": "傳送目的座標：",
+  "item.miningutility.escape_rope.tooltip.1.unset": "尚未設定傳送位置！",
+  "item.miningutility.escape_rope.tooltip.2": "潛行右擊以設定傳送位置",
+  "item.miningutility.escape_rope.tooltip.3": "右擊以傳送至設定的傳送位置。",
+  "item.miningutility.mining_helmet": "礦工頭盔",
+  "itemGroup.miningutility.item_group": "採礦實用裝置",
+  "message.miningutility.escape_rope.fail": "傳送失敗！請參看提示文字以瞭解座標設定方式。",
+  "message.miningutility.escape_rope.fail.other_dimension": "傳送失敗！無法跨維度傳送。",
+  "message.miningutility.escape_rope.setteleport": "座標已設定至：%d, %d, %d。"
+}

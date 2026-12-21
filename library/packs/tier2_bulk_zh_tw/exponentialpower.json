@@ -1,0 +1,15 @@
+{
+  "block.exponentialpower.advanced_ender_generator": "進階終界發電機",
+  "block.exponentialpower.advanced_ender_storage": "進階終界能量電容",
+  "block.exponentialpower.ender_generator": "終界發電機",
+  "block.exponentialpower.ender_storage": "終界能量電容",
+  "item.endercell.name": "終界單元",
+  "item.exponentialpower.ender_cell": "終界單元",
+  "item.exponentialpower.storage.tooltip.stored": "當前蓄電量：",
+  "itemGroup.exponentialpower": "指數能源",
+  "screen.exponentialpower.generator_rate": "當前發電量：",
+  "screen.exponentialpower.storage_total": "當前蓄電量：",
+  "tile.advancedendergenerator.name": "進階終界發電機",
+  "tile.endergenerator.name": "終界發電機",
+  "tile.enderstorage.name": "終界能量電容"
+}

@@ -1,0 +1,15 @@
+{
+  "block.ftbstructures.black_barrel": "黑色桶",
+  "block.ftbstructures.blue_barrel": "藍色桶",
+  "block.ftbstructures.crate": "板條箱",
+  "block.ftbstructures.golden_barrel": "金桶",
+  "block.ftbstructures.green_barrel": "綠色桶",
+  "block.ftbstructures.pulsating_crate": "脈動板條箱",
+  "block.ftbstructures.purple_barrel": "紫色桶",
+  "block.ftbstructures.red_barrel": "紅色桶",
+  "block.ftbstructures.small_crate": "小板條箱",
+  "block.ftbstructures.white_barrel": "白色桶",
+  "itemGroup.ftbstructures": "FTB結構",
+  "jei.ftbstructures.loot": "戰利品",
+  "jei.ftbstructures.nothing": "沒有掉落物"
+}

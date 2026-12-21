@@ -1,0 +1,13 @@
+{
+  "arrow.color": "洋紅色",
+  "button.forget": "刪除該傳送點",
+  "button.teleport": "仍然傳送",
+  "cannot.find.remove": "這個傳送點消失了。",
+  "dragon.obstructs": "終界龍的能量正在干擾你的傳送板!",
+  "enter.to.confirm": "按下Enter來建立傳送點",
+  "feet.color": "天藍色",
+  "item.telepads.toggler.name": "控制器",
+  "item.telepads.transmitter.name": "發報機",
+  "name.your.telepad": "傳送點將命名為",
+  "tile.telepads.telepad.name": "傳送板"
+}

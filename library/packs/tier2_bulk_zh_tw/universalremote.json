@@ -1,0 +1,20 @@
+{
+  "item.universalremote.item_universal_remote.name": "無線訪問終端",
+  "itemGroup.universalremotetab": "無線訪問終端",
+  "universalremote.strings.blockblacklist": "目標方塊處於黑名單中，禁止繫結。",
+  "universalremote.strings.blockchanged": "目標方塊已不在原位，請重新繫結。",
+  "universalremote.strings.bound": "終端已繫結。",
+  "universalremote.strings.boundnotloaded": "該終端目標方塊所在的區塊未被載入！",
+  "universalremote.strings.configtitle": "無線訪問終端 - 設定",
+  "universalremote.strings.crossdimerror": "目標方塊不在當前維度",
+  "universalremote.strings.instructionsOne": "潛行右擊方塊來繫結",
+  "universalremote.strings.instructionsTwo": "對空右擊來訪問繫結的方塊",
+  "universalremote.strings.notbounderror": "該終端未繫結至任何方塊！",
+  "universalremote.strings.notenoughpower": "能量耗盡！",
+  "universalremote.strings.powertooltip": "能量：%s/%s",
+  "universalremote.strings.showmore": "<按住Shift檢視詳情>",
+  "universalremote.strings.unbound": "未繫結",
+  "universalremote.version.click_to_download": "點選以下載",
+  "universalremote.version.download": "下載",
+  "universalremote.version.update_available": "【無線訪問終端】模組已有新版本：%s"
+}

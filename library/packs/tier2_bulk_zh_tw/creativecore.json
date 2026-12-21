@@ -1,0 +1,9 @@
+{
+  "gui.config.reset": "r",
+  "gui.day": "天",
+  "gui.hour": "時",
+  "gui.minute": "分",
+  "gui.second": "秒",
+  "selector.all": "創造模式",
+  "selector.inventory": "物品欄"
+}

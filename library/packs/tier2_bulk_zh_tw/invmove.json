@@ -28,6 +28,7 @@
   "key.invmove.unrecognized.desc": "與無法識別的 GUI 互動後，它們就會出現在這裡。",
   "key.invmove.unrecognized.nomod": "未知",
   "keybind.invmove.toggleMove": "邊拿邊走開關",
+  "keycategory.invmove": "邊拿邊走",
   "tooltip.config.invmove.background.enable": "隱藏物品欄背景色。\n你可以在下方手動關閉某些物品欄。",
   "tooltip.config.invmove.background.hideOnPause": "如何處理暫停遊戲的介面：\nShow = 始終顯示背景\nShowSP = 在單人遊戲中顯示背景，否則允許隱藏\nAllowHide = 允許隱藏背景",
   "tooltip.config.invmove.background.unrecognizedScreenDefault": "無法識別的新 UI 的預設狀態。",

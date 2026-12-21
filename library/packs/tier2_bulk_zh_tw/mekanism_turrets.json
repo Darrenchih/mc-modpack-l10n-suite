@@ -1,0 +1,20 @@
+{
+  "block.mekanism_turrets.advanced_laser_turret": "進階雷射炮塔",
+  "block.mekanism_turrets.basic_laser_turret": "基礎雷射炮塔",
+  "block.mekanism_turrets.electric_fence": "電圍欄",
+  "block.mekanism_turrets.elite_laser_turret": "精英雷射炮塔",
+  "block.mekanism_turrets.ultimate_laser_turret": "終極雷射炮塔",
+  "container.mekanism_turrets.advanced_laser_turret": "進階雷射炮塔",
+  "container.mekanism_turrets.basic_laser_turret": "基礎雷射炮塔",
+  "container.mekanism_turrets.elite_laser_turret": "精英雷射炮塔",
+  "container.mekanism_turrets.ultimate_laser_turret": "終極雷射炮塔",
+  "death.attack.mekanism_turrets.electric_fence": "%1$s在電圍欄上觸電死亡。",
+  "death.attack.mekanism_turrets.laser": "%1$s被雷射炮塔烤至酥脆。",
+  "description.mekanism.laser_turret": "一種雷射炮塔，可以保護你的基地免受敵對生物攻擊。",
+  "gui.turret.energy_per_shot": "每發能量消耗：",
+  "gui.turret.target_hostile": "攻擊敵對生物",
+  "gui.turret.target_passive": "攻擊被動生物",
+  "gui.turret.target_players": "攻擊玩家",
+  "gui.turret.target_trusted": "攻擊信任的玩家",
+  "item_group.mekanism_turrets": "通用機械：炮塔"
+}

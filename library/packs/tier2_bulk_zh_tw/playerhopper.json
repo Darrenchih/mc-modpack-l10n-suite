@@ -1,0 +1,18 @@
+{
+  "block.playerhopper.playerhopper": "玩家漏斗",
+  "playerhopper.item.added.begin": "已將 ",
+  "playerhopper.item.added.end": " 新增至玩家漏斗的黑名單",
+  "playerhopper.item.removed.begin": "已將 ",
+  "playerhopper.item.removed.end": " 從玩家漏斗的黑名單移除",
+  "playerhopper.mode.armor": "裝備欄",
+  "playerhopper.mode.armor_hotbar": "裝備欄和快捷列",
+  "playerhopper.mode.armor_hotbar_inventory": "裝備欄、快捷列和物品欄",
+  "playerhopper.mode.armor_inventory": "裝備欄和物品欄",
+  "playerhopper.mode.hotbar": "快捷列",
+  "playerhopper.mode.hotbar_inventory": "快捷列和物品欄",
+  "playerhopper.mode.inventory": "物品欄",
+  "playerhopper.modechange": "模式切換至：",
+  "playerhopper.player.added": "你已被新增到玩家漏斗的白名單中",
+  "playerhopper.player.removed": "你已被移除出玩家漏斗的白名單",
+  "tile.playerhopper.name": "玩家漏斗"
+}

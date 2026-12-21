@@ -1,0 +1,18 @@
+{
+  "advancements.thief.kill_thief.description": "擊敗一個竊賊",
+  "advancements.thief.kill_thief.title": "真是個奸商！",
+  "advancements.thief.provocation.description": "這人絕對不是個老實做買賣的！",
+  "advancements.thief.provocation.title": "不對勁",
+  "advancements.thief.root.description": "冒險旅程中的絕佳目標",
+  "advancements.thief.tamed.description": "一位總能幫你妥善保管物品的老朋友",
+  "advancements.thief.tamed.title": "我心愛的寶藏！",
+  "advancements.thief.theft.description": "我的揹包怎麼變輕了⋯⋯",
+  "advancements.thief.theft.title": "我東西呢？",
+  "advancements.thief.title": "流浪奸商",
+  "entity.evilwanderingtrader.thief": "竊賊",
+  "entity.evilwanderingtrader.thief_llama": "竊賊駱馬",
+  "entity.evilwanderingtrader.thief_trader_llama": "竊賊商隊駱馬",
+  "entity.evilwanderingtrader.thief_wandering_trader": "流浪行商竊賊",
+  "item.evilwanderingtrader.thief_wandering_trader_spawn_egg": "流浪行商竊賊",
+  "itemGroup.ewt_tab": "流浪奸商"
+}

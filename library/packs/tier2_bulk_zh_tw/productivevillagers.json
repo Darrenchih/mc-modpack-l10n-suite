@@ -1,0 +1,17 @@
+{
+  "block.productivevillagers.workstation_depot": "工作站倉庫",
+  "tooltip.productivevillagers.job_chop": "從附近的樹木收穫木材",
+  "tooltip.productivevillagers.job_enchant": "附魔書籍",
+  "tooltip.productivevillagers.job_farm": "收穫作物",
+  "tooltip.productivevillagers.job_fish": "在附近的水源方塊釣魚",
+  "tooltip.productivevillagers.job_heal_aura": "治療附近的實體",
+  "tooltip.productivevillagers.job_meat_slice": "採集動物",
+  "tooltip.productivevillagers.job_mine": "開採附近的礦石",
+  "tooltip.productivevillagers.job_process_stack": "處理多餘材料",
+  "tooltip.productivevillagers.job_repair_bows": "弓和弩修復",
+  "tooltip.productivevillagers.job_repair_heavy_armor": "重型護甲修復",
+  "tooltip.productivevillagers.job_repair_leather_armor": "皮革護甲修復",
+  "tooltip.productivevillagers.job_repair_tools": "工具修復",
+  "tooltip.productivevillagers.job_repair_weapons": "武器修復",
+  "tooltip.productivevillagers.job_shear": "剪羊毛"
+}

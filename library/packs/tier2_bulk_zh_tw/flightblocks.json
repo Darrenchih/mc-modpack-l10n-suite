@@ -1,0 +1,8 @@
+{
+  "block.flightblocks.flight_block": "飛行方塊",
+  "block.flightblocks.flight_block.disabled_flight": "飛行已停用！",
+  "block.flightblocks.flight_block.enabled_flight": "飛行已啟用！",
+  "block.flightblocks.flight_block.range": "範圍：%s，顯示範圍，右擊停用範圍顯示！",
+  "itemGroup.flightblocks": "飛行方塊",
+  "tooltips.flightblocks.flightblocks.shift.held": "放置在世界中，可在方塊周圍飛行！範圍："
+}

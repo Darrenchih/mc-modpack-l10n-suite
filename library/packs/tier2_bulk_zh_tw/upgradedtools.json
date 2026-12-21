@@ -1,0 +1,21 @@
+{
+  "enchantment.upgradedtools.hammer_time": "錘擊時刻",
+  "item.upgradedtools.corrupt_upgraded_netherite_hammer": "腐化獄髓錘",
+  "item.upgradedtools.creative_upgraded_netherite_hammer": "創造獄髓錘",
+  "item.upgradedtools.diamond_hammer": "鑽石錘",
+  "item.upgradedtools.echo_upgraded_netherite_hammer": "迴響獄髓錘",
+  "item.upgradedtools.ender_upgraded_netherite_hammer": "終界獄髓錘",
+  "item.upgradedtools.feather_upgraded_netherite_hammer": "飄羽獄髓錘",
+  "item.upgradedtools.fire_upgraded_netherite_hammer": "烈焰獄髓錘",
+  "item.upgradedtools.gold_hammer": "金錘",
+  "item.upgradedtools.gold_upgraded_netherite_hammer": "鑲金獄髓錘",
+  "item.upgradedtools.iron_hammer": "鐵錘",
+  "item.upgradedtools.netherite_hammer": "獄髓錘",
+  "item.upgradedtools.phantom_upgraded_netherite_hammer": "夜魅獄髓錘",
+  "item.upgradedtools.poison_upgraded_netherite_hammer": "蛛毒獄髓錘",
+  "item.upgradedtools.ultimate_upgraded_netherite_hammer": "終極獄髓錘",
+  "item.upgradedtools.water_upgraded_netherite_hammer": "海晶獄髓錘",
+  "item.upgradedtools.wither_upgraded_netherite_hammer": "凋零怪獄髓錘",
+  "upgradedtools.Disabled.TT": "§c§l已停用",
+  "upgradedtools.HoldShift.TT": "按住§b§nShift§r§f檢視詳情。"
+}

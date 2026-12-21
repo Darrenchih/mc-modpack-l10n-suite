@@ -1,0 +1,15 @@
+{
+  "block.flint_tools.cracked_flint_bricks": "裂紋燧石磚",
+  "block.flint_tools.flint_block": "燧石塊",
+  "block.flint_tools.flint_brick_pillar": "豎紋燧石磚",
+  "block.flint_tools.flint_brick_slab": "燧石磚半磚",
+  "block.flint_tools.flint_brick_stairs": "燧石磚階梯",
+  "block.flint_tools.flint_bricks": "燧石磚",
+  "block.flint_tools.flint_ore": "燧石礦石",
+  "item.flint_tools.flint_axe": "燧石斧",
+  "item.flint_tools.flint_hoe": "燧石鋤",
+  "item.flint_tools.flint_pickaxe": "燧石稿",
+  "item.flint_tools.flint_shovel": "燧石鏟",
+  "item.flint_tools.flint_sword": "燧石劍",
+  "itemGroup.tabthe_flint_mod": "燧石模組"
+}

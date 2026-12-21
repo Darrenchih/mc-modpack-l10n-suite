@@ -1,0 +1,16 @@
+{
+  "advancements.cant_contain_me.descr": "使用心之容器增加你的生命值上限",
+  "advancements.cant_contain_me.title": "你不能控制我！",
+  "advancements.eternalhealth.descr": "使用永恆心之容器",
+  "advancements.eternalhealth.title": "永恆的心",
+  "advancements.firstdabble.descr": "使用任何心之容器以增加生命值上限",
+  "advancements.firstdabble.title": "多來一點沒有壞處",
+  "advancements.simplehearts_adv.descr": "感謝使用此模組！",
+  "advancements.simplehearts_adv.title": "簡單的心",
+  "item.simple_hearts.eternalheart": "永恆心之容器",
+  "item.simple_hearts.heartcontainer": "心之容器",
+  "item.simple_hearts.heartpiece": "心之碎片",
+  "item.simple_hearts.poisonsoup": "腐爛的湯",
+  "item.simple_hearts.rottenheart": "腐爛的心",
+  "itemGroup.tabhearttab": "簡單的心"
+}

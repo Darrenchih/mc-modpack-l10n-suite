@@ -1,5 +1,5 @@
 {
-  "text.autoconfig.rpgdifficulty.category.default": "一般設定",
+  "text.autoconfig.rpgdifficulty.category.default": "通用設定",
   "text.autoconfig.rpgdifficulty.option.playerRadius": "çŽ©å®¶è¿½è¸ªå�Šå¾„",
   "text.rpgdifficulty.hud_health": "生命值：%s"
 }

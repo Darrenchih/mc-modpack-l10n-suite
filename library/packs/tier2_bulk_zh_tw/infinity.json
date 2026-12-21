@@ -1,0 +1,21 @@
+{
+  "infinity.advancements.infinity.mind_stone.description": "獲得心靈寶石",
+  "infinity.advancements.infinity.mind_stone.title": "心靈",
+  "infinity.advancements.infinity.power_stone.description": "獲得力量寶石",
+  "infinity.advancements.infinity.power_stone.title": "力量",
+  "infinity.advancements.infinity.reality_stone.description": "獲得現實寶石",
+  "infinity.advancements.infinity.reality_stone.title": "現實",
+  "infinity.advancements.infinity.soul_stone.description": "獲得靈魂寶石",
+  "infinity.advancements.infinity.soul_stone.title": "靈魂",
+  "infinity.advancements.infinity.time_stone.description": "獲得時間寶石",
+  "infinity.advancements.infinity.time_stone.title": "時間",
+  "infinity.snap.death": "散成了灰",
+  "infinity.snap.irontext": "而我是⋯⋯鋼鐵俠",
+  "infinity.snap.text": "你應該打我的頭。",
+  "item.mind_stone.name": "心靈寶石",
+  "item.power_stone.name": "力量寶石",
+  "item.reality_stone.name": "現實寶石",
+  "item.soul_stone.name": "靈魂寶石",
+  "item.space_stone.name": "空間寶石",
+  "item.time_stone.name": "時間寶石"
+}

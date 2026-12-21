@@ -1,0 +1,11 @@
+{
+  "commands.ocsensors.available": "可用的子命令:",
+  "commands.ocsensors.denied": "你沒有許可權使用這個命令。",
+  "commands.ocsensors.extract-configs.description": "從.jar中提取預設設定檔到config資料夾中。",
+  "commands.ocsensors.extract-configs.usage": "/ocsensors extract-configs",
+  "commands.ocsensors.reload.description": "過載全部設定檔。",
+  "commands.ocsensors.reload.usage": "/ocsensors reload",
+  "commands.ocsensors.usage": "/ocsensors [subcommand, leave empty for list of commands]",
+  "tile.ocsensors.sensor.name": "感測器",
+  "tile.ocsensors.sensor.tooltip": "用於從遠端資料塊中讀取諸如能源、庫存內容等資訊。"
+}

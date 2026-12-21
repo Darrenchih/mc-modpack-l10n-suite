@@ -31,7 +31,7 @@
   "editor.levelz.save": "儲存",
   "editor.levelz.search": "搜尋",
   "editor.levelz.skill": "技能",
-  "editor.levelz.source": "魔源: §6§l%s§r",
+  "editor.levelz.source": "魔源：%s",
   "entity.levelz.level_experience_orb": "LevelZ經驗球",
   "item.levelz.locked.tooltip": "未解鎖",
   "item.levelz.rare_candy": "稀有糖果",

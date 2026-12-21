@@ -1,0 +1,4 @@
+{
+  "particle_effects.modmenu.option.debug_log_enabled.description": "啟用後，將在控制檯輸出額外的除錯日誌資訊；停用則不輸出。",
+  "particle_effects.modmenu.option.debug_log_enabled.name": "§6啟用除錯日誌"
+}

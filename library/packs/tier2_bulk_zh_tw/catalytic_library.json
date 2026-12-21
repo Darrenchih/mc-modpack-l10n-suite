@@ -1,0 +1,20 @@
+{
+  "attribute.name.generic.arcane_damage": "奧術傷害",
+  "attribute.name.generic.blood_damage": "鮮血傷害",
+  "attribute.name.generic.dark_damage": "暗影傷害",
+  "attribute.name.generic.lightning_damage": "閃電傷害",
+  "effect.catalytic_library.crippling_dread": "致殘恐懼",
+  "effect.catalytic_library.crippling_dread.description": "攻擊傷害降低。",
+  "effect.catalytic_library.plasma_burn": "等離子灼傷",
+  "effect.catalytic_library.plasma_burn.description": "盔甲韌性降低。",
+  "effect.catalytic_library.thunders_wrath": "雷鳴之怒",
+  "effect.catalytic_library.voids_wrath": "虛空之怒",
+  "enchantment.catalytic_library.composite_plating": "複合鍍層",
+  "enchantment.catalytic_library.composite_plating.desc": "提高物品提供的裝甲值",
+  "enchantment.catalytic_library.crystal_edge": "水晶鋒刃",
+  "enchantment.catalytic_library.crystal_edge.desc": "提高攻擊傷害",
+  "enchantment.catalytic_library.fortified": "固若金湯",
+  "enchantment.catalytic_library.fortified.desc": "降低受到的暴擊傷害",
+  "enchantment.catalytic_library.phalanx": "方陣",
+  "enchantment.catalytic_library.phalanx.desc": "受到攻擊時，對攻擊者造成相當於穿戴者裝甲值一定百分比的傷害"
+}

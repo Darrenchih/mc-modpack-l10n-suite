@@ -1,0 +1,15 @@
+{
+  "limitedlives.banKickReason": "被伺服器封禁：你沒有更多生命次數了。",
+  "limitedlives.banReason": "[來自Limited Lives模組的通知] 你已經死透了。",
+  "limitedlives.config.prop.banTime.comment": "封禁時長（以秒計）。設為「0」以永久封禁。",
+  "limitedlives.config.prop.banType.comment": "死亡超限封禁的「封禁」方式：「1」則為強制旁觀模式；「2」則為踢出伺服器端",
+  "limitedlives.config.prop.healthAdjust.comment": "允許調整玩家生命值。",
+  "limitedlives.config.prop.maxLives.comment": "玩家在被「封禁」前可擁有的最大生命次數。",
+  "limitedlives.livesLeft": "你還有%s條命。",
+  "limitedlives.livesLeftSingle": "你還有%s條命。",
+  "limitedlives.respawnTimeLeft": "將於%s分鐘後重新部署玩家。",
+  "limitedlives.respawnTimeLeftSingle": "將於%s分鐘後重新部署玩家。",
+  "limitedlives.respawned": "你復活了。歡迎回來。",
+  "limitedlives.spectateForce": "你用完了所有生命次數。強制旁觀模式將於%s秒後解除。",
+  "limitedlives.spectateForcePerma": "你用完了所有生命次數。強制旁觀模式已無限期啟用。"
+}

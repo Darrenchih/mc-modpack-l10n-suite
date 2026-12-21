@@ -1,0 +1,16 @@
+{
+  "item.destabilization_scissors.name": "退穩定剪刀",
+  "item.stabilization_tape.name": "穩定膠帶",
+  "opeq.config.client_settings": "用戶端設定",
+  "opeq.config.client_settings.hide_emc": "隱藏EMC",
+  "opeq.config.client_settings.hide_emc.tooltip": "物品被穩定化後，完全隱藏其EMC資訊提示",
+  "opeq.config.client_settings.tooltip": "改變用戶端行為的設定。\\n這些設定作用於用戶端，僅影響本機玩家自己。",
+  "opeq.config.general": "可選等價設定",
+  "opeq.config.general.tooltip": "可選等價的設定",
+  "opeq.config.server_settings": "伺服器端設定",
+  "opeq.config.server_settings.enable_stabilization_items": "啟用用於穩定的物品",
+  "opeq.config.server_settings.enable_stabilization_items.tooltip": "停用此功能只會移除用於穩定的物品。\\n穩定機制本身仍會繼續生效。",
+  "opeq.config.server_settings.stabilized_tags": "穩定化NBT標籤",
+  "opeq.config.server_settings.stabilized_tags.tooltip": "用於穩定物品的NBT標籤清單",
+  "opeq.config.server_settings.tooltip": "改變遊戲玩法的設定。\\n這些設定作用於伺服器端，對所有玩家生效。\\n僅在單人模式中可透過GUI修改，專用伺服器則需要直接編輯設定檔"
+}

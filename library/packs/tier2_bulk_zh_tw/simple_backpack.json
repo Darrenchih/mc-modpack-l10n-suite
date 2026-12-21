@@ -1,0 +1,8 @@
+{
+  "container.simple_backpack.backpack": "簡易揹包",
+  "container.simple_backpack.ender_pack": "便攜終界箱",
+  "container.simple_backpack.void_pack": "警告！！！物品將被丟失",
+  "item.simple_backpack.backpack": "揹包",
+  "item.simple_backpack.void_pack": "虛空揹包",
+  "itemGroup.simple_backpack.simple_backpack_group": "簡易揹包"
+}

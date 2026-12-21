@@ -53,7 +53,7 @@
   "reborncore.message.energyError": "沒有足夠的能量：",
   "reborncore.message.inactive": "未啟用",
   "reborncore.message.setTo": "設定為",
-  "reborncore.tooltip.energy": "能量儲存",
+  "reborncore.tooltip.energy": "儲存的能量",
   "reborncore.tooltip.energy.change": "能量改變",
   "reborncore.tooltip.energy.inputRate": "輸入速率",
   "reborncore.tooltip.energy.maxEnergy": "最大能量",

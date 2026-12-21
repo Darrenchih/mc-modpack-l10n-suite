@@ -1,0 +1,13 @@
+{
+  "item.modernindustrialrouters.ev_upgrade": "超高壓能量升級",
+  "item.modernindustrialrouters.hv_upgrade": "高壓能量升級",
+  "item.modernindustrialrouters.lv_upgrade": "低壓能量升級",
+  "item.modernindustrialrouters.mv_upgrade": "中壓能量升級",
+  "item.modernindustrialrouters.superconductor_upgrade": "超導體能量升級",
+  "modernindustrialrouters.in_gui.eu_upgrade": "• 該路由器的能量容量：%d EU \n• 該路由器的傳輸速率：%d EU/路由器刻",
+  "modernindustrialrouters.itemText.usage.item.ev_upgrade": "使路由器中的能量模組傳輸現代工業化的%d級EU \n使路由器的能量快取容量增加%d EU，傳輸速率增加%d EU/路由器刻",
+  "modernindustrialrouters.itemText.usage.item.hv_upgrade": "使路由器中的能量模組傳輸現代工業化的%d級EU \n使路由器的能量快取容量增加%d EU，傳輸速率增加%d EU/路由器刻",
+  "modernindustrialrouters.itemText.usage.item.lv_upgrade": "使路由器中的能量模組傳輸現代工業化的%d級EU \n使路由器的能量快取容量增加%d EU，傳輸速率增加%d EU/路由器刻",
+  "modernindustrialrouters.itemText.usage.item.mv_upgrade": "使路由器中的能量模組傳輸現代工業化的%d級EU \n使路由器的能量快取容量增加%d EU，傳輸速率增加%d EU/路由器刻",
+  "modernindustrialrouters.itemText.usage.item.superconductor_upgrade": "使路由器中的能量模組傳輸現代工業化的%d級EU \n使路由器的能量快取容量增加%d EU，傳輸速率增加%d EU/路由器刻"
+}

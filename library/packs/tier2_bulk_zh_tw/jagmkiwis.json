@@ -1,0 +1,14 @@
+{
+  "entity.jagmkiwis.kiwi": "幾維鳥",
+  "entity.jagmkiwis.laser_beam": "雷射束",
+  "item.jagmkiwis.kiwi_egg": "幾維鳥蛋",
+  "item.jagmkiwis.kiwi_fruit": "獼猴桃",
+  "item.jagmkiwis.kiwi_spawn_egg": "幾維鳥生怪蛋",
+  "item.jagmkiwis.pavlova": "巴甫洛娃蛋糕",
+  "jagmkiwis.subtitle.kiwi_ambient": "幾維鳥：鳴叫",
+  "jagmkiwis.subtitle.kiwi_death": "幾維鳥：死亡",
+  "jagmkiwis.subtitle.kiwi_dig": "幾維鳥：覓食",
+  "jagmkiwis.subtitle.kiwi_hurt": "幾維鳥：受傷",
+  "jagmkiwis.subtitle.kiwi_lay_egg": "幾維鳥：下蛋",
+  "jagmkiwis.subtitle.laser_shoot": "雷射射擊！"
+}

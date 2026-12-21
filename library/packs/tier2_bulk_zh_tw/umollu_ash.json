@@ -1,0 +1,11 @@
+{
+  "key.umollu_ash.toggleAsh": "開關 ASH HUD",
+  "text.autoconfig.umollu_ash.option.align": "HUD 介面水平對齊",
+  "text.autoconfig.umollu_ash.option.hudColor": "HUD 文字顏色",
+  "text.autoconfig.umollu_ash.option.showCoords": "顯示座標",
+  "text.autoconfig.umollu_ash.option.showDirection": "顯示方位",
+  "text.autoconfig.umollu_ash.option.showFps": "顯示 FPS",
+  "text.autoconfig.umollu_ash.option.showHud": "顯示 HUD",
+  "text.autoconfig.umollu_ash.option.verticalAlign": "HUD 介面垂直對齊",
+  "text.autoconfig.umollu_ash.title": "ASH 設定"
+}

@@ -1,0 +1,17 @@
+{
+  "command.chunkinfo": "§7區塊資訊 (%s§7, %s§7)",
+  "command.chunkinfo.name": "§7名稱: %s",
+  "command.chunkinfo.size": "§7尺寸: %s",
+  "command.chunkinfo.walls": "§7北: %s§7, 西: %s§7, (東: %s§7, 南: %s§7)",
+  "command.disabled": "§c這個命令在設定檔中被停用",
+  "command.notinlabyrinth": "§c這個命令只在代達羅斯迷宮內工作",
+  "command.notinoverworld": "§c這個命令只在主世界工作",
+  "command.onlycreative": "§c只能在創造模式下被玩家觸發",
+  "command.onlyplayers": "§c只能被玩家觸發",
+  "command.savetemplate.usage": "§c用法: labyrinth save-template <x1 y1 z1> <x2 y2 z2> <name>",
+  "command.spawnmini.usage": "§c用法: labyrinth spawn-mini <chunkX> <chunkZ>",
+  "command.spawnroom.usage": "§c用法: labyrinth spawn-room <name> <size> <exitNorth> <exitSouth> <exitEast> <exitWest>",
+  "command.usage": "§c用法: labyrinth <subCommand>",
+  "tile.labyrinth:daedalus.name": "代達羅斯之石",
+  "tile.labyrinth:daedalusPortal.name": "代達羅斯傳送門"
+}

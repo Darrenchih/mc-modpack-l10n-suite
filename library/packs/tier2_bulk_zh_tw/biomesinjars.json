@@ -1,0 +1,18 @@
+{
+  "biome.biomesinjars.dead_land": "死地",
+  "biomesinjars.command.biomejar.unable_to_give": "§c無法獲得物品！沒有空餘的格子！",
+  "entity.biomesinjars.empty_biome_jar": "空的群系罐子",
+  "entity.biomesinjars.filled_biome_jar": "群系罐子",
+  "item.biomesinjars.empty_biome_jar": "空的群系罐子",
+  "item.biomesinjars.empty_biome_jar.tooltip.line_1": "§6這個罐子被一個",
+  "item.biomesinjars.empty_biome_jar.tooltip.line_2": "§6強大的氣場包圍著。盯著它看",
+  "item.biomesinjars.empty_biome_jar.tooltip.line_3": "§6使你身上泛起雞皮疙瘩。",
+  "item.biomesinjars.empty_biome_jar.tooltip.line_4": "§6拿著它靠近大地",
+  "item.biomesinjars.empty_biome_jar.tooltip.line_5": "§6會使它顫動。",
+  "item.biomesinjars.filled_biome_jar": "%s群系罐子",
+  "item.biomesinjars.filled_biome_jar.generic": "群系罐子",
+  "item.biomesinjars.filled_biome_jar.tooltip.line_1": "§6這個罐子似乎裝著",
+  "item.biomesinjars.filled_biome_jar.tooltip.line_2": "§6一個壓縮的世界碎片。",
+  "item.biomesinjars.filled_biome_jar.tooltip.line_3": "§6它正在你手中顫動。",
+  "item.biomesinjars.filled_biome_jar.tooltip.line_5": "§6也許你可以透過某種方式將它放出來？"
+}

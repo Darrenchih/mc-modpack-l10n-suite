@@ -271,7 +271,7 @@
   "tooltips.deeperdarker.ice_lily.flowerless": "無花",
   "tooltips.deeperdarker.sculk_transmitter.linked": "已繫結至 %s",
   "tooltips.deeperdarker.sculk_transmitter.location": "位於 %s, %s, %s",
-  "tooltips.deeperdarker.sculk_transmitter.location_level": "Dimension: %s",
+  "tooltips.deeperdarker.sculk_transmitter.location_level": "維度：%s",
   "tooltips.deeperdarker.sculk_transmitter.not_linked": "未連線",
   "upgrade.deeperdarker.resonarium_upgrade": "共鳴升級",
   "upgrade.deeperdarker.warden_upgrade": "伏守者升級"

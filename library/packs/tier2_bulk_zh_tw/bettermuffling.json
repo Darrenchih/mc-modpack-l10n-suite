@@ -1,0 +1,20 @@
+{
+  "_comment": "Tooltips",
+  "block.bettermuffling.muffling_block": "消音方塊",
+  "block.bettermuffling.muffling_block_advanced": "進階消音方塊",
+  "button.muffling_block.placer_only.off": "私人模式：關",
+  "button.muffling_block.placer_only.on": "私人模式：開",
+  "button.muffling_block.player_only": "私人模式",
+  "button.muffling_block.range": "範圍",
+  "gui.muffling_block.title": "消音選項",
+  "item.bettermuffling.upgrade": "進階升級",
+  "label.muffling_block.sound.category": "型別",
+  "label.muffling_block.sound.names": "聲音名稱",
+  "label.muffling_block.volume": "音量",
+  "tooltip.hold_key.info": "按住 %s 顯示更多資訊。",
+  "tooltip.muffling_block.black.white.list": "白/黑名單",
+  "tooltip.muffling_block.entry.delete": "刪除選中的條目",
+  "tooltip.muffling_block.listening.off": "監聽聲音：關閉",
+  "tooltip.muffling_block.listening.on": "監聽聲音：開啟",
+  "tooltip.upgrade.info": "Shift + 右鍵單擊​​消音方塊來升級它。"
+}

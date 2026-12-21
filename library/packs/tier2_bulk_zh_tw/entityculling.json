@@ -1,0 +1,7 @@
+{
+  "key.category.minecraft.text.entityculling.title": "實體剔除（EntityCulling）",
+  "text.entityculling.blockEntityFrustumCulling": "方塊實體視錐剔除",
+  "text.entityculling.blockEntityFrustumCulling.tooltip": "開啟後，將根據相機視錐剔除方塊實體的狀態提取。如果你的模組載入器或其他模組尚未進行此最佳化，這有助於提升效能。",
+  "text.entityculling.solidLeaves": "實心樹葉",
+  "text.entityculling.solidLeaves.tooltip": "開啟後，樹葉在進行遮擋剔除計算時將被視為實心方塊。這可提升森林中的效能，但也可能引發視覺顯示問題。當關閉「透視樹葉（See-Through Leaves）」或使用蓬鬆樹葉資源包時非常實用。"
+}

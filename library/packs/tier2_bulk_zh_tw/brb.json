@@ -1,4 +1,9 @@
 {
+  "brb.gui.crafting.lockedRecipe": "合成一次即可解鎖：",
+  "brb.gui.furnace.lockedRecipe": "燒煉一次即可解鎖：",
+  "brb.gui.smithable": "顯示可鍛造",
+  "category.brb": "更好的配方書",
+  "key.brb.pin": "固定配方",
   "text.autoconfig.brb.option.instantCraft.enabled": "啟用一鍵生產",
   "text.autoconfig.brb.option.newRecipes.unlockAll.@Tooltip": "需要重新進入世界/伺服器才能生效"
 }

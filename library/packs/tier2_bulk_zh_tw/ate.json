@@ -1,0 +1,15 @@
+{
+  "block.ate.blockbritex": "英式 TNT",
+  "block.ate.blockcobbleex": "鵝卵石 TNT",
+  "block.ate.blockdiamondex": "鑽石 TNT",
+  "block.ate.blockenderex": "終界石 TNT",
+  "block.ate.blockfireex": "燃燒 TNT",
+  "block.ate.blockgoldex": "金制 TNT",
+  "block.ate.blockgravityex": "引力 TNT",
+  "block.ate.blockironex": "鐵製 TNT",
+  "item.ate.remote_det": "R.E.D 遙控起爆裝置",
+  "item.ate.throwdiamondex": "投擲型鑽石炸藥",
+  "item.ate.throwgoldex": "投擲型金制炸藥",
+  "item.ate.throwironex": "投擲型鐵製炸藥",
+  "itemGroup.ate": "鐵 TNT"
+}

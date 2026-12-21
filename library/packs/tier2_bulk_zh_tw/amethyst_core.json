@@ -1,7 +1,7 @@
 {
   "attribute.name.generic.amethyst_core.enchantability": "附魔能力",
   "attribute.name.generic.amethyst_core.magic_resistance": "魔法抗性",
-  "attribute.name.generic.amethyst_core.spell_cooldown": "法術冷卻縮減",
+  "attribute.name.generic.amethyst_core.spell_cooldown": "冷卻縮減",
   "attribute.name.generic.amethyst_core.spell_mana_cost": "魔力消耗減免",
   "death.attack.smite": "%1$s被淨化了",
   "death.attack.smite.player": "%1$s被%2$s淨化了",

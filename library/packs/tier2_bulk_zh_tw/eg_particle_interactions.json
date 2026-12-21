@@ -4,9 +4,10 @@
   "eg_particle_interactions.config.enum_option.brush_particle_behaviour.none": "已停用",
   "eg_particle_interactions.config.fluids.underwater_bubble_streams_blocks": "%s個方塊",
   "eg_particle_interactions.config.general.debug": "除錯",
+  "eg_particle_interactions.config.general.general": "通用設定",
   "eg_particle_interactions.config.particle_type.axe_strip_particles": "斧：削皮",
   "eg_particle_interactions.config.particle_type.embers": "灰燼能量",
   "eg_particle_interactions.config.particle_type.fire_particles": "火：噼啪作響",
-  "eg_particle_interactions.config.particle_type.lightning_strike": "閃電打擊",
+  "eg_particle_interactions.config.particle_type.lightning_strike": "雷擊",
   "eg_particle_interactions.config.particle_type.sparks": "電火花"
 }

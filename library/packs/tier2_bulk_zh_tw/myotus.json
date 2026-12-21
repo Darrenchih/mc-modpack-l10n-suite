@@ -1,0 +1,18 @@
+{
+  "error.myotus.mod.loading.version.mismatch": "%s的版本必須高於或等於%s。當前版本：%s",
+  "gui.myotus.button.ae2setting": "AE2終端設定",
+  "gui.myotus.button.bug_report.tooltip": "向作者反饋終端設定介面的漏洞。",
+  "gui.myotus.checkbox.tab.sorting": "按活躍程度為分頁排序",
+  "gui.myotus.config.title": "Myotus設定",
+  "gui.myotus.config.toggle_side_panel": "開啟/關閉側面板",
+  "gui.myotus.config.toggle_side_panel.hide": "隱藏升級面板",
+  "gui.myotus.config.toggle_side_panel.show": "顯示升級面板",
+  "gui.myotus.keybinding.listening": "等待按鍵中⋯⋯按下ESC以取消。",
+  "gui.myotus.upgrade_slot.empty_tooltip.header": "可安裝的終端升級：",
+  "gui.myotus.upgrade_slot.empty_tooltip.none": "已安裝所有終端升級。",
+  "item.myotus.diamond_upgrade_card": "鑽石升級卡",
+  "itemGroup.myotus": "Myotus",
+  "key.categories.myotus": "Myotus",
+  "key.myotus.open.terminal_setting": "開啟終端設定介面",
+  "key.myotus.toggle.subsidepanel": "開啟/關閉側面板"
+}

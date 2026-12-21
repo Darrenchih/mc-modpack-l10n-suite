@@ -1,0 +1,18 @@
+{
+  "block.homebrew.fermenterbarrel": "發酵桶",
+  "block.homebrew.wort": "麥芽汁",
+  "block.tipsy.bitterlilly": "苦蓮",
+  "block.tipsy.fermenterbarrel": "發酵桶",
+  "effect.tipsy": "微醺",
+  "fluid.homebrew.wort": "麥芽汁",
+  "item.homebrew.honeybrew": "蜜酒",
+  "item.homebrew.wort_bucket": "麥芽汁桶",
+  "item.tipsy.bitterlilybud": "苦蓮芽",
+  "item.tipsy.corals_lite": "珊瑚淡啤",
+  "item.tipsy.honeyken": "海寧根",
+  "item.tipsy.poobst": "藍帶啤酒",
+  "item.tipsy.redwort": "珊瑚麥芽汁",
+  "item.tipsy.wort": "褐麥芽汁",
+  "item.tipsy.yeast": "酵母",
+  "item.tipsy.yellow_wort": "蜂蜜麥芽汁"
+}
