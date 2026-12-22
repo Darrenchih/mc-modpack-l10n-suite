@@ -675,6 +675,7 @@ class UploadSandboxManager:
 USERS = UserAccountStore()
 SESSIONS = SessionManager(ttl_seconds=SESSION_TTL_SEC)
 REGISTER_LIMITER = SlidingWindowRateLimiter()
+LOGIN_LIMITER = SlidingWindowRateLimiter()
 UPLOAD_LIMITER = SlidingWindowRateLimiter()
 CONCURRENCY = ConcurrencyGuard()
 SANDBOX = UploadSandboxManager()
@@ -1007,6 +1008,8 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(raw)))
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "DENY")
         if self.close_connection:
             self.send_header("Connection", "close")
         for hk, hv in (extra_headers or []):
@@ -1033,6 +1036,8 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(raw)))
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "DENY")
         self.end_headers()
         self.wfile.write(raw)
 
@@ -1163,7 +1168,26 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
             raise RuntimeError(str(err))
         return box.get("result")
 
+    def _local_request_ok(self) -> bool:
+        """Local mode: reject DNS-rebinding / cross-site requests (issue #8)."""
+        if is_online_mode():
+            return True
+        host = (self.headers.get("Host") or "").strip().lower()
+        hostname = host.rsplit(":", 1)[0].strip("[]") if host else ""
+        if hostname not in ("127.0.0.1", "localhost", "::1"):
+            self._send_json({"error": "forbidden host"}, status=HTTPStatus.FORBIDDEN)
+            return False
+        origin = (self.headers.get("Origin") or "").strip()
+        if origin:
+            ohost = (urlparse(origin).hostname or "").lower()
+            if ohost not in ("127.0.0.1", "localhost", "::1"):
+                self._send_json({"error": "forbidden origin"}, status=HTTPStatus.FORBIDDEN)
+                return False
+        return True
+
     def do_GET(self) -> None:
+        if not self._local_request_ok():
+            return
         parsed = urlparse(self.path)
 
         # Public health check (no auth, no extra metadata)
@@ -1215,6 +1239,8 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
                 self.send_header("Content-Type", "application/zip")
                 self.send_header("Content-Length", str(fsize))
                 self.send_header("Cache-Control", "no-store")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.send_header("X-Frame-Options", "DENY")
                 safe_ascii = re.sub(r'[^A-Za-z0-9._-]+', '_', dentry.download_name) or "pack.zip"
                 self.send_header(
                     "Content-Disposition",
@@ -1294,6 +1320,8 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
         return self._send_json({"error": "Not found"}, 404)
 
     def do_POST(self) -> None:
+        if not self._local_request_ok():
+            return
         parsed = urlparse(self.path)
         online = is_online_mode()
         multi = is_multiuser_mode()
@@ -1330,6 +1358,9 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
             )
 
         if parsed.path == "/api/login":
+            ok, retry_after = LOGIN_LIMITER.check_and_record(self._client_ip(), 20, 3600.0)
+            if not ok:
+                return self._send_json({"error": "登录尝试过于频繁，请稍后再试"}, status=HTTPStatus.TOO_MANY_REQUESTS, extra_headers=[("Retry-After", str(retry_after))])
             try:
                 payload = self._read_json()
             except Exception:
