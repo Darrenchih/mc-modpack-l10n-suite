@@ -198,9 +198,8 @@ def cmd_scan(args: argparse.Namespace) -> int:
         os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
         with open(args.output, "w", encoding="utf-8") as f:
             json.dump(summary, f, ensure_ascii=False, indent=2)
-    mk = summary["mod_keys"]
     print(f"整合包: {summary['modpack_name']} {summary['modpack_version']} (MC {summary['mc_version']} / {summary['mod_loader']})")
-    print(f"Mod 词条: 总计 {mk['total_en']} | 内置汉化 {mk['builtin_zh']} | CFPA 命中 {mk['cfpa_zh']} | 仍缺 {mk['still_missing']}")
+    print(f"Mod 词条: 总计 {summary['total_en_keys']} | 内置汉化 {summary['total_builtin_zh']} | CFPA 命中 {summary['total_cfpa_zh']} | 仍缺 {summary['total_still_missing']}")
     return 0
 
 
@@ -243,9 +242,9 @@ def cmd_validate(args: argparse.Namespace) -> int:
         if os.path.isfile(tr_file):
             with open(tr_file, encoding="utf-8") as f:
                 zh.update(json.load(f))
-        rep = validate_lang_dict(en, zh, ns)
-        total_keys += rep["total_keys"]
-        covered_keys += rep["covered_keys"]
+        rep = validate_lang_dict(en, zh)
+        total_keys += len(en)
+        covered_keys += rep["checked_keys"]
         total_errors += rep["error_count"]
         total_warnings += rep["warning_count"]
         glossary_hits += len(glossary.audit_translations(en, zh))
@@ -279,7 +278,11 @@ def cmd_ftb_scan(args: argparse.Namespace) -> int:
 def cmd_ftb_cn2tw(args: argparse.Namespace) -> int:
     """One-click convert existing FTB Quests v21+ lang/zh_cn/ to authentic Taiwan Traditional lang/zh_tw/."""
     reg = VerifiedModRegistry(args.library)
-    res = convert_ftb_cn_to_tw(args.target, reg, overwrite_existing_tw=args.overwrite)
+    try:
+        res = convert_ftb_cn_to_tw(args.target, reg, overwrite_existing_tw=args.overwrite)
+    except ValueError as e:
+        print(f"无法转换: {e}。旧版架构请改用 ftb-export-ai 导出任务包翻译。")
+        return 1
     print(
         f"FTB 任务书一键转台湾正体完成 ({res['tw_engine']}): "
         f"转换 {res['converted_files']} 文件 / {res['converted_entries']} 条 -> {res['tw_dir']}"
