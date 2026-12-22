@@ -172,7 +172,7 @@ _FALLBACK_S2T = str.maketrans({
     "浓": "濃", "浙": "浙", "浮": "浮", "浴": "浴", "海": "海", "浸": "浸", "涂": "塗", "消": "消",
     "涉": "涉", "涌": "湧", "涛": "濤", "涝": "澇", "涟": "漣", "涡": "渦", "涤": "滌", "润": "潤",
     "涧": "澗", "涨": "漲", "涩": "澀", "淀": "澱", "渊": "淵", "渐": "漸", "渔": "漁", "渗": "滲",
-    "温": "溫", "游": "遊", "浏": "瀏", "湾": "灣", "湿": "濕", "溃": "潰", "溅": "濺", "源": "源", "滤": "濾",
+    "温": "溫", "游": "遊", "凤": "鳳", "乌": "烏", "萝": "蘿", "浏": "瀏", "湾": "灣", "湿": "濕", "溃": "潰", "溅": "濺", "源": "源", "滤": "濾",
     "滥": "濫", "滨": "濱", "滩": "灘", "滴": "滴", "滚": "滾", "满": "滿", "漂": "漂", "漆": "漆",
     "漏": "漏", "演": "演", "漠": "漠", "漫": "漫", "潜": "潛", "潮": "潮", "澈": "澈", "澄": "澄",
     "激": "激", "濒": "瀕", "灌": "灌", "灭": "滅", "灯": "燈", "灵": "靈", "灶": "灶", "灾": "災",
@@ -310,8 +310,21 @@ def has_simplified_chinese(text: str) -> bool:
 class TaiwanTraditionalConverter:
     """High-precision zh_cn -> zh_tw (Taiwan Official Minecraft + OpenCC s2twp) converter."""
 
+    # General Taiwan terminology + one-to-many disambiguation (issue #13),
+    # applied even without an overrides file / OpenCC.
+    _BUILTIN_PHRASES = {
+        "软件": "軟體", "网络": "網路", "视频": "影片", "默认": "預設",
+        "内存": "記憶體", "鼠标": "滑鼠", "服务器": "伺服器", "加载": "載入",
+        "硬盘": "硬碟", "文件": "檔案", "数据": "資料", "信息": "資訊",
+        "设置": "設定", "用户": "使用者", "程序": "程式", "屏幕": "螢幕",
+        "干净": "乾淨", "干活": "幹活", "树干": "樹幹", "只言片语": "片言隻字",
+        "皇后": "皇后", "松树": "松樹", "钟表": "鐘錶", "里程碑": "里程碑",
+        "粘土": "黏土", "粘液": "黏液",
+    }
+
     def __init__(self, overrides_path: str | None = None):
-        self.pre_phrases: list[tuple[str, str]] = []
+        self.pre_phrases: list[tuple[str, str]] = sorted(
+            self._BUILTIN_PHRASES.items(), key=lambda x: -len(x[0]))
         self.post_phrases: list[tuple[str, str]] = []
         self._cc = None
         self.engine_name = "fallback_table"
@@ -337,7 +350,8 @@ class TaiwanTraditionalConverter:
         pre = data.get("pre_s2twp_phrases", {})
         post = data.get("post_s2twp_phrases", {})
         # Longest phrases first so "下界合金锭" matches before "下界合金" before "下界"!
-        self.pre_phrases = sorted(pre.items(), key=lambda x: -len(x[0]))
+        merged = {**self._BUILTIN_PHRASES, **pre}
+        self.pre_phrases = sorted(merged.items(), key=lambda x: -len(x[0]))
         self.post_phrases = sorted(post.items(), key=lambda x: -len(x[0]))
 
     def convert(self, text: str) -> str:
