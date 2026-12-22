@@ -681,6 +681,11 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+    for attr in ("target", "instance"):
+        val = getattr(args, attr, None)
+        if val and not os.path.isdir(val):
+            print(f"错误: 目标路径不存在或不是目录: {val}")
+            return 2
     return args.func(args)
 
 
