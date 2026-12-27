@@ -1,4 +1,6 @@
 {
+  "commands.enchantedshulkers.options": "操作選項：",
+  "commands.enchantedshulkers.refresh": "重新整理",
   "commands.enchantedshulkers.set": "選項%s已被設定為：%s",
   "enchantedshulkers.ui.big_augment_sgui.minimize": "最小化",
   "enchantment.enchantedshulkers.augment": "增強",

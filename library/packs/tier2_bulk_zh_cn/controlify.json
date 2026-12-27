@@ -5,6 +5,7 @@
   "controlify.gui.config.category.hardware": "硬件",
   "controlify.gui.config.category.interface": "界面",
   "controlify.gui.config.group.gameplay": "游戏玩法",
+  "controlify.gui.controller_selection.info.not_connected": "没有连接",
   "controlify.gui.controller_selection.info.type": "类型：%s",
   "controlify.gui.group.feedback_groups": "分组设置",
   "controlify.gui.group.lights": "灯",

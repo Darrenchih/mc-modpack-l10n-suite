@@ -109,6 +109,7 @@
   "guitween.config.sameItemShakeStrength": "抖動強度",
   "guitween.config.sameItemShakeWaitDuration": "抖動間隔",
   "guitween.config.screenItemGroup": "介面物品動畫",
+  "guitween.config.selectMoveDuration": "選中框移動時長",
   "guitween.config.selectMoveEase": "選中框移動曲線",
   "guitween.config.selectMoveSpeed": "移動速度",
   "guitween.config.selectedItemNameAlphaDuration": "透明度時長",

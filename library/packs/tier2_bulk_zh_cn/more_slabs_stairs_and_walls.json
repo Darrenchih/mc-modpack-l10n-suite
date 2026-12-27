@@ -1,7 +1,10 @@
 {
   "block.more_slabs_stairs_and_walls.cut_red_sandstone_stairs": "切制红砂岩楼梯",
   "block.more_slabs_stairs_and_walls.cut_sandstone_stairs": "切制砂岩楼梯",
+  "block.more_slabs_stairs_and_walls.dark_prismarine_slab": "暗海晶石台阶",
   "block.more_slabs_stairs_and_walls.prismarine_bricks_slab": "石砖纹海晶石砖台阶",
   "block.more_slabs_stairs_and_walls.prismarine_bricks_stairs": "石砖纹海晶石砖楼梯",
+  "block.more_slabs_stairs_and_walls.smooth_red_sandstone_slab": "平滑红砂岩台阶",
+  "block.more_slabs_stairs_and_walls.smooth_sandstone_slab": "平滑砂岩台阶",
   "block.more_slabs_stairs_and_walls.smooth_stone_stairs": "平滑石头楼梯"
 }

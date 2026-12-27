@@ -1,4 +1,6 @@
 {
+  "inventoryprofiles.config.category.privacy": "隐私",
+  "inventoryprofiles.config.notification.tool_replace_ping.warning": "警告",
   "inventoryprofiles.enum.tool_replace_visual_notification.hotbar": "小",
   "inventoryprofiles.enum.tool_replace_visual_notification.subtitle": "大型",
   "inventoryprofiles.gui.config.AutoRefillSettings": "自动补货",

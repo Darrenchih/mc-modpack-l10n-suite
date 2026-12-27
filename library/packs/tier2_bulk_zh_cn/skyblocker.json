@@ -1,3 +1,6 @@
 {
-  "skyblocker.config.uiAndVisuals.teleportOverlay.highlightType.HIGHLIGHT": "高亮位置"
+  "skyblocker.config.uiAndVisuals.teleportOverlay.highlightType.HIGHLIGHT": "高亮位置",
+  "skyblocker.config.uiAndVisuals.teleportOverlay.highlightType.OUTLINE": "轮廓",
+  "skyblocker.dungeons.splits.storm": "风暴",
+  "skyblocker.exotic.crystal": "晶体"
 }

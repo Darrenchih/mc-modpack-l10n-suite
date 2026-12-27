@@ -4,5 +4,6 @@
   "text.chatpatches.chatlogLoad": "加载",
   "text.chatpatches.chatlogOpenFolder": "打开文件夹",
   "text.chatpatches.chatlogSave": "保存",
-  "text.chatpatches.context.delete": "删除"
+  "text.chatpatches.context.delete": "删除",
+  "text.chatpatches.help.reloadConfig": "重新载入配置"
 }

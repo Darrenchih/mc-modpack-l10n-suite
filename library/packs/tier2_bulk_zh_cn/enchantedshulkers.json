@@ -1,4 +1,6 @@
 {
+  "commands.enchantedshulkers.options": "操作选项：",
+  "commands.enchantedshulkers.refresh": "刷新",
   "enchantedshulkers.ui.big_augment_sgui.minimize": "最小化",
   "enchantment.enchantedshulkers.vacuum": "真空"
 }

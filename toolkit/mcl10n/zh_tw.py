@@ -346,11 +346,20 @@ class TaiwanTraditionalConverter:
             return text
 
         # 1. Shield formatting codes, placeholders, Patchouli tags, image tags
+        #    Note: Patchouli hover tooltips `$(t:...)` may contain human-readable Chinese text inside;
+        #    keep the `$(t:` opener and closing `)` shielded separately so inner text still localizes cleanly!
         tokens: list[str] = []
 
         def _mask(m: re.Match[str]) -> str:
+            tok = m.group(0)
+            if tok.startswith("$(t:") and tok.endswith(")") and re.search(r"[\u4e00-\u9fff]", tok):
+                i1 = len(tokens)
+                tokens.append("$(t:")
+                i2 = len(tokens)
+                tokens.append(")")
+                return f"\uE000{i1}\uE001{tok[4:-1]}\uE000{i2}\uE001"
             idx = len(tokens)
-            tokens.append(m.group(0))
+            tokens.append(tok)
             return f"\uE000{idx}\uE001"
 
         masked = SHIELD_RE.sub(_mask, text)

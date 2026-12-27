@@ -1,5 +1,6 @@
 {
   "blanket-client-tweaks.config.chooseBulk": "行动",
+  "blanket-client-tweaks.config.chooseCategory": "类型",
   "blanket-client-tweaks.config.filter": "过滤",
   "blanket-client-tweaks.config.filterMode": "过滤模式"
 }

@@ -1,3 +1,5 @@
 {
-  "item.paintbrush.tomato": "番茄"
+  "item.paintbrush.tomato": "番茄",
+  "paintbrush.settings.disabled": "%s已停用",
+  "paintbrush.settings.enabled": "%s已啟用"
 }

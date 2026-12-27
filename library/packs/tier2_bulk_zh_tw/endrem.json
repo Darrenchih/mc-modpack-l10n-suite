@@ -41,6 +41,7 @@
   "advancements.main.wither_eye.description": "獲得一顆凋零怪之眼",
   "advancements.main.wither_eye.title": "萬物凋零",
   "block.endrem.ancient_portal_frame": "空傳送門框架",
+  "block.endrem.black_frame": "黑色框架",
   "block.endrem.custom_eye.broken": "這個傳送門沒有正確建造",
   "block.endrem.custom_eye.frame_has_eye": "這個框架已經有了一隻眼睛",
   "block.endrem.custom_eye.place": "這隻眼睛已經被放置",

@@ -9,10 +9,12 @@
   "customtooltips.option.colors": "颜色",
   "customtooltips.option.position": "位置",
   "customtooltips.option.position.value.append": "附加",
+  "customtooltips.option.position.value.replace_all": "取代",
   "customtooltips.option.primary_color": "主色彩",
   "customtooltips.option.secondary_color": "辅助色",
   "customtooltips.option.style": "样式",
   "customtooltips.option.style.value.rainbow": "彩虹",
   "customtooltips.option.style.value.solid": "填满",
-  "customtooltips.option.target": "发现目标"
+  "customtooltips.option.target": "发现目标",
+  "customtooltips.option.text": "自定义文本"
 }

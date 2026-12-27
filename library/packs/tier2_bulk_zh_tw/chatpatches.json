@@ -50,6 +50,7 @@
   "text.chatpatches.compactChat": "CompactChat 方法開關",
   "text.chatpatches.compactDistance": "訊息檢查距離",
   "text.chatpatches.context.copied": "§a成功複製到剪貼簿！",
+  "text.chatpatches.context.copyText": "複製字串 >",
   "text.chatpatches.context.counter": "重複計數 >",
   "text.chatpatches.context.counterText": "計數器文字",
   "text.chatpatches.context.counterValue": "計數器值",

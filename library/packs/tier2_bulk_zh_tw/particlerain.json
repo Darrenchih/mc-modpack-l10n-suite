@@ -125,6 +125,7 @@
   "particlerain.wind": "風選項",
   "particlerain.windVolume": "風聲",
   "particlerain.windswept_haze": "風襲生態域陰霾",
+  "particlerain.yLevelAdjustment": "Y 軸高度風力修正",
   "particlerain.yLevelAdjustment.description": "使風力強度在地表以上隨著Y軸增高而增強，地表以下無風。",
   "text.autoconfig.particlerain.category.default": "常規設定",
   "text.autoconfig.particlerain.category.particleColor": "粒子顏色",

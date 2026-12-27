@@ -8,5 +8,8 @@
   "argonauts.permission.cadmus.blocks.break": "破壞方塊",
   "argonauts.permission.cadmus.blocks.place": "放置方塊",
   "argonauts.setting.friendly_fire": "友軍傷害",
+  "command.argonauts.exception.you_are_not_in_party": "你不在任何隊伍中。",
+  "gui.argonauts.party_chat.title": "隊伍聊天",
+  "gui.argonauts.party_members.title": "團隊成員",
   "text.argonauts.member.motd": "每日訊息"
 }

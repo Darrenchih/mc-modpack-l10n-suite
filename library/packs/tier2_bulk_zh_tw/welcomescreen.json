@@ -28,6 +28,7 @@
   "screen.welcomescreen.editor.new_button": "按鈕",
   "screen.welcomescreen.title": "Welcome",
   "welcomescreen.action.close": "關閉介面",
+  "welcomescreen.action.open_url": "開啟 URL",
   "welcomescreen.anchor.bottom_center": "底部",
   "welcomescreen.anchor.bottom_left": "左下",
   "welcomescreen.anchor.bottom_right": "右下",

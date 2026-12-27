@@ -31,6 +31,7 @@
   "enhanced_storage.midnightconfig.enum.SearchMode.FILTER": "篩選",
   "enhanced_storage.midnightconfig.enum.SlotSize.COMPACT": "壓縮",
   "enhanced_storage.midnightconfig.enum.SlotSize.NORMAL": "正常",
+  "enhanced_storage.midnightconfig.overlayScrollSpeed": "滾動靈敏度",
   "enhanced_storage.midnightconfig.searchMode": "搜尋模式",
   "enhanced_storage.midnightconfig.showThemeButton": "顯示主題按鈕"
 }

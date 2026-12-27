@@ -1,4 +1,5 @@
 {
+  "cadmus.block_breaking.permission": "方塊：損壞中",
   "gui.cadmus.claim_map.close": "關閉",
   "gui.cadmus.claim_map.loading": "載入中……",
   "text.cadmus.info.admin": "管理員",

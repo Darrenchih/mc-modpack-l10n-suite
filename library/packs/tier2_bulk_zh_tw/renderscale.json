@@ -2,6 +2,7 @@
   "key.renderscale.options": "開啟設定",
   "text.autoconfig.renderscale.category.advanced": "進階",
   "text.autoconfig.renderscale.category.default": "通用",
+  "text.autoconfig.renderscale.category.iris": "皮膚",
   "text.autoconfig.renderscale.option.aggressionLevel.AGGRESSIVE": "好鬥",
   "text.autoconfig.renderscale.option.aggressionLevel.CALM": "鎮定",
   "text.autoconfig.renderscale.option.aggressionLevel.EXTREME": "極高",

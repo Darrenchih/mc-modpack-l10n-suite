@@ -6,6 +6,7 @@
   "option.prometheus.permissions": "許可權",
   "option.prometheus.teleport/v1": "傳送",
   "prometheus.heading.name.music": "音樂",
+  "prometheus.heading.name.none": "無效果。",
   "prometheus.heading.name.recording": "錄製中",
   "prometheus.options.permissions.title": "許可權",
   "prometheus.ui.add": "新增",

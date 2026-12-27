@@ -1,6 +1,7 @@
 {
   "msat.category.general": "常規設定",
   "msat.config_screen.title": "突變骷髏盔甲調整",
+  "msat.group.armor_effects": "護甲效果",
   "msat.tooltip.chestplate_crossbow.disabled": "§7- 弩相容",
   "msat.tooltip.chestplate_crossbow.enabled": "§a- 弩相容",
   "msat.tooltip.chestplate_draw_speed.enabled": "§a- 更快拉弓速度",

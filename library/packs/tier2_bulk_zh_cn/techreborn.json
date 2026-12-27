@@ -2,6 +2,7 @@
   "achievement.TechReborn:ore_Pickup": "新矿石!",
   "achievement.TechReborn:ore_Pickup.desc": "挖到一个TechReborn的矿石",
   "item.techreborn.part.neutronReflector.name": "中子反射器",
+  "item.techreborn.part.thickNeutronReflector.name": "加厚中子反射板",
   "tr.configgui.category.trCrafting.tooltip": "合成",
   "tr.configgui.category.trGeneral.tooltip": "通用",
   "tr.configgui.category.trPower.tooltip": "能量",

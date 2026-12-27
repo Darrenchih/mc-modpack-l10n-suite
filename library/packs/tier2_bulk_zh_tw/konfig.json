@@ -1,6 +1,7 @@
 {
   "konfig.config.konfig.konfig.debug.enabled": "啟用除錯日誌",
   "konfig.config.konfig.konfig.debug.mode": "除錯模式",
+  "konfig.screen.color.alpha": "透明度: %s",
   "konfig.screen.color.blue": "藍：%s",
   "konfig.screen.color.green": "綠：%s",
   "konfig.screen.color.red": "紅：%s",
@@ -9,6 +10,8 @@
   "konfig.screen.list.count": "%sç‰©å「�",
   "konfig.screen.list.empty": "無物品",
   "konfig.screen.list.new_item": "新條目",
+  "konfig.screen.list.summary": "%s 以及另外 %s 項",
   "konfig.screen.reset": "重置",
+  "konfig.screen.unsupported": "不支援",
   "konfig.value.konfig.konfig.debug.mode.standard": "標準"
 }

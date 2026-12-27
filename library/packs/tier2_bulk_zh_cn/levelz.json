@@ -1,5 +1,6 @@
 {
   "editor.levelz.add": "添加",
+  "editor.levelz.add_value": "添加值",
   "editor.levelz.category": "类型",
   "editor.levelz.category.blocks": "方块",
   "editor.levelz.category.components": "组件",
@@ -13,6 +14,7 @@
   "editor.levelz.edit": "编辑",
   "editor.levelz.entry_problems": "问题",
   "editor.levelz.export": "导出",
+  "editor.levelz.hint.dimensions": "维度ID",
   "editor.levelz.level": "等级",
   "editor.levelz.name": "名称",
   "editor.levelz.new": "新建",
@@ -21,6 +23,7 @@
   "editor.levelz.remove_option": "移除",
   "editor.levelz.replace_option": "替换",
   "editor.levelz.save": "保存",
+  "editor.levelz.saving": "正在保存⋯⋯",
   "editor.levelz.search": "搜索",
   "editor.levelz.skill": "技能",
   "editor.levelz.source": "魔源：%s",
@@ -28,6 +31,9 @@
   "restriction.levelz.enchantments": "附魔",
   "restriction.levelz.locked.tooltip": "锁定",
   "restriction.levelz.mining": "挖掘",
+  "skill.levelz.agility": "敏捷",
+  "skill.levelz.archery": "射箭专家",
+  "skill.levelz.mining": "采掘",
   "text.autoconfig.levelz.option.restrictions": "限制",
   "text.levelz.gui.attributes": "属性"
 }

@@ -5,9 +5,12 @@
   "eg_particle_interactions.config.fluids.underwater_bubble_streams_blocks": "%s个方块",
   "eg_particle_interactions.config.general.debug": "调试",
   "eg_particle_interactions.config.general.general": "通用设置",
+  "eg_particle_interactions.config.global_option.is_particle_enabled_with_type": "%s已启用",
   "eg_particle_interactions.config.particle_type.axe_strip_particles": "斧：削皮",
   "eg_particle_interactions.config.particle_type.embers": "灰烬能量",
   "eg_particle_interactions.config.particle_type.fire_particles": "火：噼啪作响",
+  "eg_particle_interactions.config.particle_type.furnace_embers": "熔炉余烬",
+  "eg_particle_interactions.config.particle_type.lava_splash": "熔岩飞溅",
   "eg_particle_interactions.config.particle_type.lightning_strike": "雷击",
   "eg_particle_interactions.config.particle_type.sparks": "电火花"
 }

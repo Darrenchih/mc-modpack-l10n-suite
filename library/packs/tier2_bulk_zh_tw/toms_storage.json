@@ -124,6 +124,7 @@
   "tooltip.toms_storage.lvlEm_lt_0": "儲存數量大於設定值時發信",
   "tooltip.toms_storage.lvlEm_lt_1": "儲存數量小於設定值時發信",
   "tooltip.toms_storage.matchNBT_0": "不匹配NBT",
+  "tooltip.toms_storage.matchNBT_1": "匹配NBT",
   "tooltip.toms_storage.nbt_overflow": "該物品的標籤過大，物品可能無法在終端中正確顯示",
   "tooltip.toms_storage.open_crate": "將其朝向的方塊空間視作一個可存取的物品容器。\\注意：存入物將掉落至該方塊空間",
   "tooltip.toms_storage.paint_kit": "潛行右擊方塊以設定偽裝噴塗目標\\右擊可噴塗方塊以應用噴塗",

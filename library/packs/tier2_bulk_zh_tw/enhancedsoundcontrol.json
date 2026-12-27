@@ -14,9 +14,11 @@
   "enhancedsoundcontrol.gui.copy.cancel": "取消",
   "enhancedsoundcontrol.gui.copy.confirm": "複製",
   "enhancedsoundcontrol.gui.island.done": "完成",
+  "enhancedsoundcontrol.gui.island.everywhere": "每個地方",
   "enhancedsoundcontrol.gui.island.muted": "已靜音",
   "enhancedsoundcontrol.gui.island.vanilla": "原版",
   "enhancedsoundcontrol.gui.panel.allow": "放行",
+  "enhancedsoundcontrol.gui.panel.mute": "遮蔽",
   "enhancedsoundcontrol.gui.panel.reset": "重置",
   "enhancedsoundcontrol.gui.settings": "設定",
   "enhancedsoundcontrol.gui.slider.frequency": "頻率",
@@ -25,6 +27,9 @@
   "enhancedsoundcontrol.gui.summary.allowed": "允許",
   "enhancedsoundcontrol.gui.summary.muted": "已靜音",
   "enhancedsoundcontrol.gui.tab.allowed": "允許",
+  "enhancedsoundcontrol.gui.tab.edited": "已編輯",
   "enhancedsoundcontrol.gui.tab.recent": "最近",
-  "enhancedsoundcontrol.gui.time.now": "現在"
+  "enhancedsoundcontrol.gui.test": "TEST",
+  "enhancedsoundcontrol.gui.time.now": "現在",
+  "enhancedsoundcontrol.midnightconfig.modEnabled": "啟用模組"
 }

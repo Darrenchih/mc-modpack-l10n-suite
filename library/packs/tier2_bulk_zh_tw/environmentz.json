@@ -5,6 +5,8 @@
   "item.environmentz.fur_insolated.tooltip": "保溫",
   "item.environmentz.heating_stones": "暖石",
   "item.environmentz.polar_bear_fur": "北極熊毛皮",
+  "item.environmentz.wanderer_boots": "漂泊者靴子",
+  "item.environmentz.wanderer_leggings": "漂泊者護腿",
   "item.environmentz.wolf_boots": "狼皮靴",
   "item.environmentz.wolf_chestplate": "狼皮甲",
   "item.environmentz.wolf_helmet": "狼皮帽",
@@ -30,5 +32,7 @@
   "text.autoconfig.environmentz.category.freezing_settings": "過冷設定",
   "text.autoconfig.environmentz.category.general_settings": "一般設定",
   "text.autoconfig.environmentz.category.overheating_settings": "過熱設定",
+  "text.autoconfig.environmentz.option.iconX": "圖示 X 座標",
+  "text.autoconfig.environmentz.option.iconY": "圖示 Y 座標",
   "text.autoconfig.environmentz.title": "環境Z §3(EnvironmentZ)"
 }

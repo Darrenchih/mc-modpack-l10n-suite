@@ -1,3 +1,5 @@
 {
-  "text.fpsdisplay.options.enabled": "已启用"
+  "text.fpsdisplay.options.enabled": "已启用",
+  "text.fpsdisplay.options.textColor": "文本颜色",
+  "text.fpsdisplay.options.textSize": "文本大小"
 }

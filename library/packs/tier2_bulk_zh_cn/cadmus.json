@@ -1,6 +1,8 @@
 {
+  "cadmus.block_breaking.permission": "方块：损坏中",
   "gui.cadmus.claim_map.close": "关闭",
   "gui.cadmus.claim_map.loading": "加载中……",
+  "text.cadmus.info.admin": "管理员",
   "text.cadmus.info.player": "玩家",
   "text.cadmus.info.team": "团队",
   "text.cadmus.info.unknown": "未知",

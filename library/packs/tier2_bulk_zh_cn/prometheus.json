@@ -5,6 +5,8 @@
   "option.prometheus.cosmetics/v1": "装饰品、模板&装备",
   "option.prometheus.permissions": "权限",
   "option.prometheus.teleport/v1": "传送",
+  "prometheus.heading.name.music": "音乐",
+  "prometheus.heading.name.none": "无效果。",
   "prometheus.heading.name.recording": "录制中",
   "prometheus.options.permissions.title": "权限",
   "prometheus.ui.add": "添加",

@@ -1,5 +1,6 @@
 {
   "skyblock_enhancements.midnightconfig.devMode": "開發者模式",
+  "skyblock_enhancements.midnightconfig.enchantmentsText": "附魔提示",
   "skyblock_enhancements.midnightconfig.enum.CursorFilterMode.ALL": "全部",
   "skyblock_enhancements.midnightconfig.enum.CursorFilterMode.BLACKLIST": "黑名單",
   "skyblock_enhancements.midnightconfig.enum.CursorFilterMode.WHITELIST": "白名單",
@@ -22,6 +23,7 @@
   "skyblock_enhancements.midnightconfig.enum.ReminderSoundType.EXPERIENCE": "經驗",
   "skyblock_enhancements.midnightconfig.enum.ReminderSoundType.HARP": "豎琴",
   "skyblock_enhancements.midnightconfig.enum.ReminderSoundType.LEVEL_UP": "升級",
+  "skyblock_enhancements.midnightconfig.enum.ReminderSoundType.PLING": "「扣弦」（電鋼琴）",
   "skyblock_enhancements.midnightconfig.enum.ReminderSoundType.SUCCESS": "成功",
   "skyblock_enhancements.midnightconfig.enum.ReminderSoundType.UI": "UI",
   "skyblock_enhancements.midnightconfig.enum.SlotBindOutlineVisibility.ALWAYS": "始終",

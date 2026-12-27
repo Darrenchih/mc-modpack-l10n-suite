@@ -1,4 +1,7 @@
 {
+  "jugglestruggle.tcs.cmd.time.ticks": "%1$s刻",
+  "jugglestruggle.tcs.dnt.lowtohighheighttime.properties.minmaxheight.maxheight": "最大高度",
+  "jugglestruggle.tcs.dnt.lowtohighheighttime.properties.minmaxheight.minheight": "最小高度",
   "jugglestruggle.tcs.dnt.movingtime.properties.updating": "Updates",
   "jugglestruggle.tcs.dnt.randomizer.properties.daylightrandomtime.maximumrandomtime": "最高",
   "jugglestruggle.tcs.dnt.randomizer.properties.daylightrandomtime.minimumrandomtime": "最小",
@@ -14,6 +17,7 @@
   "jugglestruggle.tcs.easings.back": "返回",
   "jugglestruggle.tcs.easings.bounce": "彈跳",
   "jugglestruggle.tcs.easings.circle": "圓形",
+  "jugglestruggle.tcs.easings.cubic": "立方",
   "jugglestruggle.tcs.easings.elastic": "橡膠",
   "jugglestruggle.tcs.easings.floor": "向下取整",
   "jugglestruggle.tcs.easings.linear": "線性",
@@ -23,5 +27,7 @@
   "jugglestruggle.tcs.screen.desc": "描述：",
   "jugglestruggle.tcs.screen.switchcyclemenu.back": "返回",
   "jugglestruggle.tcs.screen.switchcyclemenu.desc.using": "使用：%1$s",
-  "jugglestruggle.tcs.screen.switchcyclemenu.propertylist.save": "儲存"
+  "jugglestruggle.tcs.screen.switchcyclemenu.desc.using.none": "<無>",
+  "jugglestruggle.tcs.screen.switchcyclemenu.propertylist.save": "儲存",
+  "jugglestruggle.tcs.screen.switchcyclemenu.switchduallist.dual": "成對"
 }

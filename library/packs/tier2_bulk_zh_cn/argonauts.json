@@ -7,5 +7,9 @@
   "argonauts.member.settings": "设置",
   "argonauts.permission.cadmus.blocks.break": "破坏方块",
   "argonauts.permission.cadmus.blocks.place": "放置方块",
+  "argonauts.setting.friendly_fire": "友军伤害",
+  "command.argonauts.exception.you_are_not_in_party": "你不在任何队伍中。",
+  "gui.argonauts.party_chat.title": "队伍聊天",
+  "gui.argonauts.party_members.title": "团队成员",
   "text.argonauts.member.motd": "每日消息"
 }

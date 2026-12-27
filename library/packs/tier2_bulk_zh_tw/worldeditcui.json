@@ -1,5 +1,6 @@
 {
   "key.categories.worldeditcui": "WorldEditCUI按鍵設定",
+  "key.worldeditcui.chunk": "區塊顯示",
   "key.worldeditcui.clear": "取消WorldEdit選擇區域",
   "key.worldeditcui.toggle": "顯示/隱藏 WECUI",
   "worldeditcui.color.chunkgrid": "區塊格子",

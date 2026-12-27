@@ -1,5 +1,17 @@
 {
   "effect.sizeshiftingpotions.growing": "Growing",
   "effect.sizeshiftingpotions.shrinking": "变小",
+  "item.minecraft.lingering_potion.effect.shrinking": "滞留型缩小药水",
+  "item.minecraft.lingering_potion.effect.shrinking_long": "滞留型缩小药水",
+  "item.minecraft.lingering_potion.effect.shrinking_strong": "滞留型缩小药水",
+  "item.minecraft.potion.effect.shrinking": "缩小药水",
+  "item.minecraft.potion.effect.shrinking_long": "缩小药水",
+  "item.minecraft.potion.effect.shrinking_strong": "缩小药水",
+  "item.minecraft.splash_potion.effect.shrinking": "喷溅型缩小药水",
+  "item.minecraft.splash_potion.effect.shrinking_long": "喷溅型缩小药水",
+  "item.minecraft.splash_potion.effect.shrinking_strong": "喷溅型缩小药水",
+  "item.minecraft.tipped_arrow.effect.shrinking": "缩小之箭",
+  "item.minecraft.tipped_arrow.effect.shrinking_long": "缩小之箭",
+  "item.minecraft.tipped_arrow.effect.shrinking_strong": "缩小之箭",
   "sizeshiftingpotions.midnightconfig.maxSize": "大小上限"
 }

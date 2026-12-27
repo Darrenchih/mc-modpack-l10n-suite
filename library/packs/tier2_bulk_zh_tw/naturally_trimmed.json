@@ -2,5 +2,7 @@
   "naturally_trimmed.config.filtering.missingTextureFiltering.none": "無",
   "naturally_trimmed.config.general": "通用",
   "naturally_trimmed.config.utils.openFile": "開啟設定檔",
-  "naturally_trimmed.config.utils.openWiki": "開啟 Wiki"
+  "naturally_trimmed.config.utils.openWiki": "開啟 Wiki",
+  "naturally_trimmed.config.utils.reloadConfig": "重新載入設定",
+  "naturally_trimmed.config.utils.run": "快跑"
 }

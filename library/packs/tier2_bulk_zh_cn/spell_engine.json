@@ -1,0 +1,22 @@
+{
+  "item.spell_engine.scroll": "施法卷轴",
+  "text.autoconfig.spell_engine.option.client.firstPersonAnimations": "第一人称玩家动画",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_1_defer": "法术快捷栏槽位 1 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_1_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 1 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_2_defer": "法术快捷栏槽位 2 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_2_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 1 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_3_defer": "法术快捷栏槽位 3 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_3_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 3 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_4_defer": "法术快捷栏槽位 4 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_4_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 4 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_5_defer": "法术快捷栏槽位 5 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_5_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 5 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_6_defer": "法术快捷栏槽位 6 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_6_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 6 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_7_defer": "法术快捷栏槽位 7 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_7_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 7 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_8_defer": "法术快捷栏槽位 8 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_8_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 8 将使用所选的原版按键绑定",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_9_defer": "法术快捷栏槽位 9 回退按键",
+  "text.autoconfig.spell_engine.option.client.spell_hotbar_9_defer.@Tooltip": "在“选项/控制/按键绑定”中未分配时，法术快捷栏槽位 9 将使用所选的原版按键绑定"
+}

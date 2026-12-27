@@ -1,5 +1,7 @@
 {
+  "enchantment.yo_hooks.agility": "敏捷",
   "enchantment.yo_hooks.gentle_touch": "轻柔之触",
+  "enchantment.yo_hooks.long_reach": "远触",
   "entity.yo_hooks.hook_entity": "抓钩",
   "item.yo_hooks.diamond_hook_head": "钻石鱼钩",
   "item.yo_hooks.gold_hook_head": "金钩手",

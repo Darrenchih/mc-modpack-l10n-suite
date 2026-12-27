@@ -1,4 +1,8 @@
 {
   "effect.environmentz.comfort": "舒适",
-  "item.environmentz.wool_boots": "羊毛靴子"
+  "item.environmentz.wanderer_boots": "漂泊者靴子",
+  "item.environmentz.wanderer_leggings": "漂泊者护腿",
+  "item.environmentz.wool_boots": "羊毛靴子",
+  "text.autoconfig.environmentz.option.iconX": "图标 X 坐标",
+  "text.autoconfig.environmentz.option.iconY": "图标 Y 坐标"
 }

@@ -1,5 +1,6 @@
 {
   "category.smart_tooltip_scroll.keys": "智能提示框滚动",
+  "key.category.smart_tooltip_scroll.keys": "智能提示框滚动",
   "key.smart_tooltip_scroll.bypass_scroll": "跳过提示框滚动",
   "smart_tooltip_scroll.option.scroll_easing_style.value.classic": "经典",
   "smart_tooltip_scroll.option.scroll_easing_style.value.smooth": "平滑",

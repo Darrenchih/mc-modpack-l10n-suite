@@ -579,6 +579,7 @@
   "sophisticatedbackpacks.configuration.smeltingUpgrade": "熔煉升級",
   "sophisticatedbackpacks.configuration.smokingUpgrade": "煙熏升級",
   "sophisticatedbackpacks.configuration.stackMultiplierRatio": "堆疊升級縮放",
+  "sophisticatedbackpacks.configuration.stackUpgrade": "堆疊提升",
   "sophisticatedbackpacks.configuration.tankUpgrade": "儲罐升級",
   "sophisticatedbackpacks.configuration.tickDedupeLogicDisabled": "停用複製保護",
   "sophisticatedbackpacks.configuration.tooManyBackpacksSlowness": "過多揹包會給玩家施加緩慢",

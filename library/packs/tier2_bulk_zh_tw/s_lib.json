@@ -1,4 +1,6 @@
 {
+  "s_lib.config_screen.add_entry": "新增條目",
+  "s_lib.config_screen.no_entries": "無條目",
   "s_lib.config_screen.remove_entry": "移除條目",
   "s_lib.easing.linear": "線性"
 }

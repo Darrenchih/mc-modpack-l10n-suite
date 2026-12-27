@@ -1,6 +1,8 @@
 {
+  "screen.partyaddon.party_screen": "队友",
   "searchPlayer.search": "玩家名称",
   "text.autoconfig.partyaddon.option.groupSize": "群组大小",
+  "text.autoconfig.partyaddon.option.hudScale": "HUD大小",
   "text.partyaddon.gui.group": "组",
   "text.partyaddon.gui.info": "信息",
   "text.partyaddon.gui.player_list": "玩家列表",

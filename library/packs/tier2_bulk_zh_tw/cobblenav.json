@@ -390,6 +390,7 @@
   "gui.cobblenav.spawn_data.counter.streak_condition.ko": "擊倒（連續）：%s",
   "gui.cobblenav.spawn_data.counter.streak_condition.resurrection": "復活（連續）：%s",
   "gui.cobblenav.spawn_data.counter.streak_counts": "連續捕獲：%s，連續擊倒：%s",
+  "gui.cobblenav.spawn_data.depth": "深度：",
   "gui.cobblenav.spawn_data.depth_surface": "深度：",
   "gui.cobblenav.spawn_data.encountered": "已遭遇: ",
   "gui.cobblenav.spawn_data.fluid_submerged": "流體：",

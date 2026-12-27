@@ -35,6 +35,7 @@
   "controlify.gui.config.group.stick": "木棒",
   "controlify.gui.controller_selection": "控制器",
   "controlify.gui.controller_selection.automatic": "自動",
+  "controlify.gui.controller_selection.info.not_connected": "沒有連線",
   "controlify.gui.controller_selection.info.type": "型別：%s",
   "controlify.gui.controller_selection.tooltip": "「自動」會跟隨上次輸入的控制器。選擇某個裝置後，此檔案將僅限於該控制器，並在控制器斷開連線時轉為鍵盤模式。",
   "controlify.gui.group.feedback_groups": "分組設定",

@@ -1,5 +1,6 @@
 {
   "category.bclib.jei.alloying": "铸造",
   "category.bclib.jei.anvil": "铁砧",
-  "title.config.bclib.client.rendering.custom_fog_rendering": "自定义雾渲染"
+  "title.config.bclib.client.rendering.custom_fog_rendering": "自定义雾渲染",
+  "title.config.bclib.client.ui.survives_on_hint": "在物品提示中显示“可存活于”提示"
 }

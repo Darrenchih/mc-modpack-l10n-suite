@@ -4,6 +4,7 @@
   "eclipseui.button.save": "保存",
   "eclipseui.colorpicker.title": "颜色选择器",
   "eclipseui.confirm.no": "取消",
+  "eclipseui.confirm.unsaved_changes.title": "未保存的更改",
   "eclipseui.confirm.yes": "放弃",
   "eclipseui.toggle.off": "关",
   "eclipseui.toggle.on": "开"

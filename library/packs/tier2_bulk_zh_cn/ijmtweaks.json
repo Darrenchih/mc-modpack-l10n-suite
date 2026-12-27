@@ -11,5 +11,7 @@
   "group.ijmtweaks.movement.name": "移动设置",
   "group.ijmtweaks.overlay.name": "叠加层",
   "group.ijmtweaks.rendering.name": "渲染",
-  "key.ijmtweaks.zoom": "缩放"
+  "key.ijmtweaks.zoom": "缩放",
+  "option.ijmtweaks.fireOverlay.name": "火焰覆层",
+  "option.ijmtweaks.zoomLevel.name": "缩放倍率"
 }

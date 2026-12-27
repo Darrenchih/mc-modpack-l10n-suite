@@ -4,11 +4,13 @@
   "scholar.configuration.animation": "动画",
   "scholar.configuration.book": "书数",
   "scholar.configuration.colors": "颜色",
+  "scholar.configuration.hide_offhand_item": "隐藏副手物品",
   "scholar.configuration.integration": "联动",
   "scholar.configuration.jei": "JEI",
   "scholar.configuration.screen": "屏幕",
   "scholar.configuration.text_color": "文本颜色",
   "scholar.configuration.tooltip": "提示框",
   "scholar.configuration.ui": "UI",
-  "scholar.configuration.visuals": "视觉效果"
+  "scholar.configuration.visuals": "视觉效果",
+  "subtitles.scholar.ui.book_signed": "书籍署名声"
 }

@@ -11,5 +11,7 @@
   "group.ijmtweaks.movement.name": "移動設定",
   "group.ijmtweaks.overlay.name": "疊加層",
   "group.ijmtweaks.rendering.name": "算繪",
-  "key.ijmtweaks.zoom": "縮放"
+  "key.ijmtweaks.zoom": "縮放",
+  "option.ijmtweaks.fireOverlay.name": "火焰覆層",
+  "option.ijmtweaks.zoomLevel.name": "縮放倍率"
 }

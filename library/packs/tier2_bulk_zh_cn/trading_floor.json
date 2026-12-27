@@ -1,3 +1,5 @@
 {
+  "trading_floor.jei.potential_trade_type.title": "村民交易",
+  "trading_floor.tooltip.trading_depot.connected_to_other": "已连接到",
   "trading_floor.tooltip.trading_depot.contents.output": "输出："
 }

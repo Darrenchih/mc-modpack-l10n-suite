@@ -89,6 +89,7 @@
   "scholar.configuration.animation": "動畫",
   "scholar.configuration.book": "書數",
   "scholar.configuration.colors": "顏色",
+  "scholar.configuration.hide_offhand_item": "隱藏副手物品",
   "scholar.configuration.integration": "聯動",
   "scholar.configuration.jei": "JEI",
   "scholar.configuration.screen": "螢幕",
@@ -96,5 +97,6 @@
   "scholar.configuration.tooltip": "提示文字",
   "scholar.configuration.ui": "UI",
   "scholar.configuration.visuals": "視覺效果",
-  "subtitle.scholar.book.signed": "書籍署名聲"
+  "subtitle.scholar.book.signed": "書籍署名聲",
+  "subtitles.scholar.ui.book_signed": "書籍署名聲"
 }

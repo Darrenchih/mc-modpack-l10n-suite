@@ -1,4 +1,7 @@
 {
   "skyblocker.config.uiAndVisuals.teleportOverlay.highlightType.HIGHLIGHT": "高亮位置",
-  "skyblocker.dungeons.splits.witherKing": "凋零怪王"
+  "skyblocker.config.uiAndVisuals.teleportOverlay.highlightType.OUTLINE": "輪廓",
+  "skyblocker.dungeons.splits.storm": "風暴",
+  "skyblocker.dungeons.splits.witherKing": "凋零怪王",
+  "skyblocker.exotic.crystal": "晶體"
 }

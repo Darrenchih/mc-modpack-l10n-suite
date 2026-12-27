@@ -1,5 +1,11 @@
 {
+  "screen.nutritionz.noEffects": "无效果",
   "text.autoconfig.nutritionz.category.general": "通用",
   "text.autoconfig.nutritionz.option.fd.fdFarmersdelightDefaultCompat": "农夫乐事",
-  "text.autoconfig.nutritionz.option.misc.thebumblezoneDefaultCompat": "蜜蜂领域"
+  "text.autoconfig.nutritionz.option.fd.fdOceansdelightDefaultCompat": "海洋乐事",
+  "text.autoconfig.nutritionz.option.letsdo.letsdoHerbalbrewsDefaultCompat": "草药酿造",
+  "text.autoconfig.nutritionz.option.letsdo.letsdoVineryDefaultCompat": "葡园酒香",
+  "text.autoconfig.nutritionz.option.minecraftDefaultCompat": "Minecraft",
+  "text.autoconfig.nutritionz.option.misc.thebumblezoneDefaultCompat": "蜜蜂领域",
+  "text.autoconfig.nutritionz.option.misc.yungsCaveBiomesDefaultCompat": "YUNG的洞穴生物群系"
 }

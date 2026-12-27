@@ -88,6 +88,7 @@
   "title.config.bclib.client.ui.preferModrinthForUpdates": "優先使用 Modrinth 檢查更新",
   "title.config.bclib.client.ui.showUpdateInfo": "允許出現更新提醒螢幕",
   "title.config.bclib.client.ui.suppressExperimentalDialogOnLoad": "停用載入時的實驗警告",
+  "title.config.bclib.client.ui.survives_on_hint": "在物品提示中顯示「可存活於」提示",
   "title.config.bclib.client.version.check": "啟用版本檢測",
   "title.config.bclib.generator.options.useOldBiomeGenerator": "使用舊版1.17生物群落生成器",
   "title.config.bclib.main.infos.verbose": "詳細日誌記錄",

@@ -1,6 +1,7 @@
 {
   "text.autoconfig.tide.category.tide_client": "客户端",
   "text.autoconfig.tide.category.tide_server": "服务器",
+  "text.autoconfig.tide.option.VoidHeightEntry": "条目",
   "text.autoconfig.tide.option.VoidHeightEntry.dimension": "维度",
   "text.autoconfig.tide.option.VoidHeightEntry.height": "高度",
   "text.autoconfig.tide.option.VoidHeightEntry.type": "类型",

@@ -1,7 +1,9 @@
 {
+  "attribute.name.generic.range_attack_damage": "遠端攻擊傷害",
   "block.additionz.chunk_loader": "區塊載入器",
   "category.additionz.fletching": "射箭",
   "container.chunk_loader": "區塊載入器",
+  "container.fletching": "製箭檯",
   "emi.category.additionz.fletching": "射箭",
   "enchantment.additionz.eagle_eyed": "鷹眼",
   "enchantment.additionz.inaccuracy_curse": "失焦詛咒",

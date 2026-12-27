@@ -9,6 +9,7 @@
   "biome.incendium.volcanic_deltas": "三角洲火山",
   "biome.incendium.weeping_valley": "垂泪山谷",
   "biome.incendium.withered_forest": "枯焦森林",
+  "biome.lightwoods/woods/cavern": "洞穴",
   "biome.nullscape.crystal_peaks": "水晶山峰",
   "biome.nullscape.shadowlands": "阴影之地",
   "biome.nullscape.void_barrens": "虚空荒原",
@@ -133,8 +134,13 @@
   "text.autoconfig.travelerstitles-fabric-1_20.option.dimensions.textColor": "文本颜色",
   "text.autoconfig.travelerstitles-fabric-1_20.option.dimensions.textSize": "文本大小",
   "text.autoconfig.travelerstitles-fabric-1_20.option.sound": "音效设置",
+  "travelerstitles.backrooms.level_0": "后室",
+  "travelerstitles.backrooms.level_0.color": "e4e6a8",
+  "travelerstitles.backrooms.level_1": "后室",
+  "travelerstitles.backrooms.level_2": "后室",
   "travelerstitles.bracken.void": "虚空",
   "travelerstitles.eternal_starlight.starlight": "永恒星光",
   "travelerstitles.lobby.mining_dimension": "挖矿维度",
-  "travelerstitles.twilightforest.twilight_forest": "暮色森林"
+  "travelerstitles.twilightforest.twilight_forest": "暮色森林",
+  "travelerstitles.voidscape.void": "虚空工艺"
 }

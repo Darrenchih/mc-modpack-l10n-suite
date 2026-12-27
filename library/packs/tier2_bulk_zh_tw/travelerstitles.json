@@ -13,6 +13,7 @@
   "biome.incendium.volcanic_deltas": "三角洲火山",
   "biome.incendium.weeping_valley": "垂淚山谷",
   "biome.incendium.withered_forest": "枯焦森林",
+  "biome.lightwoods/woods/cavern": "洞穴",
   "biome.lightwoods/woods/thicket": "苔屍",
   "biome.limbo.change": "變化",
   "biome.nullscape.crystal_peaks": "水晶山峰",
@@ -246,6 +247,10 @@
   "travelerstitles.atlantis.atlantis": "亞特蘭蒂斯",
   "travelerstitles.atlantis.atlantis.color": "336172",
   "travelerstitles.atum.atum": "阿圖姆",
+  "travelerstitles.backrooms.level_0": "後室",
+  "travelerstitles.backrooms.level_0.color": "e4e6a8",
+  "travelerstitles.backrooms.level_1": "後室",
+  "travelerstitles.backrooms.level_2": "後室",
   "travelerstitles.blue_skies.everbright": "永晝之地",
   "travelerstitles.blue_skies.everbright.color": "006fb0",
   "travelerstitles.blue_skies.everdawn": "恆曉之地",
@@ -291,6 +296,7 @@
   "travelerstitles.twilightforest.twilight_forest": "暮色森林",
   "travelerstitles.twilightforest.twilightforest": "暮色森林",
   "travelerstitles.undergarden.undergarden": "深暗之園",
+  "travelerstitles.voidscape.void": "虛空工藝",
   "travelerstitles.voidz.void": "虛空",
   "travelerstitles.voidz.void.color": "29135b"
 }

@@ -763,6 +763,7 @@
   "subtitles.tide.page_flip": "書頁：沙沙作響",
   "text.autoconfig.tide.category.tide_client": "用戶端",
   "text.autoconfig.tide.category.tide_server": "伺服器",
+  "text.autoconfig.tide.option.VoidHeightEntry": "條目",
   "text.autoconfig.tide.option.VoidHeightEntry.dimension": "維度",
   "text.autoconfig.tide.option.VoidHeightEntry.height": "高度",
   "text.autoconfig.tide.option.VoidHeightEntry.type": "型別",

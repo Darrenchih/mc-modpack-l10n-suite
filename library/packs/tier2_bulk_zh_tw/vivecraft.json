@@ -210,6 +210,7 @@
   "vivecraft.serverSettings.general.checkForUpdateType.b": "Betas",
   "vivecraft.serverSettings.general.checkForUpdateType.r": "Releases",
   "vivecraft.serverSettings.general.checkForUpdateType.tooltip": "檢查哪種型別的更新。\n r: 正式版, b: Beta 版, a: Alpha 版",
+  "vivecraft.serverSettings.general.debug": "除錯日誌",
   "vivecraft.serverSettings.general.debug.tooltip": "記錄用戶端的Vivecraft安裝情況，以及Vivecraft版本。",
   "vivecraft.serverSettings.general.messageAndKickDelay.tooltip": "踢出玩家或傳送歡迎訊息前的等待秒數。\n 玩家的用戶端必須在此時間內傳送Vivecraft版本資訊。",
   "vivecraft.serverSettings.general.sendDataToOwner.tooltip": "將玩家傳送的位置資料發回該玩家，通常無需啟用。\n 在伺服器上使用Replay模組或類似工具時請啟用此功能。",
