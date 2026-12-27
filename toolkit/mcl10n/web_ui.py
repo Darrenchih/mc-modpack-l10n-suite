@@ -214,31 +214,31 @@ def _render_auth_html() -> bytes:
     if multi:
         tabs_html = """
     <div class="tabs" role="tablist" aria-label="账号操作切换">
-      <button type="button" class="tab active" id="tabLogin" role="tab" aria-selected="true" onclick="switchMode('login')">登录账号</button>
-      <button type="button" class="tab" id="tabRegister" role="tab" aria-selected="false" onclick="switchMode('register')">注册新账号</button>
+      <button type="button" class="tab active" id="tabLogin" role="tab" aria-selected="true">登录账号</button>
+      <button type="button" class="tab" id="tabRegister" role="tab" aria-selected="false">注册新账号</button>
     </div>"""
 
     if multi:
         admin_hint = (
-            '<p class="hint">管理员可使用保留账号名 <code>admin</code> 与服务器 <code>MCL10N_PASSWORD</code> 登录。</p>'
+            '<p class="hint">管理员可使用保留账号名 <code translate="no">admin</code> 与服务器 <code translate="no">MCL10N_PASSWORD</code> 登录。</p>'
             if has_admin
             else ""
         )
         form_fields = f"""
     <div class="field">
       <label for="uname">账号名 / Username</label>
-      <input id="uname" name="username" type="text" autocomplete="username" minlength="3" maxlength="32"
-             pattern="[A-Za-z0-9_.-]{{3,32}}" placeholder="3–32 位字母、数字、_ . -" required autofocus />
+      <input id="uname" name="username" type="text" autocomplete="username" spellcheck="false" minlength="3" maxlength="32"
+             pattern="[A-Za-z0-9_.-]{{3,32}}" placeholder="例如：player_01…" required autofocus />
     </div>
     <div class="field">
       <label for="pw">密码 / Password</label>
       <input id="pw" name="password" type="password" autocomplete="current-password" minlength="1" maxlength="128"
-             placeholder="注册需至少 8 位字符" required />
+             placeholder="注册需至少 8 位字符…" required />
     </div>
     <div class="field hidden" id="confirmWrap">
       <label for="pw2">确认密码 / Confirm Password</label>
       <input id="pw2" name="confirm_password" type="password" autocomplete="new-password" maxlength="128"
-             placeholder="再次输入密码" />
+             placeholder="再次输入密码…" />
     </div>
     {admin_hint}"""
         ephemeral_li = "<li><strong>演示账号临时性：</strong>演示服务重启后账号需重建，请勿依赖本演示站长期保存账号或文件。</li>"
@@ -246,134 +246,245 @@ def _render_auth_html() -> bytes:
         form_fields = """
     <div class="field">
       <label for="pw">访问密码 / Access Password</label>
-      <input id="pw" name="password" type="password" autocomplete="current-password" required autofocus />
+      <input id="pw" name="password" type="password" autocomplete="current-password" placeholder="请输入访问密码…" required autofocus />
     </div>"""
         ephemeral_li = ""
 
     page = f"""<!DOCTYPE html>
-<html lang="zh-CN" data-theme="lapis">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#090B0F" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <title>{html_lib.escape(title)}</title>
 <style>
   :root {{
-    color-scheme: dark;
-    --canvas: #09101d;
-    --surface: #10192b;
-    --surface-2: #17233b;
-    --border: rgba(148, 163, 184, 0.22);
-    --border-strong: rgba(148, 163, 184, 0.34);
-    --text: #f1f5f9;
-    --secondary: #cbd5e1;
-    --muted: #94a3b8;
-    --accent: #f0b429;
-    --accent-hover: #f7c948;
-    --accent-fg: #0b111e;
-    --accent-tint: rgba(240, 180, 41, 0.14);
-    --danger: #fb7185;
-    --danger-bg: rgba(251, 113, 133, 0.14);
-    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color-scheme: light dark;
+    --bg-canvas: light-dark(#F7F8FA, #090B0F);
+    --bg-surface: light-dark(#FFFFFF, #131720);
+    --bg-control: light-dark(#EEF1F6, #1A202C);
+    --border: light-dark(#E2E6EE, #232A38);
+    --border-strong: light-dark(#CBD3E0, #323C4F);
+    --fg: light-dark(#0F172A, #F3F6FA);
+    --fg-secondary: light-dark(#475569, #A0ACBE);
+    --fg-muted: light-dark(#5A677A, #7C899E);
+    --accent: light-dark(#15803D, #22C55E);
+    --accent-hover: light-dark(#166534, #16A34A);
+    --accent-fg: light-dark(#FFFFFF, #052E16);
+    --accent-tint: light-dark(rgba(21,128,61,0.10), rgba(34,197,94,0.13));
+    --accent-border: light-dark(rgba(21,128,61,0.32), rgba(34,197,94,0.36));
+    --danger: light-dark(#BE123C, #F43F5E);
+    --danger-bg: light-dark(rgba(190,18,60,0.09), rgba(244,63,94,0.14));
+    --danger-border: light-dark(rgba(190,18,60,0.28), rgba(244,63,94,0.38));
+    --focus-ring: light-dark(#15803D, #4ADE80);
+    --mono: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+    --sans: "IBM Plex Sans", "PingFang TC", "Microsoft JhengHei", "Microsoft YaHei", system-ui, sans-serif;
   }}
-  * {{ box-sizing: border-box; }}
+  *, *::before, *::after {{ box-sizing: border-box; }}
   body {{
-    margin: 0; min-height: 100dvh; display: grid; place-items: center;
-    font-family: "IBM Plex Sans", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
-    background-color: var(--canvas);
-    background-image: radial-gradient(rgba(148, 163, 184, 0.11) 1px, transparent 1px);
-    background-size: 22px 22px;
-    color: var(--text); padding: 24px 16px;
+    margin: 0;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    font-family: var(--sans);
+    background: var(--bg-canvas);
+    color: var(--fg);
+    padding: 24px 16px;
+    -webkit-font-smoothing: antialiased;
   }}
-  .shell {{ width: min(460px, 100%); display: flex; flex-direction: column; gap: 12px; }}
+  :focus-visible {{
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }}
+  .shell {{
+    width: min(460px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }}
   .card {{
-    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-    padding: 26px; box-shadow: 0 18px 44px rgba(2, 6, 23, 0.62);
-    display: flex; flex-direction: column; gap: 15px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
   }}
   .head {{ display: flex; align-items: center; gap: 12px; }}
   .mark {{
-    width: 38px; height: 38px; border-radius: 8px;
-    background: var(--accent-tint); border: 1px solid rgba(240, 180, 41, 0.42);
-    color: var(--accent); display: grid; place-items: center; flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--accent-tint);
+    border: 1px solid var(--accent-border);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
   }}
-  h1 {{ margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }}
-  p {{ margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }}
+  h1 {{
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }}
+  p {{ margin: 0; font-size: 12.5px; color: var(--fg-muted); line-height: 1.5; }}
   .tabs {{
-    display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 3px;
-    background: var(--canvas); border: 1px solid var(--border); border-radius: 9px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+    padding: 3px;
+    background: var(--bg-canvas);
+    border: 1px solid var(--border);
+    border-radius: 8px;
   }}
   .tab {{
-    height: 34px; border: none; border-radius: 6px; background: transparent;
-    color: var(--muted); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+    min-height: 34px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--fg-muted);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
   }}
+  .tab:hover {{ color: var(--fg); }}
   .tab.active {{
-    background: var(--surface-2); color: var(--accent);
-    box-shadow: inset 0 0 0 1px rgba(240, 180, 41, 0.35);
+    background: var(--bg-control);
+    color: var(--accent);
+    border-color: var(--accent-border);
+    font-weight: 600;
   }}
-  .field {{ display: flex; flex-direction: column; gap: 6px; }}
+  .field {{ display: flex; flex-direction: column; gap: 5px; }}
   .hidden {{ display: none !important; }}
-  label {{ font-size: 12.5px; color: var(--secondary); font-weight: 500; }}
+  label {{ font-size: 12px; color: var(--fg-secondary); font-weight: 600; }}
   input[type="text"], input[type="password"] {{
-    width: 100%; height: 40px; padding: 0 12px; border-radius: 8px;
-    border: 1px solid var(--border-strong); background: var(--canvas); color: var(--text);
-    font: inherit; font-size: 14px; outline: none;
+    width: 100%;
+    min-height: 38px;
+    padding: 0 11px;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
+    background-color: var(--bg-canvas);
+    color: var(--fg);
+    font: inherit;
+    font-size: 13.5px;
+    transition: border-color 140ms ease;
   }}
-  input:focus {{ border-color: var(--accent); box-shadow: 0 0 0 2px rgba(240, 180, 41, 0.22); }}
-  .hint {{ font-size: 12px; color: var(--muted); }}
+  input::placeholder {{ color: var(--fg-muted); }}
+  input:hover {{ border-color: var(--fg-muted); }}
+  input:focus-visible {{
+    border-color: var(--focus-ring);
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 0;
+  }}
+  .hint {{ font-size: 12px; color: var(--fg-muted); }}
   code {{
-    font-family: var(--mono); font-size: 11.5px; color: var(--secondary);
-    background: var(--canvas); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--fg-secondary);
+    background: var(--bg-canvas);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
   }}
   .submit-btn {{
-    width: 100%; height: 40px; border: none; border-radius: 8px;
-    background: var(--accent); color: var(--accent-fg);
-    font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+    width: 100%;
+    min-height: 40px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    background: var(--accent);
+    color: var(--accent-fg);
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: background-color 140ms ease, opacity 140ms ease;
   }}
   .submit-btn:hover:not(:disabled) {{ background: var(--accent-hover); }}
   .submit-btn:disabled {{ opacity: 0.55; cursor: not-allowed; }}
   .err {{
-    display: none; padding: 10px 12px; border-radius: 8px;
-    background: var(--danger-bg); border: 1px solid rgba(251, 113, 133, 0.38);
-    color: var(--danger); font-size: 13px; line-height: 1.45;
+    display: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    color: var(--danger);
+    font-size: 12.5px;
+    line-height: 1.45;
   }}
   .err.show {{ display: block; }}
   .notice {{
-    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
-    padding: 14px 16px; display: flex; flex-direction: column; gap: 8px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }}
   .notice-title {{
-    font-size: 12px; font-weight: 700; color: var(--secondary);
-    letter-spacing: 0.02em; text-transform: uppercase;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--fg-secondary);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
   }}
   .notice ul {{
-    margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 5px;
-    font-size: 12px; color: var(--muted); line-height: 1.5;
+    margin: 0;
+    padding-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--fg-muted);
+    line-height: 1.5;
   }}
-  .notice strong {{ color: var(--secondary); font-weight: 600; }}
+  .notice strong {{ color: var(--fg-secondary); font-weight: 600; }}
   .limits {{
-    font-family: var(--mono); font-size: 11px; color: var(--muted);
-    background: var(--canvas); border: 1px solid var(--border); border-radius: 6px;
-    padding: 7px 10px; line-height: 1.55;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    color: var(--fg-muted);
+    background: var(--bg-canvas);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 7px 10px;
+    line-height: 1.55;
+  }}
+  @media (prefers-reduced-motion: reduce) {{
+    *, *::before, *::after {{ transition-duration: 0.01ms !important; }}
   }}
 </style>
 </head>
 <body>
-  <div class="shell">
+  <main class="shell">
     <form class="card" id="loginForm">
       <div class="head">
         <div class="mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/>
           </svg>
         </div>
         <div>
-          <h1>MCL10N Studio</h1>
+          <h1 translate="no">MCL10N&nbsp;Studio</h1>
           <p>{html_lib.escape(subtitle)}</p>
         </div>
       </div>
       {tabs_html}
       {form_fields}
-      <div class="err" id="errBox" role="alert"></div>
+      <div class="err" id="errBox" role="alert" aria-live="polite"></div>
       <button type="submit" class="submit-btn" id="btnSubmit">登录工作台</button>
     </form>
 
@@ -381,13 +492,13 @@ def _render_auth_html() -> bytes:
       <div class="notice-title">非商业声明 · 隐私与使用配额</div>
       <ul>
         <li><strong>非商业公开演示：</strong>本站无广告、无追踪、无付费功能，不收集邮箱、真实姓名或手机号。</li>
-        <li><strong>翻译库授权：</strong>Tier 2 社区译文源自 CFPA，授权协议为 <strong>CC BY-NC-SA 4.0</strong>，仅供非商业用途使用。</li>
-        <li><strong>上传数据承诺：</strong>您上传的整合包 .zip 仅用于本次扫描与资源包生成，<strong>不公开、不训练、不转售</strong>；文件按账号独立隔离，下载完成或超过 {ttl_m} 分钟自动删除。</li>
+        <li><strong>翻译库授权：</strong>Tier&nbsp;2 社区译文源自 CFPA，授权协议为 <strong>CC BY-NC-SA 4.0</strong>，仅供非商业用途使用。</li>
+        <li><strong>上传数据承诺：</strong>您上传的整合包 .zip 仅用于本次扫描与资源包生成，<strong>不公开、不训练、不转售</strong>；文件按账号独立隔离，下载完成或超过 {ttl_m}&nbsp;分钟自动删除。</li>
         {ephemeral_li}
       </ul>
-      <div class="limits">配额上限：单档 ≤ {max_up} MB · 解压 ≤ {max_unp} MB · ≤ {max_jars} 个 .jar · 每小时 ≤ {max_scans} 次上传 · 单用户 1 / 全站 {max_conc} 并发 · 单次超时 {timeout_s}s</div>
+      <div class="limits">配额上限：单档 ≤ {max_up}&nbsp;MB · 解压 ≤ {max_unp}&nbsp;MB · ≤ {max_jars}&nbsp;个 .jar · 每小时 ≤ {max_scans}&nbsp;次上传 · 单用户 1 / 全站 {max_conc}&nbsp;并发 · 单次超时 {timeout_s}s</div>
     </section>
-  </div>
+  </main>
 <script>
 const IS_MULTI = {"true" if multi else "false"};
 let authMode = 'login';
@@ -413,6 +524,11 @@ function switchMode(mode) {{
   btn.textContent = isReg ? '注册并进入工作台' : '登录工作台';
 }}
 
+if (IS_MULTI) {{
+  document.getElementById('tabLogin').addEventListener('click', () => switchMode('login'));
+  document.getElementById('tabRegister').addEventListener('click', () => switchMode('register'));
+}}
+
 form.addEventListener('submit', async (e) => {{
   e.preventDefault();
   errBox.classList.remove('show');
@@ -423,6 +539,8 @@ form.addEventListener('submit', async (e) => {{
     return;
   }}
   btn.disabled = true;
+  const prevTxt = btn.textContent;
+  btn.textContent = (IS_MULTI && authMode === 'register') ? '注册中…' : '登录中…';
   try {{
     const endpoint = (IS_MULTI && authMode === 'register') ? '/api/register' : '/api/login';
     const body = IS_MULTI ? {{username: uname.value.trim(), password: pw.value}} : {{password: pw.value}};
@@ -444,6 +562,7 @@ form.addEventListener('submit', async (e) => {{
     errBox.classList.add('show');
   }} finally {{
     btn.disabled = false;
+    btn.textContent = prevTxt;
   }}
 }});
 </script>
