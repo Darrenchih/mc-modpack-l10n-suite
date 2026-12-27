@@ -18,12 +18,31 @@ from typing import Any
 from .registry import VerifiedModRegistry
 
 
+
+def _guard_public_url(url: str) -> None:
+    """SSRF guard (issue #9): refuse URLs resolving to private/loopback/link-local IPs."""
+    import ipaddress, socket
+    from urllib.parse import urlparse
+    host = urlparse(url).hostname or ""
+    try:
+        infos = socket.getaddrinfo(host, None)
+    except OSError as e:
+        raise ValueError(f"无法解析主机: {host}") from e
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0])
+        if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast:
+            raise ValueError(f"拒绝访问内网/保留地址: {host}")
+
 def _fetch_bytes(source: str, timeout: int = 25) -> bytes:
     s = source.strip()
     if s.lower().startswith(("http://", "https://")):
+        _guard_public_url(s)
         req = urllib.request.Request(s, headers={"User-Agent": "mc-modpack-l10n-toolkit/4.1"})
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.read()
+            data = r.read(10 * 1024 * 1024 + 1)
+            if len(data) > 10 * 1024 * 1024:
+                raise ValueError("远程内容超过 10MB 上限")
+            return data
     if s.lower().startswith("file:///"):
         s = s[8:]
     with open(s, "rb") as f:
